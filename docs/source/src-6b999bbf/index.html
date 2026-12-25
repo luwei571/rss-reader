@@ -139,7 +139,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">量子位</h1>
-          <p class="content-sub" id="page-sub">共 12 条 · 分类：AI 前沿</p>
+          <p class="content-sub" id="page-sub">共 12 条 · 分类：AI 前沿 · 第 1 / 2 页</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -327,37 +327,36 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.qbitai.com/2026/12/519293.html" data-title="马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付" data-source="量子位" data-category="AI 前沿" data-summary="售价20万元一台" data-published="1798099752" data-date="2026-12-24" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">量子位</span><span class="chip chip-cat">AI 前沿</span>
-          <time class="item-time" datetime="2026-12-24T16:09:12+08:00">2026-12-24 16:09</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.qbitai.com/2026/12/519293.html" target="_blank" rel="noopener noreferrer nofollow">马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付</a></h2>
-        <p class="item-summary">售价20万元一台</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.qbitai.com/2026/12/519147.html" data-title="Claude Code之父自曝已告别命令行" data-source="量子位" data-category="AI 前沿" data-summary="95%任务在云端运行" data-published="1798097955" data-date="2026-12-24" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">量子位</span><span class="chip chip-cat">AI 前沿</span>
-          <time class="item-time" datetime="2026-12-24T15:39:15+08:00">2026-12-24 15:39</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.qbitai.com/2026/12/519147.html" target="_blank" rel="noopener noreferrer nofollow">Claude Code之父自曝已告别命令行</a></h2>
-        <p class="item-summary">95%任务在云端运行</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-
+    <nav class="pager" aria-label="分页导航">
+      <div class="pager-pages">
+        <span class="pg-btn disabled" aria-disabled="true"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</span>
+        <span class="pager-nums"><span class="pg-num cur" aria-current="page">1</span><a class="pg-num" href="../../source/src-6b999bbf/p2/" aria-label="第 2 页">2</a></span>
+        <a class="pg-btn" href="../../source/src-6b999bbf/p2/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
+      </div>
+      <form class="pager-jump" data-total="2" data-url-first="../../source/src-6b999bbf/" data-url-pattern="../../source/src-6b999bbf/p{n}/">
+        <label for="pg-input">前往第</label>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="2" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 2 页</span>
+        <button type="submit">跳转</button>
+      </form>
+    </nav>
+<script>
+(function () {
+  var form = document.querySelector(".pager-jump");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var total = parseInt(form.getAttribute("data-total"), 10) || 1;
+    var input = form.querySelector("input");
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) { input.focus(); return; }
+    n = Math.min(Math.max(1, n), total);
+    var target = n === 1 ? form.getAttribute("data-url-first")
+      : form.getAttribute("data-url-pattern").replace("{n}", String(n));
+    window.location.href = target;
+  });
+})();
+</script>
       <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
     </div>
   </section>
@@ -368,6 +367,6 @@
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
-<script src="../../static/reader.js?v=66b821e9cc" defer></script>
+<script src="../../static/reader.js?v=6652c07652" defer></script>
 </body>
 </html>

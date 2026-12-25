@@ -6,7 +6,7 @@
   var searchVer = body.getAttribute("data-search-ver") || "";
   var todayUrl = body.getAttribute("data-today-url") || "";
   var STATE_KEY = "rssReaderStateV1";
-  var PAGE_SIZE = 20;
+  var PAGE_SIZE = 10;
 
   var digestItems = document.getElementById("digest-items");
   var readerResults = document.getElementById("reader-results");
