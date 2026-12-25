@@ -43,6 +43,7 @@ SEEN_DAYS = 30            # seen.json 保留天数
 TITLE_MEMORY_DAYS = 10    # 跨天标题查重窗口
 SUMMARY_LIMIT = 260       # 摘要最多保留的字符数（可在 sources.json 的 site.summary_limit 覆盖）
 MAX_DAYS_SHOWN = 30       # 侧栏归档最多显示的日期数
+MAX_FEED_BYTES = 5 * 1024 * 1024  # 单个 RSS 响应体积上限（5 MB）
 
 TRACKING_RE = re.compile(
     r"^(utm_|spm|from|share|ref|source|fbclid|gclid|mc_cid|mc_eid|yclid)", re.I
@@ -55,6 +56,15 @@ TRACKING_RE = re.compile(
 
 def esc(value) -> str:
     return html.escape(str(value or ""), quote=True)
+
+
+def is_safe_url(url: str) -> bool:
+    """只允许 http/https 链接，防止 javascript:/data: 等协议进入页面和 feed。"""
+    try:
+        p = urlsplit((url or "").strip())
+    except ValueError:
+        return False
+    return p.scheme.lower() in ("http", "https") and bool(p.netloc)
 
 
 def now_cst() -> datetime:
@@ -169,16 +179,26 @@ def save_json(path: Path, data) -> None:
 # --------------------------------------------------------------------------
 
 def fetch_feed(url: str):
-    resp = requests.get(
+    with requests.get(
         url,
         headers={
             "User-Agent": UA,
             "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8",
         },
         timeout=20,
-    )
-    resp.raise_for_status()
-    return feedparser.parse(resp.content)
+        stream=True,
+    ) as resp:
+        resp.raise_for_status()
+        chunks = []
+        size = 0
+        for chunk in resp.iter_content(chunk_size=65536):
+            if not chunk:
+                continue
+            size += len(chunk)
+            if size > MAX_FEED_BYTES:
+                raise ValueError(f"RSS 响应超过 {MAX_FEED_BYTES // (1024 * 1024)}MB 上限，已中止")
+            chunks.append(chunk)
+    return feedparser.parse(b"".join(chunks))
 
 
 def collect(config, seen, now_ts: float, run_date: str) -> None:
@@ -214,6 +234,9 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
 
         for entry in entries:
             link = (entry.get("link") or "").strip()
+            if link and not is_safe_url(link):
+                print(f"[warn] {name} 跳过非 http(s) 链接: {link[:80]}")
+                continue
             if link:
                 fresh_summaries[norm_url(link)] = clean_summary(entry, summary_limit)
 
@@ -225,6 +248,8 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
             title = (entry.get("title") or "").strip()
             link = (entry.get("link") or "").strip()
             if not title or not link:
+                continue
+            if not is_safe_url(link):
                 continue
 
             pub = entry_published(entry, now_ts)
