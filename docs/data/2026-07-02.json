@@ -18,7 +18,25 @@
    "summary": "今天跟 shotgun & glacier 聊天，聊到很多中小企业想在工作中使用 AI，但不知道如何入手，脑子里冒了个瞎琢磨的点子。随手记录着先。 问题 面向中国的中小企业，购买者是企业主。这些企业存在的问题是： 不知道如何在工作中接入 A",
    "published": 1782994255,
    "also": []
+  },
+  {
+   "title": "cc-switch-cli：专为终端控与远程开发打造的 Claude Code 多模型切换工具！",
+   "url": "https://tonybai.com/2026/07/02/cc-switch-cli-opensource/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在 AI 辅助编码时代，灵活切换大模型供应商（Provider）是平衡性能与成本的关键。然而，现有的 GUI 工具无法满足远程服务器和纯终端开发者的需求。为此，本文作者使用 Go 语言开源了一款名为 cc-switch-cli 的轻量级命令行工具。该工具专为命令行控打造，支持通过内置预设（Presets）一键配置国内外主流大模型（如 DeepSeek、智谱 GLM 等），并实现无损、原子级的 Provider 切换。文章详细介绍了 cc-switch-cli 的安装方式、核心命令、环境变量覆盖以及自动备份与诊断等高阶功能，展示了其如何在纯文本环境下为开发者带来极其丝滑的大模型调度体验。无论是在跳板机还是 Docker 容器中，cc-switch-cli 都能帮助开发者优雅地实现“模型自由”。",
+   "published": 1782943200,
+   "also": []
+  },
+  {
+   "title": "Andrej Karpathy 解析 Loop Engineering：构建“数日级”长程 Agent 的 9 条黄金法则",
+   "url": "https://tonybai.com/2026/07/02/loops-md-notes-on-agents-that-run-for-days/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在 AI 辅助开发的实践中，开发者常陷入通过反复修改 Prompt 解决大模型幻觉与偏航的“深夜玄学”困境。本文翻译了前 OpenAI 联合创始人、Anthropic 独立研究员 Andrej Karpathy 的重磅技术手记《LOOPS.md》。文章指出，制约 Agent 落地的瓶颈已从模型能力转变为 Harness 的设计。Karpathy 提出了超越“Prompt Engineering”的“Loop Engineering（循环工程）”范式，详细分享了 9 条黄金法则：包括角色分离（规划者、生成者、评估者）、写磁盘状态持久化、基于合同的博弈验证、拥抱推倒重来、主观体验的量化打分以及随时准备删除过时的 Harness 等。文章强调，在模型智能足够强大的今天，设计极简且健壮的自主循环，才是实现 Agent 长时间稳定运行并交付可用产品的关键。",
+   "published": 1782939600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

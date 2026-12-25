@@ -1,0 +1,15 @@
+{
+ "date": "2026-07-29",
+ "items": [
+  {
+   "title": "Go 1.28 大动作：泛型集合终于要进标准库了，Set、树形Map、堆一次性标准化",
+   "url": "https://tonybai.com/2026/07/29/go-1-28-generic-collections-proposal/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 官方 Collections 工作组正式提出泛型集合标准化方案，一口气带来 hash.Map、hash.Set、set.Set、tree.Map、heap/v2.Heap 等 7 个提案，并首次给出解决“二元方法问题”的抽象集合接口设计。这是 Go 语言标准库多年来最系统的一次集合类型补课。",
+   "published": 1785276000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

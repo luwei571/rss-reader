@@ -1,0 +1,15 @@
+{
+ "date": "2021-07-06",
+ "items": [
+  {
+   "title": "使用go-metrics在Go应用中增加度量",
+   "url": "https://tonybai.com/2021/07/06/add-metrics-for-go-application-using-go-metrics/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/07/06/add-metrics-for-go-application-using-go-metrics Go语言内置expvar，基于expvar提供的对基础度量的支持能力，我们可以自定义各种度量（metrics）。但是expvar仅仅是提供了最底层的度量定义支持，对于一些复杂的度量场景，第三方或自实现的metrics包必不可...",
+   "published": 1625500800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

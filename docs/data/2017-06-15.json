@@ -1,0 +1,15 @@
+{
+ "date": "2017-06-15",
+ "items": [
+  {
+   "title": "解决登录Harbor Registry时鉴权失败的问题",
+   "url": "https://tonybai.com/2017/06/15/fix-auth-fail-when-login-harbor-registry/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天在测试之前搭建好的高可用Harbor时，发现了一个问题：使用docker login harbor时，有时成功，有时失败： docker login -u user -p passwd http://hub.my-domain.com:36666 Login Succeeded docker login -u user -p passwd http://hub.my-domain.com:36...",
+   "published": 1497456000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -9,7 +9,16 @@
    "summary": "接着《how to defi》又翻了翻这本，内容比较贴近，只是对历史说得多一些，特别是提到了我在上偏离自己猜测的：Defi火起来可能是因为送通证。\\n一、基本历史\\n1、首先是比特币（2009年1月3日）。\\n2、然后是以太坊（约2013-2014），创造了一个开放的【平台】。\\n3、2014年，丹麦人发起了基于以太坊的MakerDAO项目（发行稳定币），被认为是区块链领域第一个Defi项目。再之后，持续出现ETHlend、Compound等项目，主打【借贷】。但都没没能引爆。\\n4、2020年6月，Compound Finance开启了通证奖励模式，使用服务就能获得通证奖励，通证即可投票也能交易，一下子引爆。这种激励方式被称为【yield farming】，中文翻译为【流动性挖矿】。\\n",
    "published": 1618842398,
    "also": []
+  },
+  {
+   "title": "使用reflect包在反射世界里读写各类型变量",
+   "url": "https://tonybai.com/2021/04/19/variable-operation-using-reflection-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/mm/dd/variable-operation-using-reflection-in-go Go在标准库中提供的reflect包让Go程序具备运行时的反射能力(reflection)，但这种反射能力也是一把“双刃剑”，它在解决一类特定问题方面具有优势，但也带来了逻辑不清晰、性能问题以及难于发现问题和调试等不足。不过从Go诞生伊...",
+   "published": 1618761600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

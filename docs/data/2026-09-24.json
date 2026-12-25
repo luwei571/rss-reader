@@ -2,6 +2,15 @@
  "date": "2026-09-24",
  "items": [
   {
+   "title": "用于编码智能体的 Jev 工程学：TypeSafe 创始人的 Agent 构建蓝图",
+   "url": "https://tonybai.com/2026/09/24/jev-engineering-for-coding-agents/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "为什么编码智能体（Coding Agent）的模型路由常常越省越贵？为什么工具一多模型就变蠢、上下文压缩总丢失关键代码线索？本文基于 TypeSafe 创始人 Diogo Almeida 的设计笔记，从“如果大模型没有 KV Cache”这一尖锐的思想实验切入，深度解构了现有智能体架构对“仅追加式交互历史”的病态依赖，并系统阐述了围绕专用决策模型 Jev 构建的全新 Harness 范式——将系统状态显式化与类型化，通过可见性阶梯动态装配上下文，实现算力账本透明的模型路由、渐进式工具披露、高并发只读后台与基于文件敏感度的安全防线。",
+   "published": 1790200800,
+   "also": []
+  },
+  {
    "title": "塞特知识股份有限公司｜公司研究",
    "url": "https://wulujia.com/research/sat-knowledge-research/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

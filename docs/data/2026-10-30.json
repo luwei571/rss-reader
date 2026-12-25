@@ -11,6 +11,24 @@
    "also": []
   },
   {
+   "title": "Dagger 1.0 Beta 实战：用 Go 项目看懂第三代 CI 的真正优势",
+   "url": "https://tonybai.com/2026/10/30/dagger-1-0-beta-go-ci-practice/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Dagger 1.0 Beta 宣称自己是第三代 CI，但它的价值不在于换一种 YAML，而在于让 CI 从远程服务器上的脚本集合，变成可在开发者本地、CI 和远程执行环境中复用的程序化工作流。本文用一个 Go 项目展开对照实验，展示如何搭建两套流水线，以及 Dagger 的缓存、测试级可观测性和一致性究竟能解决什么问题。",
+   "published": 1793314800,
+   "also": []
+  },
+  {
+   "title": "AI 软件工厂 1.0：当 Agent 开始写代码、部署和运维，我们需要怎样的架构？",
+   "url": "https://tonybai.com/2026/10/30/ai-software-factory-secure-reference-architecture/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI 编程正在从个人开发工具演变为企业级软件生产基础设施。Agent Baseline 发布的《The Secure Software Factory》参考架构，将 Agent 的运行环境、网络访问、依赖供应链以及身份授权划分为四道安全边界，并提出三种逐步增强的自主运行模式。本文从架构设计、执行链路、Go 项目落地和工程治理等角度，拆解软件工厂的核心机制，并给出一套可以逐步实施的参考方案。",
+   "published": 1793311200,
+   "also": []
+  },
+  {
    "title": "诱骗研发人员安装恶意软件的公开案例",
    "url": "https://wulujia.com/research/developer-social-engineering/",
    "source": "Luca's Blog",
@@ -29,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -18,7 +18,16 @@
    "summary": "太长不看 Omarchy 装机自带一份给 AI 助手看的贡献指南，在仓库的 default/agents/skills/omarchy/contributing.md。跟 Claude 说\"帮我给 Omarchy 报个 bug\"，或者\"把这个修法提成 PR\"，它会读这份文件，自己走完收日志、截图、fork、跑测试...",
    "published": 1788353728,
    "also": []
+  },
+  {
+   "title": "《Fluent Python》作者深度解读：Go 集合类型家族要“大改版”了",
+   "url": "https://tonybai.com/2026/09/02/fluent-python-author-go-collection-is-comming/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 语言诞生十六年来，标准库中始终缺失原生集合类型（Set）。在 GopherUK 2026 大会上，《Fluent Python》作者 Luciano Ramalho 深度解读了 Go Collections 工作组提出的重磅提案 #80590。该提案不仅带来了基于 map[E]struct{} 的官方标准 Set（container/set），还通过 maphash.Hasher 接口打破了不可比较类型的哈希限制，并引入了基于 F-bounded 多态的抽象集合架构。文章系统梳理了从传统双重循环到 O(M+N) 集合代数的性能跃迁，以及这套高层抽象语言对 AI 编程时代的深远意义。",
+   "published": 1788296400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

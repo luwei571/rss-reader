@@ -1,0 +1,15 @@
+{
+ "date": "2026-09-18",
+ "items": [
+  {
+   "title": "英伟达亲自下场：CUDA 原生支持 Rust 了！但“纯 Rust AI 技术栈”，还差一堵墙",
+   "url": "https://tonybai.com/2026/09/18/nvidia-cuda-native-rust-pure-rust-ai-stack/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "英伟达罕见在 Rust 生态亲自下场，开源 cuda-oxide（SIMT 路线）与 cutile-rs（Tile 路线）两大项目，首次实现用原生 Rust 直接编写并编译 GPU 内核至 PTX，将编译期内存安全正式引入 GPU 层面。消息引发 r/rust 社区对“纯 Rust AI 技术栈”的热烈探讨。本文深度拆解两大方案的设计哲学、安全机制与生态现状，并剖析为何 GPU 复杂的硬件“地址空间（Address Space）”依然是制约全栈纯 Rust AI 落地的真正物理之墙。",
+   "published": 1789682400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

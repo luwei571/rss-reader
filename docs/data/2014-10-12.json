@@ -1,0 +1,15 @@
+{
+ "date": "2014-10-12",
+ "items": [
+  {
+   "title": "探讨docker容器对共享内存的支持情况",
+   "url": "https://tonybai.com/2014/10/12/discussion-on-shared-mem-support-in-docker/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "我们的遗留系统广泛使用了性能最佳的IPC方式 – 共享内存，而且用到了两种共享内存的实现方式：System V共享内存(shmget、shmat、shmdt)以及Mmap映射Regular File。System V共享内存支持一定程度上的内存数据持久化，即当程序创建共享内存对象后，如果不显式删除或物理主机重启，该IPC对象会一直保留，其中的数据也不会丢 失；mmap映射Regular File的...",
+   "published": 1413043200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

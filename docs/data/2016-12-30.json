@@ -1,0 +1,24 @@
+{
+ "date": "2016-12-30",
+ "items": [
+  {
+   "title": "使用Kubeadm安装Kubernetes",
+   "url": "https://tonybai.com/2016/12/30/install-kubernetes-on-ubuntu-with-kubeadm/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在《当Docker遇到systemd》一文中，我提到过这两天儿一直在做的一个task：使用kubeadm在Ubuntu 16.04上安装部署Kubernetes的最新发布版本-k8s 1.5.1。 年中，Docker宣布在Docker engine中集成swarmkit工具包，这一announcement在轻量级容器界引发轩然大波。毕竟开发者是懒惰的^0^，有了docker swarmkit，驱动...",
+   "published": 1483027200,
+   "also": []
+  },
+  {
+   "title": "使用Kubeadm安装Kubernetes-Part2",
+   "url": "https://tonybai.com/2016/12/30/install-kubernetes-on-ubuntu-with-kubeadm-2/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "此文为《使用Kubeadm安装Kubernetes》的第二部分。文章第一部分在这里可以看到。 五、weave network for pod 经过上面那么多次尝试，结果是令人扫兴的。Weave network似乎是最后一颗救命稻草了。有了前面的铺垫，这里就不详细列出各种命令的输出细节了。Weave network也有专门的官方文档用于指导如何与kubernetes集群集成，我们主要也是参考它。 1...",
+   "published": 1483027200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

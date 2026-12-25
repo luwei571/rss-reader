@@ -27,7 +27,16 @@
    "summary": "原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。",
    "published": 1796185560,
    "also": []
+  },
+  {
+   "title": "Go 也有 LLVM 编译器了！Marmot：更小、更快，还有 Rust 风格的错误提示",
+   "url": "https://tonybai.com/2026/12/02/marmot-go-compiler-mlir-llvm/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 开发者不再必须独尊官方工具链：实验性开源项目 Marmot 带来了基于 MLIR 与 LLVM 构建的全新独立 Go 编译器。它复用 Go 官方类型检查与 SSA 前端，创新性地引入 Go Dialect 保留高级语言语义，并借助 LLVM 优化器实现算术与循环性能暴增（最高达 17.8 倍），同时将 Hello World 二进制体积从 MB 级缩小至 148KB。此外，Marmot 还自带轻量级 Runtime、Rust 风格友好诊断与面向 AI Agent 的原生 MCP 支持，展现了 Go 编译器架构演进的全新可能性。",
+   "published": 1796162400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

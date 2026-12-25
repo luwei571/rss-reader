@@ -1,0 +1,15 @@
+{
+ "date": "2014-10-09",
+ "items": [
+  {
+   "title": "docker容器内服务程序的优雅退出",
+   "url": "https://tonybai.com/2014/10/09/gracefully-shutdown-app-running-in-docker/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期在试验如何将我们的产品部署到docker容器中去，这其中涉及到一个技术环节，那就是如何让docker容器退出时其内部运行的服务程序也 可以优雅的退出。所谓优雅退出，指的就是程序在退出前有清理资源（比如关闭文件描述符、关闭socket），保存必要中间状态，持久化内存数据 （比如将内存中的数据flush到文件中）的机会。docker作为目前最火的轻量级虚拟化技术，其在后台服务领域的应用是极其广泛的...",
+   "published": 1412784000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

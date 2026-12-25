@@ -1,0 +1,15 @@
+{
+ "date": "2014-11-05",
+ "items": [
+  {
+   "title": "Go语言是如何处理栈的",
+   "url": "https://tonybai.com/2014/11/05/how-stacks-are-handled-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.4Beta1刚刚发布，在Go 1.4Beta1中，Go语言的stack处理方式由之前的\"segmented stacks\"改为了\"continuous stacks\"。关于Go语言对stack的处理机制、发展历史、存在问题等，CloudFlare的一篇官方blog进行了系统的阐述，这里的内容就是 翻译自CloudFlare的那篇blog：《How Stacks are Handled i...",
+   "published": 1415116800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

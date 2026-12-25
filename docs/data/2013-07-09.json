@@ -1,0 +1,15 @@
+{
+ "date": "2013-07-09",
+ "items": [
+  {
+   "title": "Python脚本命令行变量的实现",
+   "url": "https://tonybai.com/2013/07/09/an-implementation-of-python-commandline-variables/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "我们知道Make工具是支持命令行变量的，这种手段为我们提供了很好的灵活性，我们可以通过敲入不同的命令行参数来决定Makefile脚本的行为。 make \\[variable1=value1 variable2=value2 ... ... \\]。 \\Makefile CMODE = 64-bit ifeq ($(CMODE), 64-bit) CFLAGS += -m64 endif al...",
+   "published": 1373299200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

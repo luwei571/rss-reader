@@ -1,0 +1,15 @@
+{
+ "date": "2026-03-20",
+ "items": [
+  {
+   "title": "如果服务器悄悄“猝死”，你的系统还能活几秒？揭秘分布式集群的“续命”保底机制",
+   "url": "https://tonybai.com/2026/03/20/heartbeats-in-distributed-systems/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/03/20/heartbeats-in-distributed-systems 大家好，我是Tony Bai。 在开发单体应用时，我们很少操心“服务器死没死”的问题——进程挂了就是挂了，整个服务直接 502。但在庞大的分布式系统和微服务架构中，最大的噩梦往往不是服务器彻底宕机，而是**“它悄悄死去了，但整个集群却以为它还活着”。*...",
+   "published": 1773936000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

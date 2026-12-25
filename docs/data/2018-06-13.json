@@ -9,7 +9,16 @@
    "summary": "在剽悍一只猫社群里做了个分享，解答了些问题，把分享的文字稿也发出来。 在剽悍一只猫社群里做了个分享，解答了些问题，把分享的文字稿也发出来。",
    "published": 1528866760,
    "also": []
+  },
+  {
+   "title": "在Kubernetes 1.10.3上以Hard模式搭建EFK日志分析平台",
+   "url": "https://tonybai.com/2018/06/13/setup-efk-on-kubernetes-1-10-3-in-the-hard-way/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在一年多之前，我曾写过一篇文章《使用Fluentd和ElasticSearch Stack实现Kubernetes的集群Logging》，文中讲解了如何在Kubernetes上利用EFK（elastic, fluentd, kibana）搭建一套可用的集中日志分析平台。当时的k8s使用的是1.3.7版本，创建EFK使用的是kubernetes项目中**cluster/addons/fluentd-...",
+   "published": 1528819200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

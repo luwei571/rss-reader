@@ -1,0 +1,15 @@
+{
+ "date": "2024-11-21",
+ "items": [
+  {
+   "title": "Go包构建：专家也未必了解的文件选择细节",
+   "url": "https://tonybai.com/2024/11/21/go-source-file-selection-details-when-building-package/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2024/11/21/go-source-file-selection-details-when-building-package 在Go语言开发中，包（package）是代码组织的基本单位，也是基本的构建单元。Go编译器会将每个包构建成一个目标文件(.a)，然后通过链接器将这些目标文件链接在一起，形成最终的可执行程序。 尽管Go包的构建过...",
+   "published": 1732118400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

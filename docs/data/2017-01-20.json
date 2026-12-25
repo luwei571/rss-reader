@@ -1,0 +1,15 @@
+{
+ "date": "2017-01-20",
+ "items": [
+  {
+   "title": "Kubernetes Dashboard集成Heapster",
+   "url": "https://tonybai.com/2017/01/20/integrate-heapster-for-kubernetes-dashboard/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "默认安装后的Kubernetes dashboard如下图所示，是无法图形化展现集群度量指标信息的： 图形化展示度量指标的实现需要集成k8s的另外一个Addons组件：Heapster。 Heapster原生支持K8s(v1.0.6及以后版本)和CoreOS，并且支持多种存储后端，比如：InfluxDB、ElasticSearch、Kafka等，这个风格和k8s的确很像：功能先不管完善与否，先让自...",
+   "published": 1484841600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

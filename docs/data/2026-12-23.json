@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "title": "Go 性能分析迎来新视角：CPU Profile 也要懂 Latency 了！",
+   "url": "https://tonybai.com/2026/12/23/go-latency-profiling-runtime-pprof/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Dmitry Vyukov 提议为 Go CPU Profile 增加 latency 采样类型，让开发者能够从 CPU 消耗和真实运行时间两个维度分析 Go 程序性能。新设计通过采样时间间隔估算并行度影响，揭示传统 CPU Profile 容易掩盖的串行瓶颈。这项提议源于 Dmitry 在 Linux perf 中实现的 Latency Profiling 技术，也与他此前通过 TensorFlow 优化获得最高 3 倍延迟改善的实践密切相关。",
+   "published": 1797976800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

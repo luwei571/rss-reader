@@ -1,0 +1,15 @@
+{
+ "date": "2026-08-06",
+ "items": [
+  {
+   "title": "Rust官方发文：AI 可以审代码，但不能写代码",
+   "url": "https://tonybai.com/2026/08/06/rust-lang-llm-policy-interpretation-2026/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rust官方今日为rust-lang/rust仓库正式发布LLM使用政策，由五个核心团队联合采纳。政策的核心逻辑是「可以用AI来审，不能用AI来创」：允许提问、分析、评审等辅助性用途，但严格限制AI生成代码的合入，且要求比人类提交更高的审查标准，同时强制披露一切公开的LLM文本内容。这份政策的出台，源于打磨精致但缺乏理解的PR、评审资源被进一步挤压、机械复制粘贴LLM回复三类正在恶化的社区问题。Go、Zig、Linux Kernel等项目此前也各自表明了立场，从严格禁止到工具中立不等，共同勾勒出开源世界应对AI辅助编程的完整光谱。",
+   "published": 1785967200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

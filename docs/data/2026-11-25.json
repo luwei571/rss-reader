@@ -1,0 +1,24 @@
+{
+ "date": "2026-11-25",
+ "items": [
+  {
+   "title": "Go 工具链全景：2026 版——从 go install 到 gopls 与 MCP 的高效开发指南",
+   "url": "https://tonybai.com/2026/11/25/an-overview-of-go-tooling-v2/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "2019 年，Alex Edwards 的《An Overview of Go's Tooling》曾是 Go Weekly 年度阅读量最高的文章之一，也是无数 Gopher 的工具速查手册。七年后，面对模块化、gopls 与 AI 编码助手全面普及的全新生态，作者对原文进行了彻底重写。本文即该文的完整中文翻译，系统梳理 2026 年 Go 工具链全貌：用 go install、go run 与 go tool 三种方式运行第三方工具；用 gopls 语言服务器与 MCP 协议赋能编辑器和 AI 助手；用 govulncheck、staticcheck、nilaway、errcheck 等工具守护代码质量；用 go work 工作区管理多模块依赖；用模糊测试、基准测试、pprof 性能剖析、PGO 与执行追踪诊断并优化应用。无论你是 Go 新手还是老手，这份工具指南都值得收藏备查。",
+   "published": 1795572000,
+   "also": []
+  },
+  {
+   "title": "Go 的 goroutine 栈增长，为什么会吃掉 Uber 近 4% CPU？",
+   "url": "https://tonybai.com/2026/11/25/go-goroutine-stack-growth-optimization-uber/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Uber 大规模 Go 服务集群发现，goroutine 栈增长竟然消耗了约 3.9% 的 CPU。问题出在 Go Runtime 现有的自适应栈大小机制无法及时捕获短生命周期 goroutine 的栈需求。Uber 工程师 Krishna Swaroop 将生产实践带回 Go 社区，通过栈缓存、内存预算和 token 机制，探索降低 Stack Growth 成本的新方案。这场优化也让我们重新认识了 Go Runtime 中一个容易被忽略的性能瓶颈。",
+   "published": 1795557600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

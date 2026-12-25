@@ -2,12 +2,30 @@
  "date": "2026-12-09",
  "items": [
   {
+   "title": "从 19% 到 79%：OpenRouter 2026 年度报告揭示 AI 的主要用户已不是人类",
+   "url": "https://tonybai.com/2026/12/09/openrouter-state-of-ai-2026-agentic-usage/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "OpenRouter 发布的《State of AI 2026》报告披露了一个里程碑式的数据：平台上 Agent 消耗的 Token 比例在一年内从 19% 飙升至 79%，AI 的主要使用者已经悄然从人类转变为自主 Agent。本文深度拆解 3.13 千万亿 Token 背后的行为数据，揭示高频工具调用与重复上下文如何重塑 Token 经济学，剖析 Prompt Caching（缓存率达 91%）、开源权重崛起如何推动 Token 成本暴跌 84%，并探讨多模型路由与零数据保留（ZDR）在企业级落地中的新挑战。",
+   "published": 1796799600,
+   "also": []
+  },
+  {
    "title": "随手练习",
    "url": "https://wulujia.com/notes/sp-note-20261209-114302/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "随手练习",
    "published": 1796787782,
+   "also": []
+  },
+  {
+   "title": "Go 调用 C，purego 比 cgo 慢 9.7 倍，却赢在这三个地方",
+   "url": "https://tonybai.com/2026/12/09/go-cgo-vs-purego-performance/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "不用 C 编译器就能调用 C 代码的 purego，在运行时性能上真的能超越传统 cgo 吗？本文在完全相同的硬件与 C 源码基准下展开全面实测：单次调用下 cgo 耗时仅 33.9ns 且零堆分配，而 purego 注册路径因反射机制耗时达 328ns 并产生堆分配，致使高频调用下峰值 RSS 放大近 1.9 倍。文章深度剖析了两者在 CPU 剖析、批量调用摊薄、交叉编译摩擦及二进制体积上的多维权衡，用实证数据破除纯技术狂热，给出最务实的工程选型路线。",
+   "published": 1796767200,
    "also": []
   },
   {
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

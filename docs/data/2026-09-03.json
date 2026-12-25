@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "起底Uber AI软件工厂：智能体用量暴涨9.4倍，账单却纹丝不动",
+   "url": "https://tonybai.com/2026/09/03/uber-ai-software-factory-cost-optimization/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文基于 Uber 工程博客最新披露的内部实践，系统梳理了 Uber 如何在 AI 编程智能体（Coding Agent）用量暴涨的同时，把总成本控制在几乎不变的水平。文章将从“软件工厂”的四层架构讲起，拆解 Uber 用来分析成本的六变量方程式，并逐一介绍其在模型选型、Token 消耗、请求效率、组织可见性四个维度上的具体优化杠杆——包括基准驱动的模型路由、Prompt Cache 的 TTL 策略、MCP 工具的 CLI 化改造、Code-Mode 批处理、AI Context Graph 上下文图谱，以及面向工程师的实时成本反馈机制。文末结合 Uber 的经验，给出对国内团队构建自己的 AI 软件工程体系的几点启示。",
+   "published": 1788386400,
+   "also": []
+  },
+  {
    "title": "先看懂，再动手。",
    "url": "https://wulujia.com/research/slax-reader-project-guide/",
    "source": "Luca's Blog",
@@ -38,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

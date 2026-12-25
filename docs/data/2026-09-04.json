@@ -18,7 +18,16 @@
    "summary": "校园公用电话旁，带着BP机的学生拿着电话卡",
    "published": 1788483462,
    "also": []
+  },
+  {
+   "title": "Rust官方宣布启动函数重载实验，一个特性打通 C++ 互操作最后一公里",
+   "url": "https://tonybai.com/2026/09/04/rust-function-overloading-experiment-nightly-splat/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在谷歌资助与 Rust 基金会支持下，Rust 官方团队宣布在 Nightly 编译器中启动函数重载语言实验。该实验通过引入 `#[rustc_splat]` 属性，允许开发者摆脱以往必须嵌套元组的别扭写法，以原生多参数形式自然调用 C++ 重载函数（如 std::hypot）。本文深度拆解 splat 特性的工作原理、调用链路、当前局限与未来 `#[overload]` 语法构想，全面解析 Rust 如何打破与 C++ 互操作的最后一公里瓶颈。",
+   "published": 1788472800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

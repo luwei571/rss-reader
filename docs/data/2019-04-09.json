@@ -1,0 +1,15 @@
+{
+ "date": "2019-04-09",
+ "items": [
+  {
+   "title": "使用nomad实现工作负载版本升级",
+   "url": "https://tonybai.com/2019/04/09/upgrade-workload-using-nomad/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "书接上文。 在《使用nomad实现集群管理和微服务部署调度》一文中，我们介绍了使用nomad进行集群管理和工作负载调度的轻量级方案（相较于Kubernetes方案）。在本文中，我们继续对方案进行延展，介绍一下在nomad集群中工作负载版本升级的一些常用模式和实现方法，包括滚动升级、蓝绿部署和金丝雀部署。 一. 初始状态 ------- 这里我们利用基于tcp+sni路由(listener端口为99...",
+   "published": 1554739200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

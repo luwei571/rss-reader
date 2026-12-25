@@ -9,7 +9,16 @@
    "summary": "前些天向方军老师提问：最近看到新榜开始大规模做知识付费的分销，您怎么看这种行为可能带来的后果？是新人崛起？还是市场混乱口碑下滑？为什么？ 方老师的回答是： 新榜徐达内兄和负责内容分销的贾志勇等都在群里，可以请他们回答：）关于新榜的内容分销平",
    "published": 1494312108,
    "also": []
+  },
+  {
+   "title": "Kubernetes集群node主机名修改导致的异常",
+   "url": "https://tonybai.com/2017/05/09/exception-caused-by-kubernetes-node-hostname-change/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "除了在生产环境使用的Kubernetes 1.3.7集群之外，我这里还有一套1.5.1的Kubernetes测试环境，这个测试环境一来用于验证各种技术方案，二来也是为了跟踪Kubernetes的最新进展。本篇要记录的一个异常就是发生在该测试Kubernetes集群中的。 一、缘起 前两天我在Kubernetes测试环境搭建一套Ceph，为了便于ceph-deploy的安装，我通过hostnamec...",
+   "published": 1494259200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

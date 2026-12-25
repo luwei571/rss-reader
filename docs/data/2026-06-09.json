@@ -27,7 +27,16 @@
    "summary": "本文为墨迹博客从v1.26.6.05至v1.26.6.09的升级指南，核心是评论模块的全面改造。升级后支持观影、愿望、读书、小说、音乐等多类型内容评论，并需按步骤对Comment表进行结构迁移，包括检查旧结构、创建新表、迁移数据、删除旧表、重命名、建立索引及插入新设置项等操作。升级前务必备份数据库，且评论功能默认关闭，需在博客设置的留言中手动开启。",
    "published": 1780971466,
    "also": []
+  },
+  {
+   "title": "终结十年纠结：Go 新提案允许 Example 支持任意函数签名",
+   "url": "https://tonybai.com/2026/06/09/go-proposal-examples-to-support-arbitrary-function-signatures/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/06/09/go-proposal-examples-to-support-arbitrary-function-signatures 大家好，我是Tony Bai。 在 Go 语言的开发日常中，编写 ExampleXxx 示例代码不仅是完善文档的必经之路，更是一门绝佳的“活文档”艺术。 通过在 “\\_test.go” 文件中编写...",
+   "published": 1780934400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

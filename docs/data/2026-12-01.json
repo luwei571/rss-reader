@@ -20,6 +20,33 @@
    "also": []
   },
   {
+   "title": "Rex 实战：macOS 连接远程 Linux，让开发环境永不掉线",
+   "url": "https://tonybai.com/2026/12/01/rex-remote-linux-development-macos-ssh/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在 MacBook 上控制终端，让代码、编译与服务长久运行在远程 Linux 上，即便关闭笔记本也绝不掉线。本文手把手演示 Rex 的远程开发实践：依托原生 SSH 建立免配网关的安全连接，通过 systemd 用户级 Socket 激活与 linger 机制实现真正的后台会话持久化，并在远程 Linux 上完整构建包含测试、HTTP 服务与心跳监控的 Go 开发工作台，彻底实现“Mac 是控制台，Linux 是工作现场”的现代化远程工作流。",
+   "published": 1796086800,
+   "also": []
+  },
+  {
+   "title": "Rust 中的字符串：String、str、&str、&String 到底有什么区别？",
+   "url": "https://tonybai.com/2026/12/01/rust-reference-string-str-ref-string-differences/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rust 中的 String、str、&str、&String 到底有什么区别？本文从内存布局出发，讲清四种类型的本质区别，对比 C++、Go、Python 的字符串设计，剖析 UTF-8 带来的三个反直觉行为，并给出函数参数、返回值、结构体字段中字符串类型的选择规则，以及 Cow 这一进阶技巧。",
+   "published": 1796079600,
+   "also": []
+  },
+  {
+   "title": "智能体时代的《编程之道》",
+   "url": "https://tonybai.com/2026/12/01/the-tao-of-coding-with-agent-harnesses/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "1987 年，Geoffrey James 以老庄笔法写下《The Tao of Programming》，九卷公案成为一代程序员的接头暗号。近四十年后，当我们发布的大部分代码已出自 Codex、Claude Code、Cursor 等编码智能体之手，Vivek Chopra 为 AI 生成代码的时代重写了这部经典。全书十一卷，每卷以“编程大师如是说”开篇：从上下文窗口的取舍、三美德的真假之辨，到先规格后代码、任务波次编排、会话的开启与收尾、验证的门与裁判、仓库即记忆、多智能体的分工与隔离、决策记录，最终停在灯火全灭的“黑暗工厂”。所有公案与实践均提炼自 Anthropic、OpenAI、Linear、Notion、GitHub、StrongDM 的一手工程实践，以及 Kent Beck、Mitchell Hashimoto、Simon Willison、Armin Ronacher 等资深程序员的公开写作。本文为该文完整中文翻译，值得每一位与智能体共事的工程师收藏细读。",
+   "published": 1796076000,
+   "also": []
+  },
+  {
    "title": "Lissy93 个人安全清单中文版",
    "url": "https://wulujia.com/research/lissy93-personal-security-checklist/",
    "source": "Luca's Blog",
@@ -29,5 +56,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

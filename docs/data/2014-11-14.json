@@ -1,0 +1,15 @@
+{
+ "date": "2014-11-14",
+ "items": [
+  {
+   "title": "Go语言的有效错误处理",
+   "url": "https://tonybai.com/2014/11/14/effective-error-handling-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "中午闲暇翻看Daniel Morsing的“The Go scheduler”时，发现其另外一篇短文“Effective error handling in Go”，文章不长，但感觉对Go中错误处理方法总结的还是比较到位的，这里译之供大家参考。 **一、简介** Go语言受到诟病最多的一项就是其错误处理机制。如果显式地检查和处理每个error，这恐怕的确会让人望而却步。你可以试试这里列出的几个方法...",
+   "published": 1415894400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

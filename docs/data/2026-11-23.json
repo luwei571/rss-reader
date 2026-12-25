@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "别再只用 Map 了：Go 工程师应该了解的概率性数据结构",
+   "url": "https://tonybai.com/2026/11/23/probabilistic-data-structures-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在面对海量数据和无界数据流时，用传统的 Go Map 进行精确计数与集合去重往往会导致内存急剧膨胀。本文系统梳理了现代高性能基础设施背后的五大核心概率性数据结构（Probabilistic Data Structures）：Bloom Filter（成员判定）、HyperLogLog（基数去重）、Count-Min Sketch（高频统计）、T-Digest（P99 延迟分位数）与 Top-K Sketch（热点识别）。结合 Go 开源库 unsure 的实操代码与 VictoriaLogs、DataFusion 等真实工程案例，揭示如何用几 KB 内存换取数亿级数据近似计算的架构权衡之道。",
+   "published": 1795384800,
+   "also": []
+  },
+  {
    "title": "给 AI 公司上下文，建一个公司大脑（编译）",
    "url": "https://wulujia.com/research/ramp-company-brain-2026/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

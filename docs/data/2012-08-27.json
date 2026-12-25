@@ -1,0 +1,15 @@
+{
+ "date": "2012-08-27",
+ "items": [
+  {
+   "title": "Go程序设计语言(二)",
+   "url": "https://tonybai.com/2012/08/27/the-go-programming-language-tutorial-part2/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "重写工作方式正如字段一样。 type NamedPoint struct { Point name string } func (n \\*NamedPoint) Abs() float64 { return n.Point.Abs() \\* 100. } n := &NamedPoint{Point{3, 4}, \"Pythagoras\"} fmt.Println(n.Abs...",
+   "published": 1345996800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

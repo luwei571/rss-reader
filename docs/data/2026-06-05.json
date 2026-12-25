@@ -9,7 +9,16 @@
    "summary": "本文介绍了墨迹博客(InkBlog) node版从 v1.26.6.03 升级至 v1.26.6.05 的详细操作指南。本次升级主要新增朋友圈功能模块，并对友情链接功能进行了增强，涉及数据表结构与友链字段的更新。文中提供了完整的 SQL 语句，包括创建 RSS 源表、RSS 条目表及相关索引，以及为友链表新增 RSS 订阅地址字段。用户只需按照顺序依次执行这些 SQL 语句，即可顺利完成版本升级，体验新增功能带来的优化体验。",
    "published": 1780622400,
    "also": []
+  },
+  {
+   "title": "别把 Go 写成 Java：毁掉项目从过度架构开始",
+   "url": "https://tonybai.com/2026/06/05/stop-writing-go-like-java-avoid-over-architecting/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/06/05/stop-writing-go-like-java-avoid-over-architecting 大家好，我是Tony Bai。 前不久，Go 语言社区 Reddit (r/golang) 上爆发了两场激烈的争论。 这两个帖子的主题直击了无数 Go 开发者的灵魂深处： 1. 我们该如何构建一个大型的 Go 模块化单体...",
+   "published": 1780588800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

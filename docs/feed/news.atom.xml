@@ -388,6 +388,16 @@
     <author><name>tonybai</name></author>
   </entry>
   <entry>
+    <id>https://tonybai.com/2026/12/23/go-latency-profiling-runtime-pprof/</id>
+    <title>Go 性能分析迎来新视角：CPU Profile 也要懂 Latency 了！</title>
+    <link href="https://tonybai.com/2026/12/23/go-latency-profiling-runtime-pprof/"/>
+    <updated>2026-12-23T06:00:00+08:00</updated>
+    <published>2026-12-23T06:00:00+08:00</published>
+    <summary>Dmitry Vyukov 提议为 Go CPU Profile 增加 latency 采样类型，让开发者能够从 CPU 消耗和真实运行时间两个维度分析 Go 程序性能。新设计通过采样时间间隔估算并行度影响，揭示传统 CPU Profile 容易掩盖的串行瓶颈。这项提议源于 Dmitry 在 Linux perf 中实现的 Latency Profiling 技术，也与他此前通过 TensorFlow 优化获得最高 3 倍延迟改善的实践密切相关。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
     <id>https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/</id>
     <title>我给这个博客换了个主题</title>
     <link href="https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/"/>
@@ -396,6 +406,26 @@
     <summary>publii本身免费的主题只有少数而且不好看，有的主题框架锁死了只能改CSS而且改完了也不好看。 我问开始逛Hexo的主题站看看有没有什么好看的主题，结果发现Insnow主题很简单没有什么复杂的代码。 我将publii开发文档还有Insnow主题的GitHub仓库丢给了Trae CN完整的将这个主题仿出来了。</summary>
     <category term="资讯"/>
     <author><name>林子浩的日记本</name></author>
+  </entry>
+  <entry>
+    <id>https://tonybai.com/2026/12/22/ai-human-review-capability-inflection-point/</id>
+    <title>当 AI 不再需要人类审核：一个正在逼近的能力拐点</title>
+    <link href="https://tonybai.com/2026/12/22/ai-human-review-capability-inflection-point/"/>
+    <updated>2026-12-22T12:00:00+08:00</updated>
+    <published>2026-12-22T12:00:00+08:00</published>
+    <summary>本文提出一个关于 AI 时代人类审核机制的三维模型：以审核意愿和审核能力构成四象限，以时间作为第三维度，观察人类审核行为与 AI 可靠性之间的动态变化。文章认为，AI 时代的关键风险不只是模型幻觉，而是人类审核意愿、审核能力与 AI 生成能力之间的结构性错位。当 AI 生成速度超过人类审核吞吐量，传统的逐项人工审核就可能从质量保障机制退化为责任背书仪式。通过 Anthropic 的代码审核实践，文章进一步探讨：如何从人工逐项审核转向基于风险分类、自动化评估、持续监控和责任追踪的工程验证体系。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
+    <id>https://tonybai.com/2026/12/22/go-128-build-cache-auto-trim/</id>
+    <title>Go 1.28 终于出手了！困扰开发者 8 年的 GOCACHE 问题要解决了</title>
+    <link href="https://tonybai.com/2026/12/22/go-128-build-cache-auto-trim/"/>
+    <updated>2026-12-22T06:00:00+08:00</updated>
+    <published>2026-12-22T06:00:00+08:00</published>
+    <summary>Go 1.28 正在为构建缓存引入自动容量管理能力。通过估算缓存体积、基于增长比例触发清理、分代管理缓存文件，以及 Linux 下的磁盘空间检测，Go 工具链将能够主动淘汰低价值缓存，并在磁盘空间紧张时减少不必要的缓存写入。这项改进不仅能改善开发者的日常体验，也对容器、CI/CD、云端开发环境和小容量虚拟机尤其有价值。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
   </entry>
   <entry>
     <id>https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/</id>
@@ -458,6 +488,16 @@
     <author><name>Luca&#x27;s Blog</name></author>
   </entry>
   <entry>
+    <id>https://tonybai.com/2026/12/21/deterministic-simulation-testing-in-go/</id>
+    <title>别再靠运气测并发：Go 确定性模拟测试实战</title>
+    <link href="https://tonybai.com/2026/12/21/deterministic-simulation-testing-in-go/"/>
+    <updated>2026-12-21T06:00:00+08:00</updated>
+    <published>2026-12-21T06:00:00+08:00</published>
+    <summary>并发与分布式 Bug 最令人头疼之处在于其时序受环境影响极难稳定复现。传统测试往往依赖“靠运气撞 Bug”，而确定性模拟测试（DST）则将并发调度、时间流逝、网络延迟与进程崩溃等外部变量全部装进可控的沙盒，让任何一次偶发失败都能通过随机种子（Seed）实现 100% 精确重放。本文结合 Go 社区最新工具 go-dst-kit 深入实战，拆解虚拟时钟与接力棒调度器原理，对比 Go 1.25 标准库 synctest 与跨语言测试工具 tear，探讨在 AI 代码爆发时代构建高可信并发验证闭环的核心方法。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
     <id>https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/</id>
     <title>我开发了Typecho的微语插件</title>
     <link href="https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/"/>
@@ -488,6 +528,16 @@
     <author><name>Luca&#x27;s Blog</name></author>
   </entry>
   <entry>
+    <id>https://tonybai.com/2026/12/20/artex-go-autonomous-ai-penetration-testing/</id>
+    <title>GitHub 爆火 4 万 Star！ARTEX 这个 Go 项目让 AI 自己做渗透测试</title>
+    <link href="https://tonybai.com/2026/12/20/artex-go-autonomous-ai-penetration-testing/"/>
+    <updated>2026-12-20T12:00:00+08:00</updated>
+    <published>2026-12-20T12:00:00+08:00</published>
+    <summary>ARTEX 是一个采用 Go 构建的 AI 自主渗透测试系统。它通过 Planner/Worker 多 Agent 协作、双图知识模型、事件驱动执行循环和证据绑定机制，将大模型的推理能力与真实安全工具结合起来。本文从 Go 工程视角拆解 ARTEX 的核心架构，并结合防守者拆解报告，分析 AI Agent 如何改变传统网络攻防的执行速度，以及未来 Agent 系统应该如何设计。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
     <id>https://wulujia.com/checklists/security-day/</id>
     <title>安全日清单</title>
     <link href="https://wulujia.com/checklists/security-day/"/>
@@ -496,6 +546,26 @@
     <summary>适用：30 到 200 人的小团队；设备：手机、笔记本、公司 SaaS；用时 2 到 3 小时 用法：每人做“所有人”一节，再做自己岗位的一节。标了“必做”的当天做完，做不完的当面告诉负责人 2025 到 2026 年的几起公开大案，入口都是人： Bybit 从一台开发者电脑上运行的恶意程序开始， 币安 从一台 DevOps 笔记本开始，新加坡假高管案从一条 WhatsApp 消息开始。 每一条是一个操作，写了在哪里点或敲什么命令。清查只在系统里做：发现问题当场删、当场改。不把密码、管理员名单、权限分布抄到纸上、文档或群里，这类记录一旦泄露，就是一张现成的攻击地图。 菜单路径以 2026 年 11 月的 iOS、macOS、Windows 和各产品网页版为准。版本不同时，在设置里搜关键词。 一、所有人 1.1 手机和电脑 手机和电脑装上系统更新，打开自动更新。 （必做） iPhone： 设置 → 通用 → 软件更新 → 自动更新 。Mac： 系统设置 → 通用 → 软件更新 。Windows： 设置 → Windows 更新 。 浏览器、WhatsApp、微信、会议软件更新到最新。 （…</summary>
     <category term="资讯"/>
     <author><name>Luca&#x27;s Blog</name></author>
+  </entry>
+  <entry>
+    <id>https://tonybai.com/2026/12/20/the-last-human-who-didnt-need-ai/</id>
+    <title>最后一个不需要 AI 的人</title>
+    <link href="https://tonybai.com/2026/12/20/the-last-human-who-didnt-need-ai/"/>
+    <updated>2026-12-20T09:00:00+08:00</updated>
+    <published>2026-12-20T09:00:00+08:00</published>
+    <summary>一篇写给 AI 时代的科幻短篇。当超级智能接管了科研、医疗与工程，消除贫困与劳作，人类步入了一个被算法完美安排的无忧世界，却也悄然失去了发问与探索未知的欲望。四十五岁的陈默依然固执地亲手写着无人需要的代码。面对覆盖太阳系的“方舟计划”与无所不能的智能网络 Astra，人类存在的价值究竟是什么？如果一切都有了最优解，我们是否还能在那些“毫无用途”的瞬间，找回属于人类自己的灵魂。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
+    <id>https://tonybai.com/2026/12/20/go-post-quantum-cryptography-status/</id>
+    <title>Go 后量子密码，现在到哪一步了？</title>
+    <link href="https://tonybai.com/2026/12/20/go-post-quantum-cryptography-status/"/>
+    <updated>2026-12-20T06:00:00+08:00</updated>
+    <published>2026-12-20T06:00:00+08:00</published>
+    <summary>Go 项目在后量子密码领域已经走到了哪一步？从 Go 1.24 的混合 TLS 密钥交换，到 Go 1.27 的 ML-DSA 数字签名，再到 Go 1.26.12、Go 1.27.5 和 Go 1.28 对 TLS 默认策略、SSH、Checksum Database 和 FIPS 密码模块的持续升级，Go 正在逐步构建一套面向后量子时代的密码学基础设施。本文从工程视角盘点 Go 的最新进展，分析各个组件的支持状态、版本要求、迁移注意事项以及尚未解决的问题。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
   </entry>
   <entry>
     <id>https://wulujia.com/research/csa-cyber-essentials-2025/</id>
@@ -536,75 +606,5 @@
     <summary>Reddit CEO 说 Google AI Mode 不带流量。梳理背景、他此前的说法、点击实验和同类公司的财报，判断这句话对不对。</summary>
     <category term="资讯"/>
     <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/research/boox-poke7-google-apps-2026-12/</id>
-    <title>Boox Poke 7 / 7 Pro 国行版安装 Google 应用和第三方应用</title>
-    <link href="https://wulujia.com/research/boox-poke7-google-apps-2026-12/"/>
-    <updated>2026-12-20T00:00:00+08:00</updated>
-    <published>2026-12-20T00:00:00+08:00</published>
-    <summary>国行 Poke7 Pro 不 root，用 ADB 和 Aurora Store 装上 Google Keep、微信输入法并更新 Google Play 服务：Play 商店为什么打不开，Keep 为什么提示设备不兼容，以及具体步骤。</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/research/cindy-vs-claude-projects-2026-12/</id>
-    <title>Cindy 与 Claude Projects 的对比</title>
-    <link href="https://wulujia.com/research/cindy-vs-claude-projects-2026-12/"/>
-    <updated>2026-12-20T00:00:00+08:00</updated>
-    <published>2026-12-20T00:00:00+08:00</published>
-    <summary>Cindy 与新版 Projects 在运行位置、模型、费用、入口、多人使用、数据六个方面的逐项对比，以及公司的用法。</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/notes/sp-note-20261219-115158/</id>
-    <title>2026年片单汇总疑未上班</title>
-    <link href="https://wulujia.com/notes/sp-note-20261219-115158/"/>
-    <updated>2026-12-19T11:51:58+08:00</updated>
-    <published>2026-12-19T11:51:58+08:00</published>
-    <summary>前天汇总看过的书，今天汇总看过的片，我感觉，2026 我是不是没上班呀 2026 年看过的片 https://r.slax.com/b/76eecb79-6a92-4112-bfc5-5172ffaeea03</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/notes/sp-note-20261219-114004/</id>
-    <title>体验链接分享新方式</title>
-    <link href="https://wulujia.com/notes/sp-note-20261219-114004/"/>
-    <updated>2026-12-19T11:40:04+08:00</updated>
-    <published>2026-12-19T11:40:04+08:00</published>
-    <summary>我想试试这种方式——https://r.slax.com/b/754e56b3-3280-4c7e-88ab-92401f56aa6e</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/research/security-ai-directions-2026-12/</id>
-    <title>安全与 AI 导入：可行方向调研</title>
-    <link href="https://wulujia.com/research/security-ai-directions-2026-12/"/>
-    <updated>2026-12-19T00:00:00+08:00</updated>
-    <published>2026-12-19T00:00:00+08:00</published>
-    <summary>安全与 AI 导入的七个候选方向，每个方向的证据、未知数和验证方法，以及六类约 60 家相关公司的调研。</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://www.tortorse.com/archives/when-you-become-ais-boss/</id>
-    <title>当你成为 AI 的老板</title>
-    <link href="https://www.tortorse.com/archives/when-you-become-ais-boss/"/>
-    <updated>2026-12-18T22:51:03+08:00</updated>
-    <published>2026-12-18T22:51:03+08:00</published>
-    <summary>书桌前与五个各忙各的 AI 助手</summary>
-    <category term="资讯"/>
-    <author><name>愆伏</name></author>
-  </entry>
-  <entry>
-    <id>https://mianao.info/sidedroid-turn-android-into-a-windows-extended-display/</id>
-    <title>Fork了一个把Android变成Windows扩展屏幕的软件：SideDroid</title>
-    <link href="https://mianao.info/sidedroid-turn-android-into-a-windows-extended-display/"/>
-    <updated>2026-12-18T18:33:00+08:00</updated>
-    <published>2026-12-18T18:33:00+08:00</published>
-    <summary>前言 我有一台十几年前的台式机，不想给它配显示器，只想让他在角落里安静的跑 agent。 现在使用的是 Windows 自带的局域网远程控制</summary>
-    <category term="资讯"/>
-    <author><name>不吐不快</name></author>
   </entry>
 </feed>

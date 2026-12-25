@@ -1,0 +1,15 @@
+{
+ "date": "2013-08-07",
+ "items": [
+  {
+   "title": "Ubuntu 12.04修复记",
+   "url": "https://tonybai.com/2013/08/07/ubuntu-12-04-repairing-notes/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天一早发现Ubuntu 12.04坏掉了，于是用了大半天对其做了修复，修复过程十分坎坷，但结果还不错，遂记之以备忘。 **\\* 毁掉Ubuntu** Ubuntu坏掉完全是由于我的错误决策。昨天一天Ubuntu桌面右上方的状态拦一直有一个红色的错误提示符，提示系统包冲突，建议执行sudo apt-get install -f解决。apt-get也提示索引冲突，无法卸载和安装任何包。于是执行了su...",
+   "published": 1375804800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

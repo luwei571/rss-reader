@@ -9,7 +9,16 @@
    "summary": "前几天，我们把微信里的 HTML5 邀请页面做了个升级。升级前，露出了部分用户头像及圈内用户数量。升级后，露出了 5 条圈内最新消息（片段）。我们考虑，这样升级后，能够带来的好处是： 露出部分圈子里的内容，可以吸引用户加入圈子； 对部分「观",
    "published": 1482829658,
    "also": []
+  },
+  {
+   "title": "当Docker遇到systemd",
+   "url": "https://tonybai.com/2016/12/27/when-docker-meets-systemd/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期在做Kubernetes集群的升级的相关试验，即从原先的K8s 1.3.7版本升级到最新的K8s 1.5.1版本。k8s自1.4版本开始引入kubeadm，试图简化K8s的安装和使用门槛，提升开发者体验。但kubeadm仅支持16.04及以上的Ubuntu版本，于是我们在升级K8s集群前会遇到另外一个问题：Ubuntu 16.04已经由Upstart初始化系统换成了systemd初始化系统，U...",
+   "published": 1482768000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,24 @@
+{
+ "date": "2012-12-06",
+ "items": [
+  {
+   "title": "buildc 0.2.1版本发布",
+   "url": "https://tonybai.com/2012/12/06/buildc-0-2-1-release/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "buildc 0.2.1版本是一个bugfix版本，修正了两个重要问题。 \\* 修正执行buildc pack –cmode=32-bit时无法创建32位安装包的问题 之前的buildc pack命令在打包安装程序时忽略了–cmode这个选项，这样即便传入32-bit这个参数，打出的安装包中的应用程序依旧是64位编译的。这次修正了这个问题，让buildc真正支持打32位程序的安装包。 \\* 修正b...",
+   "published": 1354723200,
+   "also": []
+  },
+  {
+   "title": "将Unity换成Gnome3",
+   "url": "https://tonybai.com/2012/12/06/replace-unity-with-gnome3/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Ubuntu 12.04已经体验一天多了，Unity还是用的不大习惯，左侧的程序启动栏感觉还是别扭，以前用windows的时候就不喜欢将任务栏放在左侧或右侧； 应用窗口的菜单栏融合到桌面顶端也没给我太多惊喜；总而言之，给自己找几个换回Gome的理由还是很容易的^\\_^。况且Gnome也发生了巨变， 由传统的Gnome2更新到了全新的Gnome3，正好我也想体验一下Gnome3，于是继续折腾。 Ub...",
+   "published": 1354723200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

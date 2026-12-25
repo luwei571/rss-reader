@@ -9,7 +9,16 @@
    "summary": "最近在阅读上，我有点功利——不只看有趣而无用的内容，而冲着解决问题去了。 因为我发现，很多书，我看过后，没有实际掌握，只是对一些概念有了模糊的认知，在实操过程中，很容易不懂装懂，做出错误判断。 写到这里，突然想起多年前的一件小事： 我还在绿盟当信息安全工程师时，几个小伙伴商量，周末相互分享些学习心得。我看到一个国...",
    "published": 1655257997,
    "also": []
+  },
+  {
+   "title": "Prometheus采不到数据了！居然是Prometheus client包的锅",
+   "url": "https://tonybai.com/2022/06/15/prometheus-can-not-pick-up-data-because-of-the-prometheus-client-package/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2022/06/15/prometheus-can-not-pick-up-data-because-of-the-prometheus-client-package 在基于eBPF的新一代观测设施尚未成熟之前，我们采用了业界成熟的Prometheus+Grafana方案采集节点与应用度量指标(metrics)信息。众所周知，这样的方案是一...",
+   "published": 1655222400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2022-02-21",
+ "items": [
+  {
+   "title": "Go GC如何检测内存对象中是否包含指针",
+   "url": "https://tonybai.com/2022/02/21/how-gc-detect-pointer-in-mem-obj/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2022/02/21/how-gc-detect-pointer-in-mem-obj 众所周知，Go是带垃圾回收(GC)的编程语言，开发者通常不需要考虑对内存的管理，降低了心智负担。Go程序运行的时候，GC在背后默默辛劳地为开发者**“擦屁股”**：把无法reach到的内存对象定期地释放掉以备后续重用。 GC只关心**指针**，只要被扫描...",
+   "published": 1645372800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

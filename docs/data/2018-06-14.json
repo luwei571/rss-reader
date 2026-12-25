@@ -9,7 +9,16 @@
    "summary": "读失控时突然想起微信的一个案例，事情的发展时间线是这样的： 2016-06-10，微信公开课做的一个活动 H5 被意外泄露，该 H5 可以回溯自己的第一个好友、发了多少个红包，用于转发朋友圈。原计划在次日活动现场使用； 该 H5 传播效果很",
    "published": 1528965555,
    "also": []
+  },
+  {
+   "title": "使用kubectl访问Kubernetes集群时的身份验证和授权",
+   "url": "https://tonybai.com/2018/06/14/the-authentication-and-authorization-of-kubectl-when-accessing-k8s-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "kubectl是日常访问和管理Kubernetes集群最为常用的工具。 当我们使用kubeadm成功引导启动(init)一个Kubernetes集群的控制平面后，kubeadm会在init的输出结果中给予我们下面这样的“指示”： ... ... Your Kubernetes master has initialized successfully! To start using your clus...",
+   "published": 1528905600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2016-12-06",
+ "items": [
+  {
+   "title": "使用wukong全文搜索引擎",
+   "url": "https://tonybai.com/2016/12/06/an-intro-to-wukong-fulltext-search-engine/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期项目中有一个全文索引和全文搜索的业务需求，组内同事在这方面都没啥经验，找一个满足我们需求的开源的全文搜索引擎势在必行。我们这一期对全文搜索引擎的需求并不复杂，最主要的是引擎可以很好的支持中文分词、索引和搜索，并能快速实现功能。在全文搜索领域，基于Apache lucene的ElasticSearch舍我其谁，其强大的分布式系统能力、对超大规模数据的支持、友好的Restful API以及近实时的...",
+   "published": 1480953600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

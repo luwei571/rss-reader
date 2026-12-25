@@ -47,6 +47,24 @@
    "also": []
   },
   {
+   "title": "Rust 为什么把标准库拆成 core、alloc、std 三层？",
+   "url": "https://tonybai.com/2026/12/15/rust-reference-std-layering-core-alloc-std/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "为什么 Rust 没有像其他现代语言那样提供铁板一块的标准库，而是精心拆分为 core、alloc、std 三层？从无操作系统的单片机微控制器，到需要动态堆内存的 WebAssembly，再到依赖完整系统调用的云原生服务端，这种分层设计彻底贯彻了“按需付费”与“跨环境统一抽象”的哲学。本文从依赖边界切入，深度拆解 HashMap 偏偏不在 alloc 的反直觉设计，通过 no_std + alloc 代码实战演练多环境适配，并横向对比 C++ 与 Go 在标准库演进上的不同技术取舍。",
+   "published": 1797289200,
+   "also": []
+  },
+  {
+   "title": "Go、Rust 之后，下一代编程语言为 AI Agent 而生",
+   "url": "https://tonybai.com/2026/12/15/programming-languages-for-ai-agents/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI Agent 正在改变软件开发的生产关系，也可能改变编程语言的设计对象。Truss、Alang 和 potetolang 等新兴实验表明，未来的编程语言可能不再优先考虑人类是否容易编写，而是考虑 Agent 能否可靠地生成、组合、验证和执行程序。人类编程语言的黄金时代是否正在接近尾声？一个属于 Agent 的编程语言百花齐放时代，或许已经拉开序幕。",
+   "published": 1797285600,
+   "also": []
+  },
+  {
    "title": "Duolingo AI 战略效果调研（2023—2026）",
    "url": "https://wulujia.com/research/duolingo-ai-strategy-2023-2026/",
    "source": "Luca's Blog",
@@ -56,5 +74,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

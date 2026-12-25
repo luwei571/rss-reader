@@ -27,7 +27,16 @@
    "summary": "夏夜里，学生坐三蹦子去校外网吧",
    "published": 1789103602,
    "also": []
+  },
+  {
+   "title": "Go SIMD杀疯了：开发者删光最后一行cgo代码，性能反超C语言库",
+   "url": "https://tonybai.com/2026/09/11/go-simd-kills-cgo-turbopfor-avx512/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.26 引入的实验性simd/archsimd包，让开发者第一次能用“看得懂的Go代码”直接调用AVX2/AVX512指令。Debian Code Search作者用它重写了服役7年的C语言TurboPFor压缩库，从76%的性能起步，最终借助AI发现的“位置汇编计数”技巧实现反超，删光了项目里最后一行cgo代码。",
+   "published": 1789077600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

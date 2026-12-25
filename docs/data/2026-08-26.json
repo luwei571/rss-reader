@@ -29,6 +29,15 @@
    "also": []
   },
   {
+   "title": "Go 1.27 中值得关注的几个变化：从泛型方法终成正果、encoding/json/v2 转正到后量子安全全面落地",
+   "url": "https://tonybai.com/2026/08/26/some-changes-in-go-1-27/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.27 于 2026 年 8 月 19 日正式发布，迎来多项里程碑式更新：语言层面补齐了悬而未决七年的“泛型方法”，支持结构体字面量直接使用字段选择器并扩展了函数类型推断；标准库迎来重构升级的 encoding/json/v2、jsontext 与内建 uuid 包；安全领域引入抗量子的数字签名包 crypto/mldsa 并全面打通 TLS 1.3 与 X.509；运行时方面 goroutineleak 协程泄露分析正式转正，小对象内存分配提速达 30%；工具链层面 go fix、go doc、go mod tidy 均获实用增强。本文带你全景速览 Go 1.27 的核心变化。",
+   "published": 1787691600,
+   "also": []
+  },
+  {
    "title": "OpenAI–Hugging Face 事件主题",
    "url": "https://wulujia.com/research/openai-huggingface-incident-2026-09/",
    "source": "Luca's Blog",
@@ -38,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

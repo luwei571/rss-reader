@@ -1,0 +1,15 @@
+{
+ "date": "2026-08-04",
+ "items": [
+  {
+   "title": "三年磨一剑！Go 桌面框架 Wails 发布 v3公测版：多窗口、AST 绑定、透明构建系统一次到位",
+   "url": "https://tonybai.com/2026/08/04/wails-v3-go-desktop-framework/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Wails 是 Go 生态里最受欢迎的桌面应用开发框架之一，v2 版本自 2022 年发布以来积累了超过 3.5 万 GitHub Star。但 v2 那套“一个 `Run()` 函数配置一切、Context 满天飞”的运行时模型，在开发者想做多窗口、复杂交互的桌面软件时逐渐显得力不从心。2023 年初，Wails 作者 Lea Anthony 发文《The Road to Wails v3》立下重构目标；2024 年底，团队改用“每日发版”策略加速推进；2026 年 8 月 2 日，Wails v3 终于迎来 Beta 版本，桌面端 API 正式进入稳定阶段。本文将结合官方三篇博客，系统解读 v3 的架构变化、新增能力，并给出一份可以直接跑起来的示例代码。",
+   "published": 1785794400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

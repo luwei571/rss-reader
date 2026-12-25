@@ -1,0 +1,15 @@
+{
+ "date": "2017-10-16",
+ "items": [
+  {
+   "title": "Kubernetes节点资源耗尽状态的处理",
+   "url": "https://tonybai.com/2017/10/16/out-of-node-resource-handling-in-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天上午一到工位，就收到来自同事的“投诉”：私有云上的Kubernetes cluster中的一个node似乎不工作了，因为专门部署于那个节点上的应用挂掉了，并且长时间没有恢复。这个公司私有云上Kubernetes集群是v1.7.5版本，部署于双节假期之前。最近感觉K8s开发明显提速，连续发布版本，截至发稿时，最新发布的版本为v1.8.1了。这个集群一直运行相对稳定，今天这个异常到底是怎么一回事呢...",
+   "published": 1508083200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

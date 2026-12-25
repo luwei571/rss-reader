@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-19",
+ "items": [
+  {
+   "title": "谷歌开源Harness²：不碰权重，让Agent学会了“自我进化”",
+   "url": "https://tonybai.com/2026/10/19/harness2-recursive-agent-harnessing-google-research/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "LLM Agent 的能力取决于模型，也取决于包裹模型的执行Harness（harness）。谷歌 Cloud AI Research 提出 Harness²，一个即插即用的“递归式 Agent Harness优化”框架：任务级递归通过“提出—探测—合成”的对照步骤，在没有真值验证器的情况下改进当前任务的Harness；Harness级递归则把改进过程沉淀为经验库，指导后续任务。在 3 个专业基准、4 种“模型—Harness”配置上，单步改进即可稳定提升表现，最高分别达到 WorkBuddy-Bench +11.5、JobBench +4.5、LAB +11.8 个百分点，并随递归预算增加持续上升。",
+   "published": 1792382400,
+   "also": []
+  },
+  {
+   "title": "漏洞报告暴增十倍，Go 团队：我们睡不好了",
+   "url": "https://tonybai.com/2026/10/19/gophercon-eu-2026-go-team-panel/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "GopherCon EU 2026 上，Go 团队的 Roland Shoemaker 与 Jonathan Amsterdam 参加了一场圆桌问答。本文结合会议文字稿与公开资料（Go 1.26／1.27 发布说明、curl 项目公告、Epoch AI 与 Google GTIG 数据等），梳理了五条主线：AI 引发的漏洞报告洪水与团队的应对策略、Go 团队自己使用 AI 的边界、Go 的路线图（后量子、SIMD、LLM 友好）、小团队的取舍哲学，以及语言设计上的“克制”。",
+   "published": 1792360800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

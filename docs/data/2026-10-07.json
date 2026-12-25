@@ -2,6 +2,15 @@
  "date": "2026-10-07",
  "items": [
   {
+   "title": "Python 正式向 Rust 招手：CPython 准备告别纯 C 时代，连 pip install 都可能因此变快？",
+   "url": "https://tonybai.com/2026/10/07/python-cpython-rust-integration/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Python 正在认真考虑将 Rust 引入 CPython 核心代码。在 Python Language Summit 2026 上，Rust for CPython 项目代表 David Hewitt 展示了项目的最新进展，并提出了一条从 Python 3.16 可选 Rust 实现，到未来逐步扩大 Rust 使用范围，最终可能将 Rust 纳入 CPython 必需构建环境的路线图。项目选择 zlib 作为第一个试验模块，计划采用 Rust 实现 `zlib-rs`，探索 Rust 与 CPython 的集成方式。这背后，是 CPython 日益复杂的底层工程所面临的内存安全挑战。Rust 能否帮助 Python 在保持性能的同时，降低 C 代码的维护风险？这场语言层面的融合，又需要跨越哪些技术和组织障碍？Python 的下一次底层演进，或许正在悄然开始。",
+   "published": 1791324000,
+   "also": []
+  },
+  {
    "title": "Mac 企业端云防护产品",
    "url": "https://wulujia.com/research/mac-enterprise-security/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

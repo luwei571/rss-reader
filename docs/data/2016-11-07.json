@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-07",
+ "items": [
+  {
+   "title": "使用Ceph RBD为Kubernetes集群提供存储卷",
+   "url": "https://tonybai.com/2016/11/07/integrate-kubernetes-with-ceph-rbd/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "一旦走上使用Kubernetes的道路，你就会发现这条路并不好走，充满荆棘。即便你使用Kubernetes建立起的集群规模不大，也是需要“五脏俱全”的，否则你根本无法真正将kubernetes用起来，或者说一个半拉子Kubernetes集群很可能无法满足你要支撑的业务需求。在目前我正在从事的一个产品就是这样，光有K8s还不够，考虑到”有状态服务”的需求，我们还需要给Kubernetes配一个后端存...",
+   "published": 1478448000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

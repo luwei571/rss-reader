@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "84 个候选算法：中国自己的后量子密码，何时能用上？",
+   "url": "https://tonybai.com/2026/12/10/china-pqc-84-candidates-when-ready/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "传统密码学体系在 AI 和量子计算机的“双重夹击”下显得岌岌可危。NSA已经建议立即切换到后量子密码。我国的商密在这方面进展如何？84 个候选算法，意味着中国正在为下一代商用密码体系寻找自己的答案。但从候选算法到国家标准，再到进入主流密码库和业务系统，中间还有漫长的安全评估与工程验证过程。中国后量子密码究竟走到了哪一步？我们又要等多久才能真正用上？",
+   "published": 1796886000,
+   "also": []
+  },
+  {
    "title": "CMSPRO 官方提供 AI 模型服务啦！通过 “AI 助手” 或“AI 基座”即刻免费使用！",
    "url": "https://www.renhuali.cn/journals/46",
    "source": "华立博客",
@@ -18,7 +27,16 @@
    "summary": "本文分享了作者自主打磨完成的 CMSPRO 系统基建成果。该平台已搭建就绪，作者在国外免费空间部署了多套演示地址供体验，并提供官方下载地址。用户可通过云端注册、源码独立部署、PC一键安装包、Linux命令执行等多种方式快速部署使用。此外，CMSPRO 官方正式推出 AI 模型服务，用户借助“AI 助手”或“AI 基座”即可免费调用，进一步丰富了平台功能与应用场景。",
    "published": 1796869491,
    "also": []
+  },
+  {
+   "title": "AI 写的 Go 代码怎么证明正确？土豆姐的答案是 Lean 4",
+   "url": "https://tonybai.com/2026/12/10/go-formal-verification-with-lean4/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI Agent 可以快速生成大量 Go 代码，却不能天然保证代码正确。Lauren Tan 提出的工程实践，是把对 Agent 的纠正尽可能转化为确定性约束，并用测试、运行时验证和形式化验证建立信任。Go 项目 go2lean 则进一步探索了一个有趣的方向：让 Go 函数通过 Lean 4 证明其行为满足契约。本文从土豆姐的实践出发，介绍 Lean 4、go2lean 的工作方式、一个真实 Go Bug，以及这类技术的适用边界。",
+   "published": 1796853600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

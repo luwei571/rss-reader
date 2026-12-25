@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "Go 写的 CLI，为什么正越来越多地通过 npm 分发？",
+   "url": "https://tonybai.com/2026/10/10/why-native-cli-ships-on-npm/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "原生语言（Go/Rust/C++）编写的跨平台 CLI，正越来越多地通过 npm 分发。原因在于 npm 同时提供了统一的跨平台入口、`npx` 免安装体验、与开发者环境高度重合的运行时、免费的全球分发网络，以及自动处理 PATH 的能力。技术上主要有三种做法：单包内置全部二进制、`postinstall` 动态下载、`optionalDependencies` 平台子包。本文以飞书 CLI（Go）为例，拆解其“`postinstall` 下载 + 校验和 + 懒加载兜底”的实现，并以 Go HelloWorld 为例，完整演示从注册账号、交叉编译、打包到发布验证的全过程。",
+   "published": 1791583200,
+   "also": []
+  },
+  {
    "title": "Mac 安全：NIST 的建议",
    "url": "https://wulujia.com/research/nist-mac-security-mscp-2026-10/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

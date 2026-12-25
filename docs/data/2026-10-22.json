@@ -2,6 +2,15 @@
  "date": "2026-10-22",
  "items": [
   {
+   "title": "Go 并发的天花板，被一个 30 年前的老模型捅破了？CML 把 channel 玩出了新花样",
+   "url": "https://tonybai.com/2026/10/22/go-concurrency-concurrent-ml-events/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 的 select 只能在语句里描述通信，无法封装复用。Concurrent ML (CML)把通信操作做成可传递、可组合的“事件值”，让选择、超时、取消统一在同一套抽象里，并让阻塞线程可被垃圾回收。本文结合 Racket 与 Go 代码，梳理 CML 相对 Go 的三大优势，并给出 Go 开发者可以立即采用的思路。",
+   "published": 1792620000,
+   "also": []
+  },
+  {
    "title": "伯克利周边博物馆：开门时间、票价和要逛多久",
    "url": "https://wulujia.com/research/berkeley-museums-2026-10/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

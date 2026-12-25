@@ -18,7 +18,16 @@
    "summary": "Slax Reader上线了一个实现功能「发现」，功能如其名。不是泛泛收集内容发布，我们希望是用“可能感兴趣的话题”来作为合集范围，限定了来源且维护了Agent用来做自动审稿，用来发现一些值得读的话题跟文章，来试试看。 https://r.slax.com/discovery",
    "published": 1797234516,
    "also": []
+  },
+  {
+   "title": "23ms 启动 Linux：Go 进程里跑起了一个内核",
+   "url": "https://tonybai.com/2026/12/14/go-linux-run-linux-kernel-inside-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "go-linux 展示了一条非常规的 Linux 嵌入路径：先将 Linux 内核编译为 WebAssembly，再通过 wasm2go 将 WebAssembly AOT 转换为 Go 代码，最终让一个真实 Linux 内核成为普通 Go 程序的一部分。它以启动速度、部署便利性和进程级集成为优势，同时也需要面对 CPU 模拟带来的性能损失。这不仅是一个有趣的 Go 实验，也为未来轻量级执行环境提供了新的思路。",
+   "published": 1797199200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2020-12-26",
+ "items": [
+  {
+   "title": "如何作废一个已发布的Go module版本，我来告诉你！",
+   "url": "https://tonybai.com/2020/12/26/how-to-deprecate-a-published-version-of-some-specific-go-module/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go语言自诞生以来，一路走到今天已经经历了11个年头了。其包依赖管理机制也从无到有，从vendor演化成了如今的Go module。Go module从Go 1.11进入gopher们视野，到目前的Go 1.15，其改进和优化一直在持续。在即将到来的Go 1.16中，Go module将成为默认包依赖管理模式(即默认GO111MODULE=on)。但即便如此，我们在进行go module的实践过程...",
+   "published": 1608912000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2026-08-07",
+ "items": [
+  {
+   "title": "Go 密码学前掌门人亲自提案：crypto/passkey 要把“免密登录”这件事一次性做对",
+   "url": "https://tonybai.com/2026/08/07/go-crypto-passkey-proposal-explained/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 语言前密码学负责人 FiloSottile 向 golang/go 提交了 crypto/passkey 新包提案，力图用无状态、无回调、无接口的极简 API，解决中小型网站接入 Passkey（WebAuthn 免密登录）门槛高的问题。本文从 Passkey 科普讲起，结合 2024 年 Go 生态对passkey支持不足的痛点，逐条拆解这份提案的设计思路与关键取舍。",
+   "published": 1786053600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

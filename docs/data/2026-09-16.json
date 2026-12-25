@@ -2,6 +2,15 @@
  "date": "2026-09-16",
  "items": [
   {
+   "title": "十四年磨一剑：Go 标准库encoding/json/v2 演进全史",
+   "url": "https://tonybai.com/2026/09/16/go-json-v2-history/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "历经整整十四年，Go 官方标准库使用率最高、争议也最大的 encoding/json 终于在 Go 1.27 迎来了史诗级升级。本文全景还原了从 2016 年大小写不敏感匹配的最初质问、第三方库被迫复刻缺陷的阵痛，到 Joe Tsai 等人开创语法与语义解耦的 jsontext 双包架构，再到最终巧妙实现“以 v2 为底座完全托举老旧 v1”的全部内幕。文章深度剖析了 16 项新旧行为鸿沟、性能实测差距以及蓄意防范海勒姆定律的工程智慧，是一部大型基础设施在追求工程卓越与恪守向后兼容之间精妙平衡的生动启示录。",
+   "published": 1789509600,
+   "also": []
+  },
+  {
    "title": "深圳房价走势与南山详析",
    "url": "https://wulujia.com/research/shenzhen-housing-outlook/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

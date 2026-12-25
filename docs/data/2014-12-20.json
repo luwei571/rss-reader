@@ -1,0 +1,15 @@
+{
+ "date": "2014-12-20",
+ "items": [
+  {
+   "title": "使用Golang开发微信公众平台-接收文本消息",
+   "url": "https://tonybai.com/2014/12/20/receive-text-for-wechat-public-platform-dev-in-golang/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "一旦接入验证成功，成为正式开发者，你可能会迫不及待地想通过手机微信发送一条\"Hello, Wechat”到你的公众号服务器。不过上一篇的那个程序还无法处理手机提交的文本消息，本篇将介绍如何用Golang编写公众号程序来接收手机端发送的 文本消息以及回复响应消息。 根据微信公众平台开发文档中描述：“当普通微信用户向公众账号发消息时，微信服务器将POST消息的XML数据包到开发者填写的URL上”。我们...",
+   "published": 1419004800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -9,7 +9,16 @@
    "summary": "nixos-anywhere 用 kexec 把任何能 SSH 登录的 Linux 机器远程装成 NixOS，不用 U 盘，不用厂商镜像。原理、要准备什么、一个完整的例子。",
    "published": 1787649524,
    "also": []
+  },
+  {
+   "title": "刚被 SpaceX 收购，Cursor 就推出自研 Git 托管硬刚 GitHub，Shopify CEO 一周末就把它复刻了",
+   "url": "https://tonybai.com/2026/08/25/cursor-continuity-git-walgit-spacex/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "SpaceX 刚以 600 亿美元收购 Cursor，Cursor 官方随即发布重磅技术博客，公开了自研 Git 存储引擎 Continuity 的全套设计：用对象存储（S3）中的写前日志（WAL）与 CAS 原语取代传统数据库和 3PC 共识协议，打破了 GitHub Spokes 架构长达 13 年的扩展性瓶颈。更具戏剧性的是，Shopify CEO Tobi Lütke 仅用一个周末便用 Rust 开源复刻出同款系统 walgit。本文深度拆解这场 Git 基础设施在 AI Agent 时代的架构范式大洗牌。",
+   "published": 1787612400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

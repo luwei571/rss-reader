@@ -1,0 +1,24 @@
+{
+ "date": "2015-08-22",
+ "items": [
+  {
+   "title": "Golang技术幻灯片的查看方法",
+   "url": "https://tonybai.com/2015/08/22/how-to-view-golang-tech-slide/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "随着go 1.5的发布，golang在世界各地日益受到欢迎，golang技术鼓吹者在世界各地举办各种级别的技术会议(从GopherCon大会到小小的meetup)，并在会议上分享自己的技术心得和技术想法。 Golang相关的技术幻灯片有多种格式，以.ppt, .pdf和.slide为主。ppt、pdf自然不必多说，需要直接下载查看。 .slide是随着golang诞生而出现的一种present格式...",
+   "published": 1440172800,
+   "also": []
+  },
+  {
+   "title": "weed-fs使用简介",
+   "url": "https://tonybai.com/2015/08/22/intro-of-using-weedfs/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "weed-fs，全名Seaweed-fs，是一种用golang实现的简单且高可用的分布式文件系统。该系统的目标有二： \\- 存储billions of files \\- serve the files fast weed-fs起初是为了搞一个基于Fackbook的Haystack论文的实现，Haystack旨在优化Fackbook内部图片存储和获取。后在这个基 础上，weed-fs作者又增加了若干...",
+   "published": 1440172800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

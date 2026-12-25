@@ -9,7 +9,16 @@
    "summary": "按：这篇文章写于 2017 年，那时的「知识星球」还叫「小密圈」，希望创建社群的朋友们，欢迎试试知识星球。 老师 春节，她给我发了个红包，写了「新年快乐，谢谢你！」。我并不认识她——微信上加了几千位小密圈用户，没敢领。 我回：「不用客气，新年快乐」。 她打了长长一段话：「我教英语。以前想开培训班，一想到场地、招生...",
    "published": 1487330362,
    "also": []
+  },
+  {
+   "title": "Kubernetes Pod无法挂载ceph RBD存储卷的临时解决方法",
+   "url": "https://tonybai.com/2017/02/17/temp-fix-for-pod-unable-mount-cephrbd-volume/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "所有涉及到存储的地方都是极易出现“坑”的地方，Kubernetes也不例外。 一、问题起因 问题始于昨天升级一个stateful service的操作。该service下的Pod挂载了使用ceph RBD提供的一个Persistent Volume。该Pod是用普通deployment部署的，并没有使用处于alpha状态的PetSet。改动仅仅是image的版本发生了变化。我执行的操作如下： ku...",
+   "published": 1487260800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

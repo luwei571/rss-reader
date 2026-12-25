@@ -9,7 +9,16 @@
    "summary": "知识星球开始「邀请码」制度之后，闭环被打破了。原来是很完美的传播闭环，缺了个口子。我们可以看到，传播的速度一下慢下来了。 慢有慢的好处。 在慢下来的时候，我们用心打磨一些外人看不到的细节。",
    "published": 1506414153,
    "also": []
+  },
+  {
+   "title": "Kubernetes Dashboard 1.7.0部署二三事",
+   "url": "https://tonybai.com/2017/09/26/some-notes-about-deploying-kubernetes-dashboard-1-7-0/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "由于开发的平台要进行内部公开测试，我们这周在公司内部私有云搭建了一套平台。涉及到Kubernetes相关的基础软件，由我来部署。Kubernetes以及其相关组件都在积极的开发中，版本更新也很快。截至本文撰写时，K8s发布最新稳定版是v1.7.6，而与之配套的Dashboard则是v1.7.0。 最初在部署规划时，我选择了Kubernetes v1.7.6+ dashboard v1.6.3的组合...",
+   "published": 1506355200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

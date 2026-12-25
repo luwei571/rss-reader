@@ -1,0 +1,15 @@
+{
+ "date": "2018-06-21",
+ "items": [
+  {
+   "title": "实践kubernetes ingress controller的四个例子",
+   "url": "https://tonybai.com/2018/06/21/kubernetes-ingress-controller-practice-using-four-examples/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "我之前并未使用过标准的Kubernetes ingress，而是自己实现了一个基于nginx的、类似ingress controller的服务入口管理程序nginx-kit。这个程序会部署到Kubernetes集群中，以Pod形式运行。该Pod由两个Container组成，一个Container放置了一个由脚本启动的nginx；另外一个Container中放置的是一个conf generator程...",
+   "published": 1529510400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

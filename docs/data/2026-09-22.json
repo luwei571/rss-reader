@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "JEV 工程学：智能体系统的决策层",
+   "url": "https://tonybai.com/2026/09/22/jev-engineering-the-decision-layer-for-agentic-systems/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在智能体系统（Agentic Systems）构建中，让同一个大模型兼揽写作、推理、路由与决策，往往导致系统迟缓、昂贵且难以排障。本文系统拆解由 TypeSafe AI 提出的专用决策模型 Jev 及其工程方法论（Jev Engineering）：确立“大模型负责生成、Jev 负责决策、代码负责执行”的权责解耦哲学，通过 Choice、Score、Noul 三大类型化原语与置信度门控闭环，从根源上消除文本解析脆弱性。文章深入总结了 7 大工程法则、5 大常见反模式与 10 套高复用架构蓝图，为工业级 Agent 系统的低延迟、低成本与高可用落地提供了一整套严密的实战指南。",
+   "published": 1790028000,
+   "also": []
+  },
+  {
    "title": "Jev 在知识星球的应用",
    "url": "https://wulujia.com/research/jev-zsxq/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

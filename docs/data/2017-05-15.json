@@ -1,0 +1,24 @@
+{
+ "date": "2017-05-15",
+ "items": [
+  {
+   "title": "一步步打造基于Kubeadm的高可用Kubernetes集群-第二部分",
+   "url": "https://tonybai.com/2017/05/15/setup-a-ha-kubernetes-cluster-based-on-kubeadm-part2/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "续接上文。 五、第三步：启动emei、wudang上的apiserver ------------------------------ 跨三个node的etcd cluster已经建成并完成了数据同步，下面进行ha cluster改造的重要一步：启动wudang、emei上的apiserver 1、启动emei、wudang上的apiserver 以shaolin node上的/etc/kuber...",
+   "published": 1494777600,
+   "also": []
+  },
+  {
+   "title": "一步步打造基于Kubeadm的高可用Kubernetes集群-第一部分",
+   "url": "https://tonybai.com/2017/05/15/setup-a-ha-kubernetes-cluster-based-on-kubeadm-part1/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Kubernetes集群的核心是其master node，但目前默认情况下master node只有一个，一旦master node出现问题，Kubernetes集群将陷入“瘫痪”，对集群的管理、Pod的调度等均将无法实施，即便此时某些用户的Pod依旧可以正常运行。这显然不能符合我们对于运行于生产环境下的Kubernetes集群的要求，我们需要一个高可用的Kubernetes集群。 不过，目前Ku...",
+   "published": 1494777600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "AI 已经会写代码了，为什么还用不好你的业务系统？",
+   "url": "https://tonybai.com/2026/11/18/build-mcp-in-golang/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "API 能被程序调用，不等于 AI 应用就能可靠地使用它。作为《用 Go 构建 MCP 服务》专栏开篇词，本文深入剖析了 Model Context Protocol (MCP) 在 AI 时代重塑后端系统交互的核心价值：无需重写既有业务逻辑，只需在现有 Go 服务外构建一层标准化、类型化且安全的 MCP 适配层。文章清晰界定了 MCP 与 CLI 工具的场景边界，并全景展现了如何基于真实企业订单系统，逐步攻克工具契约设计、stdio 与 HTTP 传输、身份传递、写操作幂等及可观测性等生产级工程落地难题。",
+   "published": 1794952800,
+   "also": []
+  },
+  {
    "title": "腾讯“负债破万亿”帖子核对",
    "url": "https://wulujia.com/research/tencent-q3-2026-debt-check/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2019-10-11",
+ "items": [
+  {
+   "title": "在Kubernetes上如何基于自定义指标实现应用的自动缩放",
+   "url": "https://tonybai.com/2019/10/11/autoscaling-apps-on-kubernetes/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "如何在Kubernetes上实现应用缩放？ --------------------- 使用静态配置将应用程序部署到生产环境并不是最佳选择。 流量模式可能会快速变化，应用程序应该能够实现自适应： * 当需求增加时，应用程序应扩大规模（增加副本数）以保持响应速度。 * 当需求减少时，应用程序应缩小规模（减少副本数量），以免浪费资源。 Kubernetes以Horizontal Pod Autosca...",
+   "published": 1570723200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

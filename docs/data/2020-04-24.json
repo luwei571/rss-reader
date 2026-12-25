@@ -9,7 +9,16 @@
    "summary": "先贴两个链接： http://www.bjnews.com.cn/feature/2019/12/06/658488.html http://www.cac.gov.cn/2019-12/27/c_1578986455686625.htm",
    "published": 1587743659,
    "also": []
+  },
+  {
+   "title": "go protobuf v1败给了gogo protobuf，那v2呢？",
+   "url": "https://tonybai.com/2020/04/24/gogoprotobuf-vs-goprotobuf-v1-and-v2/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期的一个项目有对结构化数据进行序列化和反序列化的需求，该项目具有**performance critical**属性，因此我们在选择序列化库包时是要考虑包的性能的。 github上有一个有关Go序列化方法性能比较的repo：go\\_serialization\\_benchmarks，这个repo横向比较了数十种数据序列化方法的正确性、性能、内存分配等，并给出了一个结论：推荐**gogo prot...",
+   "published": 1587657600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-25",
+ "items": [
+  {
+   "title": "Kubernetes集群的安全配置",
+   "url": "https://tonybai.com/2016/11/25/the-security-settings-for-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "使用kubernetes/cluster/kube-up.sh脚本在装有Ubuntu操作系统的bare metal上搭建的Kubernetes集群并不安全，甚至可以说是“完全不设防的”，这是因为Kubernetes集群的核心组件：kube-apiserver启用了insecure-port。insecure-port背后的api server默认完全信任访问该端口的流量，内部无任何安全机制。并且监...",
+   "published": 1480003200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

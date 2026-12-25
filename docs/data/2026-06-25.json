@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "浏览器里的“安全阴谋”：为什么 Go 1.27 的 UUIDv7 会离奇丧失随机性？",
+   "url": "https://tonybai.com/2026/06/25/go-1-27-uuid-newv7-always-generates-uuid-with-7000-on-browsers/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/06/25/go-1-27-uuid-newv7-always-generates-uuid-with-7000-on-browsers 大家好，我是Tony Bai。 在刚刚发布第一个候选版本（RC1）的 Go 1.27 中，一个让开发者感到贴心的特性升级，莫过于标准库终于原生内建了 uuid 包。我们终于可以告别第三方依赖，用最地道、最安全的方式在标准库里生成高并发、时间有序的 UUIDv7。",
+   "published": 1782377216,
+   "also": []
+  },
+  {
    "title": "创业笔记 944：Slax Reader SEO 的一些信息积累",
    "url": "https://wulujia.com/startupnotes/startup-note-944/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

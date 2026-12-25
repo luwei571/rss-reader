@@ -1,0 +1,24 @@
+{
+ "date": "2026-01-11",
+ "items": [
+  {
+   "title": "Go 的“浮点数陷阱”将被填平：浮点转整数即将在所有平台上行为一致",
+   "url": "https://tonybai.com/2026/01/11/proposal-float-to-int-conversions-should-saturate-on-overflow/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/01/11/proposal-float-to-int-conversions-should-saturate-on-overflow 大家好，我是Tony Bai。 你是否知道，同一行简单的代码 int64(myFloat)，在 Intel (amd64) 机器上可能返回一个巨大的负数，而在 ARM64 机器上却可能返回最大正整...",
+   "published": 1768060800,
+   "also": []
+  },
+  {
+   "title": "代码之外的修炼：Google 资深工程师的 21 条“生存法则”",
+   "url": "https://tonybai.com/2026/01/11/21-lessons-from-google-engineer/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/01/11/21-lessons-from-google-engineer 大家好，我是Tony Bai。 “当我 14 年前加入 Google 时，我以为这份工作就是写出优秀的代码……我只说对了一部分。我待得越久，就越意识到，那些真正茁壮成长的工程师，不一定是最好的程序员——他们是那些懂得如何驾驭代码**周围**一切的人：人、政...",
+   "published": 1768060800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

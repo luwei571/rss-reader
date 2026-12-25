@@ -18,7 +18,16 @@
    "summary": "飞牛OS（fnOS）的Web环境套件fnwebstack v1.5.9，以原生应用（FPK）形式独立部署Nginx、PHP 8.3-FPM、MariaDB、Redis四件套，不接管系统服务。提供站点创建、伪静态模板、数据库建库建号与root密码管理、服务启停及安全控制，所有数据存于用户卷，卸载重装不丢失。内置运维诊断日志，支持端口自定义与数据迁移，适合在fnOS上快速搭建Web环境。",
    "published": 1796516166,
    "also": []
+  },
+  {
+   "title": "Rex 定制指南：用 Lua 打造自己的终端工作流",
+   "url": "https://tonybai.com/2026/12/06/rex-lua-custom-terminal-workflow/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rex 不只是一个现代化的终端复用器，更内置了一套强大的 Lua 脚本与自动化系统。本文以 Go 开发环境为例，手把手带你通过 Lua 配置与自动化脚本搭建专属工作流：利用 Custom Actions 实现代码编辑、单测与服务运行三屏一键布局；借助 Key Modes 打造类似 Vim/tmux 的独占调整模式；通过 Lua Events 监听目录切换并自动更新终端标签，将重复繁琐的终端搭建转化为可版本化、可随处复用的个人工程资产。",
+   "published": 1796511600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2021-08-09",
+ "items": [
+  {
+   "title": "Go中被闭包捕获的变量何时会被回收",
+   "url": "https://tonybai.com/2021/08/09/when-variables-captured-by-closures-are-recycled-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/08/09/when-variables-captured-by-closures-are-recycled-in-go 1. Go函数闭包 Go语言原生提供了对闭包(closure)的支持。在Go语言中，闭包就是函数字面值。Go规范中是这样诠释闭包的： > 函数字面值(function literals)是闭包：它们可以引用其包...",
+   "published": 1628438400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

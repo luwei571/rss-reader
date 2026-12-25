@@ -9,7 +9,16 @@
    "summary": "对于服务，我最近听到两种不同的观点。 一种观点是：只有小事，才能普及到尽量多人能参与。大家都参与，事的价值才大。因此服务要小、快、轻。 另一种观点是：把别人难以企及的，变成自己理所当然的。做好了，体验过我们服务的人，食髓知味，就再也离不开了。所以服务要好、重。 这让我想起今年体验过的两个服务：得到的“讲师训练营”...",
    "published": 1625929191,
    "also": []
+  },
+  {
+   "title": "使用section.key的形式读取ini配置项",
+   "url": "https://tonybai.com/2021/07/10/read-ini-config-item-by-passing-section-key/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/07/10/read-ini-config-item-by-passing-section-key 配置文件读取是很多Go项目必备的功能，这方面社区提供的方案也相对成熟稳定。但之前写这部分代码时除了使用了针对不同配置文件格式（比如：ini、toml等）的驱动包之外，很少直接使用第三方包对读取出的配置项的值进行管理。于是我们就面对这...",
+   "published": 1625846400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

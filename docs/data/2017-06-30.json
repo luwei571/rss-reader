@@ -1,0 +1,15 @@
+{
+ "date": "2017-06-30",
+ "items": [
+  {
+   "title": "使用govanityurls让私有代码仓库中的go包支持go get",
+   "url": "https://tonybai.com/2017/06/30/go-get-go-packages-in-private-code-repo-by-govanityurls/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "《定制Go Package的Go Get导入路径》一文中我们讲到了通过使用govanityurls服务，我们可以定制go package的go get导入路径。不过，govanityurls的用途还不止这些，它还可以让你的私有代码仓库中的go package支持go get。 众所周知，开源的Go package一般分布在github、bitbucket等站点，但商业组织内部闭源的Go packa...",
+   "published": 1498752000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

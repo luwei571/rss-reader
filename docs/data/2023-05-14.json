@@ -9,7 +9,16 @@
    "summary": "前些日子，有位做公益的朋友遇到了小“公关危机”： 他们替一位孩子募款治病，募集部分资金后，孩子家长转到另一个募资平台筹集了余款，希望他们能将募到的资金转到新平台。 朋友的公益平台，透明度一直比较高，资金通常专款专用，转到医院，或者买药。但新平台表示款已打，药已买。朋友希望能有买药订单资料作为凭证，新平台只愿意提供...",
    "published": 1684061138,
    "also": []
+  },
+  {
+   "title": "Go错误处理：错误链使用指南",
+   "url": "https://tonybai.com/2023/05/14/a-guide-of-using-go-error-chain/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2023/05/14/a-guide-of-using-go-error-chain 0\\. Go错误处理简要回顾 -------------- Go是一种非常强调错误处理的编程语言。在Go中，错误被表示为实现了error接口的类型的值，error接口只有一个方法： type error interface { Error() string...",
+   "published": 1683993600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2015-03-09",
+ "items": [
+  {
+   "title": "理解Golang包导入",
+   "url": "https://tonybai.com/2015/03/09/understanding-import-packages/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Golang使用包（package）这种语法元素来组织源码，所有语法可见性均定义在package这个级别，与Java 、python等语言相比，这算不上什么创新，但与C传统的include相比，则是显得“先进”了许多。 Golang中包的定义和使用看起来十分简单： 通过package关键字定义包： package xxx 使用import关键字，导入要使用的标准库包或第三方依赖包。 import ...",
+   "published": 1425830400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

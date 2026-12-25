@@ -1,0 +1,15 @@
+{
+ "date": "2015-08-27",
+ "items": [
+  {
+   "title": "理解Golang语句中的求值顺序",
+   "url": "https://tonybai.com/2015/08/27/understanding-go-statements-evaluating-order/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Golang在变量声明、初始化以及赋值语句上照比C语言有了许多改进： **a) 支持在同一行声明多个变量** var a, b, c int **b) 支持在同一行初始化多个变量（不同类型也可以）** var a, b, c = 5, \"hello\", 3.45 a, b, c := 5, \"hello\", 3.45 (short variable declaration) **c) 支持在同一行...",
+   "published": 1440604800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

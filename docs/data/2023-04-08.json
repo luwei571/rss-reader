@@ -9,7 +9,16 @@
    "summary": "前几天发了个和小鹅通相关的朋友圈，内容是： 扫了一眼微信指数和百度指数里的知识星球与小鹅通。似乎 50 人的，不怎么加班的，认真解决好一个小问题的知识星球，也不比 1500 人的小鹅通差太多。当然也惭愧，知识星球上一轮融资还是 2014 年",
    "published": 1680948380,
    "also": []
+  },
+  {
+   "title": "一文告诉你当module path为main时执行go test失败的真正原因",
+   "url": "https://tonybai.com/2023/04/08/the-reason-why-go-test-fails-when-module-path-is-main/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2023/04/08/the-reason-why-go-test-fails-when-module-path-is-main 近期收到新加入“Gopher部落”知识星球的星友“凌风”的一个问题，内容如下： 在一个目录下，我编写了a.go和a_test.go，在go mod init main后执行go test，会报错：could no...",
+   "published": 1680883200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2022-03-24",
+ "items": [
+  {
+   "title": "len(s)表达式的求值结果究竟是常量还是变量？我来告诉你",
+   "url": "https://tonybai.com/2022/03/24/the-result-of-a-len-expression-is-constant-or-variable/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2022/03/24/the-result-of-a-len-expression-is-constant-or-variable **len**是Go预定义标识符，同时也是Go内置的预定义函数，通过go doc工具我们能查到len函数的doc如下： ``` $go doc builtin.len package builtin // im...",
+   "published": 1648051200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

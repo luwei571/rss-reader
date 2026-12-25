@@ -9,7 +9,16 @@
    "summary": "2008 年用上第一代 iPhone，当时觉得非常美好，就是最好的智能手机。于是花了 7000 多港币从香港买了一台 MacBook，白色塑料款。 <img src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5",
    "published": 1793008800,
    "also": []
+  },
+  {
+   "title": "VictoriaLogs 为什么这么快？一场关于 Go 性能边界的工程实践",
+   "url": "https://tonybai.com/2026/10/26/victorialogs-high-performance-go-logging-engine/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "VictoriaLogs 是 VictoriaMetrics 团队开发的开源日志数据库。它的性能工程实践展示了一个重要事实：高性能 Go 系统的秘密，并不在于某几个神奇的语言技巧，而在于从数据布局到查询执行的整体设计。本文以 VictoriaLogs 为案例，深入解析 LSM-tree、时间分区、日志流局部性、Bloom Filter、列式存储、专用编码与压缩如何协同减少工作量，并进一步讨论 Go 的内存分配、垃圾回收和性能剖析。最后，通过一个可直接运行的 Go 基准测试，展示如何把这些思想转化为工程实践。",
+   "published": 1792965600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

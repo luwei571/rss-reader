@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "谁说云原生过时了？Kubernetes 等主流项目正在为 Agent 重做“地基”",
+   "url": "https://tonybai.com/2026/10/08/who-says-cloud-native-is-outdated-agent-foundation/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI 声量喧嚣之下，唱衰云原生与 Kubernetes 的声音渐起。但盘点过去 21 个月的官方博客与版本演进，事实恰恰相反：K8s v1.33~v1.37 将调度对象从 Pod 升维至 Workload、将 DRA 确立为标准 GPU 抽象；Google 开源 AX 与 Agent Substrate 重新定义多 Agent 沙箱复用；Gateway API 全面接管 AI 请求体过滤与 MCP 路由；Cilium 与 OpenTelemetry 分别在网络策略与 Agent 观测证据链上打底。云原生并没有过时，它正在被 AI Agent 逼着重做一遍底层地基。",
+   "published": 1791410400,
+   "also": []
+  },
+  {
    "title": "Open Source Endowment 调研",
    "url": "https://wulujia.com/research/open-source-endowment-2026-10/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

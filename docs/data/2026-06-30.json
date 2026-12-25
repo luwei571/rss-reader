@@ -9,7 +9,16 @@
    "summary": "推荐一篇文章：how to be good at research https://r.slax.com/b/9f317e59-61bb-441b-8be8-9a097f4ec53f 大家都有 AI 工具，我就不狗尾续貂地翻译了，这篇文章读下来，没有复杂的理论术语，挺对我胃口。没看过的，建议直接去看看，比看我的公...",
    "published": 1782784409,
    "also": []
+  },
+  {
+   "title": "一个 Rust 项目吃掉 75GB 硬盘？聊聊 Go 与 Rust 的“缓存焦虑”与拯救指南",
+   "url": "https://tonybai.com/2026/06/30/rust-project-eating-75gb-disk-space-go-vs-rust-cache-anxiety/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文探讨了现代编译器（以 Rust 和 Go 为例）为追求极致构建速度而引发的“磁盘吞噬”现象。文章深入剖析了 Rust 凭借其项目局部 target 目录带来的空间膨胀问题，以及 Go 语言在全球化依赖目录 pkg/mod 与构建缓存 GOCACHE 下的存储开销。作者通过对比两者的缓存机制，指出开发者面临的普遍“缓存焦虑”。文中还提供了详尽的解决方案：对于 Rust，通过 cargo-sweep、sccache 等工具及共享 target 目录进行优化；对于 Go，利用其内置的缓存自动清理机制及前沿的 GOCACHEPROG 协议实现远程编译缓存共享。文章强调，在软件工程中，“空间换时间”是编译器的底层逻辑，而随着分布式编译技术的发展，开发者最终将摆脱单机固态硬盘的物理容量限制。",
+   "published": 1782770400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

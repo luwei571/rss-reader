@@ -1,0 +1,15 @@
+{
+ "date": "2017-01-24",
+ "items": [
+  {
+   "title": "以Kubeadm方式安装的Kubernetes集群的探索",
+   "url": "https://tonybai.com/2017/01/24/explore-kubernetes-cluster-installed-by-kubeadm/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "当前手上有两个Kubernetes cluster，一个是采用kube-up.sh安装的k8s 1.3.7版本，另外一个则是采用kubeadm安装的k8s 1.5.1版本。由于1.3.7版本安装在前，并且目前它也是承载了我们PaaS平台的环境，因此对于这个版本的Kubernetes安装环境、配置操作、日志查看、集群操作等相对较为熟悉。而Kubeadm安装的1.5.1版本K8s集群在组件部署、配置、...",
+   "published": 1485187200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -38,6 +38,24 @@
    "also": []
   },
   {
+   "title": "Go vs Rust 2026：底层对决，该选谁？",
+   "url": "https://tonybai.com/2026/12/17/go-vs-rust-planetscale-2026/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "为什么越来越多团队把生产系统从 Python、PHP 重写成 Go 或 Rust？本文从编译方式、二进制内容、内存管理和并发模型四个层面，拆解两种语言在底层究竟差在哪里：Go 用内置运行时、垃圾回收和轻量 goroutine 换取更简单的内存管理与轻松并发，并跳过重型优化以保证构建速度；Rust 则用借用检查器和 LLVM 优化在编译期消灭内存与数据竞争问题。文章还结合 Anthropic、Laravel 和 Discord 的真实案例，给出具体的选型建议。",
+   "published": 1797469200,
+   "also": []
+  },
+  {
+   "title": "AI 写代码的时代，为什么古老的属性测试突然火了？",
+   "url": "https://tonybai.com/2026/12/17/ai-coding-era-property-based-testing/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI 写代码的爆发式普及引发了新的工程危机：当 AI 编写实现与测试时共享相同的认知盲区，传统的单元测试很容易集体失效。诞生于 2000 年前后的属性测试（PBT）由此迎来爆发式复兴——从 Anthropic 利用 Claude 自动挖出近千个 Python 缺陷，到 Datadog Ephyra 挖出 SQLite 与 PostgreSQL 潜伏数十年的陈年 Bug。本文深度拆解属性测试的三大支柱（属性、生成器、Shrinking 缩减），实战演练 Go（Rapid）与 Rust（Proptest）的落地模式，探讨“AI 提假设，机器找反例”如何重塑软件工程的验证闭环。",
+   "published": 1797458400,
+   "also": []
+  },
+  {
    "title": "推理小说写作：从入门到精通",
    "url": "https://wulujia.com/research/mystery-writing-guide/",
    "source": "Luca's Blog",
@@ -74,5 +92,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

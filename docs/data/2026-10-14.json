@@ -9,7 +9,25 @@
    "summary": "带着安装手册在机房安装服务器",
    "published": 1791993568,
    "also": []
+  },
+  {
+   "title": "Anthropic 把 Git 扔了！7 人 5 个月自研 Scion，日合并代码从 2500 暴涨到 3 万次",
+   "url": "https://tonybai.com/2026/10/14/anthropic-scion-replaces-git-agent-scale-source-control/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Anthropic 官方工程博客披露：随着 Claude 大规模写代码，公司每日代码合并量从 2026 年 5 月的约 2500 次增长到 9 月的 3 万次以上，Git 成为最大开发瓶颈。为此，7 人团队用 5 个月自研版本控制系统 Scion，并完成 monorepo 迁移。本文拆解 Scion 的设计原则、核心数据结构、缓存架构，以及 Anthropic 总结出的“智能体规模”软件开发经验。",
+   "published": 1791939600,
+   "also": []
+  },
+  {
+   "title": "2029 年大限将至！Go 前密码学掌门人更新“密码学正确答案”：所有非对称算法都得换",
+   "url": "https://tonybai.com/2026/10/14/post-quantum-cryptographic-right-answers-2026/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "2026 年，后量子密码迁移的截止时间被提前到 2029 年。Go 前密码学负责人 Filippo Valsorda 更新了“密码学正确答案”：对称密码基本不变，但密钥交换、非对称加密、数字签名、TLS 库和备份工具的推荐方案都发生了变化。本文梳理这份清单的核心结论与背后的逻辑。",
+   "published": 1791928800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

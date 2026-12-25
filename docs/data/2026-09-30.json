@@ -1,0 +1,15 @@
+{
+ "date": "2026-09-30",
+ "items": [
+  {
+   "title": "Tailscale 官方揭秘提速方案：一场关于「少拷贝、多队列、缓存」的 Go 语言网络性能优化实战",
+   "url": "https://tonybai.com/2026/09/30/tailscale-faster-go-performance-optimization/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Tailscale 近年来持续投入网络性能优化：从 Linux 设备 TCP 吞吐量提升，到 wireguard-go 突破 10Gb/s 大关，再到借助分段卸载技术将 UDP 应用吞吐量提升 4 倍以上。这一次，团队把优化重心放在了三个方向上——降低小数据包的内存开销、为高负载节点引入多队列并行处理、以及通过网络地图本地缓存缩短设备连接建立的冷启动时间。文章还透露，团队计划在 v1.104 及后续版本中逐步落地这些改进，并公开征集用户对“Tailscale 原生性能诊断工具”的需求。这不仅是一次单点优化，更是 Tailscale 在朝着支撑 CI/CD、Agentic 工作流、远程开发环境、机器人边缘设备等高性能敏感场景演进过程中的系统性工程实践。",
+   "published": 1790719200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

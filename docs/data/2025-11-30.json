@@ -27,7 +27,16 @@
    "summary": "11 月阅读 一日三秋 一句顶一万句 哈佛极简宏观经济学 精益创业实战 创意行为：存在即答案 每日斯多葛 凝思集（1） 摄影集： Women are beautiful 红色新闻兵",
    "published": 1764432000,
    "also": []
+  },
+  {
+   "title": "Go 编译器崩溃背后：一个 append 函数引发的语言规范修正案",
+   "url": "https://tonybai.com/2025/11/30/ice-assertion-failed-with-append/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/11/30/ice-assertion-failed-with-append 大家好，我是Tony Bai。 在软件开发中，我们有时会遇到一些“显而易见”的错误。对于 Go 开发者而言，append 内建函数的第一个参数必须是切片，似乎就是这样一个“常识”。然而，当一个本应产生清晰编译错误的“常识性”错误，却导致了 Go 1.25...",
+   "published": 1764432000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

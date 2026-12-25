@@ -1,0 +1,15 @@
+{
+ "date": "2017-06-09",
+ "items": [
+  {
+   "title": "基于Harbor和CephFS搭建高可用Private Registry",
+   "url": "https://tonybai.com/2017/06/09/setup-a-high-availability-private-registry-based-on-harbor-and-cephfs/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "我们有给客户搭建私有容器仓库的需求。开源的私有容器registry可供选择的不多，除了docker官方的distribution之外，比较知名的是VMware China出品的Harbor，我们选择了harbor。 harbor在docker distribution的基础上增加了一些安全、访问控制、管理的功能以满足企业对于镜像仓库的需求。harbor以docker-compose的规范形式组织各...",
+   "published": 1496937600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -18,7 +18,25 @@
    "summary": "DeepSeek 的 agent harness dsh 只绑本地端口，故意不开放局域网。用 Tailscale 反代之后，手机上也能安全地用自己电脑里的 AI agent。",
    "published": 1786678800,
    "also": []
+  },
+  {
+   "title": "刚刚，DeepSeek开源Harness：把Agent拆成插件，一切皆可换",
+   "url": "https://tonybai.com/2026/08/14/deepseek-harness-everything-is-a-plugin/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "DeepSeek 开源了自研 Agent 驾驭框架 DeepSeek Harness（dsh）开发者预览版，采用「一切皆插件」的插件式开放架构：模型、工具、技能、会话、沙箱、存储、循环、调度、UI 等 Agent 能力均由插件组合而成。其底层由 Cordis 元框架驱动，通过 profile 与 bundle 的分层组装机制实现自由替换，Agent 循环被拆解为可拦截的事件流，会话日志成为唯一真相源，支持分叉与回放。文章将结合开源代码，解读其架构设计，并简要梳理其在会话压缩、长期记忆等前沿方向上的现状与生态动向。",
+   "published": 1786669200,
+   "also": []
+  },
+  {
+   "title": "Google官方下场安利：AI时代，Go才是“最适合”的编程语言",
+   "url": "https://tonybai.com/2026/08/14/go-ideal-language-for-ai-assisted-engineering/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "当 AI 编程智能体能在几秒内吐出成百上千行代码，“写代码快不快”不再重要，“审代码准不准”成为了软件工程新的核心瓶颈。Google 官方博客联合 Go 团队撰文，系统论证了 Go 语言因“可读性优先、开箱即用工具链、编译期强校验与向后兼容承诺”而在 AI 时代具备的天然优势。本文梳理了 Google 的核心论证，并还原了 Hacker News 社区中包括 Netflix 工程师背书与 Rust 阵营反击在内的激烈交锋，带你重新思考 AI 时代的语言选型与工程标准。",
+   "published": 1786658400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

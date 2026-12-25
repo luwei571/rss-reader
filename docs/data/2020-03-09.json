@@ -1,0 +1,15 @@
+{
+ "date": "2020-03-09",
+ "items": [
+  {
+   "title": "小心go.mod中的go directive",
+   "url": "https://tonybai.com/2020/03/09/take-care-of-the-go-directive-in-go-dot-mod/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在撰写《Go 1.14中值得关注的几个变化》这篇文章时，我使用的试验环境为我的2019款 MacPro，OS版本：10.14.6。我通过下载 `https://dl.google.com/go/go1.14.darwin-amd64.tar.gz`并解压的方式安装的Go 1.14版本。在我的工作环境中，我通常通过变更`GOROOT`的方式来使用不同的Go版本。但在进行Go 1.14新增的overl...",
+   "published": 1583683200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

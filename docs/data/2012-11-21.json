@@ -1,0 +1,15 @@
+{
+ "date": "2012-11-21",
+ "items": [
+  {
+   "title": "使用squid搭建http代理",
+   "url": "https://tonybai.com/2012/11/21/setup-http-proxy-with-squid/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期在做一些基础设施搭建的过程中，又遭遇到了公司http代理的问题。主要是很多主机上的工具只支持不带身份鉴权信息的http\\_proxy设置，如只 支持诸如：export http\\_proxy='http://10.10.1.1:8090'，而不支持export http\\_proxy='http://tonybai:passwd@10.10.1.1:8090'这种形式的配置。 或是其命令行选项...",
+   "published": 1353427200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2016-03-25",
+ "items": [
+  {
+   "title": "使用Filebeat输送Docker容器的日志",
+   "url": "https://tonybai.com/2016/03/25/ship-docker-container-log-with-filebeat/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天我们来说说Docker容器日志。 一、容器日志输出的旧疾及能力演进 Docker容器在默认情况下会将打印到stdout、stderr的 日志数据存储在本地磁盘上，默认位置为/var/lib/docker/containers/{ContainerId} /{ContainerId}-json.log。在老版本Docker中，这种日志记录方式经常被诟病，诸如：日志大小无限制、无法 Rotate（...",
+   "published": 1458835200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

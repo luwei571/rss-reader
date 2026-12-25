@@ -1,0 +1,24 @@
+{
+ "date": "2026-08-02",
+ "items": [
+  {
+   "title": "ccsa：给 Claude Code 的 session 起个人类可记的名字，一键 resume",
+   "url": "https://tonybai.com/2026/08/02/ccsa-claude-code-session-alias-tool/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "针对 Claude Code 在多项目并行时 session 难记忆、难跨目录恢复的工程痛点，开源工具 ccsa（cc-session-alias）提供了一套轻量级的别名映射方案。该工具采用纯 Go 构建（单二进制、无 CGO、约 4MB），不改变 Claude Code 原生设计，通过双层自动扫描（sessions/*.json 注册表与 projects/*.jsonl 转录）定位最新活跃会话，将冷冰冰的 UUID 映射为语义化别名。ccsa 提供了原生的 ccsa r 进程替换恢复模式与无侵入的 shell wrapper 模式，支持全局跨项目视角展示、存活状态诊断与单文件原子化安全存储，极大提升了重度 AI 编程用户的上下文复用效率",
+   "published": 1785626100,
+   "also": []
+  },
+  {
+   "title": "谷歌重磅论文：多智能体不是万能药！260组实验实测出AI 智能体的第一条“缩放定律”",
+   "url": "https://tonybai.com/2026/08/02/google-agent-scaling-science-multi-agent-myth/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI智能体正从“单轮问答”走向“持续多步骤交互”，但业界对“如何设计多智能体系统”长期依赖经验直觉，例如“智能体越多，效果越好”。谷歌研究院联合麻省理工学院等机构，在最新论文《Towards a Science of Scaling Agent Systems》中，通过260组受控实验，对单智能体系统与四种多智能体架构（独立、中心化、去中心化、混合）在六个真实任务基准上进行了系统对比。结果显示，多智能体协作的效果高度依赖任务是否可拆解、是否需要频繁调用工具、是否要求严格的顺序推理：在财务分析等可并行任务上，中心化多智能体带来80.9%的性能提升；而在Minecraft规划等顺序任务上，所有多智能体架构反而让效果下降39%至70%。研究团队还发现，架构设计直接影响系统的错误传播速度，并据此训练出一个能提前预测最优架构的模型，准确率达87%，为工程实践提供了从“拍脑袋”走向“可计算”的路径。",
+   "published": 1785625200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

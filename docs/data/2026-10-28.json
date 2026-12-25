@@ -2,6 +2,15 @@
  "date": "2026-10-28",
  "items": [
   {
+   "title": "Google 的 Rust Style Guide，藏着哪些不一样的工程思考？",
+   "url": "https://tonybai.com/2026/10/28/google-rust-style-guide-large-scale-engineering/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Google 正式公开 Rust Style Guide。它不仅规定如何格式化代码，更试图回答超大规模工程中的一系列问题：为什么要拆分小 Crate？为什么要少用 Arc、Clone 和宏？为什么公共 API 需要为未来的变化预留空间？结合 Hacker News 热议，深入理解 Google Rust 风格背后的工程哲学。",
+   "published": 1793138400,
+   "also": []
+  },
+  {
    "title": "Agentic robot",
    "url": "https://wulujia.com/research/agentic-robot-research/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

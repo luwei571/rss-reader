@@ -18,7 +18,16 @@
    "summary": "前两天，在小群里找亦仁和光合请教了三个问题： 站在生财有术团队视角，最希望知识星球做好哪些事？ 站在咨询顾问视角，觉得知识星球做什么事，最有高效率成长机会？ 接上一个问题，知识星球的长项在产品，希望用产品四两拨千斤，从这个角度看，怎么做最合",
    "published": 1632642704,
    "also": []
+  },
+  {
+   "title": "gRPC服务的响应设计",
+   "url": "https://tonybai.com/2021/09/26/the-design-of-the-response-for-grpc-server/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/09/26/the-design-of-the-response-for-grpc-server 1. 服务端响应的现状 做后端服务的开发人员对错误处理总是很敏感的，因此在做服务的响应(response/reply)设计时总是会很慎重。 如果后端服务选择的是HTTP API(rest api)，比如json over http，A...",
+   "published": 1632585600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

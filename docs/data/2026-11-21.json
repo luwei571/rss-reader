@@ -27,7 +27,16 @@
    "summary": "2010，瓢虫工作室",
    "published": 1795225507,
    "also": []
+  },
+  {
+   "title": "GPU 也需要操作系统？AI 算力竟然有 90% 在摸鱼！",
+   "url": "https://tonybai.com/2026/11/21/gpu-needs-an-operating-system/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "GPU 是 AI 时代最重要的基础设施，但大模型推理中的访存瓶颈，正在造成大量计算资源闲置。OpenInfer 最新论文提出，GPU 应该拥有类似 CPU 操作系统的资源管理与任务调度体系，通过优先级、资源定价、动态分区和可抢占 Kernel，让推理、训练、评估等任务共享 GPU。论文给出了实际实验：在特定条件下，后台任务可以回收约 24% 的 GPU 资源，而前台推理仅下降 1.6%。这可能预示着 AI 基础设施正在从单纯追求 GPU 数量，走向更精细的算力操作系统时代。",
+   "published": 1795212000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

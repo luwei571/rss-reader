@@ -9,7 +9,16 @@
    "summary": "腾讯生日那天（11.11），有幸跟产品大神吃了顿早餐（还有合影，哈哈，随身带相机的好处啊），得到了很多对小密圈的建议。除此之外，还有一个「暴力带人」的建议——当年他也是这样被逼出来的。 故事是这样的：",
    "published": 1479356219,
    "also": []
+  },
+  {
+   "title": "Kubernetes集群中的Nginx配置热更新方案",
+   "url": "https://tonybai.com/2016/11/17/nginx-config-hot-reloading-approach-for-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Nginx已经是互联网IT业界一个无敌的存在，作为反向代理、负载均衡、Web服务器等多种角色的扮演者，Nginx在全球各个互联网公司落地、开花和结果，Ngnix已经成为了支撑全球互联网应用的一个不可获取的组成部分。 在我们的平台中，Nginx同样被拿来作为服务接入的最前端的反向代理，并且我们的Nginx也是作为一个Service跑在我们的Kubernetes集群中的。Ngnix背后的服务众多，服务...",
+   "published": 1479312000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

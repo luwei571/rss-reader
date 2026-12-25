@@ -1,0 +1,15 @@
+{
+ "date": "2026-07-24",
+ "items": [
+  {
+   "title": "重磅！Tokio官方发布全栈框架Topcoat：不用WASM，AI时代Rust也能“糊”网页了",
+   "url": "https://tonybai.com/2026/07/24/tokio-topcoat-rust-fullstack-framework/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rust 异步生态核心团队 tokio-rs 宣布推出模块化全栈响应式 Web 框架 Topcoat。与传统依赖 WebAssembly（WASM）的 Rust 前端框架不同，Topcoat 选择了“服务端渲染优先 + 客户端轻量指令”的务实路线，允许开发者在保持 Rust 类型安全的同时，通过简单的 `$(...)` 宏将交互逻辑直接转化为跨编译的 JavaScript，获得类似 Phoenix LiveView 和 HTMX 的低心智负担开发体验。框架主打“行为本地化”设计原则，内置了请求级数据缓存、基于模块路径的约定路由以及代码级 Tailwind UI 组件。Tokio 创始人 Carl Lerche 表示，在 AI 编程大幅降低语言门槛的当下，Topcoat 的核心价值是帮助已使用 Rust 的工程团队摆脱多语言和多工具链撕裂的痛点，填补 Rust 从底层系统向全栈 Web 应用渗透的“最后一公里”。",
+   "published": 1784844000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

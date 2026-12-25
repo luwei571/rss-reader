@@ -1,0 +1,15 @@
+{
+ "date": "2013-03-18",
+ "items": [
+  {
+   "title": "一种基于内存映射文件的系统运行数据提取方法",
+   "url": "https://tonybai.com/2013/03/18/sys-running-data-extraction-method-using-mmap/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "这是我无意中想到的一个方法，估计这个方法已经不是什么新鲜的东西了，很可能在类似的问题场景中早已经被使用了。不过这里还是要说说我的思维过程。 近期在学习一些Linux性能查看和分析方面的工具，比如top、iostat、vmstat以及sar等。在学习过程中我发现这些工具有个共同的特点，那就是她们采集的Linux运行数据都是从/proc下的文件中实时获取并计算而得出的。众所周知，/proc是Linux...",
+   "published": 1363536000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

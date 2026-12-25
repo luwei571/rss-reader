@@ -1,0 +1,15 @@
+{
+ "date": "2025-11-13",
+ "items": [
+  {
+   "title": "PGO 驱动的“动态逃逸分析”：w.Write(b) 中的切片逃逸终于有救了？",
+   "url": "https://tonybai.com/2025/11/13/proposal-dynamic-escapes/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/11/13/proposal-dynamic-escapes 大家好，我是Tony Bai。 io.Writer，这个在 Go 语言中无处不在的神圣接口，其背后却隐藏着一个困扰了性能敏感型开发者多年的“隐形成本”。当你将一个在函数内创建的字节切片 b 传递给 w.Write(b) 时，这个切片几乎总是会**逃逸 (Escape)*...",
+   "published": 1762963200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

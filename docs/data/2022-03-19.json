@@ -1,0 +1,15 @@
+{
+ "date": "2022-03-19",
+ "items": [
+  {
+   "title": "针对大型数组的迭代，for range真的比经典for loop慢吗？",
+   "url": "https://tonybai.com/2022/03/19/for-range-vs-classic-for-loop-when-iterating-large-array/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2022/03/19/for-range-vs-classic-for-loop-when-iterating-large-array Go语言推崇“**一件事情仅有一个作法**”！比如：Go仅保留一类循环控制语句，那就是**经典版的for loop**： ``` for i := 0; i < 100; i++ { ... ... } `...",
+   "published": 1647619200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

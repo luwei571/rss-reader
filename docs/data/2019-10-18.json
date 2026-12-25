@@ -9,7 +9,16 @@
    "summary": "看到 tombkeeper 在微博上说： 搞研究要保持产出，要有个 Idea 池。 比如 BadBarcode 这个研究是我们 2015 年做的，但我 2010 年 5 月就想到并做了预研，并判断是可行的，然后放进了我的 Idea 池。今年",
    "published": 1571387701,
    "also": []
+  },
+  {
+   "title": "Go 1.13中的错误处理",
+   "url": "https://tonybai.com/2019/10/18/errors-handling-in-go-1-13/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "介绍 -- 在过去的十年中， Go的errors are values的理念在编码实践中运行得也很良好。尽管标准库对错误处理的的支持很少（只有errors.New和fmt.Errorf函数可以用来构造仅包含字符串消息的错误），但是内置的error接口使Go程序员可以添加所需的任何信息。它所需要的只是一个实现Error方法的类型： type QueryError struct { Query str...",
+   "published": 1571328000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

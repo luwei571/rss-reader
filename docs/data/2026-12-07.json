@@ -2,6 +2,15 @@
  "date": "2026-12-07",
  "items": [
   {
+   "title": "Rex × AI Agent：让多个 AI 编程助手在同一个终端工作空间并行协作",
+   "url": "https://tonybai.com/2026/12/07/rex-ai-agent-parallel-development-workspace/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI 编程助手日益强大，但当开发者同时运行多个长周期 Agent 时，缺乏隔离的终端环境和粗糙的黑盒通知往往成为新的工程瓶颈。现代终端复用器 Rex 给出了全新解法：将 Session、Window 与 Block 抽象为 AI 能够理解并程序化操作的工作空间，内置面向 Claude Code 与 Codex 的专属 Skill 和 Hook，并依托 OSC 7501 程序状态协议实现工作状态的主动透出。本文以 Go 项目为例，手把手演示如何搭建人机协同、并行无阻的多 Agent 终端工作区。",
+   "published": 1796605200,
+   "also": []
+  },
+  {
    "title": "记录吃吃喝喝也挺愉快",
    "url": "https://wulujia.com/notes/sp-note-20261207-080529/",
    "source": "Luca's Blog",
@@ -9,7 +18,16 @@
    "summary": "哪怕是吃吃喝喝，记录一下，也挺愉快的 https://www.eatstory.com/web/zh/annual-report/2026/4BZ573YD",
    "published": 1796601929,
    "also": []
+  },
+  {
+   "title": "AI 已敲响警钟：密码学的下一场迁移已经开始！",
+   "url": "https://tonybai.com/2026/12/07/pqc-101-in-golang/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "2026年12月，NSA 与八家顶级科技巨头罕见联合发声，要求立即加速向后量子密码（PQC）迁移。AI 辅助密码分析与数学突破的能力，彻底打破了‘等待量子计算机成熟再行动’的传统预期，Harvest Now, Decrypt Later（HNDL）威胁已迫在眉睫。本文作为《后量子密码 101》微专栏开篇，深入剖析 AI 与量子对现代密码体系的双重冲击，并从 Go 语言工程实践视角，探讨软件供应链密码敏捷性的构建之道。",
+   "published": 1796594400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

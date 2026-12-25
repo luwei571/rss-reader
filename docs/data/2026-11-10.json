@@ -18,7 +18,25 @@
    "summary": "昨天晚上修改了一下友情链接结果第一次同步失败了第二次成功了但是部署完没有效果，反复试了很多次都是这样部署的时候还是停留在上一次修改。 实在没办法只能把桌面软件关闭了重新打开然后同步到cnb在申请部署内容成功同步到了网站并部署成功了。",
    "published": 1794284220,
    "also": []
+  },
+  {
+   "title": "切片与数组：[i32; 3]、[i32]、&[i32; 3]、&[i32] 到底有什么区别？",
+   "url": "https://tonybai.com/2026/11/10/rust-reference-array-slice-fn-params/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文从内存布局出发，拆解 Rust 中定长数组 [i32; N]、动态大小切片 [i32]、数组引用 &[i32; N] 与切片引用 &[i32] 的本质区别，对比 C++ 与 Go 的对应设计，讲清函数形参的四种声明方式及其适用场景，并给出“形参优先使用 &[T]”的原因与反向转换技巧。",
+   "published": 1794272400,
+   "also": []
+  },
+  {
+   "title": "Go cgo 去 C 工具链提案最新进展：Cherry Mui 给出更具体的落地方案",
+   "url": "https://tonybai.com/2026/11/10/go-cgo-without-c-toolchain-proposal-update/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 核心团队正在推进一项重要的 cgo 架构改造。继 Matloob 提出「cgo without a C toolchain」后，Cherry Mui 于 11 月 4 日发布了用于 Proposal Review 的精简设计。这次更新明确了 `cmd/go` 的模式选择机制、Binding 文件的新指令体系、`runtime/cgo` 的 Go 化改造，以及 `CGO_ENABLED=auto` 在交叉编译中的新角色。本文逐一拆解这些变化，看看 Go 团队准备如何让 cgo 在不安装 GCC／Clang 的情况下，直接调用已经编译好的 C 库。",
+   "published": 1794261600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

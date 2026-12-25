@@ -18,7 +18,16 @@
    "summary": "创业十八年，最近我才在想，到底什么是创业精神。我一开始想，创业时，让我很喜欢的有什么，可能至少有这么些： 会为做一件有意思的事情兴奋不已，废寝忘食。 会在做一个大决定之前辗转反侧，最后咬咬牙决定干了再说，试试看。 速度快，每天都会做一些调整",
    "published": 1676767108,
    "also": []
+  },
+  {
+   "title": "一文告诉你如何判断Go接口变量是否相等",
+   "url": "https://tonybai.com/2023/02/19/how-to-determine-if-two-interface-vars-are-equal/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2023/02/19/how-to-determine-if-two-interface-vars-are-equal 近日一位《Go语言第一课》专栏的读者向我提出一个问题，代码如下： func main() { printNonEmptyInterface1() } type T struct { name string } func (...",
+   "published": 1676736000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

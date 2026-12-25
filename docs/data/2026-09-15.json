@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "刚刚，Go 社区冒出一个“AI 工厂”：SuperPlane 开源，专治 AI Agent 乱来",
+   "url": "https://tonybai.com/2026/09/15/superplane-ai-factory-go-open-source/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI 写代码速度飙升后，工程团队真正的瓶颈转向了审批滞后、风险失控与回滚困难。Go 社区最新开源的自动化控制平面 SuperPlane（GitHub 7k+ Star，Apache 2.0）交出了一份工业级答卷：它将复杂的工程流水线打包为包含画布（Canvas）、控制台（Console）、持久记忆（Memory）与 Git 文件（Files）的自包含 App，提供事件驱动与断点续跑的确定性执行能力，更自带分权严格的 Claude 智能体与预装 AI 工具链的专属 Runner。本文深度拆解 SuperPlane 的核心架构、安全护栏设计与实战落地场景。",
+   "published": 1789423200,
+   "also": []
+  },
+  {
    "title": "托比·吕特克：多数公司把 AI 用错了",
    "url": "https://wulujia.com/research/tobi-lutke-ai-judgment-2026-09/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

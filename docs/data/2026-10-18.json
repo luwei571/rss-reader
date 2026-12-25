@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-18",
+ "items": [
+  {
+   "title": "给Rust代码办一张“数学身份证”：亚马逊揭秘Nitro背后的形式化验证武器Verus",
+   "url": "https://tonybai.com/2026/10/18/verus-rust-formal-verification-amazon-nitro/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rust 的类型系统能防内存越界和数据竞争，却证明不了“代码算出来的业务逻辑是对的”。本文深度揭秘亚马逊在 AWS Nitro 隔离引擎等核心基础设施中引入的形式化验证利器——Verus。Verus 允许开发者直接在 Rust 源码中嵌入数学规约，依托自动求解器实现秒级证明反馈，甚至能为脱离编译器保护的 unsafe 代码与自定义并发锁建立不可动摇的数学级正确性保证。文章详细拆解了 Verus 的工作流程、“幽灵代码擦除”机制及开源生态的落地现状。",
+   "published": 1792279800,
+   "also": []
+  },
+  {
+   "title": "Rust 核心开发者发出“存在主义焦虑”：Agent 写代码的时代，语言设计者还有饭碗吗？",
+   "url": "https://tonybai.com/2026/10/18/rust-in-the-agentic-era-guardrails-proofs-and-design-languages/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rust 近期热度飙升，Meta 今年的 Rust 代码量已超过此前 9 年总和。Rust 核心开发者 Niko Matsakis 认为，原因在于 Rust 的“默认高性能”与“类型系统护栏”恰好契合 Agent 编程。本文结合他的文章，以及 Lean 社区的 lean-zip 实验和 AWS 工程师 Marc Brooker 的“反馈回路假说”，梳理 Rust 的优势、局限，以及“证明系统 + 设计语言”这条可能的演进路线。",
+   "published": 1792278000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

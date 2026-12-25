@@ -1,0 +1,15 @@
+{
+ "date": "2026-10-20",
+ "items": [
+  {
+   "title": "Go 标准库要给 http.Server 开一个“后门”了：Server.HandleRequest 提案通过，HTTP/3 时代的关键拼图",
+   "url": "https://tonybai.com/2026/10/20/go-net-http-server-handlerequest-accepted/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 提案 #77441 已被接受，为 net/http.Server 新增方法 HandleRequest。它让任何已经拿到 http.Request 的代码，都能按“该请求是由这个 Server 收到的”来处理，复用 OPTIONS 响应、`DefaultServeMux` 回退和 panic 恢复。该设计主要服务于 HTTP/3 等第三方协议实现，以及需要端到端验证 Server 行为的测试。本文梳理其背景、设计演进、争议点与使用示意。",
+   "published": 1792447200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

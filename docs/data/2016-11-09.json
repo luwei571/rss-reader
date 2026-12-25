@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-09",
+ "items": [
+  {
+   "title": "使用go-ceph管理Ceph RBD映像",
+   "url": "https://tonybai.com/2016/11/09/operate-ceph-rbd-images-with-go-ceph/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在《使用Ceph RBD为Kubernetes集群提供存储卷》一文中，我们了解到，在Kubernetes和ceph的集成过程中，有一个步骤是需要手动操作的，那就是创建ceph osd pool下面的rbd image。我们需要想办法去除这一手动步骤。关于方案，我们首先想到的就是是否可以调用Ceph提供的REST API来管理rbd的pool和image？ Ceph提供了两套REST API方案：c...",
+   "published": 1478620800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

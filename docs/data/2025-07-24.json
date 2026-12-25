@@ -9,7 +9,25 @@
    "summary": "简介去年五一之前给三只小龟做了个自动喂食器：赶在五一之前给乌龟做个自动喂食器，刚好一年过去了（我这拖延症），升级到了 2.0 版本，主要是增加了自动水循环系统。 update：乌龟自动喂食器再次升级 结构设计在结构上增加了一个循环水箱，一个过滤水箱。水从循环水箱里抽出来，经过过滤水箱后给乌龟们洗澡喝水，再回流到了循环水箱里面。画了一个示意图：在经过一段时间的循环后，水必然会减少，除了乌龟们用的，还",
    "published": 1753286400,
    "also": []
+  },
+  {
+   "title": "Goroutine泄漏防不胜防？Go GC或将可以检测“部分死锁”，已在Uber生产环境验证",
+   "url": "https://tonybai.com/2025/07/24/deadlock-detection-by-gc/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/07/24/deadlock-detection-by-gc 大家好，我是Tony Bai。 Go 语言的 go 关键字让并发编程变得前所未有的简单，但也带来了新的挑战。当所有 goroutine 都陷入阻塞时，Go runtime 会报告一个“全局死锁”并终止程序。然而，更常见也更隐蔽的是**部分死锁**：一部分 gorouti...",
+   "published": 1753286400,
+   "also": []
+  },
+  {
+   "title": "美国运通复盘 Go 语言实践：从依赖管理到并发模型，七大经验教训全解析",
+   "url": "https://tonybai.com/2025/07/24/go-at-american-express-today/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "美国运通复盘 Go 语言实践：从依赖管理到并发模型，七大经验教训全解析 - Tony Bai Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我 * 我的技术专...",
+   "published": 1753286400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

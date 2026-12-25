@@ -1,0 +1,15 @@
+{
+ "date": "2017-07-20",
+ "items": [
+  {
+   "title": "解决Kubernetes 1.6.4 Dashboard无法访问的问题",
+   "url": "https://tonybai.com/2017/07/20/fix-cannot-access-dashboard-in-k8s-1-6-4/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "前一段时间将之前采用kubeadm安装的Kubernetes 1.5.1环境升级到了1.6.4版本，升级过程较为顺利。由于该k8s cluster是一个测试环境，当时并没有过于关注，就忙别的事情了。最近项目组打算在这个环境下做一些事情，而当我们重新“捡起”这个环境时，发现Kubernetes Dashboard无法访问了。 Kubernetes的dashboard可以有很多种访问方式，比如：可以通...",
+   "published": 1500480000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2026-09-20",
  "items": [
   {
+   "title": "Jev刚发布就封神？一位独立研究员在HN开怼：这套「非自回归决策模型」，我一年前就做出来了",
+   "url": "https://tonybai.com/2026/09/20/jev-laya-non-autoregressive-decision-model-priority-dispute/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文基于TypeSafe AI的Jev模型发布事件、独立研究者Nandakishor Mukkunnoth在其项目Laya官网发布的公开信，以及Hacker News相关讨论帖，梳理了这场围绕“非自回归决策模型”技术优先权的争论。文章还原双方技术路线的异同、列出Laya公布的对比基准数据，并呈现HN社区中支持、质疑、中立三种声音，试图呈现一个技术史上常见却值得反思的现象：同一个想法，因为讲述者的身位不同，命运可能截然不同。",
+   "published": 1789902000,
+   "also": []
+  },
+  {
    "title": "创业笔记 968：怎么提升判断力",
    "url": "https://wulujia.com/startupnotes/startup-note-968/",
    "source": "Luca's Blog",
@@ -20,6 +29,15 @@
    "also": []
   },
   {
+   "title": "刚刚，TypeSafe 发布“反 LLM”新物种 JEV：0.1 秒出结果、宣称零幻觉、比大模型便宜上百倍",
+   "url": "https://tonybai.com/2026/09/20/jev-typesafe-system-one-model-intro/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天，硅谷 AI 实验室 TypeSafe 发布了首个“System One 模型”JEV。与追求“什么都能聊”的通用大语言模型不同，JEV 放弃了生成文本的能力，专注于把一段状态信息和一组预先定义好的问题，转换成带概率的类型化答案。官方数据显示，JEV 的响应速度可以比同等智能水平的 LLM 快 40 到 200 倍，成本低到几乎可以忽略不计，并且由于输出被限制在预先定义的选项范围内，结构上不可能出现幻觉或格式错误。LangChain、Vercel AI SDK 等生态已经第一时间跟进集成。本文将从原理、用法到实际场景，带你快速理解这个新物种。",
+   "published": 1789855200,
+   "also": []
+  },
+  {
    "title": "共享电梯与发改环资〔2025〕1745 号：国家、福建、泉州的推进状态",
    "url": "https://wulujia.com/research/shared-elevator-policy-quanzhou-2026/",
    "source": "Luca's Blog",
@@ -29,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

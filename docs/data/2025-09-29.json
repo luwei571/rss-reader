@@ -18,7 +18,16 @@
    "summary": "昨天在 Twitter 上，很多人在“围剿”微信，其中有一位用户写： 不知道你们知不知道，微信传任何文件，即使是同一个文件都是全量拷贝一次。七天文件显示过期的时候，其实文件还在手机里，就是不给你看，如果此时你的朋友再发一次给你，还是会全量拷贝一份放在手机里 这就是为什么微信这么占空间的原因，这难道不是技术上的缺陷...",
    "published": 1759133682,
    "also": []
+  },
+  {
+   "title": "并发测试神器 synctest的“成人礼”：从goroutine泄漏到微妙的竞态，Go团队如何修复三大“首日bug”？",
+   "url": "https://tonybai.com/2025/09/29/synctest-bugs-in-go-1-25/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/09/29/synctest-bugs-in-go-1-25 大家好，我是Tony Bai。 Go 1.25的发布，为我们带来了一个期待已久的“并发测试神器”—— testing/synctest。这个在Go 1.24中作为实验性功能首次亮相的包，承诺将我们从time.Sleep、channel和各种脆弱的同步技巧中解放出来，让我...",
+   "published": 1759075200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

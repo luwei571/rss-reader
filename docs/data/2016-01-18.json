@@ -1,0 +1,15 @@
+{
+ "date": "2016-01-18",
+ "items": [
+  {
+   "title": "理解Docker容器端口映射",
+   "url": "https://tonybai.com/2016/01/18/understanding-binding-docker-container-ports-to-host/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在”理解Docker单机容器网络“一文中，还有一个Docker容器网络的功能尚未提及，那就是Docker容器的端口映射。即将容器的服务端口P’ 绑定到宿主机的端口P上，最终达到一种效果：外部程序通过宿主机的P端口访问，就像直接访问Docker容器网络内部容器提供的服务一样。 Docker针对端口映射前后有两种方案，一种是1.7版本之前docker-proxy+iptables DNAT的方式；另一...",
+   "published": 1453046400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

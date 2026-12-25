@@ -1,0 +1,15 @@
+{
+ "date": "2021-04-02",
+ "items": [
+  {
+   "title": "http.Client的连接行为控制详解",
+   "url": "https://tonybai.com/2021/04/02/go-http-client-connection-control/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "1\\. http包默认客户端 Go语言以“自带电池”闻名，很多开发者对Go自带的功能丰富的标准库喜爱有加。而在Go标准库中，net/http包又是最受欢迎和最常用的包之一，我们用几行代码就能生成一个支持大并发、性能中上的http server。而http.Client也是用途最为广泛的http客户端，其性能也可以满足多数情况下的需求。知名女gopherJaana Dogan开源的类apache a...",
+   "published": 1617292800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

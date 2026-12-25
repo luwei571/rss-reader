@@ -1,0 +1,15 @@
+{
+ "date": "2019-04-20",
+ "items": [
+  {
+   "title": "使用nomad在weave网络中部署工作负载",
+   "url": "https://tonybai.com/2019/04/20/deploy-workload-in-weave-network-using-nomad/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "当初Kubernetes网络的设计目标是**使得开发者使用pod时在网络这一层面可以像使用传统物理主机或虚拟机一样**。具体的基本要求如下： * 所有pod间均应可以在无需NAT的情况下直接通信； * 所有集群节点与所有集群的Pod之间均应可以在无需NAT的情况下直接通信； * 容器自身的地址和其他pod看到的它的地址是同一个地址； 按照这样的要求，集群中的每个pod都在一个平坦的、共享网络命名空...",
+   "published": 1555689600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2026-10-21",
  "items": [
   {
+   "title": "React 太重、Svelte 太绕？Go + HTMX 全栈方案，连 LLM 都更容易看懂",
+   "url": "https://tonybai.com/2026/10/21/go-htmx-templ-sqlc-fullstack-gophercon-uk-2026/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文基于 GopherCon UK 2026 演讲，梳理 Go + HTMX + templ + sqlc 的全栈开发方案：用 HTML 属性替代手写 JavaScript，把状态收敛到后端，用 templ 获得类型安全的模板，用 sqlc 生成类型安全的数据层，并给出 HTMX 的适用边界与开发体验工具链。",
+   "published": 1792533600,
+   "also": []
+  },
+  {
    "title": "旧金山的两座美术馆：de Young 博物馆与荣勋宫",
    "url": "https://wulujia.com/research/deyoung-legion-of-honor/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

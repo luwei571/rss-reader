@@ -1,0 +1,15 @@
+{
+ "date": "2012-10-25",
+ "items": [
+  {
+   "title": "也谈Go语言代码包分发",
+   "url": "https://tonybai.com/2012/10/25/go-package-distributing/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go语言目前(截至1.0.2版本)尚不支持直接链接.a文件(这里的.a文件指的不是传统静态共享库，而是对golang的非main包build后的产物)。这样一来Go的第三方库包或组织内部的公共代码库包只能以源码的形式分发了。 Go提供了get命令用于获取他人分发的代码包。我们通过get命令既可以获取一些知名代码托管站点上的代码，也可以获取组织内部版本控制服务器上的公共代码。 Go get支持的托管...",
+   "published": 1351094400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

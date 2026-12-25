@@ -2,6 +2,24 @@
  "date": "2026-11-02",
  "items": [
   {
+   "title": "AGI经济学的“简单”真相：自动化成本归零，验证成本才是天花板",
+   "url": "https://tonybai.com/2026/11/02/agi-economics-verification-bottleneck/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "MIT 教授团队在 112 页重磅长文《Some Simple Economics of AGI》中揭示了一个反直觉的经济学真相：AI 时代的增长瓶颈从来不是智能本身，而是人类的验证带宽。当自动化成本（c_A）随着算力指数级归零，受限于生物学节律的人类验证成本（c_H）便成了硬约束，拉开巨大的“测量性缺口”。文章深度剖析了“特洛伊木马外部性”、新手断层与编纂者诅咒如何侵蚀人机协同，并描绘了“AI三明治”企业组织重构与“卖结果/责任即服务”的未来经济新范式。",
+   "published": 1793581200,
+   "also": []
+  },
+  {
+   "title": "Claude 挖出 Linux 内核高危漏洞，Go 程序为何也受到了牵连？",
+   "url": "https://tonybai.com/2026/11/02/cve-2026-98432-linux-kernel-vulnerability-go-mptcp/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Anthropic 借助 Claude 发现 Linux 内核高危漏洞 CVE-2026-98432，并构造了针对 MPTCP 监听服务的远程 root 利用链。由于 Go 1.24 起默认启用 Linux MPTCP Listener，大量 Go 网络服务可能受到影响。本文从漏洞原理、Go 网络行为、缓解方案三个角度，分析这次事件对 Go 开发者的启示。",
+   "published": 1793570400,
+   "also": []
+  },
+  {
    "title": "群晖 NAS 勒索事件",
    "url": "https://wulujia.com/research/synology-nas-security/",
    "source": "Luca's Blog",
@@ -29,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

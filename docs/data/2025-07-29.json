@@ -1,0 +1,15 @@
+{
+ "date": "2025-07-29",
+ "items": [
+  {
+   "title": "slog 如何同时输出到控制台和文件？MultiHandler 提案或将终结重复造轮子",
+   "url": "https://tonybai.com/2025/07/29/slog-multihandler/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/07/29/slog-multihandler 大家好，我是Tony Bai。 自 log/slog 在 Go 1.21 中引入以来，一个常见的需求始终困扰着开发者：如何将日志同时发送到多个目的地，并为每个目的地设置不同的日志级别？尽管社区已涌现出 samber/slog-multi 等优秀的三方库，但关于“标准库是否应原生支持”...",
+   "published": 1753718400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

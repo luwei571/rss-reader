@@ -1,0 +1,15 @@
+{
+ "date": "2019-08-31",
+ "items": [
+  {
+   "title": "提高您的kubectl生产力（第三部分）：集群上下文切换、使用别名减少输入和插件扩展",
+   "url": "https://tonybai.com/2019/08/31/kubectl-productivity-part3/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文翻译自《Boosting your kubectl productivity》。 第一部分：什么是kubectl？ 第二部分：命令完成、资源规范快速查看和自定义列输出格式什么是kubectl？ 4\\. 轻松切换集群和名称空间 --------------- 当kubectl必须向Kubernetes API发出请求时，它会读取系统上所谓的kubeconfig文件，以获取它需要访问的所有连接参数...",
+   "published": 1567180800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

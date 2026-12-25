@@ -2,6 +2,15 @@
  "date": "2026-09-28",
  "items": [
   {
+   "title": "Go与Rust同日交卷：一场关于“可移植SIMD”的路线之争",
+   "url": "https://tonybai.com/2026/09/28/go-vs-rust-portable-simd-2026/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "2026年9月，Go 官方与 Rust 社区几乎在同一天发布了关于 SIMD 向量化编程的年度长文。Go 1.27 带来了旨在抹平架构差异的实验性 simd 包，通过编译器 AST 特化与软件模拟兜底践行“极简统一”；而 Rust 社区则在官方 std::simd 迟迟未转正的背景下，展现出以 fearless_simd、pulp 等为代表的百花齐放与类型系统证明尝试。本文深度对比两大语言阵营在解决硬件碎片化、抽象层级取舍以及性能与可移植性平衡上的不同哲学，全面拆解现代系统语言进军向量计算的演进图谱。",
+   "published": 1790546400,
+   "also": []
+  },
+  {
    "title": "AI 视频入门：40 分钟教学计划",
    "url": "https://wulujia.com/research/ai-video-intro-40min/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

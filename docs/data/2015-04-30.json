@@ -1,0 +1,15 @@
+{
+ "date": "2015-04-30",
+ "items": [
+  {
+   "title": "Go和HTTPS",
+   "url": "https://tonybai.com/2015/04/30/go-and-https/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期在构思一个产品，考虑到安全性的原因，可能需要使用到HTTPS协议以及双向数字证书校验。之前只是粗浅接触过HTTP（使用Golang开 发微信系列）。对HTTPS的了解则始于那次自行搭建ngrok服务，在那个过程中照猫画虎地为服务端生成了一些私钥和证书，虽然结果是好 的：ngrok服务成功搭建起来了，但对HTTPS、数字证书等的基本原理并未求甚解。于是想趁这次的机会，对HTTPS做一些深度挖掘。...",
+   "published": 1430323200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

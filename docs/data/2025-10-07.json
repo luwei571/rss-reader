@@ -1,0 +1,15 @@
+{
+ "date": "2025-10-07",
+ "items": [
+  {
+   "title": "Go 标准库提供一个“Must” 函数？社区关于“断言式初始化”的思考",
+   "url": "https://tonybai.com/2025/10/07/proposal-must-do/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/10/07/proposal-must-do 大家好，我是Tony Bai。 if err != nil 不仅是 Go 代码中最常见的片段，更是其错误处理哲学的基石。它强制开发者在每一个可能出错的地方，都必须直面失败的可能性。然而，当一个错误在理论上可能发生，但在实践中（尤其是在处理静态、已知的常量时）又“不可能”发生时，这种严谨...",
+   "published": 1759766400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

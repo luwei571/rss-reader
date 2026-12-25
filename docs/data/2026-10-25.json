@@ -1,0 +1,15 @@
+{
+ "date": "2026-10-25",
+ "items": [
+  {
+   "title": "Go 代码也能像数学定理一样被证明？AI 编程时代，形式化验证正在补上最后一块拼图",
+   "url": "https://tonybai.com/2026/10/25/go-formal-verification-gobra-viper-ai/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "当 AI 可以在几分钟内生成大量代码，软件工程真正稀缺的能力可能不再是实现功能，而是证明实现满足要求。本文从 AI 生成代码的验证难题出发，介绍 Gobra 与 Viper 的技术架构，通过完整的 Go 示例拆解契约式验证、循环不变量和并发权限推理，并简要比较 VeGo、Rust 的 Verus 等相关探索，讨论形式化验证如何进入 AI 软件工程流水线，以及它距离大规模生产落地还有多远。",
+   "published": 1792879200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

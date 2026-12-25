@@ -1,0 +1,15 @@
+{
+ "date": "2013-05-21",
+ "items": [
+  {
+   "title": "再谈C语言位域",
+   "url": "https://tonybai.com/2013/05/21/talk-about-bitfield-in-c-again/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "我在日常工作中使用C语言%E2%80%8E)中的位域(bit field)的场景甚少，原因大致有二： \\* 一直从事于服务器后端应用的开发，现在的服务器的内存容量已经达到了数十G的水平，我们一般不需要为节省几个字节而使用内存布局更加紧凑的位域。 \\* 结构体中位域的实现是平台相关或Compiler相关的，移植性较差，我们不会贸然地给自己造“坑”的。 不过近期Linux技术内核社区（www.linu...",
+   "published": 1369065600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2025-09-18",
+ "items": [
+  {
+   "title": "从arena、memory region到runtime.free：Go内存管理探索的务实转向",
+   "url": "https://tonybai.com/2025/09/18/go-runtime-free-proposal/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/09/18/go-runtime-free-proposal 大家好，我是Tony Bai。 Go 的垃圾收集器（GC）是其简单性和并发安全性的基石，但也一直是性能优化的焦点。近年来，Go 核心团队为了进一步降低 GC 开销，进行了一系列前沿探索：从备受争议的arena 实验，到更优雅但实现复杂的 memory regions构想...",
+   "published": 1758124800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

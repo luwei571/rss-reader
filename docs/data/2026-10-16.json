@@ -1,0 +1,15 @@
+{
+ "date": "2026-10-16",
+ "items": [
+  {
+   "title": "Unsafe Rust：当 Rust 的安全边界开始变得模糊",
+   "url": "https://tonybai.com/2026/10/16/unsafe-rust-safety-boundary/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在 RustConf 2026 上，C 标准委员会主席 Robert Seacord 带来了一场精彩的演讲：当 Rust 进军汽车、航天与内核等安全关键系统，Unsafe Rust 的未决（unsettled）语言语义正成为新的工程隐患。文章指出，Rust 不可能消灭 unsafe，而测试通过并不能证明没有未定义行为（UB）；从复杂的指针来源（Pointer Provenance）到别名模型，Rust 当前的核心任务不仅是减少 unsafe，更是依托 Miri、MiniRust、Tree Borrows 等基础设施，为 Unsafe 世界绘制出一张精确、可验证的语言规范地图。",
+   "published": 1792101600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

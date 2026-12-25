@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-22",
+ "items": [
+  {
+   "title": "为Kubernetes集群中服务部署Nginx入口服务",
+   "url": "https://tonybai.com/2016/11/22/deploy-nginx-service-for-the-services-in-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "这段日子，一直在搞与Kubernetes有关的东东：像什么Kubernetes集群搭建、DNS插件安装和配置、集成Ceph RBD持久卷、Private Registry镜像库访问等，这些都缘于正在开发的一个类PaaS小平台的需要：“平台虽小，五脏俱全”。整个平台由Kubernetes集群承载，对于K8s集群内部的Service来说，目前还欠缺一个服务入口。之前的《Kubernetes集群中的Ng...",
+   "published": 1479744000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

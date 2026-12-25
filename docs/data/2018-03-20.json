@@ -1,0 +1,15 @@
+{
+ "date": "2018-03-20",
+ "items": [
+  {
+   "title": "对一段Go语言代码输出结果的简要分析",
+   "url": "https://tonybai.com/2018/03/20/the-analysis-of-output-results-of-a-go-code-snippet/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "年后事情实在是多，各种被催进度，于是好长一段时间未更博客了，自责中….。今天蹦出来热热身^0^！ 中午在微博私信中看到一封来自某Gopher的咨询，他贴了一段代码，并表示对代码的输出结果的不解，希望我能帮他分析一下。他的代码如下： //testslicerange.go package main import ( \"fmt\" \"time\" ) type field struct { name st...",
+   "published": 1521475200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

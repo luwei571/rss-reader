@@ -1,0 +1,15 @@
+{
+ "date": "2020-12-10",
+ "items": [
+  {
+   "title": "Go函数调用链跟踪的一种实现思路",
+   "url": "https://tonybai.com/2020/12/10/a-kind-of-thinking-about-how-to-trace-function-call-chain/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "这篇文章的初衷是想解答知乎上的一位知友提出的问题。没想到完成一种实现后，这个问题居然被删除了。那么既然实现了，就分享出来吧。问题的原文找不到了，问题大致是这样的： 一个程序中存在多个函数调用链都调用了函数D： A1 -> B1 > C1 -> D A2 -> B2 > C2 -> D A3 -> B3 -> C3 -> D ... ... 那么，如果某次函数D被调用时出现了问题，那么怎么知道这个D...",
+   "published": 1607529600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

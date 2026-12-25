@@ -11,6 +11,24 @@
    "also": []
   },
   {
+   "title": "Go 紧急发布两个安全版本！一次 CA 证书信任危机，暴露 HTTPS 安全体系的薄弱环节",
+   "url": "https://tonybai.com/2026/10/23/go-urgent-security-release-ca-certificate-trust-crisis/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 因为一批中间 CA 证书的安全问题，紧急发布 Go 1.26.10 和 Go 1.27.3。本文深入解释这次安全修复的技术原理、证书链信任机制与工程影响，并通过可运行的 Go 示例说明如何验证证书链、排查生产环境中的旧二进制，以及建立更可靠的 Go 安全更新流程。",
+   "published": 1792717200,
+   "also": []
+  },
+  {
+   "title": "深入理解 Go 与 SIMD：从底层硬件指令到编译器实现原理",
+   "url": "https://tonybai.com/2026/10/23/go-and-simd-2026/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "长期以来在 Go 中使用 SIMD 只能依赖繁琐的手写汇编，而 Go 1.26/1.27 引入的实验性 simd 与 simd/archsimd 包彻底打破了这一壁垒。本文深入剖析现代 CPU 向量寄存器与通道（Lanes）的物理机理，详解底层架构包与可移植包的设计权衡，揭秘编译器内建函数（Intrinsics）与 midway 多重编译的底层黑魔法，并通过广播、融合乘加（FMA）、掩码混合与尾部处理等核心操作，手把手构建跑出 9 倍性能飞跃的点积计算实战，为 Go 开发者提供了一套完整的硬件向量化加速指南。",
+   "published": 1792706400,
+   "also": []
+  },
+  {
    "title": "MSIG TravelEasy：从新加坡出发的旅行险",
    "url": "https://wulujia.com/research/msig-traveleasy-2026-10/",
    "source": "Luca's Blog",
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

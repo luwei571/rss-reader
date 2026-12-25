@@ -1,0 +1,15 @@
+{
+ "date": "2021-09-03",
+ "items": [
+  {
+   "title": "小厂内部私有Go module拉取方案",
+   "url": "https://tonybai.com/2021/09/03/the-approach-to-go-get-private-go-module-in-house/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/09/03/the-approach-to-go-get-private-go-module-in-house 1. 问题来由 Go 1.11版本引入Go module后，Go命令拉取依赖的公共go module不再是“痛点”。如下图所示： 图：从公司内部经由公共GOPROXY服务拉取公共go module 我们在公司/组织内部仅...",
+   "published": 1630598400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

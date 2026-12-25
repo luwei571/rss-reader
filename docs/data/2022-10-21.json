@@ -1,0 +1,15 @@
+{
+ "date": "2022-10-21",
+ "items": [
+  {
+   "title": "通过实例理解Go静态单赋值（SSA）",
+   "url": "https://tonybai.com/2022/10/21/understand-go-ssa-by-example/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2022/10/21/understand-go-ssa-by-example 在上一篇文章《通过实例理解Go内联优化》中，我们探讨了Go编译器在编译中端进行的内联优化。内联优化基于IR中间表示进行，不过Go编译过程不止有一种IR表示，这点和龙书《编译原理(第二版)》的在第六章“中间代码生成”一开始处的讲解是一致的，即在将给定源语言的一个程...",
+   "published": 1666281600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

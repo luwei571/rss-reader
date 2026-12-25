@@ -1,0 +1,15 @@
+{
+ "date": "2016-10-23",
+ "items": [
+  {
+   "title": "Kubernetes集群DNS插件安装",
+   "url": "https://tonybai.com/2016/10/23/install-dns-addon-for-k8s/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在上一篇关于Kubernetes集群安装的文章中，我们建立一个最小可用的k8s集群，不过k8s与1.12版本后的内置了集群管理的Docker不同，k8s是一组松耦合的组件组合而成对外提供服务的。除了核心组件，其他组件是以Add-on形式提供的，比如集群内kube-DNS、K8s Dashboard等。kube-dns是k8s的重要插件，用于完成集群内部service的注册和发现。随着k8s安装和管...",
+   "published": 1477152000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

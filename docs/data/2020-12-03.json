@@ -1,0 +1,15 @@
+{
+ "date": "2020-12-03",
+ "items": [
+  {
+   "title": "vendor目录是否需要提交到代码库中？答案全在这一篇",
+   "url": "https://tonybai.com/2020/12/03/should-you-commit-the-vendor-folder-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "如果您还在使用vendor机制管理依赖包，那么说明您肯定是处于下面两种情况之一！ * 还工作在传统的GOPATH模式下(使用Go 1.10及之前版本；或Go 1.11及之后版本，但GO111MODULE=off)，利用vendor管理目标包的特定依赖； * 工作在go module模式下，但仍然利用vendor管理目标module的特定依赖并使用go build -mod=vendor来构建。 那...",
+   "published": 1606924800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

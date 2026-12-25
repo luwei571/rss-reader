@@ -1,0 +1,15 @@
+{
+ "date": "2018-05-11",
+ "items": [
+  {
+   "title": "对一段有关Go Code Block和变量作用域的代码的简要分析",
+   "url": "https://tonybai.com/2018/05/11/the-analysis-of-a-go-code-snippet-about-code-blocks-and-scope/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "近期，Go team的David CrawShaw在twitter上贴出了一段代码，如下： func main() { if a := 1; false { } else if b := 2; false { } else if c := 3; false { } else { println(a, b, c) } } David CrawShaw想表达的意图是gopher们很少在”else if...",
+   "published": 1525968000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "从 Agent Swarm 到 Single Agent：AI Agent 的高效架构，正在走向两条路",
+   "url": "https://tonybai.com/2026/11/05/agent-swarm-vs-single-agent-architecture/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI Agent 架构正在出现两种看似相反的趋势：一边是通过持久化、多上下文和去中心化协作构建 Agent Swarm，另一边是把过度拆分的 Subagent 合并回单一执行循环。两者并不矛盾。本文从上下文容量、信息交接、并行执行和协调成本出发，分析单 Agent、多 Agent 与 Agent Swarm 的适用边界，并给出一套可落地的架构选择与评测方法。",
+   "published": 1793829600,
+   "also": []
+  },
+  {
    "title": "Mac 上装 Mac 虚拟机：安装、隔离与备份",
    "url": "https://wulujia.com/research/mac-vm-isolation/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

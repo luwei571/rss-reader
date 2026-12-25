@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-17",
+ "items": [
+  {
+   "title": "Claude Code 团队是如何进行代码审查的",
+   "url": "https://tonybai.com/2026/10/17/solving-code-review-at-anthropic/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在已有 90% 代码由 Claude 自主编写的背景下，Claude Code 团队首次公开了如何解决海量代码审查瓶颈的实战工程体系。面对日均数万次合并的吞吐压力，团队摒弃传统逐行看代码的“人肉把关”，建立起涵盖提 PR 前自验、多 Agent 投票审查、阻断性安全校验、三档动态风险审批以及合并队列的分级防御网。同时，通过引入事故转评测集与轮数硬封顶等收敛机制，团队在 PR 合并量翻倍的同时将回滚率压降超 40%，将人类极其有限的注意力精准锚定在架构决策与业务意图上。",
+   "published": 1792198800,
+   "also": []
+  },
+  {
+   "title": "当90%代码由AI写完，程序员社区、编程语言、开发工具将何去何从？",
+   "url": "https://tonybai.com/2026/10/17/evolving-programming-languages-in-ai-era/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Elixir之父José Valim近日在X发长文《Evolving programming languages in the AI era》，引发大量转发讨论。他认为当AI Agent写掉大部分代码后，编程语言的“人体工学”优化会失去意义，但编译器不会消失；真正该被重新设计的，是IDE、LSP、调试器这些“为人类交互而生”的工具——他提出用可查询的“程序数据库”取代LSP、用运行时可观测性取代传统调试器。本文完整梳理其核心观点及评论区激辩。",
+   "published": 1792188000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

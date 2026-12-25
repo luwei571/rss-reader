@@ -1,0 +1,15 @@
+{
+ "date": "2013-03-07",
+ "items": [
+  {
+   "title": "也谈C语言的Struct Hack",
+   "url": "https://tonybai.com/2013/03/07/struct-hack-in-c/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天在浏览网友huangz编写的“Redis源码分析”时，看到如下redis中的代码： struct sdshdr { int len; int free; char buf\\[\\]; }; 说实话，这类代码我见过很多，但直到这次我才知道这种coding trick的真实英文称谓是：Struct Hack。 到底什么是Struct Hack？其实倒也没有什么明确定义。首先它...",
+   "published": 1362585600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

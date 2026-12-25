@@ -29,6 +29,15 @@
    "also": []
   },
   {
+   "title": "两年攻坚、11 个子任务闭环，Go 终于把 HTTP/2 这个“寄养”十年的孩子接回了标准库",
+   "url": "https://tonybai.com/2026/09/08/go-127-http2-move-into-std/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 语言自 2016 年（Go 1.6）便透明支持 HTTP/2，但其实际实现却在外部仓库 golang.org/x/net/http2“寄养”了整整十年，带来了安全补丁倒灌繁琐、无法原子化改动、配置割裂等沉重技术债。随着 Go 1.27 正式发布，历时两年的跟踪计划 #67810 终于圆满收官：11 个子任务彻底打通，HTTP/2 实现正式回归标准库核心（net/http/internal/http2），原外部包反转为兼容外壳。本文全景拆解这场经典的大型存量系统重构实践及其带给开发者的原生红利。",
+   "published": 1788818400,
+   "also": []
+  },
+  {
    "title": "Lenny 播客半年 AI 实践调研",
    "url": "https://wulujia.com/research/lenny-podcast-ai-2026-09/",
    "source": "Luca's Blog",
@@ -47,5 +56,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

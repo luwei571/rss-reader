@@ -1,0 +1,15 @@
+{
+ "date": "2015-01-23",
+ "items": [
+  {
+   "title": "近期遇到的3个Golang代码问题",
+   "url": "https://tonybai.com/2015/01/23/three-issues-about-go-code/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "这两周来业余时间都在用Golang写代码，现在处于这样一个状态：除了脚本，就是Golang了。反正能用golang实现的，都用golang写。 Golang语言相对成熟了，但真正写起来，还是要注意一些“坑”的，下面是这周遇到的三个问题，这里分享出来，希望能对遇到同样问题的童鞋有所帮助。 **一、误用定时器，狂占CPU** golang中有一个通过channel实现timeout或tick time...",
+   "published": 1421942400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

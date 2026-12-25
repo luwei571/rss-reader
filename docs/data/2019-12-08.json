@@ -9,7 +9,16 @@
    "summary": "有时候找规格书找到最后只有百度文库才有，却又没券下载，很无奈。我很久之前也上传过文档分享，但后来的积分不知道为什么全被清零了，也不想再去折腾了谁知道什么时候又没了。搜到一个通过 js 解决的，源码地址：https://github.com/hellocodeM/baidu-wenku主要功能就是将文档页面完整地显示出来，去除其他干扰图文。打开百度文库文档的页面，按下 F12 到开发者模式，选择 c",
    "published": 1575792660,
    "also": []
+  },
+  {
+   "title": "Kubernetes Deployment故障排除图解指南",
+   "url": "https://tonybai.com/2019/12/08/k8s-deployment-troubleshooting/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "* * * 下面是一个示意图，可帮助你调试Kubernetes Deployment（你可以在此处下载它的PDF版本）。 当你希望在Kubernetes中部署应用程序时，你通常会定义三个组件： * 一个**Deployment** – 这是一份用于创建你的应用程序的Pod副本的”食谱”； * 一个**Service** – 一个内部负载均衡器，用于将流量路由到内部的Pod上； * 一个**Ingr...",
+   "published": 1575734400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

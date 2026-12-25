@@ -29,6 +29,15 @@
    "also": []
   },
   {
+   "title": "JetBrains 官方深度指南：如何在 Go 中优雅地处理错误？从底层原理到现代最佳实践",
+   "url": "https://tonybai.com/2026/09/05/how-to-handle-errors-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在主流后端开发语言中，Go 坚持“错误即普通值（Errors are values）”的设计哲学，为系统控制流带来了无与伦比的透明度与确定性。本文译自 JetBrains 官方博客的最新深度技术指南，全面梳理了 Go 错误处理的核心体系：从底层的 error 接口与 defer/panic/recover 边界，到基于 %w 的错误包装与 errors.Unwrap 链路追踪；深入对比了 errors.Is、errors.As 以及 Go 1.26 泛型新特性 errors.AsType 的类型安全优势；并详细解析了 Go 1.20 引入的 errors.Join 多错误合并与 context.WithCancelCause 上下文根因传递。文章还针对网络与 I/O 错误给出了生产级应对策略，并系统总结了避免忽略错误、杜绝随意 panic 等七大常见陷阱。",
+   "published": 1788559200,
+   "also": []
+  },
+  {
    "title": "Crunchbase 深度调研",
    "url": "https://wulujia.com/research/crunchbase/",
    "source": "Luca's Blog",
@@ -56,5 +65,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

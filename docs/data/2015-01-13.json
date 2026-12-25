@@ -9,7 +9,16 @@
    "summary": "这是我很早前读《大数据时代》做的脑图，后来和“云”一起，在猛买团队内做了分享；“云”的部分，忘记从哪来的的，应该不是看书，可能是自己对零碎的信息的整理吧。\\n",
    "published": 1421130775,
    "also": []
+  },
+  {
+   "title": "一个有关Golang变量作用域的坑",
+   "url": "https://tonybai.com/2015/01/13/a-hole-about-variable-scope-in-golang/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "临近下班前编写和调试一段Golang代码，但运行结果始终与期望不符，怪异的很，下班前依旧无果。代码Demo如下： //testpointer.go package main import ( \"fmt\" ) var p \\*int func foo() (\\*int, error) { var i int = 5 return &i, nil } f...",
+   "published": 1421078400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

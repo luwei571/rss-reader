@@ -45,7 +45,16 @@
    "summary": "AI 写代码快了，需求、审查和发布仍会拖慢产品迭代。用六阶段产出串起开发流程，补充项目规则、代码审查和 eval 的做法。",
    "published": 1788910757,
    "also": []
+  },
+  {
+   "title": "刚刚，YC 公开处刑「唯模型论」：决定 Agent 上限的，从来不是模型，而是 Harness",
+   "url": "https://tonybai.com/2026/09/09/why-harness-matters-more-than-model-yc-paper-club/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在 YC Paper Club 最新一期的闭门技术分享中，与会专家用硬核数据公开处刑了「唯模型论」：同一份 Claude Opus 权重，裸跑 ARC-AGI 只有 30% 分数，但配上优秀的 Harness 运行时却能直接飙升至 95% 甚至 100%。文章梳理了 Harness 六年从静态脚手架向自进化系统的演进史，深度复盘了 Prime Agent 的 CPU 式分层记忆、斯坦福 Open Jarvis 的 800 倍降本模型，以及 YC 内部 QM 项目的工程踩坑经验，揭示了决定 Agent 落地能力的终极关键不是模型智商，而是围绕模型搭建的控制与运行时工程。",
+   "published": 1788904800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -18,7 +18,16 @@
    "summary": "刚刚想了想，小团队里对 AI 安全，或许也还是需要有些基本认识的，比如： 别把敏感信息喂给 AI 跟 AI 聊天就像跟外部顾问聊天——提问前想一想，这些内容被第三方看到你会不会紧张？会的话，就别发。 能远程操控电脑的 Agent，必须隔离运",
    "published": 1774880974,
    "also": []
+  },
+  {
+   "title": "降低 74% 的 P99 尾延迟：揭秘 Go HTTP 客户端的“请求对冲”魔法",
+   "url": "https://tonybai.com/2026/03/30/reduced-p99-latency-by-request-hedging-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/03/30/reduced-p99-latency-by-request-hedging-in-go 大家好，我是Tony Bai。 在微服务和分布式系统的世界里，我们常常会遇到一个令人头疼的现象：服务在大部分时间（如 P50 或 P90 指标）表现得非常丝滑，但总有那么一小撮请求（P99 甚至 P99.9 指标）慢得令人发指。 ...",
+   "published": 1774800000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,24 @@
+{
+ "date": "2020-05-01",
+ "items": [
+  {
+   "title": "Go语言联合作者Rob Pike专访：Go确实已成为云基础架构的语言",
+   "url": "https://tonybai.com/2020/05/01/rob-pike-interview-go-become-the-language-of-cloud-infrastructure/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "> 尽管看到Docker，Kubernetes和用Go编写的云计算的许多其他组件令人欣喜和重要，但也许并不奇怪。Go确实已经成为云基础架构的语言。- Rob Pike，Go编程语言的联合作者 本文翻译自《Rob Pike interview: “Go has indeed become the language of cloud infrastructure”》。 简介 -- 我们与Go编程语言之...",
+   "published": 1588262400,
+   "also": []
+  },
+  {
+   "title": "后端程序员一定要看的语言大比拼：Java vs. Go vs. Rust",
+   "url": "https://tonybai.com/2020/05/01/comparison-between-java-go-and-rust/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "这是Java，Go和Rust之间的比较。这不是基准测试，更多是对可执行文件大小、内存使用率、CPU使用率、运行时要求等的比较，当然还有一个小的基准测试，可以看到每秒处理的请求数量，我将尝试对这些数字进行有意义的解读。 为了尝试尽可能公平比较，我在此比较中使用每种语言编写了一个Web服务。Web服务非常简单，它提供了三个REST服务端点(endpoint)。 Web服务提供的服务端点 这三个Web服...",
+   "published": 1588262400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

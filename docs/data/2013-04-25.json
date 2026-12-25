@@ -1,0 +1,15 @@
+{
+ "date": "2013-04-25",
+ "items": [
+  {
+   "title": "libiconv库链接问题一则",
+   "url": "https://tonybai.com/2013/04/25/a-libiconv-linkage-problem/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "与在Solaris系统上不同，Linux的libc库中包含了libiconv库中函数的定义，因此在Linux上使用libiconv库相关函数，编译时是不需要显式-liconv的。但最近我的一位同事在某redhat enterprise server 5.6机器上编译程序时却遇到了找不到iconv库函数符号的链接问题，到底是怎样一回事呢？这里分享一下问题查找过程。 **一、现场重现** 这里借用一下...",
+   "published": 1366819200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

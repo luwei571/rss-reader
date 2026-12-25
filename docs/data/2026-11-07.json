@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-07",
+ "items": [
+  {
+   "title": "Lean 创始人：当 AI 开始写代码，谁来证明它是正确的？",
+   "url": "https://tonybai.com/2026/11/07/when-ai-writes-code-who-proves-it-works/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI 正在大幅降低软件开发中的代码生成成本，但代码生成并不等于软件正确。Lean 创始人 Leo de Moura 认为，形式化验证可能迎来自己的“ImageNet 时刻”：大模型正在使自动形式化和机器可检查的证明变得实用。未来的软件工程，可能从以代码为中心，转向以规格说明、形式化模型和可验证性质为中心。真正重要的资产，不再只是代码，而是能够证明软件符合预期的知识体系。",
+   "published": 1794009600,
+   "also": []
+  },
+  {
+   "title": "从记忆到进化：Anthropic 揭秘 Agent Memory 的底层设计",
+   "url": "https://tonybai.com/2026/11/07/anthropic-components-of-agent-memory/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Anthropic 最新研究揭示了 Agent Memory 的四层架构，以及 Dreaming 机制如何让 Agent 在任务间隙整理经验、纠正错误、构建知识 Wiki。通过多个实验，研究证明了记忆质量比记忆数量更重要，也展示了 Agent 从简单信息存储走向持续经验学习的可能路径。",
+   "published": 1794006000,
+   "also": []
+  },
+  {
+   "title": "为什么一个 JSON 库，Go 团队花了六年才重写完？",
+   "url": "https://tonybai.com/2026/11/07/why-go-json-v2-took-six-years/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.27 正式引入稳定版 `encoding/json/v2`，标志着一项持续近六年的标准库重构工作终于落地。这项工作源于旧版 `encoding/json` 长期存在的设计缺陷：严格性不足、API 扩展困难、流式处理能力有限，以及性能上的结构性瓶颈。由于 Go 1 兼容性承诺，Go 团队无法直接修改旧 API 的既有行为，只能另起炉灶，重新设计 JSON 处理架构。从 2020 年的原型探索，到社区公开讨论、正式 Proposal、Go 1.25 实验，再到 Go 1.27 正式稳定，JSON v2 不仅重构了 JSON 处理机制，还通过统一底层实现，让新旧 API 能够长期共存。这六年，Go 团队交付的不只是一个新 JSON 库，更是一堂关于大型基础设施如何演进的工程课。",
+   "published": 1794002400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

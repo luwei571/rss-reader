@@ -1,0 +1,15 @@
+{
+ "date": "2018-06-25",
+ "items": [
+  {
+   "title": "HTTPS服务的Kubernetes ingress配置实践",
+   "url": "https://tonybai.com/2018/06/25/the-kubernetes-ingress-practice-for-https-service/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在公有云被广泛接纳的今天，数据传输安全问题日益凸显，因为在公有云提供商的经典网络（二层互通）中，即便是内部网络通信也要考虑网络嗅探等hack手段，这也是公有云主推所谓“专用网络（二层隔离）”的原因之一。从应用的角度，我们应该尽量通过技术手段保证数据通信的安全性。而目前最常用的方式就是基于SSL/TLS的安全通信方式了，在七层，对应的就是https了。 这样，下面的仅在负载均衡/反向代理入口做加密通...",
+   "published": 1529856000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

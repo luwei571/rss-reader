@@ -1,0 +1,15 @@
+{
+ "date": "2012-09-26",
+ "items": [
+  {
+   "title": "Go与C语言的互操作",
+   "url": "https://tonybai.com/2012/09/26/interoperability-between-go-and-c/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go有强烈的C背景，除了语法具有继承性外，其设计者以及其设计目标都与C语言有着千丝万缕的联系。在Go与C语言互操作(Interoperability)方面，Go更是提供了强大的支持。尤其是在Go中使用C，你甚至可以直接在Go源文件中编写C代码，这是其他语言所无法望其项背的。 在如下一些场景中，可能会涉及到Go与C的互操作： 1、提升局部代码性能时，用C替换一些Go代码。C之于Go，好比汇编之于C。...",
+   "published": 1348588800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

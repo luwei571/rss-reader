@@ -1,0 +1,15 @@
+{
+ "date": "2025-10-02",
+ "items": [
+  {
+   "title": "Go 考古：Slice 的“隐秘角落”——只读切片与扩容策略的权衡",
+   "url": "https://tonybai.com/2025/10/02/go-archaeology-slice/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/10/02/go-archaeology-slice 大家好，我是Tony Bai。 slice（切片），可以说是 Go 语言中最重要、也最常用的数据结构，没有之一。我们每天都在使用它，尤其是 append 函数，它就像一个魔术师，总能“恰到好处”地为我们管理好底层数组的容量，让我们几乎感受不到内存分配的烦恼。 但你是否想过，这份...",
+   "published": 1759334400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

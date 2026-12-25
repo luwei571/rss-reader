@@ -1,0 +1,24 @@
+{
+ "date": "2017-03-03",
+ "items": [
+  {
+   "title": "使用Fluentd和ElasticSearch Stack实现Kubernetes的集群Logging",
+   "url": "https://tonybai.com/2017/03/03/implement-kubernetes-cluster-level-logging-with-fluentd-and-elasticsearch-stack/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在本篇文章中，我们继续来说Kubernetes。 经过一段时间的探索，我们先后完成了Kubernetes集群搭建，DNS、Dashboard、Heapster等插件安装，集群安全配置，搭建作为Persistent Volume的CephRBD，以及服务更新等探索和实现工作。现在Kubernetes集群层面的Logging需求逐渐浮上水面了。 随着一些小应用在我们的Kubernetes集群上的部署上...",
+   "published": 1488470400,
+   "also": []
+  },
+  {
+   "title": "在Kubernetes Pod中使用Service Account访问API Server",
+   "url": "https://tonybai.com/2017/03/03/access-api-server-from-a-pod-through-serviceaccount/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Kubernetes API Server是整个Kubernetes集群的核心，我们不仅有从集群外部访问API Server的需求，有时，我们还需要从Pod的内部访问API Server。 然而，在生产环境中，Kubernetes API Server都是“设防”的。在《Kubernetes集群的安全配置》一文中，我提到过：Kubernetes通过client cert、static token、...",
+   "published": 1488470400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

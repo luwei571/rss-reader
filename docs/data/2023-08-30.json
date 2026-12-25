@@ -1,0 +1,15 @@
+{
+ "date": "2023-08-30",
+ "items": [
+  {
+   "title": "编译Go应用的黑盒挑战：无源码只有.a文件，你能搞定吗？",
+   "url": "https://tonybai.com/2023/08/30/how-to-build-with-only-archive-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2023/08/30/how-to-build-with-only-archive-in-go 上周末，一个Gopher在微信上与我交流了一个有关Go程序编译的问题。他的述求说起来也不复杂，那就是合作公司提供的API包仅包括golang archive(使用go build -buildmode=archive构建的.a文件)，没有Go包的...",
+   "published": 1693324800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

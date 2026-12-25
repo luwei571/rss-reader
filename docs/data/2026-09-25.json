@@ -1,0 +1,15 @@
+{
+ "date": "2026-09-25",
+ "items": [
+  {
+   "title": "一个人、3个月、83万行代码：GitHub用Copilot把自己的运行时重写成了Rust",
+   "url": "https://tonybai.com/2026/09/25/github-copilot-runtime-rust-rewrite-agent-coding/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "GitHub 官方披露了使用 Copilot 完成自身 Agent 运行时重大重写的实战记录：仅靠 1 名主力工程师，在 14 周内吞吐上百万行代码流转，最终产出 83.2 万行生产级 Rust 代码，将历时三年多的 TypeScript/Node.js 架构彻底置换。重写后单次会话延迟暴降 18 倍（从 5.25 秒缩短至 292 毫秒），内存峰值削减 91%，总消耗约 12 万美元 Token。本文深度复盘了其采用“原地迁移”而非“大爆炸式重写”的排兵布阵、多 Agent 协作踩坑、158 处 unsafe 代码分布以及守住人工代码审查闸门的一线经验。",
+   "published": 1790290800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

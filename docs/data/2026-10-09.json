@@ -1,0 +1,15 @@
+{
+ "date": "2026-10-09",
+ "items": [
+  {
+   "title": "微软刚用 Go 重写完 tsc，有人就用 AI 写出了 Rust 版：比 Go 版快 1.61 倍",
+   "url": "https://tonybai.com/2026/10/09/ts-rust-ai-ported-typescript-compiler/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "2026 年 10 月 7 日，开发者 Theo 在 X 上发布 tsc-rs（又名 ts-rust），一个用 Rust 编写的 TypeScript 编译器、类型检查器和语言服务器。他先用 OpenAI 模型烧掉超过 40 万美元，只做到约 84% 兼容；换成 Opus 5.5 后，2 周、约 2.4 万美元就跑通了。实测中它比微软的 Go 版 tsc 7 快约 1.61 倍，而作者自称从未读过其中任何一行代码。本文拆解它的数据、方法、争议与局限，并讨论它真正证明了什么。",
+   "published": 1791496800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -27,7 +27,16 @@
    "summary": "Google Tag Manager（GTM）是个标签管理工具。 以前网站要接 Google Analytics、广告转化统计、在线客服挂件、A/B 测试脚本，每接一个就得改一次代码、发一次版。GTM 的做法是网站里只埋一段代码，之后要加什么第三方脚本，都在网页后台里配好再发布。 四个概念： 容器：埋在网站里的那...",
    "published": 1787193646,
    "also": []
+  },
+  {
+   "title": "Rust 下一代借用检查器 Polonius Alpha 登陆 Nightly：十年磨一剑，编译器终于“看懂”代码分支",
+   "url": "https://tonybai.com/2026/08/20/rust-polonius-alpha-borrow-checker-nightly/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文将带你梳理 Rust 借用检查器从 AST borrowck、NLL 到 Polonius 的完整演进脉络，用具体代码示例讲清楚「流敏感」分析到底解决了什么问题，解读官方公布的性能测试数据，并说明如何在自己的项目中试用（或规避）这一变化，帮助 Rust 开发者提前了解这次即将到来的编译器行为变更。",
+   "published": 1787173200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

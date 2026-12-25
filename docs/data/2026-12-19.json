@@ -20,6 +20,24 @@
    "also": []
   },
   {
+   "title": "Anthropic 造了一门给 AI 写的编程语言，人类还需要学吗？",
+   "url": "https://tonybai.com/2026/12/19/anthropic-rattle-programming-language-for-ai-agents/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Anthropic 发布实验性编程语言 Rattle，将 Rust-like 系统编程、依赖类型、形式化验证与 AI Agent 结合起来。它的目标不只是让 AI 写出代码，更是让 AI 能够证明自己写出的代码满足预先定义的正确性要求。Rattle 释放了一个值得关注的信号：编程语言的设计对象可能正在从人类程序员转向 AI Agent。未来的编程语言，或许不再以人类的阅读习惯、书写体验为核心，而是以机器生成、验证、优化和执行为核心。问题是，当这样的语言越来越多，人类还需要逐一学习它们吗？",
+   "published": 1797642000,
+   "also": []
+  },
+  {
+   "title": "Go 1.28 RC1 发布：编译提速 20%，目标文件缩小 20%！",
+   "url": "https://tonybai.com/2026/12/19/go-128-faster-build-smaller-object-files/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.28 不只是增加语言和标准库能力，也在持续打磨开发者每天使用的工具链。Early Export 通过提前输出包的类型导出数据，缩短依赖编译链上的等待时间；泛型编译优化则减少编译器工作量，并降低目标文件体积。两者共同推动 Go 1.28 实现约 20% 的典型构建提速和约 20% 的目标文件缩减。这些变化对于大型代码库、持续集成以及 AI Agent 并行开发尤其值得关注。",
+   "published": 1797631200,
+   "also": []
+  },
+  {
    "title": "安全与 AI 导入：可行方向调研",
    "url": "https://wulujia.com/research/security-ai-directions-2026-12/",
    "source": "Luca's Blog",
@@ -29,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

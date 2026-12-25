@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "AI 软件工厂长什么样？拆解 Open Factory Spec 和一座 Go 工厂",
+   "url": "https://tonybai.com/2026/12/13/ai-software-factory-open-factory-spec-codeaf/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "当团队从使用单个 Coding Agent 演进到并发调度几十个 Agent 时，瓶颈已从单纯的代码编写转向任务调度、工作区隔离、安全治理与结果评测。本文深度拆解 Warp 开源的 Open Factory Spec（OFS），展示如何用声明式规范将软件工厂作为版本化代码资产（IaC）进行管理；并走进 Go 语言开源实践 CodeAF，剖析其如何通过单二进制实现多任务工作区物理隔离、Subharness 职责专业化、多模型席位（Worker/Planner/Checker）分工与自动化执行，探讨工程师如何从写代码转向“以代码定义生产软件的系统”。",
+   "published": 1797116400,
+   "also": []
+  },
+  {
    "title": "公司为什么存在，AI 之后还要不要公司",
    "url": "https://wulujia.com/research/company-in-ai-era-2026-12/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

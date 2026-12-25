@@ -1,0 +1,15 @@
+{
+ "date": "2024-09-18",
+ "items": [
+  {
+   "title": "Go unique包：突破字符串局限的通用值Interning技术实现",
+   "url": "https://tonybai.com/2024/09/18/understand-go-unique-package-by-example/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2024/09/18/understand-go-unique-package-by-example Go的1.23版本中引入了一个新的标准库包unique，为Go开发者带来了高效的值interning能力)。这种能力不仅适用于字符串类型值，还可应用于任何可比较(comparable)类型的值。 本文将简要探讨interning技术及其在G...",
+   "published": 1726588800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

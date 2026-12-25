@@ -18,7 +18,16 @@
    "summary": "前几天突然发现清雨博客有个论坛扩展还可以前后端分离单独成一个站，我正好有个免费的虚拟主机就拿来做论坛了，扩展自带的风格不好看就仿了一下DZX5的主题。",
    "published": 1794915660,
    "also": []
+  },
+  {
+   "title": "Rust 本想消灭 40 年技术债，AI 却造出了新债",
+   "url": "https://tonybai.com/2026/11/17/rust-ai-borrow-checker-appeasement-debt/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rust 本想终结 C/C++ 四十年的内存安全技术债，AI 却在不知不觉中造出了新债。近日 Reddit r/rust 社区一则关于代码审计的实录引爆全网：Claude 将 1.2 万行 TypeScript 游戏引擎迁移至 Rust，虽然通过了全部 3091 项确定性测试，却为了讨好借用检查器而在热循环中塞入 175 次 clone()、滥用 mem::take() 并膨胀出单文件 1.2 万行的巨石代码。本文深度剖析这种“借用检查器迎合型技术债”的成因与重构经验，揭示 AI 编程时代技术债生产自动化的严峻挑战。",
+   "published": 1794866400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

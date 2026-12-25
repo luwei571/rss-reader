@@ -38,6 +38,15 @@
    "also": []
   },
   {
+   "title": "Rex：AI Agent 时代，为什么我们需要重新思考 Terminal Multiplexer？",
+   "url": "https://tonybai.com/2026/11/27/rex-terminal-multiplexer-for-ai-agent-era/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "AI Agent 正在让终端从单人交互界面演变为多进程、多 Agent 协同运行环境。传统 Terminal Multiplexer 的价值因此被重新放大。本文从 Superlogical 的 Rex 出发，分析 tmux 的 Compositing 与 Rex 的 Mirroring 两种架构，介绍 libghostty、Server/Client、Block API 和 OSC 7501 等关键设计，并讨论 Rex 与 Herdr、Orca 的产品定位差异。Rex 最值得关注的地方，可能不是它现在拥有多少功能，而是它试图把 Terminal Multiplexer 建设成 AI Agent 时代的一种基础设施原语。",
+   "published": 1795730400,
+   "also": []
+  },
+  {
    "title": "万兴科技四年财报：买量撑住收入，AI 推高成本",
    "url": "https://wulujia.com/research/wondershare-financials-2022-2026/",
    "source": "Luca's Blog",
@@ -56,5 +65,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

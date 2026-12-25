@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-16",
+ "items": [
+  {
+   "title": "Kubernetes从Private Registry中拉取容器镜像的方法",
+   "url": "https://tonybai.com/2016/11/16/how-to-pull-images-from-private-registry-on-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "话接上文，在《使用go-ceph管理Ceph RBD映像》一文中我们提到了，我们需要自建一个ceph rbd api service用于给我的产品控制台提供RESTful API服务接口。这个服务我也是打算放在kubernetes集群中作为一个Service运行的。这两天完成了这个服务开发，并编写完Service的Dockerfile，将镜像build, tag并push到了我们在阿里云的私有镜像...",
+   "published": 1479225600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

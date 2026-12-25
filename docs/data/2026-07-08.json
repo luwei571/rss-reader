@@ -27,7 +27,25 @@
    "summary": "第一个视角：AI 的社会化实验。 斯坦福小镇：https://github.com/x-glacier/GenerativeAgentsCN AI 治理一座城市，会发生什么：https://r.slax.com/b/828309eb-11a",
    "published": 1783502804,
    "also": []
+  },
+  {
+   "title": "从手动 govanityurls + Nginx 迁移到 gvu：一次真实迁移记录",
+   "url": "https://tonybai.com/2026/07/08/migrate-from-govanityurls-to-gvu/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "对于已经在生产环境中运行多年 govanityurls + Nginx 或其他私有模块拉取方案的 Go 开发团队而言，如何低成本地将庞大的私有模块映射迁移至更现代的工具是一大痛点。本文详细记录了一次将历史遗留体系真实迁移至命令行工具 gvu 的全过程。文章首先澄清了开发者常犯的认知误区，明确区分了 Vanity URL 解析（gvu 负责）与模块内容拉取（GOPROXY 负责）的底层边界。随后，通过详尽的步骤复盘，展示了如何盘点存量 vanity.yml 映射，并通过 gvu 的杀手级功能——Wildcard Routing（通配符路由），将原本需要逐条维护的十几个仓库映射，极简压缩为一条规则，从而彻底解放了团队配置和重载 Nginx 的运维压力。最终对比表明，迁移至 gvu 不仅实现了映射管理的零运维，更利用自定义域名和优先级路由机制，完美兼顾了历史老库的平滑过渡与未来Go代码仓库的高效扩张。",
+   "published": 1783463400,
+   "also": []
+  },
+  {
+   "title": "Go 私有模块拉取全解：凭据配置 + Vanity URL，个人与组织全覆盖",
+   "url": "https://tonybai.com/2026/07/08/go-private-modules-comprehensive-guide/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 语言在公共依赖管理上已足够成熟，但私有模块的拉取依然是许多团队和个人开发者频繁踩坑的痛点。本文是一份全景式的实战指南，旨在一次性讲透 Go 私有模块拉取的底层机制与最佳落地实践。",
+   "published": 1783461600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -9,7 +9,25 @@
    "summary": "KBHub 是什么 KB 是 knowledge base——知识库，KBHub 可以理解为一个知识的集散地。 可以把 KBHub 理解为网盘 + 论坛 + AI 问答。 如果你熟悉 NotebookLM 或者 IMA，也可以理解为 KBHub 是 IMA + 论坛。 我的用法 基于知识库的伴读 我会根据我的阅读...",
    "published": 1760577525,
    "also": []
+  },
+  {
+   "title": "划船，还是扬帆？重新审视 996 文化背后的杠杆缺失",
+   "url": "https://tonybai.com/2025/10/16/rethink-996-culture/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "划船，还是扬帆？重新审视 996 文化背后的杠杆缺失 - Tony Bai Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我 * 我的技术专栏 * 文章列表 ...",
+   "published": 1760544000,
+   "also": []
+  },
+  {
+   "title": "释放 Go 的极限潜能：CPU 缓存友好的数据结构设计指南",
+   "url": "https://tonybai.com/2025/10/16/cpu-cache-friendly-in-go/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/10/16/cpu-cache-friendly-in-go 大家好，我是Tony Bai。 “现代 CPU 很快，而内存很慢。” 这句看似简单的陈词滥调，是理解现代高性能编程的唯一“真理”。我们常常致力于优化算法的时间复杂度，却忽略了一个更为根本的性能瓶颈：**数据在内存和 CPU 缓存之间的移动**。一次 L1 缓存的命中可能...",
+   "published": 1760544000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

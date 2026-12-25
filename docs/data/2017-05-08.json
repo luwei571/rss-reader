@@ -9,7 +9,16 @@
    "summary": "价格考虑 通常圈子有两种模式，一种高价人少，一种价低人多。 需要先想清楚做用户深度运营的目标是什么，并作出判断。 50 元/年，可能能找到 5w 甚至更多人进来，社区运营的工作会复杂一些，但管理得当，可能能从一些用户比较「初阶」就培育起；",
    "published": 1494258044,
    "also": []
+  },
+  {
+   "title": "Kubernetes集群跨节点挂载CephFS",
+   "url": "https://tonybai.com/2017/05/08/mount-cephfs-acrossing-nodes-in-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在Kubernetes集群中运行有状态服务或应用总是不那么容易的。比如，之前我在项目中使用了CephRBD，虽然遇到过几次问题，但总体算是运行良好。但最近发现CephRBD无法满足跨节点挂载的需求，我只好另辟蹊径。由于CephFS和CephRBD师出同门，它自然成为了这次我首要考察的目标。这里将跨节点挂载CephFS的考察过程记录一下，一是备忘，二则也可以为其他有相似需求的朋友提供些资料。 一、C...",
+   "published": 1494172800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2014-04-28",
+ "items": [
+  {
+   "title": "Cocos2d-x 3.0多线程异步资源加载",
+   "url": "https://tonybai.com/2014/04/28/multithreaded-resource-loading-in-cocos2dx-3/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Cocos2d-x从2.x版本到上周刚刚才发布的Cocos2d-x 3.0 Final版，其引擎驱动核心依旧是一个单线程的“死循环”，一旦某一帧遇到了“大活儿”，比如Size很大的纹理资源加载或网络IO或大量计算，画面将 不可避免出现卡顿以及响应迟缓的现象。从古老的Win32 GUI编程那时起，Guru们就告诉我们：别阻塞主线程(UI线程)，让Worker线程去做那些“大活儿”吧。 手机游戏，即便...",
+   "published": 1398614400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

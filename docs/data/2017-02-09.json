@@ -1,0 +1,15 @@
+{
+ "date": "2017-02-09",
+ "items": [
+  {
+   "title": "Kubernetes集群中Service的滚动更新",
+   "url": "https://tonybai.com/2017/02/09/rolling-update-for-services-in-kubernetes-cluster/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在移动互联网时代，消费者的消费行为已经“全天候化”，为此，商家的业务系统也要保持7×24小时不间断地提供服务以满足消费者的需求。很难想像如今还会有以“中断业务”为前提的服务系统更新升级。如果微信官方发布公告说：每周六晚23:00~次日凌晨2:00进行例行系统升级，不能提供服务，作为用户的你会怎么想、怎么做呢？因此，各个平台在最初设计时就要考虑到服务的更新升级问题，部署在Kubernetes集群中的...",
+   "published": 1486569600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

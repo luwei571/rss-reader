@@ -1,0 +1,15 @@
+{
+ "date": "2026-07-03",
+ "items": [
+  {
+   "title": "每个 AI 工程师都应该知道的 20 个循环设计模式",
+   "url": "https://tonybai.com/2026/07/03/20-loop-design-patterns-every-ai-engineer-should-know/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在 AI 辅助开发的工程实践中，仅凭调整提示词（Prompt）构建的 Agent 系统往往极其脆弱，难以胜任复杂和长时间运行的任务。本文基于技术专家 Rahul 对工业级 AI 生产系统核心规律的总结，详细介绍了 20 个被广泛使用的“循环设计模式（Loop Design Patterns）”。文章指出，真正的竞争力已经从单次模型调用（Single Model Call）转向了循环工程（Loop Engineering），即通过构建“生成 → 评估 → 学习 → 改进”的自动化闭环，让系统具备自我进化的能力。这 20 个模式涵盖了从基础的质量提升、历史记忆更新、动态规划，到多路径探索以及最高阶的系统工作流自我重构。掌握这些循环设计，是实现 Agent 从脆弱 Demo 走向百万年薪级工业落地架构的关键。",
+   "published": 1783029600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2021-01-08",
+ "items": [
+  {
+   "title": "通过实例理解Go标准库http包是如何处理keep-alive连接的",
+   "url": "https://tonybai.com/2021/01/08/understand-how-http-package-deal-with-keep-alive-connection/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "HTTP是如今互联网的基础协议，承载了互联网上的绝大部分应用层流量，并且从目前趋势来看，在未来10年，http仍然会是互联网应用的主要协议。Go语言自带“电池”，基于Go标准库我们可以轻松建立起一个http server处理客户端http请求，或创建一个http client向服务端发送http请求。 最初早期的http 1.0协议只支持短连接，即客户端每发送一个请求，就要和服务器端建立一个新TC...",
+   "published": 1610035200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2025-08-26",
+ "items": [
+  {
+   "title": "告别性能猜谜：一份Go并发操作的成本层级清单",
+   "url": "https://tonybai.com/2025/08/26/go-concurrency-cost-hierarchy/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/08/26/go-concurrency-cost-hierarchy 大家好，我是Tony Bai。 Go语言的并发模型以其简洁直观著称，但这种简单性背后，隐藏着一个跨越五个数量级的巨大性能鸿沟。当你的高并发服务遭遇性能瓶颈时，你是否也曾陷入“性能猜谜”的困境：是sync.Mutex太慢？是atomic操作不够快？还是某个cha...",
+   "published": 1756137600,
+   "also": []
+  },
+  {
+   "title": "无聊即可靠：一位资深工程师的九条系统设计法则",
+   "url": "https://tonybai.com/2025/08/26/good-system-design/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/08/26/good-system-design 大家好，我是Tony Bai。 在技术圈，我们常常被各种“炫技式”的系统设计建议所包围。从入门级的“你一定没听说过队列吧？”到专家级的“在数据库里存布尔值简直是灾难”，这些建议要么过于肤浅，要么过于精巧，往往脱离了大多数工程实践的真实上下文。就连《设计数据密集型应用》这样的经典之作...",
+   "published": 1756137600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

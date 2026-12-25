@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-26",
+ "items": [
+  {
+   "title": "Go 1.28 新特性抢先体验：gotip 玩转无 C 工具链的 cgo",
+   "url": "https://tonybai.com/2026/11/26/go-1-28-gotip-cgo-bindings/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.28 开发分支已经可以通过 gotip 提前体验 cgo bindings。本文以 Ubuntu 26.04 为实验环境，使用一个预编译的 C 动态库，演示如何在不调用 GCC 的情况下构建 Go 程序，并进一步探索 C 函数、Struct、全局变量和自动生成 Binding 文件的使用方式。",
+   "published": 1795644000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

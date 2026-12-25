@@ -1,0 +1,15 @@
+{
+ "date": "2021-11-27",
+ "items": [
+  {
+   "title": "ants：在Submit中再调用当前Pool的Submit可能导致阻塞",
+   "url": "https://tonybai.com/2021/11/27/ants-call-submit-in-submit-may-cause-blocking/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/11/27/ants-call-submit-in-submit-may-cause-blocking 1. goroutine pool的必要性 Go在并发程序方面的一个小创新就是支持轻量级用户线程goroutine，不过虽然goroutine很轻，但并不是免费的，尤其是Go程序中存在大量goroutine反复启停时(比如采用每...",
+   "published": 1637942400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

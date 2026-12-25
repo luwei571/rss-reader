@@ -1,0 +1,15 @@
+{
+ "date": "2021-02-09",
+ "items": [
+  {
+   "title": "以单件方式创建和获取数据库实例",
+   "url": "https://tonybai.com/2021/02/09/create-and-get-db-access-instance-through-singleton/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在屡次的Go用户调查中，使用Go语言进行Web服务/API开发都占据了Go语言用途调查结果的头部位置。下面是知名Go IDE goland的母公司JetBrains最新发布的Go当前状态报告(2021.2.3)中的截图： 开发Web或API服务，难免会与数据库打交道。如今创建数据库实例并访库的技术已经是很成熟了，于是就有了下面这样的程序结构： 上面这个图片中，Web服务中的每个要与数据库进行数据交...",
+   "published": 1612800000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

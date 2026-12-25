@@ -20,6 +20,24 @@
    "also": []
   },
   {
+   "title": "Rex 入门：从安装到创建第一个持久化终端",
+   "url": "https://tonybai.com/2026/11/28/rex-getting-started-macos-persistent-terminal/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Rex 是一款值得开发者关注的新一代终端应用。它将终端会话从客户端窗口中解耦出来，通过 Server / Client 架构实现会话持久化。本篇从 macOS 安装开始，介绍 Rex 的核心概念和基本操作，并通过计数器实验验证其持久化能力，为后续 CLI 自动化、远程 Linux 开发和 AI Agent 协作打下基础。",
+   "published": 1795827600,
+   "also": []
+  },
+  {
+   "title": "Raft 不够用了？Cloudflare 选择了一种不一样的共识算法：QuePaxa",
+   "url": "https://tonybai.com/2026/11/28/cloudflare-quepaxa-consensus-algorithm/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Cloudflare 为其全球分布式共识服务 Meerkat 选择了一个不太为人熟知的算法：QuePaxa。与 Raft、Multi-Paxos 等传统 Leader-based 算法不同，QuePaxa 允许多个 Proposer 同时提交提案，并通过随机优先级与协作式提案采纳机制，让它们逐步收敛到同一个结果。Leader 不再是系统持续运行的必要条件。文章深入解析 QuePaxa 的四阶段协议、Hedging 机制和多数派交集原理，并结合 Cloudflare 的 Meerkat 实践，探讨广域网环境下分布式共识的一种新思路。",
+   "published": 1795816800,
+   "also": []
+  },
+  {
    "title": "AI Agent 工具选型：手机、多主机与研究写作",
    "url": "https://wulujia.com/research/agent-tool-selection-2026-11/",
    "source": "Luca's Blog",
@@ -38,5 +56,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

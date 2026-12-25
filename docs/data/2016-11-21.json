@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-21",
+ "items": [
+  {
+   "title": "Kuberize Ceph RBD API服务",
+   "url": "https://tonybai.com/2016/11/21/kuberize-ceph-rbd-api-service/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在《使用Ceph RBD为Kubernetes集群提供存储卷》一文中，我们提到：借助Kubernetes和Ceph的集成，Kubernetes可以使用Ceph RBD为集群内的Pod提供Persistent Volume。但这一过程中，RBD所使用的image的创建、删除还需要手动管理，于是我们又基于go-ceph实现了对RBD image的程序化管理，我们的最终目标是要这种对RBD image的...",
+   "published": 1479657600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

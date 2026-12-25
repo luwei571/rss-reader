@@ -1,0 +1,15 @@
+{
+ "date": "2020-11-15",
+ "items": [
+  {
+   "title": "没有VPS搭建govanityurls服务？别急！你依然可以自定义Go包导入路径",
+   "url": "https://tonybai.com/2020/11/15/another-approach-to-customize-package-import-path/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "我们见到的Go包的导入路径常常以github.com、bitbucket.org等代码托管站点的域名为前缀，这样的包导入路径有一个问题，那就是**当Go包的托管站点发生变更时(比如从github.om迁移到bitbucket.org或gitlab.com)，该包的使用者需要更新包的导入路径**。当然，在支持go module+GOPROXY的情况下，如果使用者不再升级包版本，他/她完全可以继续使用...",
+   "published": 1605369600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

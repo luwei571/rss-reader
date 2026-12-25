@@ -1,0 +1,15 @@
+{
+ "date": "2013-02-03",
+ "items": [
+  {
+   "title": "Go defer的C实现",
+   "url": "https://tonybai.com/2013/02/03/implement-go-defer-in-c/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go语言中引入了一个新的关键字defer，个人认为这个语法关键字让异常处理也变得得心应手许多，对改善代码的可读性和可维护性大有裨益，是典型的语法棒棒糖^\\_^。 像下面这种代码（伪代码）： void foo() { apply resource1; retv = action1; if not success release resource1 apply reso...",
+   "published": 1359820800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

@@ -18,7 +18,16 @@
    "summary": "知乎团队的初心是什么？ 2010 年 10 月 15 日的一封全体信，记录了我们最初的想法： 我们相信一点，在垃圾泛滥的互联网信息海洋中，真正有价值的信息是绝对的稀缺品，知识──被系统化，组织化的高质量信息──都还存在于个体大脑中，远未得到",
    "published": 1617791912,
    "also": []
+  },
+  {
+   "title": "Go泛型语法又出“幺蛾子”：引入type set概念和移除type list中的type关键字",
+   "url": "https://tonybai.com/2021/04/07/go-generics-use-type-sets-to-remove-type-keyword/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2021/04/07/go-generics-use-type-sets-to-remove-type-keyword 近日，Go泛型语法负责人之一的Ian Lance Taylor发布了一个issue，说明go团队想引入新的type set概念，并去除原Go泛型方案中置于interface定义中的type list中的type关键字。 对...",
+   "published": 1617724800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

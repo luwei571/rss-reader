@@ -1,0 +1,15 @@
+{
+ "date": "2025-10-10",
+ "items": [
+  {
+   "title": "Go 零拷贝“最后一公里”：Peek API背后的设计哲学与权衡",
+   "url": "https://tonybai.com/2025/10/10/proposal-add-buffer-peek/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2025/10/10/proposal-add-buffer-peek 大家好，我是Tony Bai。 在 Go 的世界里，io.Reader 是一个神圣的接口。它如同一条设计精良、四通八达的高速公路，为数据流的传输提供了统一、优雅的抽象。然而，在这条高速公路的尽头，当数据流的目的地就在眼前——一块已然存在的内存（[]byte）时，我们却常...",
+   "published": 1760025600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

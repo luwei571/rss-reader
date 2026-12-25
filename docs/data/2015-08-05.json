@@ -1,0 +1,15 @@
+{
+ "date": "2015-08-05",
+ "items": [
+  {
+   "title": "godep支持Go 1.5 vendor",
+   "url": "https://tonybai.com/2015/08/05/godep-support-go15-vendor/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.5 vendor/实验特性出炉后，市面上的go第三方包依赖和管理工具显然都无法与之兼容，除了修改代码，别无它法。市场占有率最大的godep做出了表 率，目前其最新版本(go get github.com/tools/godep)已经初步支持了这一实验特性，即在GO15VENDOREXPERIMENT=1时，将使用vendor 目录（而不是Godeps目录）存放copy的第三方包，并在go...",
+   "published": 1438704000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

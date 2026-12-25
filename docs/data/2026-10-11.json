@@ -2,6 +2,15 @@
  "date": "2026-10-11",
  "items": [
   {
+   "title": "Go 性能 13 年大复盘：26 个版本全部实测，Go 1.27 比 1.23 快 11.5%",
+   "url": "https://tonybai.com/2026/10/11/go-benchmark-every-release-since-2013/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "基于 Praneos Labs 的开源 Benchmark，本文复盘 Go 1.2 到 Go 1.27 共 26 个版本的性能演进：Go 1.27 比 1.23 快 11.5%，比 1.2 快约 41%；提升集中在编译器重构期和 runtime 优化期；Go 与 C 的差距，主要来自手写 SIMD，而不是语言本身。",
+   "published": 1791669600,
+   "also": []
+  },
+  {
    "title": "Mac 入侵日志采集与排查",
    "url": "https://wulujia.com/research/mac-intrusion-logging-2026-10/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

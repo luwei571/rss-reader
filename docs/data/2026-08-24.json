@@ -27,7 +27,16 @@
    "summary": "Brave Origin 买断版靠盲签名激活，服务器不知道是谁在用。用一组小学算术把盲签名走一遍，看它怎么做到既验证付费又不留查表记录。",
    "published": 1787559964,
    "also": []
+  },
+  {
+   "title": "开源杀出重围！OpenAI 亲述：如何把Codex变成谁都能装进产品里的“智能体引擎”",
+   "url": "https://tonybai.com/2026/08/24/codex-as-a-platform-open-agent-harness/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "在编程 Agent 的闭源竞赛中，OpenAI 携用 Rust 重写的 Codex 走出了一条完全不同的开源平台化路线。本文深度拆解了 OpenAI 官方最新披露的 Codex Agent Harness 架构体系：通过 codex exec、Codex SDK、app-server 三大分级集成方案，配合 Relay 运营看板实战，展示如何将强大的 Agent 循环、状态管理与沙箱执行原生嵌入企业自有的业务系统与工作流中。结合 ARC-AGI-3 测试中 Harness 调优使模型跑分翻三倍的硬核数据，文章揭示了“Agent 进产品，而非产品进 Agent”的全新工程范式。",
+   "published": 1787526000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

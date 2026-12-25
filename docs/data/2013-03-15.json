@@ -1,0 +1,15 @@
+{
+ "date": "2013-03-15",
+ "items": [
+  {
+   "title": "SVN命令输出结果的语言选择",
+   "url": "https://tonybai.com/2013/03/15/choose-lang-for-svn-cmd-output/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "今天一位网上的朋友在使用reviewboard时遇到了问题，我们在评论中探讨了一下。他的问题目前已经定位，大致是这样的：他在Windows上用svn diff生成的patch文件在提交给reviewboard时出错，但在linux上生成的patch文件是没有问题的。后来他发现这两个patch文件内容稍有区别：Windows上的patch文件中的diff结果包含中文，比如“版本 10”；而在linu...",
+   "published": 1363276800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

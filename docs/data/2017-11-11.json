@@ -1,0 +1,15 @@
+{
+ "date": "2017-11-11",
+ "items": [
+  {
+   "title": "理解Docker的多阶段镜像构建",
+   "url": "https://tonybai.com/2017/11/11/multi-stage-image-build-in-docker/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Docker技术从2013年诞生到目前已经4年有余了。对于已经接纳和使用Docker技术)在日常开发工作中的开发者而言，构建Docker镜像已经是家常便饭。但这是否意味着Docker的image构建机制已经相对完美了呢？不是的，Docker官方依旧在持续优化镜像构建机制。这不，从今年发布的Docker 17.05版本起，Docker开始支持容器镜像的多阶段构建(multi-stage build)...",
+   "published": 1510329600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-26T00:25:09+08:00"
+}

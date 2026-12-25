@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "2 名工程师 + Codex，OpenAI 用 Rust 重写了扛住 10 亿人的存储系统",
+   "url": "https://tonybai.com/2026/09/13/openai-habitat-storage-rust-migration-1-billion-users/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "OpenAI 官方罕见披露了支撑 ChatGPT、Codex 与 API 的核心在线存储平台 Habitat 的演进史：两年内请求量暴增 1000 倍，从单库客户端蜕变为处理 7000 万 QPS、服务超 10 亿用户的分布式巨兽。面对早期用 Python 快速落地带来的 asyncio 调度抖动、连接池 LIFO 亚稳态失败与下游连接风暴等血泪教训，OpenAI 在 2026 年 Q2 仅投入 2 名工程师，借助 Codex 与 GPT-5.5 成功将核心系统重写为 Rust，实现了 CPU 效率飙升 6 倍、内存效率提升 15 倍的惊人工程跨越。",
+   "published": 1789250400,
+   "also": []
+  },
+  {
    "title": "达里奥·阿莫代公开信与访谈",
    "url": "https://wulujia.com/research/dario-amodei-pace-the-frontier-2026-09/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:53:41+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }

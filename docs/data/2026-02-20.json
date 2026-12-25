@@ -36,7 +36,16 @@
    "summary": "简介去年我升级了乌龟的自动喂食器：乌龟自动喂食器2.0升级，基于 Arduino cloud 的 APP 来远程管理，就发现有时候连不上，控制按钮免费版也最多使用五个，还有不知道是不是 ESP8266 模块问题，连 Wi-Fi 有时也断。趁着春节假期，换 ESP32，远程也改用 Cloudflare workers 来控制。 一个遗憾的消息是，去年年底的时候，一只最小的乌龟死了，之前一直烂脚，我隔",
    "published": 1771516800,
    "also": []
+  },
+  {
+   "title": "别再轻信 GitHub 上的源码：为何我们需要全新的 Go 模块审查机制？",
+   "url": "https://tonybai.com/2026/02/20/why-we-need-new-go-module-review-mechanism/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "本文永久链接 – https://tonybai.com/2026/02/20/why-we-need-new-go-module-review-mechanism 大家好，我是Tony Bai。 你以为你在 GitHub 上看到的代码，就是你的 Go 程序编译时使用的代码吗？答案可能令你背脊发凉。 在 Go 语言的生态系统中，我们一直引以为傲的是其卓越的包管理和安全性。Go Checksum D...",
+   "published": 1771516800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-26T00:25:09+08:00"
 }
