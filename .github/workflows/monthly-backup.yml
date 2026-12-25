@@ -1,0 +1,59 @@
+name: Monthly Data Backup
+
+on:
+  schedule:
+    - cron: '30 1 1 * *'    # UTC 01:30 = 北京时间每月 1 日 09:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-data-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Sync latest main before backup
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+
+      - name: Build backup archive
+        run: |
+          MONTH=$(TZ=Asia/Shanghai date +%Y-%m)
+          OUT="${RUNNER_TEMP}/rss-backup"
+          mkdir -p "$OUT"
+          python scripts/monthly_backup.py --month "$MONTH" --out-dir "$OUT"
+          echo "MONTH=$MONTH" >> "$GITHUB_ENV"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          MONTH=$(TZ=Asia/Shanghai date +%Y-%m)
+          OUT="${RUNNER_TEMP}/rss-backup"
+          TAG="backup-${MONTH}"
+          ZIP="${OUT}/rss-reader-data-${MONTH}.zip"
+          SHA="${ZIP}.sha256"
+          NOTES="${OUT}/release-notes.md"
+          TITLE="RSS 阅读器数据备份 ${MONTH}"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release ${TAG} 已存在，更新附件与说明"
+            gh release upload "$TAG" "$ZIP" "$SHA" --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes-file "$NOTES"
+          else
+            gh release create "$TAG" "$ZIP" "$SHA" --repo "$GITHUB_REPOSITORY" \
+              --title "$TITLE" --notes-file "$NOTES" --latest=false --target main
+          fi
+          echo "备份完成：https://github.com/${GITHUB_REPOSITORY}/releases/tag/${TAG}"

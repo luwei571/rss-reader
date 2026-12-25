@@ -1,8 +1,14 @@
 # RSS 读报 · 每日科技新闻 RSS Reader
 
+[![Daily RSS Digest](https://github.com/luwei571/rss-reader/actions/workflows/daily.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/daily.yml)
+[![Monthly Data Backup](https://github.com/luwei571/rss-reader/actions/workflows/monthly-backup.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/monthly-backup.yml)
+[![Backfill Blog Archive](https://github.com/luwei571/rss-reader/actions/workflows/backfill.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/backfill.yml)
+[![CodeQL](https://github.com/luwei571/rss-reader/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/codeql.yml)
+
 一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每天定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
 
-- 在线地址：<https://luwei571.github.io/rss-reader/>
+- 在线地址：<https://reader.sceau.de/>（GitHub Pages 默认地址：<https://luwei571.github.io/rss-reader/>）
+- 管理后台：<https://reader.sceau.de/admin/>
 - 仓库：<https://github.com/luwei571/rss-reader>
 
 - 风格：Google Reader 式，浅灰背景 + 白色面板 + 左侧订阅源/归档侧栏 + 右侧条目列表
@@ -15,7 +21,10 @@
 rss-reader/
 ├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交生成结果
 ├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填
+├─ .github/workflows/monthly-backup.yml # 每月数据备份发布到 GitHub Releases
+├─ scripts/monthly_backup.py       # 生成月度备份 zip / sha256 / release notes
 ├─ news.py                         # 抓取 / 自动适配 / 去重 / 渲染主脚本
+├─ templates/admin.html            # 静态管理后台模板
 ├─ sources.json                  # 站点信息 + RSS 源配置
 ├─ seen.json                     # 跨天去重记录（自动维护，勿手改）
 ├─ requirements.txt
@@ -118,11 +127,35 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 ## 自定义
 
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
-- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期；Token 只存在当前标签页的 sessionStorage，关闭标签页即失效，不会写入 localStorage），即可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流；点每个源旁边的「全量抓取」会保存配置并触发 `backfill.yml` 回填该源全部历史文章。不用时点「清除本机 Token」。
+- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流；点每个源旁边的「全量抓取」会保存配置并触发 `backfill.yml` 回填该源全部历史文章。后台还会展示 GitHub 资源占用、月度数据备份、项目状态与 README 徽章。不用时点「清除本机 Token」。
 - 摘要长度：`sources.json` 里 `site.summary_limit`（默认 260 字），末尾的「查看全文 / 阅读全文 / Read more」等套话会自动去掉；抓取时还会给当天已收录条目补充更长摘要。
 - 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
 - 页面不设任何内部滚动条，侧栏和列表都随整页滚动，移动端自动变为单列（内容在上、侧栏在下）。
+
+## 月度数据备份与 README 徽章（部署说明）
+
+### 1. 月度数据备份（GitHub Releases）
+
+- **自动时间**：`.github/workflows/monthly-backup.yml` 中 `cron: '30 1 1 * *'`（UTC 01:30 = 北京时间每月 1 日 09:30）；也支持 `workflow_dispatch` 手动触发。
+- **备份内容**：`docs/data/YYYY-MM-DD.json` 全部每日数据、`sources.json`、`seen.json`，以及记录统计的 `manifest.json`。不包含 HTML 静态页面（可用 `--render-only` 重建）。
+- **发布约定**：Tag 为 `backup-YYYY-MM`，Release 标题为 `RSS 阅读器数据备份 YYYY-MM`，附件为 `rss-reader-data-YYYY-MM.zip` 与 `.zip.sha256`；同月重跑会用 `--clobber` 覆盖附件并更新说明。Release 不设为 Latest，不影响仓库首页展示。
+- **权限**：工作流使用内置 `GITHUB_TOKEN`（`permissions: contents: write`），无需配置额外 Secret；GitHub Actions 设置中保持默认的 Workflow permissions 可用即可（若组织/仓库把默认权限收紧为只读，请确认该 workflow 的 `contents: write` 允许）。
+- **手动运行**：
+  - 后台登录后，「月度数据备份」卡片会列出最近 12 次备份、大小、下载 zip / SHA-256 / Release 链接；点「立即备份本月」触发工作流并轮询运行状态，点「刷新」重新读取 Releases。
+  - 本地也可 `python scripts/monthly_backup.py --month 2026-12 --out-dir backup-out` 先生成离线包。
+  - GitHub CLI：`gh workflow run monthly-backup.yml --repo luwei571/rss-reader --ref main`。
+- **恢复方法**：下载并解压 zip → 把 `data/` 下文件复制到 `docs/data/`，`sources.json`、`seen.json` 复制到仓库根目录 → 执行 `python news.py --render-only` 重新生成页面 → 提交并推送到 `main`，等待 Pages 自动部署。可用 `certutil -hashfile rss-reader-data-YYYY-MM.zip SHA256` 与 `.sha256` 文件核对完整性。
+
+### 2. README 状态徽章与后台状态面板
+
+README 顶部已嵌入 4 个工作流徽章（Daily RSS Digest、Monthly Data Backup、Backfill Blog Archive、CodeQL），徽章 URL 规则：
+
+```
+https://github.com/luwei571/rss-reader/actions/workflows/<workflow 文件名>/badge.svg?branch=main
+```
+
+后台「项目状态与 README 徽章」卡片会预览同样的徽章、读取每个工作流最近一次运行的状态（成功 / 失败 / 运行中 / 排队中）和链接，并提供「复制徽章代码」按钮。修改工作流文件名或改仓库后，同步更新 README 顶部徽章、后台 `WORKFLOWS` 列表即可；只读权限的 Token 也能查看徽章与状态，但触发备份需要 Actions 读写权限。
 
 ## 版权与免责
 

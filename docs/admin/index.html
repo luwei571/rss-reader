@@ -123,6 +123,43 @@ input::placeholder { color: #bdc1c6; }
 .usage-bar > i { display: block; height: 100%; border-radius: 99px; background: var(--blue); }
 .usage-bar > i.warn { background: #e8a33d; }
 .usage-bar > i.err { background: var(--red); }
+.backup-summary { margin-top: 10px; font-size: 13px; color: var(--text); }
+.backup-summary .empty { color: var(--faint); font-size: 12.5px; }
+.backup-list { display: grid; gap: 8px; margin-top: 10px; }
+.backup-item {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 9px; background: #fbfcfe;
+}
+.backup-item-main { min-width: 0; }
+.backup-item-title { font-weight: 600; font-size: 13.5px; }
+.backup-item-meta { margin-top: 3px; font-size: 12px; color: var(--faint); line-height: 1.6; }
+.backup-links { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; font-size: 12.5px; }
+.badge-preview { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 12px 0 14px; }
+.badge-item { display: inline-flex; }
+.badge-item img { height: 20px; display: block; }
+.badge-mark-head { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+.badge-code {
+  margin: 6px 0 0; padding: 10px 12px; border: 1px solid var(--line);
+  border-radius: 8px; background: #f8f9fb; color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; line-height: 1.65; white-space: pre-wrap; word-break: break-all;
+}
+.workflow-status { display: grid; gap: 6px; margin-top: 14px; }
+.workflow-row {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 7px 10px; border: 1px solid var(--line-soft); border-radius: 8px;
+  font-size: 12.5px; color: var(--muted);
+}
+.workflow-name { color: var(--text); font-weight: 500; }
+.wf-pill {
+  display: inline-flex; align-items: center; height: 20px; padding: 0 7px;
+  border-radius: 99px; font-size: 11.5px; background: #eef1f4; color: var(--muted);
+}
+.wf-pill.ok { background: #e6f4ea; color: var(--green); }
+.wf-pill.err { background: #fce8e6; color: var(--red); }
+.wf-pill.warn { background: #fef7e0; color: #b06000; }
+.workflow-row a { margin-left: auto; }
 @media (max-width: 720px) {
   .wrap { padding: 12px; }
   .card { padding: 16px; }
@@ -180,6 +217,39 @@ input::placeholder { color: #bdc1c6; }
     </div>
     <div id="usage-grid" class="usage-grid"></div>
     <p class="hint">公开仓库的 Actions 运行分钟数免费；缓存每仓库上限 10 GB；Actions 产物（Artifacts）免费账户 500 MB、默认 90 天过期。数据来自 GitHub REST API 实时查询，部分指标取决于 Token 权限（如 Pages、Traffic 需额外读取权限）。</p>
+  </section>
+
+  <section class="card" id="backup-card" hidden>
+    <div class="card-head">
+      <h1>月度数据备份</h1>
+      <div class="row" style="margin-top:0">
+        <span id="backup-status" class="status"></span>
+        <button id="btn-backup-now" class="btn small primary" type="button">立即备份本月</button>
+        <button id="btn-backup-refresh" class="btn small" type="button">刷新</button>
+      </div>
+    </div>
+    <p class="hint">每月 1 日 09:30（北京时间）自动把 <code>docs/data</code>、<code>seen.json</code>、<code>sources.json</code> 打包为 zip，发布到 GitHub Releases（标签 <code>backup-YYYY-MM</code>）。备份独立于站点发布目录；手动点击会立即触发一次，同月重跑会更新该月附件并保留最新数据。</p>
+    <div id="backup-summary" class="backup-summary"></div>
+    <div id="backup-list" class="backup-list"></div>
+  </section>
+
+  <section class="card" id="badge-card" hidden>
+    <div class="card-head">
+      <h1>项目状态与 README 徽章</h1>
+      <div class="row" style="margin-top:0">
+        <span id="badge-status" class="status"></span>
+        <button id="btn-badge-refresh" class="btn small" type="button">刷新</button>
+      </div>
+    </div>
+    <p class="hint">徽章直接读取 GitHub Actions 工作流状态，README 顶部已嵌入同一组徽章；下面可以预览、查看最近一次运行并复制 Markdown 代码。</p>
+    <div id="badge-preview" class="badge-preview"></div>
+    <div class="badge-mark-head">README 徽章 Markdown</div>
+    <pre id="badge-markdown" class="badge-code"></pre>
+    <div class="row">
+      <button id="btn-copy-badges" class="btn small" type="button">复制徽章代码</button>
+      <span id="badge-copy-status" class="status"></span>
+    </div>
+    <div id="workflow-status" class="workflow-status"></div>
   </section>
 
   <section class="card" id="editor-card" hidden>
@@ -448,6 +518,286 @@ input::placeholder { color: #bdc1c6; }
     btn.disabled = false;
   }
 
+  // ---------- 月度数据备份 ----------
+  function makeLink(text, href, cls) {
+    var a = document.createElement("a");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = text;
+    if (cls) a.className = cls;
+    return a;
+  }
+
+  function fmtDateTime(iso) {
+    var t = Date.parse(iso || "");
+    if (isNaN(t)) return "";
+    return new Date(t).toLocaleString("zh-CN", { hour12: false });
+  }
+
+  function renderBackups(releases) {
+    var list = (releases || []).filter(function (r) {
+      return /^backup-\d{4}-\d{2}$/.test(r.tag_name || "");
+    });
+    var summary = $("backup-summary");
+    var box = $("backup-list");
+    summary.innerHTML = "";
+    box.innerHTML = "";
+    if (!list.length) {
+      var empty = document.createElement("div");
+      empty.className = "empty";
+      empty.textContent = "还没有月度备份。可以点击「立即备份本月」生成第一份；每月 1 日 09:30 也会自动生成。";
+      summary.appendChild(empty);
+      return;
+    }
+    var latest = list[0];
+    var latestZip = null;
+    (latest.assets || []).forEach(function (asset) {
+      if (!latestZip && /\.zip$/i.test(asset.name || "")) latestZip = asset;
+    });
+    var sum = document.createElement("div");
+    var strong = document.createElement("b");
+    strong.textContent = "最近备份：" + latest.tag_name;
+    sum.appendChild(strong);
+    var detail = document.createTextNode(
+      " · " + fmtDateTime(latest.published_at || latest.created_at) +
+      (latestZip ? " · " + fmtBytes(latestZip.size) : " · 没有找到 zip 附件")
+    );
+    sum.appendChild(detail);
+    if (latestZip) {
+      sum.appendChild(document.createTextNode(" · "));
+      sum.appendChild(makeLink("下载 zip", latestZip.browser_download_url, ""));
+      var latestSha = (latest.assets || []).filter(function (a) { return /\.sha256$/i.test(a.name || ""); })[0];
+      if (latestSha) {
+        sum.appendChild(document.createTextNode(" · "));
+        sum.appendChild(makeLink("SHA-256", latestSha.browser_download_url, ""));
+      }
+    }
+    sum.appendChild(document.createTextNode(" · "));
+    sum.appendChild(makeLink("查看 Release", latest.html_url, ""));
+    summary.appendChild(sum);
+
+    list.slice(0, 12).forEach(function (rel) {
+      var row = document.createElement("div");
+      row.className = "backup-item";
+      var main = document.createElement("div");
+      main.className = "backup-item-main";
+      var title = document.createElement("div");
+      title.className = "backup-item-title";
+      title.textContent = rel.name || rel.tag_name;
+      main.appendChild(title);
+      var meta = document.createElement("div");
+      meta.className = "backup-item-meta";
+      var assets = rel.assets || [];
+      var names = assets.map(function (a) { return a.name + "（" + fmtBytes(a.size) + "）"; }).join("、");
+      meta.textContent = fmtDateTime(rel.published_at || rel.created_at) + (names ? " · " + names : " · 暂无附件");
+      main.appendChild(meta);
+      var links = document.createElement("div");
+      links.className = "backup-links";
+      assets.forEach(function (asset) {
+        links.appendChild(makeLink(/\.zip$/i.test(asset.name || "") ? "下载 zip" : "SHA-256", asset.browser_download_url, ""));
+      });
+      links.appendChild(makeLink("Release 页面", rel.html_url, ""));
+      row.appendChild(main);
+      row.appendChild(links);
+      box.appendChild(row);
+    });
+  }
+
+  async function loadBackups() {
+    var status = $("backup-status");
+    var btn = $("btn-backup-refresh");
+    if (!state.token || !state.owner || !state.repo) return;
+    btn.disabled = true;
+    setStatus(status, "正在读取 Releases…");
+    try {
+      var releases = await api("GET", repoPath() + "/releases?per_page=30");
+      renderBackups(releases);
+      setStatus(status, "已更新于 " + new Date().toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" }), "ok");
+    } catch (err) {
+      setStatus(status, "读取备份列表失败：" + err.message + permHint(err.message), "err");
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function watchBackupRun(el, sinceMs) {
+    for (var i = 0; i < 45; i++) {
+      await new Promise(function (resolve) { setTimeout(resolve, i === 0 ? 2000 : 4000); });
+      var runs;
+      try {
+        runs = await api("GET", repoPath() + "/actions/workflows/monthly-backup.yml/runs?event=workflow_dispatch&per_page=10");
+      } catch (e) {
+        continue;
+      }
+      var list = (runs && runs.workflow_runs) || [];
+      var run = null;
+      for (var j = 0; j < list.length; j++) {
+        var t = Date.parse(list[j].created_at || "");
+        if (!isNaN(t) && t >= sinceMs) { run = list[j]; break; }
+      }
+      if (!run) {
+        setStatus(el, "已触发备份，等待 GitHub Actions 启动…");
+        continue;
+      }
+      if (run.status === "completed") {
+        if (run.conclusion === "success") {
+          await loadBackups();
+          setStatus(el, "备份完成，列表已刷新。", "ok");
+        } else {
+          setStatus(el, "备份结束（" + (run.conclusion || "失败") + "），请到 GitHub Actions 查看 Monthly Data Backup 日志。", "err");
+        }
+        return;
+      }
+      setStatus(el, "备份运行中（" + (run.status === "queued" ? "排队中" : "运行中") + "）…");
+    }
+    setStatus(el, "备份仍在运行；完成后刷新页面即可看到新的 Release。");
+  }
+
+  async function triggerMonthlyBackup() {
+    var el = $("backup-status");
+    var btn = $("btn-backup-now");
+    if (!state.token) { setStatus(el, "请先连接 GitHub", "err"); return; }
+    btn.disabled = true;
+    $("btn-backup-refresh").disabled = true;
+    try {
+      var sinceMs = Date.now() - 5000;
+      setStatus(el, "正在触发 Monthly Data Backup 工作流…");
+      await api("POST", repoPath() + "/actions/workflows/monthly-backup.yml/dispatches", { ref: "main" });
+      setStatus(el, "已触发，等待 GitHub Actions 启动…");
+      await watchBackupRun(el, sinceMs);
+    } catch (err) {
+      setStatus(el, "触发备份失败：" + err.message + permHint(err.message) + "。请确认仓库里已有 .github/workflows/monthly-backup.yml。", "err");
+    } finally {
+      btn.disabled = false;
+      $("btn-backup-refresh").disabled = false;
+    }
+  }
+
+  // ---------- 项目状态与 README 徽章 ----------
+  var WORKFLOWS = [
+    { file: "daily.yml", name: "Daily RSS Digest" },
+    { file: "monthly-backup.yml", name: "Monthly Data Backup" },
+    { file: "backfill.yml", name: "Backfill Blog Archive" },
+    { file: "codeql.yml", name: "CodeQL" }
+  ];
+
+  function repoBaseUrl() {
+    return "https://github.com/" + encodeURIComponent(state.owner) + "/" + encodeURIComponent(state.repo);
+  }
+
+  function badgeMarkdown() {
+    var base = repoBaseUrl();
+    return WORKFLOWS.map(function (wf) {
+      return "[![" + wf.name + "](" + base + "/actions/workflows/" + wf.file +
+        "/badge.svg?branch=main)](" + base + "/actions/workflows/" + wf.file + ")";
+    }).join("\n");
+  }
+
+  function renderBadgePreview() {
+    var box = $("badge-preview");
+    box.innerHTML = "";
+    WORKFLOWS.forEach(function (wf) {
+      var a = document.createElement("a");
+      a.className = "badge-item";
+      a.href = repoBaseUrl() + "/actions/workflows/" + wf.file;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      var img = document.createElement("img");
+      img.src = repoBaseUrl() + "/actions/workflows/" + wf.file + "/badge.svg?branch=main";
+      img.alt = wf.name + " 状态徽章";
+      img.loading = "lazy";
+      a.appendChild(img);
+      box.appendChild(a);
+    });
+    $("badge-markdown").textContent = badgeMarkdown();
+  }
+
+  async function loadBadges() {
+    var status = $("badge-status");
+    var btn = $("btn-badge-refresh");
+    if (!state.token || !state.owner || !state.repo) return;
+    btn.disabled = true;
+    renderBadgePreview();
+    setStatus(status, "正在读取工作流状态…");
+    try {
+      var results = await Promise.all(WORKFLOWS.map(function (wf) {
+        return api("GET", repoPath() + "/actions/workflows/" + wf.file + "/runs?per_page=1")
+          .then(function (data) { return { wf: wf, run: ((data && data.workflow_runs) || [])[0] || null }; })
+          .catch(function (err) { return { wf: wf, run: null, error: err.message }; });
+      }));
+      var box = $("workflow-status");
+      box.innerHTML = "";
+      var hasError = false;
+      results.forEach(function (item) {
+        if (item.error) hasError = true;
+        var run = item.run;
+        var row = document.createElement("div");
+        row.className = "workflow-row";
+        var name = document.createElement("span");
+        name.className = "workflow-name";
+        name.textContent = item.wf.name;
+        row.appendChild(name);
+        var pill = document.createElement("span");
+        pill.className = "wf-pill";
+        var label = "暂无记录";
+        if (item.error) {
+          label = "读取失败";
+          pill.className += " err";
+        } else if (run) {
+          if (run.status === "completed") {
+            if (run.conclusion === "success") { label = "成功"; pill.className += " ok"; }
+            else if (run.conclusion === "failure") { label = "失败"; pill.className += " err"; }
+            else if (run.conclusion === "cancelled") { label = "已取消"; }
+            else { label = run.conclusion || "已结束"; pill.className += " warn"; }
+          } else {
+            label = run.status === "queued" ? "排队中" : "运行中";
+            pill.className += " warn";
+          }
+        }
+        pill.textContent = label;
+        row.appendChild(pill);
+        if (run) {
+          var meta = document.createElement("span");
+          meta.textContent = fmtDateTime(run.updated_at || run.created_at) + (run.display_title ? " · " + run.display_title : "");
+          row.appendChild(meta);
+          if (run.html_url) row.appendChild(makeLink("查看运行", run.html_url, ""));
+        } else if (item.error) {
+          var errText = document.createElement("span");
+          errText.textContent = item.error;
+          row.appendChild(errText);
+        }
+        box.appendChild(row);
+      });
+      setStatus(status, hasError ? "部分工作流状态读取失败（需要 Actions 读取权限）" : "已更新于 " + new Date().toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" }), hasError ? "err" : "ok");
+    } catch (err) {
+      setStatus(status, "读取工作流状态失败：" + err.message + permHint(err.message), "err");
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  function copyBadgeMarkdown() {
+    var text = $("badge-markdown").textContent || "";
+    var statusEl = $("badge-copy-status");
+    function done(ok) {
+      setStatus(statusEl, ok ? "已复制徽章代码" : "复制失败，请手动选择复制", ok ? "ok" : "err");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      return;
+    }
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(ok);
+    } catch (e) { done(false); }
+  }
+
   function api(method, path, body) {
     var headers = {
       "Authorization": "Bearer " + state.token,
@@ -577,7 +927,11 @@ input::placeholder { color: #bdc1c6; }
       renderEditor(cfg);
       setStatus(el, "已连接 " + me.login + " · " + repo.full_name + "（" + repo.default_branch + "）", "ok");
       $("usage-card").hidden = false;
+      $("backup-card").hidden = false;
+      $("badge-card").hidden = false;
       loadUsage();
+      loadBackups();
+      loadBadges();
     } catch (err) {
       setStatus(el, "连接失败：" + err.message, "err");
     }
@@ -771,6 +1125,8 @@ input::placeholder { color: #bdc1c6; }
     $("remember-token").checked = true;
     $("editor-card").hidden = true;
     $("usage-card").hidden = true;
+    $("backup-card").hidden = true;
+    $("badge-card").hidden = true;
     setStatus($("auth-status"), "已清除本机保存的 Token", "ok");
   });
   $("btn-add").addEventListener("click", function () {
@@ -781,6 +1137,10 @@ input::placeholder { color: #bdc1c6; }
   });
   $("btn-save").addEventListener("click", saveAndRun);
   $("btn-usage").addEventListener("click", loadUsage);
+  $("btn-backup-refresh").addEventListener("click", loadBackups);
+  $("btn-backup-now").addEventListener("click", triggerMonthlyBackup);
+  $("btn-badge-refresh").addEventListener("click", loadBadges);
+  $("btn-copy-badges").addEventListener("click", copyBadgeMarkdown);
 
   if (state.token) connect();
 })();
