@@ -36,6 +36,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
+      - name: Sync latest main before backfill
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
@@ -65,6 +70,18 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "feat: backfill ${SOURCE_NAME} archive"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3; do
+              if ! git pull --rebase origin main; then
+                git rebase --abort 2>/dev/null || true
+                echo "拉取远端 main 时出现冲突，请手动查看"; exit 1
+              fi
+              if git push; then
+                exit 0
+              fi
+              if [ "$attempt" = "3" ]; then
+                echo "推送多次失败"; exit 1
+              fi
+              echo "推送失败，5 秒后重试（${attempt}/3）"
+              sleep 5
+            done
           fi
