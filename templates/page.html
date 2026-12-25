@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>{{TITLE}}</title>
+{{FEED_ALTERNATE}}
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ROOT}}static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="{{ROOT}}index.html">Reader</a>
+    <span class="brand-sep" aria-hidden="true"></span>
+    <span class="brand-sub">{{SITE_SUBTITLE}}</span>
+    <div class="topbar-right">
+      {{FEED_LINK}}
+      <span class="today">{{TODAY_LABEL}}</span>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+{{SIDEBAR}}
+  </aside>
+
+  <section class="content">
+    <div class="content-head">
+      <h1>{{PAGE_HEADING}}</h1>
+      <p class="content-sub">{{PAGE_SUB}}</p>
+    </div>
+{{ITEMS}}
+  </section>
+</main>
+
+<footer class="footer">
+  <p>{{FOOTER}}</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "site": {
+    "title": "RSS 读报",
+    "subtitle": "每日科技新闻 · 自动抓取去重",
+    "base_url": "https://luwei571.github.io/rss-reader"
+  },
+  "sources": [
+    { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6 },
+    { "name": "爱范儿", "url": "https://www.ifanr.com/feed", "category": "国内科技", "limit": 5 },
+    { "name": "IT之家", "url": "https://www.ithome.com/rss/", "category": "国内科技", "limit": 6 },
+    { "name": "量子位", "url": "https://www.qbitai.com/feed", "category": "AI 前沿", "limit": 5 },
+    { "name": "小众软件", "url": "https://www.appinn.com/feed/", "category": "软件工具", "limit": 4 },
+    { "name": "Solidot", "url": "https://www.solidot.org/index.rss", "category": "国内科技", "limit": 5 },
+    { "name": "虎嗅", "url": "https://www.huxiu.com/rss/0.xml", "category": "商业科技", "limit": 5 },
+    { "name": "钛媒体", "url": "https://www.tmtpost.com/rss.xml", "category": "商业科技", "limit": 4 },
+    { "name": "Hacker News", "url": "https://hnrss.org/frontpage?points=100", "category": "海外科技", "limit": 5 },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "category": "海外科技", "limit": 4 },
+    { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "category": "海外科技", "limit": 4 },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "category": "海外科技", "limit": 4 }
+  ]
+}

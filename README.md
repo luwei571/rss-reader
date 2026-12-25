@@ -1,0 +1,102 @@
+# RSS 读报 · 每日科技新闻 RSS Reader
+
+一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每天定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
+
+- 风格：Google Reader 式，浅灰背景 + 白色面板 + 左侧订阅源/归档侧栏 + 右侧条目列表
+- 纯文字：不抓取、不展示任何文章配图
+- 版权口径：定位为「个人 RSS 阅读器」，只展示**标题、短摘要（≤140 字）、来源、发布时间、原文链接**，不全文转载，页面带 `noindex`
+
+## 目录结构
+
+```
+rss-reader/
+├─ .github/workflows/daily.yml   # 每天定时抓取 + 提交生成结果
+├─ news.py                       # 抓取 / 去重 / 渲染主脚本
+├─ sources.json                  # 站点信息 + RSS 源配置
+├─ seen.json                     # 跨天去重记录（自动维护，勿手改）
+├─ requirements.txt
+├─ templates/
+│  ├─ page.html                  # 页面模板
+│  └─ style.css                  # 样式（会复制到 docs/static/）
+└─ docs/                         # 生成产物，GitHub Pages 从这里托管
+   ├─ .nojekyll
+   ├─ index.html                 # 最新一期
+   ├─ d/YYYY-MM-DD/index.html    # 归档页
+   ├─ data/YYYY-MM-DD.json       # 每日数据
+   ├─ static/style.css
+   └─ feed.xml                   # 仅在 sources.json 填了 base_url 后生成
+```
+
+## 本地运行
+
+```powershell
+cd rss-reader
+python -m pip install -r requirements.txt
+python news.py                 # 抓取 + 生成 docs/
+python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
+```
+
+打开 `docs/index.html` 即可预览。
+
+## 部署步骤（公开仓库 + Pages 直接托管）
+
+1. 在 GitHub 新建一个**公开**仓库，例如 `rss-reader`（不要勾选初始化 README）。
+2. 把本目录推上去（首次）：
+
+   ```powershell
+   git init -b main
+   git add .
+   git commit -m "init rss reader"
+   git remote add origin https://github.com/<你的用户名>/rss-reader.git
+   git push -u origin main
+   ```
+
+3. 仓库页 **Settings → Pages → Build and deployment**：
+   - Source 选 `Deploy from a branch`
+   - Branch 选 `main`，目录选 `/docs` → Save
+4. 等 1～2 分钟，访问 `https://<用户名>.github.io/rss-reader/`。
+5. （可选）把 `sources.json` 里的 `site.base_url` 改成上面的地址并提交，脚本会额外生成 `docs/feed.xml`，页面顶栏出现「RSS 订阅」入口。
+6. **Actions** 页确认 `Daily RSS Digest` 工作流已启用，手动点一次 `Run workflow` 验证。
+7. 定时规则：`.github/workflows/daily.yml` 中 `cron: '0 23 * * *'`（UTC 23:00 = 北京时间次日 07:00）。改时间请换算成 UTC。
+
+> 说明：公开仓库 60 天无任何提交活动时，GitHub 会自动停用定时工作流。本站每天抓取后都会产生一次自动提交，通常能保持活跃；若收到停用邮件，到 Actions 页点 `Enable workflow` 即可。
+
+## 配置说明（sources.json）
+
+```json
+{
+  "site": {
+    "title": "RSS 读报",              // 站名（顶栏 Reader 右侧、页面标题）
+    "subtitle": "每日科技新闻 · 自动抓取去重",
+    "base_url": ""                     // 填 https://<用户名>.github.io/rss-reader 后才会生成 feed.xml
+  },
+  "sources": [
+    { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6 }
+    // name 来源名；url RSS 地址；category 分类标签；limit 每期最多取该源最新几条
+  ]
+}
+```
+
+当前内置 12 个源：少数派、爱范儿、IT之家、量子位、小众软件、Solidot、虎嗅、钛媒体、Hacker News、The Verge、Ars Technica、TechCrunch。单源抓取失败会自动跳过、不影响其他源。
+
+> 注：36氪 `https://36kr.com/feed`、机器之心 `https://www.jiqizhixin.com/rss`、极客公园 `https://www.geekpark.net/rss` 实测已不返回 RSS（被反爬页或 403 拦截），因此未列入；TechCrunch 在部分本地网络可能连接被重置，GitHub Actions 环境正常。
+
+## 去重逻辑（news.py）
+
+1. **URL 归一**：去掉协议、`www.`、锚点、末尾斜杠，以及 `utm_* / spm / from / share / ref / fbclid` 等跟踪参数。
+2. **标题相似**：去掉【】来源前缀、`|` 后缀、标点空白后，用字符 bigram Jaccard ≥ 0.62 或 `SequenceMatcher` 相似度 ≥ 0.82 判断为同一件事。
+3. **跨天记忆**：`seen.json` 记录已收录的 URL 与标题（保留 30 天），同一件事第二天再被其他媒体报道也不会重复出现。
+4. **当天聚合**：不同来源报道同一条新闻时合并为一条，在「其他来源」里列出。
+5. 只取每个源当前最新的 `limit` 条：同一天重复运行是幂等的（不会回填旧文），当天新发布的文章会被追加。
+6. 超过 72 小时的旧文跳过；同一来源不同文章标题过长时按上表阈值归一。
+
+## 自定义
+
+- 改站名/副标题/源：编辑 `sources.json`，本地 `python news.py` 后提交即可。
+- 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
+- 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
+- 页面不设任何内部滚动条，侧栏和列表都随整页滚动，移动端自动变为单列（内容在上、侧栏在下）。
+
+## 版权与免责
+
+本站是一个**个人 RSS 阅读器**：所有内容均来自各媒体公开发布的 RSS 源，仅展示标题、短摘要和原文链接，点击即跳转至原媒体网站阅读全文。文章版权归原作者及原媒体所有。如需下架某来源，删除 `sources.json` 对应条目即可。
