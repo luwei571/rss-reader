@@ -278,6 +278,16 @@
     <author><name>Luca&#x27;s Blog</name></author>
   </entry>
   <entry>
+    <id>https://tonybai.com/2026/12/25/blood-design-philosophy-let-ai-absorb-complexity/</id>
+    <title>Blood 的设计哲学：让 AI 承担复杂度</title>
+    <link href="https://tonybai.com/2026/12/25/blood-design-philosophy-let-ai-absorb-complexity/"/>
+    <updated>2026-12-25T09:00:00+08:00</updated>
+    <published>2026-12-25T09:00:00+08:00</published>
+    <summary>Blood 不只是又一门挑战 Rust 的系统编程语言，更是 Kit Langton 对 AI 时代软件工程的一次重新思考。它试图把更多复杂性从程序员身上转移到编译器和自动化工具中，并借助 AI 降低语言设计、代码迁移和系统演进的成本。Blood 能否成功仍有待验证，但它提出的问题值得整个编程语言社区认真讨论。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
     <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html</id>
     <title>科技爱好者周刊（第 425 期）：数学末日</title>
     <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html"/>
@@ -286,6 +296,16 @@
     <summary>这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为&quot;墙墙猫公园&quot;，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做&quot; 数学末日 &quot;的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46道 ！ 你能相信吗，2026年一年人类未解的数学难题少了近50%。 这些都是历史上最难的数学题，否则不会留到现在。如果能够解决它们，那么其他题目就更不在话下了。 原因自然就是 AI。在图中，咖啡色方块代表是 AI 证明的，蓝色方块是 AI + 人共同证明的，咖啡色 + 蓝色方块代表有多篇证明论文，既有 AI 提交的，又有 AI + 人共同署名提交的。黑色方块代表是人类证明的，剩下的浅色方块代表还未解决。 仔细看，图里只有一个黑色方块！ 46道已经解决的数学难题，只有一道是人类证明的，剩下的45道都是依靠 AI 证明的。 排名前10的数学难题，更是已经解决了7道。 第一和第二的黎曼猜想，指数时间假设（Exponential-Time H…</summary>
     <category term="资讯"/>
     <author><name>阮一峰</name></author>
+  </entry>
+  <entry>
+    <id>https://tonybai.com/2026/12/25/the-gpl-46-modern-go-changes/</id>
+    <title>46 项变化！给 Go 语言圣经补上十年进化史</title>
+    <link href="https://tonybai.com/2026/12/25/the-gpl-46-modern-go-changes/"/>
+    <updated>2026-12-25T06:00:00+08:00</updated>
+    <published>2026-12-25T06:00:00+08:00</published>
+    <summary>一本经典的 Go 语言教材，如何跟上十余年的语言演进？开源项目 the-gpl 给出了一个有趣的答案：按照原书章节，整理 Go 1.5 之后的 46 项重要变化，并通过可执行示例和 AI 助教构建现代 Go 学习入口。本文完整盘点这 46 项变化，带你重新认识现代 Go。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
   </entry>
   <entry>
     <id>https://wulujia.com/research/business-trip-checklist/</id>
@@ -318,6 +338,16 @@
     <author><name>林子浩的日记本</name></author>
   </entry>
   <entry>
+    <id>https://tonybai.com/2026/12/24/nvidia-noca-open-computer-agent/</id>
+    <title>NVIDIA 开源 NOCA：让 AI Agent 安全地接管一台计算机</title>
+    <link href="https://tonybai.com/2026/12/24/nvidia-noca-open-computer-agent/"/>
+    <updated>2026-12-24T12:00:00+08:00</updated>
+    <published>2026-12-24T12:00:00+08:00</published>
+    <summary>NVIDIA 开源 NOCA（NVIDIA Open Computer Agent），探索让 AI Agent 安全操作桌面、浏览器和终端的新路径。文章深入解析 NOCA 的整体架构、Go 与 Python 的技术分工，以及权限分离、观察状态绑定、异常操作协调、精确调用审批和证据门控完成五项安全控制机制，揭示 AI Agent 从工具调用走向真实计算机操作时，如何通过模型之外的工程基础设施建立安全边界。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
     <id>https://wulujia.com/notes/sp-note-20261224-070454/</id>
     <title>两年前放弃的业务有人做成了</title>
     <link href="https://wulujia.com/notes/sp-note-20261224-070454/"/>
@@ -328,6 +358,16 @@
     <author><name>Luca&#x27;s Blog</name></author>
   </entry>
   <entry>
+    <id>https://tonybai.com/2026/12/24/blood-vs-rust-compilation-speed-build-artifacts/</id>
+    <title>Rust 编译慢、产物多，Blood 实测结果如何？</title>
+    <link href="https://tonybai.com/2026/12/24/blood-vs-rust-compilation-speed-build-artifacts/"/>
+    <updated>2026-12-24T06:00:00+08:00</updated>
+    <published>2026-12-24T06:00:00+08:00</published>
+    <summary>Rust 长期面临编译慢与 target 目录空间膨胀两大工程痛点，刚开源的无 GC 系统级新语言 Blood 能否打破僵局？本文在纯净的 Ubuntu Linux 裸机环境下对两者展开同等逻辑的多轮基准实测，深入拆解冷启动构建、增量检查、缓存膨胀与可执行文件体积等关键数据。实测显示：Blood 在冷启动和完整重建上依然落后，但重复检查与局部增量反馈快 44%，最终二进制更缩小至 Rust 的几分之一。本文用详实数据探讨“高频增量短反馈”在 AI 时代的真正工程价值。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
+  </entry>
+  <entry>
     <id>https://www.tortorse.com/archives/why-ai-makes-things-messier/</id>
     <title>为什么用了 AI，事情反而更乱了？</title>
     <link href="https://www.tortorse.com/archives/why-ai-makes-things-messier/"/>
@@ -336,6 +376,16 @@
     <summary>书桌前越堆越高的未归类文档</summary>
     <category term="资讯"/>
     <author><name>愆伏</name></author>
+  </entry>
+  <entry>
+    <id>https://tonybai.com/2026/12/23/blood-language-open-source-systems-programming/</id>
+    <title>Blood 开源了！AI 时代，系统编程语言又来了新玩家</title>
+    <link href="https://tonybai.com/2026/12/23/blood-language-open-source-systems-programming/"/>
+    <updated>2026-12-23T09:00:00+08:00</updated>
+    <published>2026-12-23T09:00:00+08:00</published>
+    <summary>Blood 是一门新近开源的系统编程语言，主打内存安全、无 GC、类型化效应和内置程序验证。它既有 Rust 的内存安全追求，又在依赖管理、测试、模型检查和增量编译方面提出了自己的设计。与 Anthropic 的 Rattle 相比，Blood 走的又是另一条技术路线。本文从语言设计、代码示例和工程实现三个角度，带你初探这门尚处于 Pre-alpha 阶段的新语言。</summary>
+    <category term="资讯"/>
+    <author><name>tonybai</name></author>
   </entry>
   <entry>
     <id>https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/</id>
@@ -556,55 +606,5 @@
     <summary>前言 我有一台十几年前的台式机，不想给它配显示器，只想让他在角落里安静的跑 agent。 现在使用的是 Windows 自带的局域网远程控制</summary>
     <category term="资讯"/>
     <author><name>不吐不快</name></author>
-  </entry>
-  <entry>
-    <id>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</id>
-    <title>科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</title>
-    <link href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html"/>
-    <updated>2026-12-18T08:12:18+08:00</updated>
-    <published>2026-12-18T08:12:18+08:00</published>
-    <summary>这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是&quot;精彩的、绝妙的&quot;。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）AI 取代了查阅功能。 这是更重要的原因。现在，你要了解某个领域的优秀项目，还有必要查看 Awesome 仓库吗，直接问 AI 就行了，它会向你更通俗透彻地解答。 这个周刊其实也是一种 Awesome…</summary>
-    <category term="资讯"/>
-    <author><name>阮一峰</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/notes/sp-note-20261217-175724/</id>
-    <title>汇总2026年看过的书</title>
-    <link href="https://wulujia.com/notes/sp-note-20261217-175724/"/>
-    <updated>2026-12-17T17:57:24+08:00</updated>
-    <published>2026-12-17T17:57:24+08:00</published>
-    <summary>汇总一下 2026 看过的书，明天汇总电影 2026 年看过的书 https://r.slax.com/b/03b702e6-5dda-4706-b2b6-caf2a9059af9</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/checklists/not-to-do/</id>
-    <title>不为清单</title>
-    <link href="https://wulujia.com/checklists/not-to-do/"/>
-    <updated>2026-12-17T11:16:32+08:00</updated>
-    <published>2026-12-17T11:16:32+08:00</published>
-    <summary>不盲从 ：保持独立思考，不管是谁说的，都动脑子想想。 不自大 ：尽量搞清楚自己的能力圈，不冒进，不自以为是。 不急于求成 ：慢一点就慢一点，没什么的，也不用担心错过机会，会错过一般就是自己不懂，不用自怨自艾。 不跟品行不好的人合作 ：避开太复杂不好协作的人，尽量让合作简单一些，大家都简单，效率能高很多。 不作恶 ：比如侵犯用户隐私，比如攻击对手。没必要。 不赌 ：用很多投资人的话说，是不加杠杆。甚至可以延伸一下，不借钱。对我这样的个人或者小公司来说，这一条可以理解为，不要太冒险，不一把全押上去甚至透支了。 不造假 ：无论是财务上造假，或者数据上造假，或者是自己骗自己。 原文： 《不为清单》 ，2025 年 7 月</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/checklists/major-decisions/</id>
-    <title>重大事项决策清单</title>
-    <link href="https://wulujia.com/checklists/major-decisions/"/>
-    <updated>2026-12-17T11:16:32+08:00</updated>
-    <published>2026-12-17T11:16:32+08:00</published>
-    <summary>适用：代价高、难回头的单向门决定 前置：与 《不为清单》 不冲突 一、定问题 01. 问题 ：写清问题与目标，核实是真问题还是个人好恶，并与相关人确认一致 02. 胃口 ：写明最多愿意花多少钱、时间与精力 03. 标准 ：看方案之前，先写下 3–5 条评价标准 二、找方案 04. 调研 ：查一手事实，请教懂行的人，看同行与跨行业做法 05. 方案 ：至少列 3 个真正不同的方案，“什么都不做”单列作对照 06. 比较 ：按标准对比利弊与成本（富兰克林抵消法 / SWOT / 打分），选出首选；能先小步试，就先试 三、红队挑错（请没参与方案的人来问） 07. 动机 ：提方案的人有没有私利，是不是已经爱上了这个方案 08. 异议 ：有没有不同意见，是否被充分讨论，还是被压下了 09. 错觉 ：有没有被相似的成功案例、名气光环或已经投入的成本带偏 10. 数据 ：关键数字从哪来；如果一年后重做这个决定，会希望有什么数据，现在能不能补上 11. 预期 ：有没有过度乐观，低估了难度和对手反应；有没有过度保守，因为怕亏而错过好机会 四、留后路 12. 预案 ：假设已经失败，列 3 个死因，各写触发…</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
-  </entry>
-  <entry>
-    <id>https://wulujia.com/notes/sp-note-20261217-104527/</id>
-    <title>红皇后效应拼命跑才能原地</title>
-    <link href="https://wulujia.com/notes/sp-note-20261217-104527/"/>
-    <updated>2026-12-17T10:45:27+08:00</updated>
-    <published>2026-12-17T10:45:27+08:00</published>
-    <summary>红皇后效应指的是：对手也在进步，所以你必须不断进步，才能保住原来的位置。名字来自刘易斯·卡罗尔的《爱丽丝镜中奇遇》。红皇后对爱丽丝说：“你必须拼命跑，才能留在原地。” 生物学来源是1973 年，生物学家利·范·瓦伦提出这个概念。他研究化石记录后发现，物种存在的时间越长，并不会越安全。它们的灭绝风险大致不变。原因是捕食者、猎物和寄生虫也在同步进化。</summary>
-    <category term="资讯"/>
-    <author><name>Luca&#x27;s Blog</name></author>
   </entry>
 </feed>
