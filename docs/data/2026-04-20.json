@@ -1,0 +1,33 @@
+{
+ "date": "2026-04-20",
+ "items": [
+  {
+   "title": "一个覆盖中文互联网的 AI Agent 人格库",
+   "url": "https://wulujia.com/posts/agency-agents-repo/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "GitHub 上有个项目叫 agency-agents（https://github.com/msitarzewski/agency-agents），184 个 AI agent 人格档案，分二十多个部门：工程、设计、营销、销售、财务、产品、项目管理、测试、支持、空间计算。每个档案是一个 markdown，写清楚...",
+   "published": 1776655967,
+   "also": []
+  },
+  {
+   "title": "把 CLI 订阅变成 API",
+   "url": "https://wulujia.com/posts/cli-subscription-as-api/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "CLIProxyAPI 是一个 Go 写的本地代理服务器。它把 Gemini CLI、OpenAI Codex、Claude Code 这些需要 OAuth 登录的 CLI 工具，包装成 OpenAI / Gemini / Claude / Codex 兼容的 API 端点。 装上之后，Raycast、IDE 插...",
+   "published": 1776651742,
+   "also": []
+  },
+  {
+   "title": "OOM 杀死 NetworkManager 事件记录",
+   "url": "https://wulujia.com/posts/oom-kills-networkmanager/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "2026 年 4 月 19 日凌晨 00:06，luca-xm（RedmiBook Air 13，16GB 内存，4GB swap）上的 NetworkManager 意外退出，网络断开。 时间线 4 月 18 日全天，NetworkManager 日志显示 WiFi 连接在 CONNECTED_SITE 和 C...",
+   "published": 1776646026,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

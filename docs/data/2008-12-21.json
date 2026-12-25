@@ -1,0 +1,60 @@
+{
+ "date": "2008-12-21",
+ "items": [
+  {
+   "title": "libfetion短信通知与nagios整合",
+   "url": "https://wulujia.com/posts/blog-baiduhi-1fae7931/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "由于安装了nagios，就比较希望服务器出现状况的时候，我能够及时收到报警信息——飞信这时就是最好的选择了。 1、激活手机上的飞信 移动飞信下载地址：http://www.fetion.com.cn/，激活后，记住密码。 2、下载编译sendsms小程序 参见BLOG：http://blog.solrex.cn/...",
+   "published": 1229864460,
+   "also": []
+  },
+  {
+   "title": "nagios监控系统安装(1)",
+   "url": "https://wulujia.com/posts/blog-baiduhi-84f6033b/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "nagios http://www.nagios.org 完整的nagios中包含几个组成部分： 1、nagios软件本身，必须安装； 2、plugins，必须安装，是nagios用来监测远程主机运行状况的一系列小程序，安装后默认在/usr/local/nagios/libexec下； 3、npre，非必需，如果...",
+   "published": 1229864400,
+   "also": []
+  },
+  {
+   "title": "nagios监控系统安装(2)",
+   "url": "https://wulujia.com/posts/blog-baiduhi-b94edd54/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "6、设置监控报警 需要调整的文件包括： /usr/local/nagios/etc/objects/contacts.cfg /usr/local/nagios/etc/objects/commands.cfg a./usr/local/nagios/etc/objects/contacts.cfg 这里面是联系...",
+   "published": 1229864400,
+   "also": []
+  },
+  {
+   "title": "cacti监控系统安装",
+   "url": "https://wulujia.com/posts/blog-baiduhi-08637bec3c68/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "现在托管的服务器数量在增加，前段时间，已经不断出现各种由于系统管理水平不够，导致的服务器当机、系统不稳定等事件。 因此最近决定安装cacti和nagios这两套开源服务器监控的软件系统，对我们的服务器系统进行监控和报警。 cacti http://www.cacti.net/ 这里是精简的安装指南： http:/...",
+   "published": 1229864340,
+   "also": []
+  },
+  {
+   "title": "WEB服务器配置(nginx+php+mysql)",
+   "url": "https://wulujia.com/posts/blog-baiduhi-c6aba7ef/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "记录备忘，也供有需求的朋友参考，这篇主要是san@xfocus帮着配的:) 准备条件： apt-get install gcc libxml2-dev libmysql++-dev libpng12-dev autoconf libpcre3-dev make bzip2 libevent-dev patch –...",
+   "published": 1229864220,
+   "also": []
+  },
+  {
+   "title": "申音:给海归技术创业兄弟的九个忠告(zz)",
+   "url": "https://wulujia.com/posts/blog-baiduhi-072843a9/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "firewell推荐的一篇文章，很不错，存档多看几遍 :) 很长一段时间，我对国内IC设计产业的困境感到迷惑不解。 在这个产业里，聚集了中国最聪明的头脑（ 其中绝大多数是海归精英）。政府很舍得花钱支持，VC也很重视，有硅谷的成熟商业模式，又背靠全球最大的移动通信和消费电子市场。 但事实很悲哀，远在整个经济的冬天到...",
+   "published": 1229824080,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

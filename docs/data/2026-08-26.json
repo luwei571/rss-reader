@@ -1,0 +1,42 @@
+{
+ "date": "2026-08-26",
+ "items": [
+  {
+   "title": "Quickshell 是什么",
+   "url": "https://wulujia.com/posts/quickshell/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Linux 上做桌面部件的工具箱，官网 quickshell.org。状态栏、通知弹窗、锁屏、音量面板、壁纸切换器，这些东西用它来写。 它解决什么 上一篇讲 Hyprland 时提过，那种窗口管理器只管窗口怎么摆，状态栏、通知、锁屏都要另外找程序拼。常见的拼法是 Waybar 加 mako 加 hyprlock，...",
+   "published": 1787737426,
+   "also": []
+  },
+  {
+   "title": "Hyprland 是什么",
+   "url": "https://wulujia.com/posts/hyprland/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Linux 上的一个窗口管理器，官网 hypr.land。它决定窗口怎么摆、怎么切换、动画长什么样。 平铺 一般桌面上窗口是叠在一起的，像桌上摊开的一堆纸，你拖来拖去调整位置和大小。平铺是另一种摆法：窗口不重叠，自动铺满整个屏幕。开第一个窗口占满屏，开第二个屏幕自动一分为二，开第三个再分。 好处是不用手动拖窗口，...",
+   "published": 1787735909,
+   "also": []
+  },
+  {
+   "title": "备份公司邮箱的三种办法",
+   "url": "https://wulujia.com/posts/backup-work-email/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "企业微信邮箱、腾讯企业邮箱没有批量导出，备份要走 IMAP。三条路：Mac 邮件 App 导出 mbox、imapsync 搬到 Gmail、自己写脚本存本地，各自的好处和坑。",
+   "published": 1787735363,
+   "also": []
+  },
+  {
+   "title": "OpenAI–Hugging Face 事件主题",
+   "url": "https://wulujia.com/research/openai-huggingface-incident-2026-09/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "智能体越权事件专题：技术报告、METR 调查、Black Hat 演讲、JFrog 零日笔记、HF 交互回放收集，以及「像人与失控」解读。",
+   "published": 1787673600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

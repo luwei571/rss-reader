@@ -1,0 +1,24 @@
+{
+ "date": "2026-04-21",
+ "items": [
+  {
+   "title": "用 Slidev 做视频的方案",
+   "url": "https://wulujia.com/posts/slidev-markdown-to-video/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "方军发了一段文字： 内容用 markdown；画面用 slidev 制作，可以加兼容 vue 的网页效果；音频写在 slidev 的 speaker note 里，然后转成音频；slidev 自动播放，由音频往前推动，形成视频的感觉；录制视频用 obs（在 slidev 里写了 addon，一键驱动）。 我没完全...",
+   "published": 1776726695,
+   "also": []
+  },
+  {
+   "title": "让每个 AI 助手的对话都进我的记忆系统",
+   "url": "https://wulujia.com/posts/multi-agent-history-parser/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "我维护着一个叫 context 的个人上下文系统：一份中心 markdown，分发到 Claude Code、Codex CLI、Gemini CLI、OpenClaw 的配置路径里，保证同一个\"我\"在各个工具之间一致。 这个系统每天自动扫当天的对话，把我说过的偏好、决策、踩坑提炼到 OBSERVATIONS.m...",
+   "published": 1776725813,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

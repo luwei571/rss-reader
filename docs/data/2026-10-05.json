@@ -1,0 +1,15 @@
+{
+ "date": "2026-10-05",
+ "items": [
+  {
+   "title": "拆解一套利用 EtherHiding 的 macOS ClickFix 犯罪工具包",
+   "url": "https://wulujia.com/research/macos-clickfix-etherhiding-crimekit-2026-08/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "NetbyteSEC 2026 年 8 月 macOS 恶意软件分析的中文译本。受害者被假验证页骗着把命令粘进终端，后门从 Polygon 智能合约读取 C2，按指令投放 AMOS 窃密木马、XMRig 矿工或远程 shell。作者从链上交易还原出 21 次 C2 轮换和出资路径。附原文 25 张图和完整入侵指标。",
+   "published": 1791129600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

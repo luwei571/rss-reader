@@ -9,7 +9,25 @@
    "summary": "国外那几个 Git 仓库 + Cloudflare + Netlify 的组合，国内访问越来越抽风，有时候页面能打开但 Webhook 死活不通，构建状态转半天没反应而且用户访问也不友好。加上Makers 商业化不再按照次数计费后，我把手上的静态站部署到了 CNB 存代码、跑构建，帽子云托管页面。 ：代码在 CNB，页面在帽子云，国内访问稳，静态站免费。 不买服务器，不配 Nginx，不自己管证书。 CNB 上建个组织，再建仓库，比如 my-blog。 纯静态（HTML/CSS/JS）直接推根目录 index.html 就行。 用 Hexo / Vite / 其他框架，正常放源码，构建完再交给帽子云。 以…",
    "published": 1794727260,
    "also": []
+  },
+  {
+   "title": "创业笔记 973：不可忽视的网络安全",
+   "url": "https://wulujia.com/startupnotes/startup-note-973/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "考虑明天跟同事们讲讲信息安全，加上昨晚跟 xfocus 的几位老友小聚，也聊了些安全，稍微记一下大家的讨论。 安全面临的困境——之所以现在会被打成筛子，外部大环境的原因是： 漏洞大爆发 + 攻击大爆发。借助 AI 的漏洞发现、利用程序编写非",
+   "published": 1794712700,
+   "also": []
+  },
+  {
+   "title": "Mac 与 Linux 单机白名单 HIDS 选型",
+   "url": "https://wulujia.com/research/hids-allowlist/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "不依赖管理服务器、能按白名单拦截程序执行的开源主机防护工具，macOS 与 Linux 各有哪些选择，怎么上线。",
+   "published": 1794672000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:13:47+08:00"
+ "generated_at": "2026-12-25T13:27:51+08:00"
 }

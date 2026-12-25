@@ -18,7 +18,16 @@
    "summary": "本文介绍了免费获取英伟达API Key的方法。作者用两个手机注册了两个账号，在build.nvidia.com申请免费额度，可调用Minimax M2.7、GLM 5.1、GLM 4.7等主流大模型。这些模型参数量庞大，以往需本地高配硬件才能运行，如今通过云端免费调用，大幅降低了使用门槛。主要限制为每分钟40次请求。文中还提供了详细的JSON配置文件示例，指导用户快速完成API接入，适合想低成本体验大模型的开发者。",
    "published": 1784118459,
    "also": []
+  },
+  {
+   "title": "让 Mac 保持清醒：caffeinate",
+   "url": "https://wulujia.com/posts/caffeinate-keep-mac-awake/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "macOS 自带一个命令，caffeinate，给机器灌咖啡，不让它睡。跑长任务、下载大文件的时候用，不用去系统设置里改电源选项。 caffeinate 运行后 Mac 不睡眠。Ctrl+C 退出，恢复正常。 常用参数 屏幕常亮： caffeinate -d 默认只防系统睡眠，屏幕照样熄。加 -d，屏幕也一起保持...",
+   "published": 1784084040,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-25T13:27:51+08:00"
 }

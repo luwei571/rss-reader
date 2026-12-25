@@ -1,0 +1,24 @@
+{
+ "date": "2006-08-16",
+ "items": [
+  {
+   "title": "backup-manager的两个小问题",
+   "url": "https://wulujia.com/posts/blog-xfocus-2012/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "这两个问题都是出在用FTP备份文件的时候： 1、如果FTP的密码中含有特殊字符，需要用\"“进行转义，否则认证无法通过。例如密码“abcd@def”，就需要写成“abcd@def” 2、默认情况下它用ascii形式传文件，会导致备份文件出错，需要改脚本/usr/bin/backup-manager-upload，加...",
+   "published": 1155657600,
+   "also": []
+  },
+  {
+   "title": "什么是创新？",
+   "url": "https://wulujia.com/posts/blog-xfocus-2013/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "周日晚上给家里的台式机装了一个ubuntu 6.06，解一解长期没有linux桌面的馋。这一安装，发现ubuntu的一个很棒的创新！ 以往所有操作系统的安装，清一色的都是由光盘启动，进入安装界面，分区，根据提示一步步往下操作直至安装完毕，重启进入系统…… 可ubuntu不是，它的光盘也是一张liveCD，安装系统...",
+   "published": 1155657600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

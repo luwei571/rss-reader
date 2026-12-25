@@ -1,0 +1,78 @@
+{
+ "date": "2026-05-10",
+ "items": [
+  {
+   "title": "招 AI 同事还是给 AI 装本事",
+   "url": "https://wulujia.com/posts/hire-ai-or-install-skills/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "最近看到一个新产品 Moxt，官网上自己是这样介绍的： 一个 AI 原生的工作区。你的 AI 团队 7×24 小时工作、边干边学、和你一起协作。 来认识 momo——你的第一个 AI 队友。住在你的 Slack 里，认识你的团队，不用解释背景。 一个 momo 是另一个你。一队 momo，就是你 ×100。 简单...",
+   "published": 1778425412,
+   "also": []
+  },
+  {
+   "title": "Code Wiki：Google 给 GitHub 仓库自动生成的可交互 wiki",
+   "url": "https://wulujia.com/posts/google-code-wiki/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Google 在 2025 年 11 月推出了 Code Wiki，对着任意 GitHub 公开仓库自动生成持续同步的可交互文档站——架构图、类图、时序图，加一个用这份 wiki 当上下文的 Gemini chat。 用法：把 github.com/ / 换成 codewiki.google/...",
+   "published": 1778423700,
+   "also": []
+  },
+  {
+   "title": "eval 是什么，sgai.md 怎么做",
+   "url": "https://wulujia.com/posts/evals-101-and-sgai/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "只要产品里嵌了 AI，就一定要做 evals。这是过去两个月在 sgai.md（新加坡 AI 战略观察站）上踩坑总结出来的判断。 eval 是什么 eval = 评估测试。给 AI 输出和数据完整性写的回归测试，但和单元测试不是一回事。 单元测试测的是「函数给定输入，输出是不是这个值」——确定性的。 eval 测...",
+   "published": 1778421600,
+   "also": []
+  },
+  {
+   "title": "选朴素的工具",
+   "url": "https://wulujia.com/posts/choose-plain-tools/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "我有几次换工具丢过信息，例如： 百度的博客关了。我没备份，写过的一些文字没了。 放弃 Notion。里面组织良好的一些内容导出没那么方便，干脆断舍离。 后来我选工具，有些偏执。我把工具分成三层，每层规则不一样。 一、底层：纸笔和纯文本 这层最要紧，要非常慎重，选长时间不变的东西。反而越朴素越简单，越有生命力。 我...",
+   "published": 1778418764,
+   "also": []
+  },
+  {
+   "title": "Warp 文档站的 agent 工作流",
+   "url": "https://wulujia.com/posts/warp-docs-agent-workflow/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Warp 开源了文档站 docs.warp.dev 的源码，里面有一整套用 AI agent 维护文档的工作流：25 个 skill、规则、模板、参考资料。逐项拆开看它怎么组织。",
+   "published": 1778418301,
+   "also": []
+  },
+  {
+   "title": "为下一代模型做产品",
+   "url": "https://wulujia.com/posts/building-for-next-model/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Claude Code 负责人 Boris Cherny 在红杉的访谈整理：Claude Code 怎么意外做出来、他现在怎么工作、为什么要为下一代模型而不是当前模型做产品。",
+   "published": 1778408651,
+   "also": []
+  },
+  {
+   "title": "把 AI 推广做成产品",
+   "url": "https://wulujia.com/posts/ai-adoption-as-product/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Delight.ai 的 John Kim 怎么在公司内部推广 AI：token 使用排行榜、AI quests、让营销团队两天做出能收款的周边商店。整理自 How I AI 访谈。",
+   "published": 1778385708,
+   "also": []
+  },
+  {
+   "title": "我的 VO2max 五年走势",
+   "url": "https://wulujia.com/posts/my-vo2max-five-years/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "5 月初导出了 Apple Health 全部数据做了一次分析。其中 VO2max 这一项从 2021-01 记到 2026-04，132 次测量。我今年 49 岁。 数据 按月平均： 时间 月均 备注 2021-01 41.7 开始记录 2023-10 45.6（峰值 47.2） 第一次冲到 Excellent...",
+   "published": 1778378273,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

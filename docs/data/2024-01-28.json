@@ -1,0 +1,15 @@
+{
+ "date": "2024-01-28",
+ "items": [
+  {
+   "title": "英文版 Debian 安装 ibus-libpinyin",
+   "url": "https://wulujia.com/posts/debian-install-ibus-pinyin/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "安装拼音输入法 apt-get install ibus-libpinyin 设置中文 locales dpkg-reconfigure locales 然后到 Keyboard 里看看，应该有 Chinese 选项了。在退出重新登录后，Win + Space 应该就可以切换输入法了。",
+   "published": 1706404140,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

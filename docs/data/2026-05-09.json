@@ -1,0 +1,15 @@
+{
+ "date": "2026-05-09",
+ "items": [
+  {
+   "title": "顺着一封 DMARC 报告，学一下邮件认证三件套",
+   "url": "https://wulujia.com/posts/dmarc-report-slax-email-audit/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "slax.com 的客服邮箱每天会收到几封 DMARC Aggregate Report，发件人是 dmarcreport@microsoft.com，附件是几百字节的 zip，里面是 XML。我之前从来不开。今天问了 Nix 一下这是什么，顺着学了一遍邮件认证三件套：SPF、DKIM、DMARC。 SPF SP...",
+   "published": 1778339936,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

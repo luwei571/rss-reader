@@ -1,0 +1,15 @@
+{
+ "date": "2005-09-12",
+ "items": [
+  {
+   "title": "又见后门",
+   "url": "https://wulujia.com/posts/blog-xfocus-1280/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "前些天一位朋友的 Linux 主机上说有个莫名其妙的 inetd 进程，开了 21000 端口，让我看看。 简单检查了一下，发现是个用 perl 脚本写的后门，叫 Telnet-like Standard Daemon，但实际上是这个骇客不留神把后门给搁临时目录下，才知道是它。 它的麻烦在于两个地方： 1、“$0...",
+   "published": 1126454400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

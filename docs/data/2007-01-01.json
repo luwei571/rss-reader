@@ -1,0 +1,24 @@
+{
+ "date": "2007-01-01",
+ "items": [
+  {
+   "title": "UPX压缩时可能会导致资源图标丢失的解决方法",
+   "url": "https://wulujia.com/posts/blog-xfocus-2375/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "UPX是一款绝佳的压缩软件，通常用于发布软件前的压缩，可以让生成的软件更小。 昨天在用UPX压缩X影音2.1.6时，却意外地发现，压缩完毕后，内置的资源图标就没掉了，一时有些发蒙。 刚刚看了看参数，原来UPX有个–compress-icons=0的参数，表示不压缩图标，所以，这个版本X影音绿色版，就用了： upx...",
+   "published": 1167580800,
+   "also": []
+  },
+  {
+   "title": "X影音2.1.6简体中文版元旦放送，恭祝大家新年快乐",
+   "url": "https://wulujia.com/posts/blog-xfocus-2373/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "感谢朋友们的支持 😁 感谢ws、anonymous的编码，感谢kuya的UI设计，感谢zw的安装脚本及测试 一、X影音简介 X影音是一款全内置轻量化的媒体播放工具，在MPC和MPlayer基础上开发。仅仅5M的安装文件，即可实现全功能、高质量的多媒体播放功能。 1、全格式支持 - 支持绝大部分主流媒体格式，包括但...",
+   "published": 1167580800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

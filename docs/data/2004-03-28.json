@@ -1,0 +1,15 @@
+{
+ "date": "2004-03-28",
+ "items": [
+  {
+   "title": "vi技巧收藏",
+   "url": "https://wulujia.com/posts/blog-xfocus-36/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "把文件内容反转,从第1行开始，每一行依次放在文件的开头处:g/^/m0 在整个文件中替换特定字符串:%s/old_word/new_word/g 在文本前加同样的字符:%s/^/要加的内容/g 在文本后加同样的字符:%s/$/要加的内容/g 删除从当前行开始到最后一行的所有内容:.,$d 去掉文件中的\"^M\"等控...",
+   "published": 1080403200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

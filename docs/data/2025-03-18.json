@@ -1,0 +1,24 @@
+{
+ "date": "2025-03-18",
+ "items": [
+  {
+   "title": "很会提供情绪价值的习惯养成 App 是什么样的",
+   "url": "https://wulujia.com/posts/emotional-habit-app/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "养成习惯很难 [吐] 但如果有一只猫咪天天鼓励（敦促）你 [旺柴] 有一群朋友每天夸夸你 [坏笑] 有一伙人一起坚持一个目标 [加油] 偶尔没做到了还有猫猫安慰“我等你” [害羞] 阁下又当如何应对？[让我看看] 敲敲app的使用方法很简单： 立个小目标。如果一时没有线索，可以看看习惯小灵感。站立1分钟，放下二郎...",
+   "published": 1742299704,
+   "also": []
+  },
+  {
+   "title": "Mac 下开启 sshd 登录后马上断开连接的一种可能",
+   "url": "https://wulujia.com/posts/mac-sshd-instant-disconnect-fix/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "如果\"共享 → 远程登录\"里选择了\"只允许这些用户…\"，系统会用 com.apple.access_ssh 做白名单。不在组里就会被 PAM 拒绝。 # 查看是否在白名单组 dseditgroup -o checkmember -m \"$USER\" com.apple.access_ssh # 不在的话加入（需要...",
+   "published": 1742296500,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

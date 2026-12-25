@@ -1,0 +1,15 @@
+{
+ "date": "2004-05-20",
+ "items": [
+  {
+   "title": "阻止软件包在Debian下升级",
+   "url": "https://wulujia.com/posts/blog-xfocus-41/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "图新鲜，用了debian的unstable，结果fcitx的2.0.2-1版本似乎有问题，和firefox、gaim的配合总是会出错，只好装回2.0.1的。 为了让fcitx在后续的upgrade中不升级，需要这么一条命令： risker:/home/aa# echo fcitx hold|dpkg –set-s...",
+   "published": 1084982400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

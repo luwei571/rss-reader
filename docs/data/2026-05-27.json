@@ -2,6 +2,15 @@
  "date": "2026-05-27",
  "items": [
   {
+   "title": "Apple Watch 九年数据让我盯上三件事",
+   "url": "https://wulujia.com/posts/ai-analyze-apple-watch-data/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "把 Apple Watch 九年健康数据导出来让 Claude 跑脚本分析，盯上三件事：阻塞性睡眠呼吸暂停要重新用 CPAP、HRV 偏低、VO2max 在跌。数据怎么导、怎么切。",
+   "published": 1779864833,
+   "also": []
+  },
+  {
    "title": "Windows下自动备份MYSQL脚本",
    "url": "https://www.renhuali.cn/journals/8",
    "source": "华立博客",
@@ -9,7 +18,16 @@
    "summary": "针对宝塔面板自动备份数据库无法恢复的问题，本文提供了一套Windows环境下的MySQL自动备份方案。作者编写批处理脚本并配合计划任务，实现定时备份。脚本支持自定义数据库账号、备份路径及保留天数，通过mysqldump导出SQL后自动压缩为ZIP并删除原文件，同时按设定天数自动清理过期备份，兼顾数据安全与存储空间优化。",
    "published": 1779850500,
    "also": []
+  },
+  {
+   "title": "创业笔记 943：小鹅通重启上市",
+   "url": "https://wulujia.com/startupnotes/startup-note-943/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "小鹅通重启上市，我看到的一些信息： IFRS 口径继续亏损，但经调整净利润 1.07 亿，还是挺不错的。不过 2023 转正，2024 高点，2025 不错但质量变差。 他们拆了 VIE，效率很高。也感慨一下，创业者不容易，环境变，就得花成",
+   "published": 1779843006,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-25T13:27:51+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2007-02-19",
+ "items": [
+  {
+   "title": "无论如何不要拿服务器当测试机",
+   "url": "https://wulujia.com/posts/blog-xfocus-2481/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "年后有个小项目中用得上，所以今晚折腾着一个watchdog程序，简单看了看帮助文件以及配置文件的格式，很是简单明了，懒得开虚拟机，就直接登陆到公司的WEB服务器上测试，先是apt-get install watchdog安装，它问是否要自启动，随手点了个Y，谁知道刚调整完配置文件，一运行/etc/init.d/w...",
+   "published": 1171814400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

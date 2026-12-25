@@ -18,7 +18,25 @@
    "summary": "本文详细记录了在Altare容器中透传配置宝塔Web服务的完整流程。基于Debian 13系统，首先设置容器为从不暂停，并安装wget、unzip等缺失组件。随后执行脚本安装宝塔面板，接着部署frp客户端，通过编写frpc.toml配置实现内网穿透，将宝塔面板与沙箱SSH端口映射至公网。最终通过公网IP和映射端口成功访问宝塔，并在SSH中借助sudo bt命令完成面板管理。",
    "published": 1795749667,
    "also": []
+  },
+  {
+   "title": "万兴科技四年财报：买量撑住收入，AI 推高成本",
+   "url": "https://wulujia.com/research/wondershare-financials-2022-2026/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "万兴科技营业收入从 2022 年 11.80 亿元升到 2025 年 15.33 亿元，2024 年起连续亏损。本页用 2022–2026 年的年报、半年报和三季报，分析收入、买量效率、AI 成本和产品停服记录。",
+   "published": 1795708800,
+   "also": []
+  },
+  {
+   "title": "墨水屏阅读器与 iPad Pro 纳米纹理版护眼对比",
+   "url": "https://wulujia.com/research/eink-vs-ipad-pro-eye-health/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "对比墨水屏阅读器与最新款 iPad Pro（M4 / M5 纳米纹理玻璃版）长时间读电子书时的眼部负担，按干眼症、近视、老花与频闪敏感拆分临床与实测证据，区分墨水屏的物理优势与营销夸大。",
+   "published": 1795708800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:17:53+08:00"
+ "generated_at": "2026-12-25T13:27:51+08:00"
 }

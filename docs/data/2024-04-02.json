@@ -1,0 +1,15 @@
+{
+ "date": "2024-04-02",
+ "items": [
+  {
+   "title": "关于 xz backdoor 的观点",
+   "url": "https://wulujia.com/posts/xz-backdoor-thoughts/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "一位自称 Jia Tan 的开发者，花了三年时间，取得开源软件 xz 社区信任，谨慎地植入了一个后门，可以让攻击者无需账号也能通过 sshd 进入系统。如果成功，大多数 Linux 系统（也就是大多数公司的服务器使用的操作系统）都会受到影响。 最后功亏一篑——因为程序没写好，系统资源占用过高，被一位认真的工程师分...",
+   "published": 1712069476,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

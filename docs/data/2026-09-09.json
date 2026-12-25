@@ -1,0 +1,51 @@
+{
+ "date": "2026-09-09",
+ "items": [
+  {
+   "title": "创业笔记 965：牌桌现在的意义",
+   "url": "https://wulujia.com/startupnotes/startup-note-965/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "昨天基于 Claude 官方的文档，整理了一篇：AI 写代码快了，产品迭代还慢，怎么办？ https://wulujia.com/posts/20260909-ai-native-sdlc/ 今天和朋友探讨，也提到了：",
+   "published": 1788966772,
+   "also": []
+  },
+  {
+   "title": "创业笔记 964：本职工作与向前一步",
+   "url": "https://wulujia.com/startupnotes/startup-note-964/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "AI 来了，岗位之间的界限越来越模糊。产品、运营、研发、设计之间，似乎绝对不可逾越的门槛消失了。这种情况下，此前我很强调，请大家做到的“向前一步”，往往就没那么难了。 但这里有必要提醒一句：向前一步的前提，是做好自己本职工作。 我在不同组织",
+   "published": 1788966772,
+   "also": []
+  },
+  {
+   "title": "创业笔记 963：优惠券",
+   "url": "https://wulujia.com/startupnotes/startup-note-963/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "前些天 Eatventure 做运营活动，给用户发线下实体优惠券，比如星巴克的优惠券之类的。通常也就是一串字符，输入商家的 APP 就可以兑换为现金。 最开始，同事的实现是：将这个优惠券发放到用户的 inbox，给一个消息通知，用户打开通知",
+   "published": 1788966772,
+   "also": []
+  },
+  {
+   "title": "VPS 从 NixOS 迁出后，我会选 Debian",
+   "url": "https://wulujia.com/posts/20260909-nixos-server-debian/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "我有一些服务放在虚拟主机上，以前一直跑 NixOS。最近我把 NixOS desktop 都删掉了，服务器上的 NixOS 还在，但我已经不再每天碰它。 NixOS 的配置能进 Git，换机器能重建，升级和回滚也有边界。服务多、机器多、配置经常改时，这一套很有用。 我现在的 VPS 规模不大，服务也相对稳定。上服...",
+   "published": 1788920832,
+   "also": []
+  },
+  {
+   "title": "AI 写代码快了，产品迭代还慢，怎么办？",
+   "url": "https://wulujia.com/posts/20260909-ai-native-sdlc/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "AI 写代码快了，需求、审查和发布仍会拖慢产品迭代。用六阶段产出串起开发流程，补充项目规则、代码审查和 eval 的做法。",
+   "published": 1788910757,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

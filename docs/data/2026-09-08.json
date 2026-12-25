@@ -1,0 +1,51 @@
+{
+ "date": "2026-09-08",
+ "items": [
+  {
+   "title": "TeamAI：给 AI 编程工具加一层团队协作",
+   "url": "https://wulujia.com/posts/20260908-teamai-cli/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "腾讯开源的 TeamAI 用 Git 和 MR 同步 Claude Code、Codex 等工具的 skills、rules、hooks、MCP 和团队经验；本文整理能力、安装方式与风险。",
+   "published": 1788842185,
+   "also": []
+  },
+  {
+   "title": "Bark 是什么：给 iPhone 推自定义通知的极简通道",
+   "url": "https://wulujia.com/posts/bark-ios-push/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "开源 App + 可选自建后端，用一条 HTTP 请求把消息打到系统通知栏。对「AI agent 跑完任务提醒我」这种场景，往往比钉钉/飞书/Telegram 机器人更短、更贴锁屏。 iOS only HTTP → APNs 开源 + 免费 接收端是 Bark App（系统推送） 你发请求，后端转苹果推送 App...",
+   "published": 1788838791,
+   "also": []
+  },
+  {
+   "title": "创业笔记 962：激进",
+   "url": "https://wulujia.com/startupnotes/startup-note-962/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "写这篇的导火索有二： 今天 Shotgun 分享了一些他在硅谷的见闻感受，正好我昨晚回顾，前几天在公司里推动一些工作时，好像有些着急。 在推上看到有人说：Anthropic has a ~20-person internal team th",
+   "published": 1788836812,
+   "also": []
+  },
+  {
+   "title": "Lenny 播客半年 AI 实践调研",
+   "url": "https://wulujia.com/research/lenny-podcast-ai-2026-09/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Lenny’s Podcast 2026 年 3 月到 9 月 30 期访谈里，美国公司怎么用 AI 提效、改组织、把 AI 放进日常流程、挣钱、做产品和增长。按五个问题归纳，附六个分歧和 30 期一览，每条结论钉到嘉宾和 YouTube 时间点。",
+   "published": 1788796800,
+   "also": []
+  },
+  {
+   "title": "怎么给 dsh 写插件",
+   "url": "https://wulujia.com/research/dsh-plugin-guide/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "研究 dsh（DeepSeek Harness）的插件机制：一个插件就是四个导出加 package.json 里的一个字段，profile 是一摞补丁，一次工具调用有四个可以挂进去的口子。附一个 427 行、零依赖、真机跑通的示例插件。",
+   "published": 1788796800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

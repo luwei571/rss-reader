@@ -1,0 +1,15 @@
+{
+ "date": "2006-12-24",
+ "items": [
+  {
+   "title": "MPlayer中的电影文件合并功能",
+   "url": "https://wulujia.com/posts/blog-xfocus-2364/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "在MPlayer中有一个mencoder.exe，可以用来合并多个影片，今天拍下的几个片子，就用上了，命令行如下（记着备忘，省得将来再查）： mencoder -oac pcm -ovc copy -idx -o output.mov 1.mov 2.mov 3.mov",
+   "published": 1166889600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

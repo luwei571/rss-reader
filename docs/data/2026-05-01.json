@@ -1,0 +1,24 @@
+{
+ "date": "2026-05-01",
+ "items": [
+  {
+   "title": "browser-use 团队又出了一个东西，叫 bux",
+   "url": "https://wulujia.com/posts/bux-browser-use-box/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "browser-use 团队最近又放了一个新项目：bux，全名 Browser Use Box。 它解决的问题很具体：现在所有 AI 助手都绑在你设备上，合上电脑就死。bux 把 Claude Code 加一个真实 Chromium 浏览器，再加一个 Telegram 机器人，打包成一条安装脚本，扔到任何一台 5...",
+   "published": 1777602672,
+   "also": []
+  },
+  {
+   "title": "GitNexus 这类工具，大概率不需要",
+   "url": "https://wulujia.com/posts/gitnexus-impression/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "看了一下 GitNexus，一个把代码仓库索引成知识图谱、再通过 MCP 喂给 Claude Code / Cursor / Codex 的工具。 它解决的是一个具体的人的具体问题：写大型项目的工程师，让 AI 帮忙改代码时，经常遇到 AI 改了 A 函数、没注意到 B、C、D 也调用它。一次小改动，跑起来三处崩...",
+   "published": 1777590775,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

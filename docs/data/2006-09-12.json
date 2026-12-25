@@ -1,0 +1,24 @@
+{
+ "date": "2006-09-12",
+ "items": [
+  {
+   "title": "如何开启Apache的SSI支持",
+   "url": "https://wulujia.com/posts/blog-xfocus-2076/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "昨天晚上为killer装一个slim-cms，因为是shtml，需要SSI（Server Side Includes）支持，一开始只是简单地加了两句： AddType text/html .shtml AddHandler server-parsed .shtml 却发现服务器怎么也解释不了.shtml文件，搜索...",
+   "published": 1157990400,
+   "also": []
+  },
+  {
+   "title": "遭遇skype spam",
+   "url": "https://wulujia.com/posts/blog-xfocus-2073/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "上午一上班，随机器自启动的gtalk、msn、qq、skype和飞鸽传书都开起来了（现在居然是一个都不能少了……），可是平时很清静的skype今天居然异常火爆，弹出无数“会议”对话框来，粗略统计一下，三分钟内弹出的这种spam已经超过15条了。 上次在coolc他们的QQ群里，腾讯的安全人员说：“QQ遇到过的问题...",
+   "published": 1157990400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

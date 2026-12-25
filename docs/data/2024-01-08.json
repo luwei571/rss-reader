@@ -1,0 +1,15 @@
+{
+ "date": "2024-01-08",
+ "items": [
+  {
+   "title": "VS Code Commit 中文名乱码",
+   "url": "https://wulujia.com/posts/vscode-commit-chinese-encoding/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Mac 和 Linux 下用 VS Code，中文文件名在 Commit 到 Github 时会乱码。解决方法： git config --global core.quotepath false",
+   "published": 1704718920,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

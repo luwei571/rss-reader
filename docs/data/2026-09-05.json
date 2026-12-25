@@ -1,0 +1,51 @@
+{
+ "date": "2026-09-05",
+ "items": [
+  {
+   "title": "从 Omarchy 截图，贴进远程 Mac 上的 herdr",
+   "url": "https://wulujia.com/posts/omarchy-screenshot-remote-herdr/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "问题 我的日常是：坐在 Linux（Omarchy）前面，ssh 到 Mac，在 Mac 上跑 herdr，里面开 Claude Code / Codex。 在 Linux 上截图，想贴给 agent 看，贴不过去。没有报错，没有 [Image #1]，什么都没发生。 原因 SSH 只传文字。截图在 Linux ...",
+   "published": 1788607525,
+   "also": []
+  },
+  {
+   "title": "Omarchy 触摸板滚动加速",
+   "url": "https://wulujia.com/posts/omarchy-touchpad-scroll-acceleration/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "在 ThinkPad 上跑 Omarchy，触摸板滚动一直比 Mac 慢而平：手指快慢不同，页面走的距离都差不多。今天让 AI 查了一下，原因和改法都很短。 原因 Hyprland 把触摸板交给 libinput 处理。libinput 默认只给鼠标指针做加速，双指滚动是线性的，手指走多少页面走多少。Omarch...",
+   "published": 1788597698,
+   "also": []
+  },
+  {
+   "title": "Crunchbase 深度调研",
+   "url": "https://wulujia.com/research/crunchbase/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Crunchbase 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。累计融资 $106.5M，收入约 $40M，2025 年转向预测型公司情报，2026 年推出 MCP。资料截至 2026 年 9 月。",
+   "published": 1788537600,
+   "also": []
+  },
+  {
+   "title": "Product Hunt 深度调研",
+   "url": "https://wulujia.com/research/product-hunt/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Product Hunt 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。2016 年约 2000 万美元卖给 AngelList，2023 年裁员六成，现在从发布日投票榜转向产品评价与发现。资料截至 2026 年 9 月。",
+   "published": 1788537600,
+   "also": []
+  },
+  {
+   "title": "TechCrunch 深度调研",
+   "url": "https://wulujia.com/research/techcrunch/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "TechCrunch 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。2005 年创办，2010 年约 2500 万美元卖给 AOL，2025 年 Yahoo 转手给私募 Regent，关订阅、裁欧洲团队、加码 Disrupt 活动。资料截至 2026 年 9 月。",
+   "published": 1788537600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:27:51+08:00"
+}

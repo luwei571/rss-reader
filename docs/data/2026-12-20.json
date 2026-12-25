@@ -9,7 +9,88 @@
    "summary": "微语这个东西我在很多博客都看到了，有的叫微语有的叫朋友圈也有叫碎碎念，我自己的博客故事主题就自带这个功能。 Typecho本身并没有这个功能只有部分主题自带这个功能，我就开发了这个插件通过单页加 [weiyu]短代码渲染实现前台访问。 最初我做的版本是采用分类+文章的形式，就是创建一个分类然后在插件设置里面将这个分类选为微语，然后这个分类所发的文章就变成微语显示。 如果采用这种方式会出现很大的问题，有的主题侧边栏有最新文章微语就会出现在那里因为没有标题就会很难看，还有就是微语也会被RSS订阅源收录每次都需要手动取消【允许在聚合中出现】。 后来我借鉴了我主题里微语的旧方法，在插件设置里面来填写微语，每行一条，格式：日期|正文，追加新行自动排到最上面。日期解析失败、空行、无竖线跳过。 示例：2026-12-20|今天天气不错，出去走了走。 插件设置里面还支持每页显示微语数量和是否关闭分页，如果关闭分页在一定数量后新的微语会替换旧的微语。",
    "published": 1797775894,
    "also": []
+  },
+  {
+   "title": "刚刚一瞬间的太阳和云好好看",
+   "url": "https://wulujia.com/notes/sp-note-20261220-150125/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "刚刚一瞬间的太阳和云好好看",
+   "published": 1797750085,
+   "also": []
+  },
+  {
+   "title": "退订Claude转用Codex和Gemi",
+   "url": "https://wulujia.com/notes/sp-note-20261220-142807/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "准备把 Claude 先退订了，现在 Codex 和 Gemini 其实还蛮够用的，就不受那鸟气了。",
+   "published": 1797748087,
+   "also": []
+  },
+  {
+   "title": "安全日清单",
+   "url": "https://wulujia.com/checklists/security-day/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "适用：30 到 200 人的小团队；设备：手机、笔记本、公司 SaaS；用时 2 到 3 小时 用法：每人做“所有人”一节，再做自己岗位的一节。标了“必做”的当天做完，做不完的当面告诉负责人 2025 到 2026 年的几起公开大案，入口都是人： Bybit 从一台开发者电脑上运行的恶意程序开始， 币安 从一台 DevOps 笔记本开始，新加坡假高管案从一条 WhatsApp 消息开始。 每一条是一个操作，写了在哪里点或敲什么命令。清查只在系统里做：发现问题当场删、当场改。不把密码、管理员名单、权限分布抄到纸上、文档或群里，这类记录一旦泄露，就是一张现成的攻击地图。 菜单路径以 2026 年 11 月的 iOS、macOS、Windows 和各产品网页版为准。版本不同时，在设置里搜关键词。 一、所有人 1.1 手机和电脑 手机和电脑装上系统更新，打开自动更新。 （必做） iPhone： 设置 → 通用 → 软件更新 → 自动更新 。Mac： 系统设置 → 通用 → 软件更新 。Windows： 设置 → Windows 更新 。 浏览器、WhatsApp、微信、会议软件更新到最新。 （…",
+   "published": 1797738439,
+   "also": []
+  },
+  {
+   "title": "CSA Cyber Essentials 标志（2025 年 4 月第二版）全部条款中文版",
+   "url": "https://wulujia.com/research/csa-cyber-essentials-2025/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "新加坡网络安全局 Cyber Essentials 标志第二版的全部 75 条条款中文版，标出 46 条要求和 29 条建议，附云、OT、AI 补充条款、认证范围、流程和资助。",
+   "published": 1797696000,
+   "also": []
+  },
+  {
+   "title": "FallibleInc 开发者安全清单：60 条中文版",
+   "url": "https://wulujia.com/research/fallibleinc-developer-security-checklist/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "FallibleInc Security Guide for Developers 安全清单全部 60 条的中文版，按原分组排成上线前核对表，过时条目附现状注和出处。",
+   "published": 1797696000,
+   "also": []
+  },
+  {
+   "title": "NCSC 小组织网络安全指南和防钓鱼四层防御：中文全文整理",
+   "url": "https://wulujia.com/research/ncsc-small-org-phishing-2026/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "英国 NCSC 小组织网络安全指南（2026-04-09）六页和防钓鱼指南四层防御的中文全文整理，动作项做成可勾选清单。",
+   "published": 1797696000,
+   "also": []
+  },
+  {
+   "title": "Reddit 与 Google AI 搜索：流量去了哪里",
+   "url": "https://wulujia.com/research/reddit-google-ai-search-traffic/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Reddit CEO 说 Google AI Mode 不带流量。梳理背景、他此前的说法、点击实验和同类公司的财报，判断这句话对不对。",
+   "published": 1797696000,
+   "also": []
+  },
+  {
+   "title": "Boox Poke 7 / 7 Pro 国行版安装 Google 应用和第三方应用",
+   "url": "https://wulujia.com/research/boox-poke7-google-apps-2026-12/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "国行 Poke7 Pro 不 root，用 ADB 和 Aurora Store 装上 Google Keep、微信输入法并更新 Google Play 服务：Play 商店为什么打不开，Keep 为什么提示设备不兼容，以及具体步骤。",
+   "published": 1797696000,
+   "also": []
+  },
+  {
+   "title": "Cindy 与 Claude Projects 的对比",
+   "url": "https://wulujia.com/research/cindy-vs-claude-projects-2026-12/",
+   "source": "Luca's Blog",
+   "category": "资讯",
+   "summary": "Cindy 与新版 Projects 在运行位置、模型、费用、入口、多人使用、数据六个方面的逐项对比，以及公司的用法。",
+   "published": 1797696000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:13:47+08:00"
+ "generated_at": "2026-12-25T13:27:51+08:00"
 }
