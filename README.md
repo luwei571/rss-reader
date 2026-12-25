@@ -102,7 +102,9 @@ python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
 
 ## 自定义
 
-- 改站名/副标题/源：编辑 `sources.json`，本地 `python news.py` 后提交即可。
+- 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
+- **简单后台**：`https://<用户名>.github.io/rss-reader/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，Token 只存在浏览器 localStorage），即可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流。不用时点「清除本机 Token」。
+- 摘要长度：`sources.json` 里 `site.summary_limit`（默认 260 字），末尾的「查看全文 / 阅读全文 / Read more」等套话会自动去掉；抓取时还会给当天已收录条目补充更长摘要。
 - 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
 - 页面不设任何内部滚动条，侧栏和列表都随整页滚动，移动端自动变为单列（内容在上、侧栏在下）。

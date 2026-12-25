@@ -41,7 +41,7 @@ UA = (
 MAX_AGE_HOURS = 72        # 初次运行时忽略超过 72 小时的旧文章
 SEEN_DAYS = 30            # seen.json 保留天数
 TITLE_MEMORY_DAYS = 10    # 跨天标题查重窗口
-SUMMARY_LIMIT = 140       # 摘要最多保留的字符数
+SUMMARY_LIMIT = 260       # 摘要最多保留的字符数（可在 sources.json 的 site.summary_limit 覆盖）
 MAX_DAYS_SHOWN = 30       # 侧栏归档最多显示的日期数
 
 TRACKING_RE = re.compile(
@@ -109,6 +109,12 @@ def titles_similar(a: str, b: str) -> bool:
     return jac >= 0.62 or ratio >= 0.82
 
 
+TAIL_BOILERPLATE_RE = re.compile(
+    r"[\s\u3000]*(查看全文|阅读全文|阅读原文|查看原文|继续阅读|点击查看|全文阅读|Read more|Read More|Continue reading)"
+    r"[\s\u3000»›>…\.。!！]*$"
+)
+
+
 def clean_summary(entry, limit: int = SUMMARY_LIMIT) -> str:
     raw = entry.get("summary") or ""
     if not raw:
@@ -118,6 +124,11 @@ def clean_summary(entry, limit: int = SUMMARY_LIMIT) -> str:
     text = re.sub(r"<[^>]+>", " ", raw)
     text = html.unescape(text)
     text = re.sub(r"\s+", " ", text).strip()
+    for _ in range(3):  # 去掉末尾的「查看全文」之类套话
+        cleaned = TAIL_BOILERPLATE_RE.sub("", text)
+        if cleaned == text:
+            break
+        text = cleaned.strip()
     if len(text) > limit:
         text = text[:limit].rstrip() + "…"
     return text
@@ -177,6 +188,8 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
     ]
     seen_urls = seen.setdefault("urls", {})
     saved_titles = seen.setdefault("titles", [])
+    summary_limit = int((config.get("site") or {}).get("summary_limit", SUMMARY_LIMIT) or SUMMARY_LIMIT)
+    fresh_summaries = {}  # 本次抓到的每条 URL → 最新摘要（用于给当天已有条目补充更长摘要）
 
     day_path = DATA_DIR / f"{run_date}.json"
     day = load_json(day_path, {"date": run_date, "items": []})
@@ -198,6 +211,11 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
         if not entries:
             print(f"[warn] {name} 没有解析到条目")
             continue
+
+        for entry in entries:
+            link = (entry.get("link") or "").strip()
+            if link:
+                fresh_summaries[norm_url(link)] = clean_summary(entry, summary_limit)
 
         # 只取每个源当前最新的 limit 条：源顺序默认按发布时间倒序。
         # 这样同一天重复运行是幂等的——不会把更早的旧文回填进来，
@@ -243,7 +261,7 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
                 "url": link,
                 "source": name,
                 "category": category,
-                "summary": clean_summary(entry),
+                "summary": clean_summary(entry, summary_limit),
                 "published": int(pub),
                 "also": [],
             })
@@ -253,6 +271,16 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
             kept += 1
 
         print(f"[ok] {name}: 新增 {kept} 条")
+
+    # 当天已收录的条目：如果这次抓到的摘要更长（比如调大了 summary_limit），就顺手更新
+    refreshed = 0
+    for it in items:
+        better = fresh_summaries.get(norm_url(it.get("url", "")))
+        if better and len(better) > len(it.get("summary") or ""):
+            it["summary"] = better
+            refreshed += 1
+    if refreshed:
+        print(f"[ok] 摘要更新 {refreshed} 条")
 
     items.sort(key=lambda it: it.get("published", 0), reverse=True)
     day["items"] = items
@@ -379,6 +407,12 @@ def render_site(config) -> None:
     (DOCS / "static").mkdir(parents=True, exist_ok=True)
     (DOCS / "static" / "style.css").write_text(style, encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+
+    # 简单的订阅源管理后台（纯静态页，不链接在公开页面里，noindex）
+    admin_src = TEMPLATES / "admin.html"
+    if admin_src.exists():
+        (DOCS / "admin").mkdir(parents=True, exist_ok=True)
+        (DOCS / "admin" / "index.html").write_text(admin_src.read_text(encoding="utf-8"), encoding="utf-8")
 
     days = load_days()
     site = config.get("site", {})

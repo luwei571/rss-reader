@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>订阅源管理 · RSS 读报</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --bg: #f1f3f4;
+  --panel: #ffffff;
+  --line: #e4e6e9;
+  --line-soft: #f0f1f3;
+  --text: #202124;
+  --muted: #5f6368;
+  --faint: #80868b;
+  --blue: #1a73e8;
+  --blue-dark: #1558b0;
+  --blue-soft: #e8f0fe;
+  --red: #d93025;
+  --green: #188038;
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar { background: var(--panel); border-bottom: 1px solid var(--line); }
+.topbar-inner {
+  max-width: 1000px; margin: 0 auto; padding: 13px 20px;
+  display: flex; align-items: center; gap: 12px;
+}
+.brand { font-size: 21px; font-weight: 700; color: var(--blue); letter-spacing: .2px; }
+.brand:hover { text-decoration: none; }
+.brand-sep { width: 1px; height: 18px; background: var(--line); }
+.brand-sub { font-size: 13px; color: var(--muted); }
+.topbar-right { margin-left: auto; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 20px; display: grid; gap: 16px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px 22px;
+}
+.card h1 { margin: 0 0 12px; font-size: 16px; font-weight: 600; }
+.card h1 + h1 { margin-top: 22px; }
+.hint { margin: 8px 0 0; font-size: 12.5px; color: var(--faint); line-height: 1.7; }
+.hint code { background: #f1f3f4; border-radius: 4px; padding: 1px 5px; font-size: 12px; }
+label { display: block; font-size: 12.5px; color: var(--muted); }
+input {
+  display: block; width: 100%; height: 36px; margin-top: 4px; padding: 0 10px;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff;
+  color: var(--text); font: inherit; font-size: 13.5px; outline: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(26, 115, 232, .12); }
+input::placeholder { color: #bdc1c6; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin-bottom: 12px; }
+.grid2 + label { margin-top: 4px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  height: 36px; padding: 0 14px;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: #fff; color: var(--text); font: inherit; font-size: 13.5px;
+  cursor: pointer; white-space: nowrap;
+  transition: border-color .15s, color .15s, background-color .15s;
+}
+.btn:hover { border-color: #c9dcfb; background: #f5f9ff; color: var(--blue); text-decoration: none; }
+.btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 500; }
+.btn.primary:hover { background: var(--blue-dark); border-color: var(--blue-dark); color: #fff; }
+.btn.small { height: 32px; padding: 0 10px; font-size: 12.5px; }
+.btn.danger:hover { border-color: #f3c2bd; background: #fef1f0; color: var(--red); }
+.btn[disabled] { opacity: .55; pointer-events: none; }
+.status { font-size: 12.5px; color: var(--muted); }
+.status.ok { color: var(--green); }
+.status.err { color: var(--red); }
+.source-row {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 2.2fr) 100px 64px auto;
+  gap: 8px; align-items: end;
+  padding: 12px 0; border-top: 1px solid var(--line-soft);
+}
+.source-row:first-of-type { border-top: none; }
+.source-row label { min-width: 0; }
+.source-row .btn { height: 36px; }
+.source-head {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 2.2fr) 100px 64px auto;
+  gap: 8px; padding: 0 0 6px; font-size: 12px; color: var(--faint);
+}
+.footnote { margin: 14px 0 0; font-size: 12px; color: var(--faint); }
+@media (max-width: 720px) {
+  .wrap { padding: 12px; }
+  .card { padding: 16px; }
+  .grid2 { grid-template-columns: 1fr; }
+  .source-head { display: none; }
+  .source-row {
+    grid-template-columns: 1fr 1fr; gap: 8px 10px;
+    padding: 14px 0; border-top: 1px solid var(--line-soft);
+  }
+  .source-row label:nth-child(1) { grid-column: 1 / 2; }
+  .source-row label:nth-child(4) { grid-column: 2 / 3; }
+  .source-row label:nth-child(2), .source-row label:nth-child(3) { grid-column: 1 / -1; }
+  .source-row .btn { grid-column: 1 / -1; justify-self: start; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html">Reader</a>
+    <span class="brand-sep" aria-hidden="true"></span>
+    <span class="brand-sub">订阅源管理 · 仅自己用</span>
+    <span class="topbar-right"><a href="../index.html">返回阅读页</a></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h1>连接 GitHub 仓库</h1>
+    <p class="hint">这个后台没有服务器：它用你自己的 GitHub Token 调用 GitHub API，把修改直接提交到仓库里的 <code>sources.json</code>，再触发一次抓取工作流。Token 只保存在当前浏览器（localStorage），只会发送给 api.github.com。</p>
+    <div class="grid2" style="margin-top:12px">
+      <label>仓库 owner<input id="owner" placeholder="luwei571" autocomplete="off"></label>
+      <label>仓库名<input id="repo" placeholder="rss-reader" autocomplete="off"></label>
+    </div>
+    <label>GitHub Token（Fine-grained PAT）
+      <input id="token" type="password" placeholder="github_pat_…" autocomplete="off">
+    </label>
+    <p class="hint">建议新建 Fine-grained token，只授权这个仓库：<b>Contents: Read and write</b>、<b>Actions: Read and write</b>、<b>Metadata: Read-only</b>。</p>
+    <div class="row">
+      <button id="btn-connect" class="btn primary" type="button">保存并连接</button>
+      <a class="btn" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">新建 Token</a>
+      <button id="btn-forget" class="btn danger" type="button">清除本机 Token</button>
+      <span id="auth-status" class="status"></span>
+    </div>
+  </section>
+
+  <section class="card" id="editor-card" hidden>
+    <h1>站点设置</h1>
+    <div class="grid2">
+      <label>站名<input id="site-title"></label>
+      <label>副标题<input id="site-subtitle"></label>
+      <label>每页条数<input id="site-page-size" type="number" min="5" max="100" step="1"></label>
+      <label>摘要长度（字）<input id="site-summary-limit" type="number" min="60" max="600" step="10"></label>
+    </div>
+
+    <h1>订阅源</h1>
+    <p class="hint" style="margin-top:-4px">分类只是条目前的小标签（如 国内科技 / AI 前沿 / 海外科技 / 商业科技 / 软件工具）；每期条数指每次抓取最多取该源最新几条。</p>
+    <div class="source-head">
+      <span>来源名</span><span>RSS 地址</span><span>分类</span><span>每期条数</span><span></span>
+    </div>
+    <div id="sources"></div>
+
+    <div class="row">
+      <button id="btn-add" class="btn" type="button">+ 添加订阅源</button>
+      <button id="btn-save" class="btn primary" type="button">保存并立即更新</button>
+      <span id="save-status" class="status"></span>
+    </div>
+    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后 GitHub Pages 自动重建，1～2 分钟后阅读页生效。</p>
+  </section>
+</main>
+
+<script>
+(function () {
+  var KEY = "rssReaderAdmin";
+  var state = { owner: "luwei571", repo: "rss-reader", token: "", sha: null, config: null };
+  function $(id) { return document.getElementById(id); }
+
+  function setStatus(el, text, kind) {
+    el.textContent = text || "";
+    el.className = "status" + (kind ? " " + kind : "");
+  }
+
+  function loadSaved() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || "{}");
+      if (s.owner) state.owner = s.owner;
+      if (s.repo) state.repo = s.repo;
+      if (s.token) state.token = s.token;
+    } catch (e) {}
+    $("owner").value = state.owner;
+    $("repo").value = state.repo;
+    $("token").value = state.token;
+  }
+
+  function persist() {
+    localStorage.setItem(KEY, JSON.stringify({ owner: state.owner, repo: state.repo, token: state.token }));
+  }
+
+  function api(method, path, body) {
+    var headers = {
+      "Authorization": "Bearer " + state.token,
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28"
+    };
+    if (body) headers["Content-Type"] = "application/json";
+    return fetch("https://api.github.com" + path, {
+      method: method,
+      headers: headers,
+      body: body ? JSON.stringify(body) : undefined
+    }).then(function (res) {
+      return res.text().then(function (text) {
+        var data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (e) {}
+        if (!res.ok) {
+          var msg = (data && data.message) || ("HTTP " + res.status);
+          if (res.status === 401) msg = "Token 无效或已过期：" + msg;
+          if (res.status === 403) msg = "没有权限或触发限流：" + msg;
+          throw new Error(msg);
+        }
+        return data;
+      });
+    });
+  }
+
+  function b64encode(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = "";
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+
+  function b64decode(s) {
+    var bin = atob((s || "").replace(/\s/g, ""));
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder("utf-8").decode(bytes);
+  }
+
+  function repoPath() {
+    return "/repos/" + encodeURIComponent(state.owner) + "/" + encodeURIComponent(state.repo);
+  }
+
+  function sourceRow(src) {
+    var row = document.createElement("div");
+    row.className = "source-row";
+
+    function field(labelText, value, type, placeholder) {
+      var label = document.createElement("label");
+      label.textContent = labelText;
+      var input = document.createElement("input");
+      input.type = type || "text";
+      input.value = value === undefined || value === null ? "" : value;
+      if (placeholder) input.placeholder = placeholder;
+      label.appendChild(input);
+      row.appendChild(label);
+      return input;
+    }
+
+    field("来源名", src.name, "text", "例如 36氪");
+    field("RSS 地址", src.url, "url", "https://example.com/feed");
+    field("分类", src.category || "资讯", "text", "资讯");
+    field("每期条数", src.limit || 5, "number");
+    row.querySelector('input[type="number"]').min = "1";
+    row.querySelector('input[type="number"]').max = "30";
+
+    var del = document.createElement("button");
+    del.type = "button";
+    del.className = "btn small danger";
+    del.textContent = "删除";
+    del.addEventListener("click", function () {
+      if (confirm("确定删除这个订阅源？保存后生效。")) row.remove();
+    });
+    row.appendChild(del);
+    return row;
+  }
+
+  function renderEditor(cfg) {
+    state.config = cfg;
+    var site = cfg.site || {};
+    $("site-title").value = site.title || "";
+    $("site-subtitle").value = site.subtitle || "";
+    $("site-page-size").value = site.page_size || 20;
+    $("site-summary-limit").value = site.summary_limit || 260;
+    var box = $("sources");
+    box.innerHTML = "";
+    (cfg.sources || []).forEach(function (src) { box.appendChild(sourceRow(src)); });
+    $("editor-card").hidden = false;
+  }
+
+  async function connect() {
+    var el = $("auth-status");
+    state.owner = $("owner").value.trim();
+    state.repo = $("repo").value.trim();
+    state.token = $("token").value.trim();
+    if (!state.owner || !state.repo || !state.token) {
+      setStatus(el, "请填完整 owner / 仓库名 / Token", "err");
+      return;
+    }
+    persist();
+    setStatus(el, "正在验证 Token…");
+    try {
+      var me = await api("GET", "/user");
+      var repo = await api("GET", repoPath());
+      var file = await api("GET", repoPath() + "/contents/sources.json?ref=" + encodeURIComponent(repo.default_branch));
+      var cfg = JSON.parse(b64decode(file.content));
+      state.sha = file.sha;
+      renderEditor(cfg);
+      setStatus(el, "已连接 " + me.login + " · " + repo.full_name + "（" + repo.default_branch + "）", "ok");
+    } catch (err) {
+      setStatus(el, "连接失败：" + err.message, "err");
+    }
+  }
+
+  async function saveAndRun() {
+    var el = $("save-status");
+    var rows = Array.prototype.slice.call(document.querySelectorAll("#sources .source-row"));
+    var sources = [];
+    var seenNames = {};
+    for (var i = 0; i < rows.length; i++) {
+      var inputs = rows[i].querySelectorAll("input");
+      var name = inputs[0].value.trim();
+      var url = inputs[1].value.trim();
+      var category = inputs[2].value.trim() || "资讯";
+      var limit = parseInt(inputs[3].value, 10);
+      if (!name && !url) continue;
+      if (!name || !url) { setStatus(el, "第 " + (i + 1) + " 行：来源名和 RSS 地址都要填", "err"); return; }
+      if (!/^https?:\/\//i.test(url)) { setStatus(el, "「" + name + "」的 RSS 地址要以 http:// 或 https:// 开头", "err"); return; }
+      if (seenNames[name]) { setStatus(el, "来源名重复：" + name, "err"); return; }
+      seenNames[name] = true;
+      sources.push({ name: name, url: url, category: category, limit: isNaN(limit) ? 5 : Math.min(30, Math.max(1, limit)) });
+    }
+    if (!sources.length) { setStatus(el, "至少要保留一个订阅源", "err"); return; }
+
+    var oldSite = (state.config && state.config.site) || {};
+    var newCfg = {
+      site: {
+        title: $("site-title").value.trim() || "RSS 读报",
+        subtitle: $("site-subtitle").value.trim(),
+        base_url: oldSite.base_url || "",
+        page_size: Math.min(100, Math.max(5, parseInt($("site-page-size").value, 10) || 20)),
+        summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260))
+      },
+      sources: sources
+    };
+
+    var btn = $("btn-save");
+    btn.disabled = true;
+    try {
+      setStatus(el, "正在读取远端 sources.json…");
+      var cur = await api("GET", repoPath() + "/contents/sources.json?ref=main");
+      var content = JSON.stringify(newCfg, null, 2) + "\n";
+      setStatus(el, "正在提交到 GitHub…");
+      await api("PUT", repoPath() + "/contents/sources.json", {
+        message: "chore: 后台更新站点设置与订阅源",
+        content: b64encode(content),
+        sha: cur.sha,
+        branch: "main"
+      });
+      state.config = newCfg;
+      setStatus(el, "已提交，正在触发抓取工作流…");
+      await api("POST", repoPath() + "/actions/workflows/daily.yml/dispatches", { ref: "main" });
+      setStatus(el, "已保存并触发更新，约 1～2 分钟后阅读页生效。", "ok");
+    } catch (err) {
+      setStatus(el, "保存失败：" + err.message, "err");
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  loadSaved();
+  $("btn-connect").addEventListener("click", connect);
+  $("btn-forget").addEventListener("click", function () {
+    localStorage.removeItem(KEY);
+    state.token = "";
+    $("token").value = "";
+    $("editor-card").hidden = true;
+    setStatus($("auth-status"), "已清除本机保存的 Token", "ok");
+  });
+  $("btn-add").addEventListener("click", function () {
+    var row = sourceRow({ name: "", url: "", category: "资讯", limit: 5 });
+    $("sources").appendChild(row);
+    var first = row.querySelector("input");
+    if (first) first.focus();
+  });
+  $("btn-save").addEventListener("click", saveAndRun);
+
+  if (state.token) connect();
+})();
+</script>
+</body>
+</html>
