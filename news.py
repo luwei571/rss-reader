@@ -2053,7 +2053,12 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
         counts[it["source"]] = counts.get(it["source"], 0) + 1
 
     rows = []
-    for src in enabled_sources(config):
+    # 今天有更新（当日有条目）的源优先，其余保持配置顺序靠后
+    ordered_sources = sorted(
+        enumerate(enabled_sources(config)),
+        key=lambda pair: (0 if counts.get(pair[1]["name"], 0) > 0 else 1, pair[0]),
+    )
+    for _, src in ordered_sources:
         name = src["name"]
         c = counts.get(name, 0)
         cls = "feed-row has-items" if c else "feed-row"
@@ -2065,7 +2070,17 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
             f'<span class="feed-name">{esc(name)}</span>'
             f'<span class="feed-count">{c}</span></a></li>'
         )
-    feeds_html = "\n".join(rows)
+    feed_limit = 10
+    feeds_html = "\n".join(rows[:feed_limit]) if len(rows) > feed_limit else "\n".join(rows)
+    feeds_more = ""
+    if len(rows) > feed_limit:
+        rest_rows = "\n".join(rows[feed_limit:])
+        feeds_more = f"""      <details class="feed-more">
+        <summary><span class="feed-more-closed">展开其余 {len(rows) - feed_limit} 个源</span><span class="feed-more-open">收起</span></summary>
+        <ul class="feed-list">
+{rest_rows}
+        </ul>
+      </details>"""
 
     arch = []
     for d in all_days[:MAX_DAYS_SHOWN]:
@@ -2097,6 +2112,7 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
       <ul class="feed-list">
 {feeds_html}
       </ul>
+{feeds_more}
     </div>
     <div class="side-block" id="saved-views-block">
       <h2 class="side-title">我的关注</h2>
