@@ -1,313 +1,500 @@
 {
- "generated_at": "2026-12-25T19:23:15+08:00",
+ "generated_at": "2026-12-25T19:29:44+08:00",
+ "last_run": {
+  "date": "2026-12-25",
+  "started_at": "2026-12-25T19:29:14+08:00",
+  "finished_at": "2026-12-25T19:29:44+08:00",
+  "duration_ms": 30002,
+  "total": 22,
+  "ok": 22,
+  "empty": 0,
+  "failed": 0,
+  "new_items": 41
+ },
  "sources": {
   "少数派": {
    "name": "少数派",
    "url": "https://sspai.com/feed",
    "category": "国内科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:15+08:00",
+   "last_success_at": "2026-12-25T19:29:15+08:00",
+   "duration_ms": 1257,
+   "entries": 10,
+   "new_items": 2,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 2,
+     "entries": 10,
+     "ms": 1257
+    }
+   ]
   },
   "爱范儿": {
    "name": "爱范儿",
    "url": "https://www.ifanr.com/feed",
    "category": "国内科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:16+08:00",
+   "last_success_at": "2026-12-25T19:29:16+08:00",
+   "duration_ms": 1430,
+   "entries": 20,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 1,
+     "entries": 20,
+     "ms": 1430
+    }
+   ]
   },
   "IT之家": {
    "name": "IT之家",
    "url": "https://www.ithome.com/rss/",
    "category": "国内科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:17+08:00",
+   "last_success_at": "2026-12-25T19:29:17+08:00",
+   "duration_ms": 707,
+   "entries": 60,
+   "new_items": 6,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 6,
+     "entries": 60,
+     "ms": 707
+    }
+   ]
   },
   "量子位": {
    "name": "量子位",
    "url": "https://www.qbitai.com/feed",
    "category": "AI 前沿",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:19+08:00",
+   "last_success_at": "2026-12-25T19:29:19+08:00",
+   "duration_ms": 1567,
+   "entries": 10,
+   "new_items": 3,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 3,
+     "entries": 10,
+     "ms": 1567
+    }
+   ]
   },
   "小众软件": {
    "name": "小众软件",
    "url": "https://www.appinn.com/feed/",
    "category": "软件工具",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:19+08:00",
+   "last_success_at": "2026-12-25T19:29:19+08:00",
+   "duration_ms": 450,
+   "entries": 10,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 1,
+     "entries": 10,
+     "ms": 450
+    }
+   ]
   },
   "Solidot": {
    "name": "Solidot",
    "url": "https://www.solidot.org/index.rss",
    "category": "国内科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:21+08:00",
+   "last_success_at": "2026-12-25T19:29:21+08:00",
+   "duration_ms": 1345,
+   "entries": 20,
+   "new_items": 5,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 5,
+     "entries": 20,
+     "ms": 1345
+    }
+   ]
   },
   "虎嗅": {
    "name": "虎嗅",
    "url": "https://www.huxiu.com/rss/0.xml",
    "category": "商业科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:25+08:00",
+   "last_success_at": "2026-12-25T19:29:25+08:00",
+   "duration_ms": 4368,
+   "entries": 166,
+   "new_items": 5,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 5,
+     "entries": 166,
+     "ms": 4368
+    }
+   ]
   },
   "钛媒体": {
    "name": "钛媒体",
    "url": "https://www.tmtpost.com/rss.xml",
    "category": "商业科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:27+08:00",
+   "last_success_at": "2026-12-25T19:29:27+08:00",
+   "duration_ms": 2495,
+   "entries": 18,
+   "new_items": 4,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 4,
+     "entries": 18,
+     "ms": 2495
+    }
+   ]
   },
   "华立博客": {
    "name": "华立博客",
    "url": "https://www.renhuali.cn/rss",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:29+08:00",
+   "last_success_at": "2026-12-25T19:29:29+08:00",
+   "duration_ms": 1514,
+   "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 20,
+     "ms": 1514
+    }
+   ]
   },
   "林子浩的日记本": {
    "name": "林子浩的日记本",
    "url": "https://lzh1.cn/feed.xml",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:32+08:00",
+   "last_success_at": "2026-12-25T19:29:32+08:00",
+   "duration_ms": 2781,
+   "entries": 10,
+   "new_items": 1,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 1,
+     "entries": 10,
+     "ms": 2781
+    }
+   ]
   },
   "Luca's Blog": {
    "name": "Luca's Blog",
    "url": "https://wulujia.com/index.xml",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:32+08:00",
+   "last_success_at": "2026-12-25T19:29:32+08:00",
+   "duration_ms": 181,
+   "entries": 30,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 30,
+     "ms": 181
+    }
+   ]
   },
   "农码生涯": {
    "name": "农码生涯",
    "url": "https://nicrosoft.net/blog/feed/",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:32+08:00",
+   "last_success_at": "2026-12-25T19:29:32+08:00",
+   "duration_ms": 397,
+   "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 10,
+     "ms": 397
+    }
+   ]
   },
   "不吐不快": {
    "name": "不吐不快",
    "url": "https://mianao.info/atom.xml",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:33+08:00",
+   "last_success_at": "2026-12-25T19:29:33+08:00",
+   "duration_ms": 638,
+   "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 10,
+     "ms": 638
+    }
+   ]
   },
   "张智勇": {
    "name": "张智勇",
    "url": "https://www.zyzhang.com/feed/",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:33+08:00",
+   "last_success_at": "2026-12-25T19:29:33+08:00",
+   "duration_ms": 310,
+   "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 10,
+     "ms": 310
+    }
+   ]
   },
   "王建硕的博客": {
    "name": "王建硕的博客",
    "url": "https://home.wangjianshuo.com/cn/index.xml",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:34+08:00",
+   "last_success_at": "2026-12-25T19:29:34+08:00",
+   "duration_ms": 824,
+   "entries": 958,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 958,
+     "ms": 824
+    }
+   ]
   },
   "阮一峰": {
    "name": "阮一峰",
    "url": "https://feeds.feedburner.com/ruanyifeng",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:34+08:00",
+   "last_success_at": "2026-12-25T19:29:34+08:00",
+   "duration_ms": 358,
+   "entries": 6,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 6,
+     "ms": 358
+    }
+   ]
   },
   "愆伏": {
    "name": "愆伏",
    "url": "https://www.tortorse.com/atom.xml",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:35+08:00",
+   "last_success_at": "2026-12-25T19:29:35+08:00",
+   "duration_ms": 367,
+   "entries": 50,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 50,
+     "ms": 367
+    }
+   ]
   },
   "VPS侦探": {
    "name": "VPS侦探",
    "url": "https://www.vpser.net/feed",
    "category": "资讯",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:36+08:00",
+   "last_success_at": "2026-12-25T19:29:36+08:00",
+   "duration_ms": 820,
+   "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 10,
+     "ms": 820
+    }
+   ]
   },
   "InfoQ 中文": {
    "name": "InfoQ 中文",
    "url": "https://www.infoq.cn/feed",
    "category": "开发者",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:37+08:00",
+   "last_success_at": "2026-12-25T19:29:37+08:00",
+   "duration_ms": 1188,
+   "entries": 20,
+   "new_items": 4,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 4,
+     "entries": 20,
+     "ms": 1188
+    }
+   ]
   },
   "开源中国": {
    "name": "开源中国",
    "url": "https://www.oschina.net/news/rss",
    "category": "开发者",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:41+08:00",
+   "last_success_at": "2026-12-25T19:29:41+08:00",
+   "duration_ms": 4636,
+   "entries": 50,
+   "new_items": 5,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 5,
+     "entries": 50,
+     "ms": 4636
+    }
+   ]
   },
   "雷科技": {
    "name": "雷科技",
    "url": "https://www.leikeji.com/rss",
    "category": "国内科技",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-25T19:29:43+08:00",
+   "last_success_at": "2026-12-25T19:29:43+08:00",
+   "duration_ms": 1459,
+   "entries": 20,
+   "new_items": 4,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 4,
+     "entries": 20,
+     "ms": 1459
+    }
+   ]
   },
   "HelloGitHub": {
    "name": "HelloGitHub",
    "url": "https://hellogithub.com/rss",
    "category": "开发者",
-   "status": "untested",
+   "status": "ok",
    "error": "",
-   "last_attempt_at": "",
-   "last_success_at": "",
-   "duration_ms": 0,
-   "entries": 0,
+   "last_attempt_at": "2026-12-25T19:29:44+08:00",
+   "last_success_at": "2026-12-25T19:29:44+08:00",
+   "duration_ms": 891,
+   "entries": 128,
    "new_items": 0,
    "consecutive_failures": 0,
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-25",
+     "status": "ok",
+     "new": 0,
+     "entries": 128,
+     "ms": 891
+    }
+   ]
   }
  }
 }
