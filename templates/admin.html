@@ -100,6 +100,20 @@ input::placeholder { color: #bdc1c6; }
   gap: 8px; padding: 0 0 6px; font-size: 12px; color: var(--faint);
 }
 .footnote { margin: 14px 0 0; font-size: 12px; color: var(--faint); }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.card-head h1 { margin: 0; }
+.usage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.usage-tile { border: 1px solid var(--line); border-radius: 9px; padding: 12px 14px; background: #fbfcfe; min-width: 0; }
+.usage-title { font-size: 12.5px; color: var(--muted); }
+.usage-value { font-size: 19px; font-weight: 600; margin-top: 4px; color: var(--text); word-break: break-word; }
+.usage-value.ok { color: var(--green); }
+.usage-value.warn { color: #b06000; }
+.usage-value.err { color: var(--red); }
+.usage-sub { font-size: 12px; color: var(--faint); margin-top: 4px; line-height: 1.55; }
+.usage-bar { height: 5px; border-radius: 99px; background: #e8eaed; margin-top: 8px; overflow: hidden; }
+.usage-bar > i { display: block; height: 100%; border-radius: 99px; background: var(--blue); }
+.usage-bar > i.warn { background: #e8a33d; }
+.usage-bar > i.err { background: var(--red); }
 @media (max-width: 720px) {
   .wrap { padding: 12px; }
   .card { padding: 16px; }
@@ -144,6 +158,18 @@ input::placeholder { color: #bdc1c6; }
       <button id="btn-forget" class="btn danger" type="button">清除本机 Token</button>
       <span id="auth-status" class="status"></span>
     </div>
+  </section>
+
+  <section class="card" id="usage-card" hidden>
+    <div class="card-head">
+      <h1>GitHub 资源占用</h1>
+      <div class="row" style="margin-top:0">
+        <span id="usage-status" class="status"></span>
+        <button id="btn-usage" class="btn small" type="button">刷新</button>
+      </div>
+    </div>
+    <div id="usage-grid" class="usage-grid"></div>
+    <p class="hint">公开仓库的 Actions 运行分钟数免费；缓存每仓库上限 10 GB；Actions 产物（Artifacts）免费账户 500 MB、默认 90 天过期。数据来自 GitHub REST API 实时查询，部分指标取决于 Token 权限（如 Pages、Traffic 需额外读取权限）。</p>
   </section>
 
   <section class="card" id="editor-card" hidden>
@@ -202,6 +228,188 @@ input::placeholder { color: #bdc1c6; }
   function persist() {
     localStorage.setItem(KEY, JSON.stringify({ owner: state.owner, repo: state.repo }));
     if (state.token) sessionStorage.setItem(TOKEN_KEY, state.token);
+  }
+
+  // ---------- GitHub 资源占用 ----------
+  function fmtBytes(n) {
+    if (n === null || n === undefined || isNaN(n)) return "—";
+    var units = ["B", "KB", "MB", "GB", "TB"];
+    var v = Number(n), i = 0;
+    while (v >= 1024 && i < units.length - 1) { v /= 1024; i++; }
+    return (i === 0 ? v : v.toFixed(v >= 100 ? 0 : 1)) + " " + units[i];
+  }
+
+  function fmtAgo(iso) {
+    if (!iso) return "";
+    var t = Date.parse(iso);
+    if (isNaN(t)) return "";
+    var sec = Math.max(0, Math.floor((Date.now() - t) / 1000));
+    if (sec < 60) return "刚刚";
+    if (sec < 3600) return Math.floor(sec / 60) + " 分钟前";
+    if (sec < 86400) return Math.floor(sec / 3600) + " 小时前";
+    return Math.floor(sec / 86400) + " 天前";
+  }
+
+  function usageTile(title, value, sub, opts) {
+    opts = opts || {};
+    var tile = document.createElement("div");
+    tile.className = "usage-tile";
+    var t = document.createElement("div");
+    t.className = "usage-title";
+    t.textContent = title;
+    var v = document.createElement("div");
+    v.className = "usage-value" + (opts.tone ? " " + opts.tone : "");
+    v.textContent = value;
+    tile.appendChild(t);
+    tile.appendChild(v);
+    if (opts.bar !== undefined && opts.bar !== null && isFinite(opts.bar)) {
+      var bar = document.createElement("div");
+      bar.className = "usage-bar";
+      var fill = document.createElement("i");
+      var pct = Math.max(0, Math.min(100, opts.bar * 100));
+      fill.style.width = pct.toFixed(1) + "%";
+      if (opts.barTone) fill.className = opts.barTone;
+      bar.appendChild(fill);
+      tile.appendChild(bar);
+    }
+    if (sub) {
+      var s = document.createElement("div");
+      s.className = "usage-sub";
+      s.textContent = sub;
+      tile.appendChild(s);
+    }
+    return tile;
+  }
+
+  function toneByRatio(r) { return r >= 0.9 ? "err" : (r >= 0.7 ? "warn" : ""); }
+
+  async function loadUsage() {
+    var status = $("usage-status");
+    var grid = $("usage-grid");
+    var btn = $("btn-usage");
+    if (!state.token || !state.owner || !state.repo) return;
+    btn.disabled = true;
+    setStatus(status, "正在读取 GitHub 资源占用…");
+    var base = repoPath();
+    var since = new Date(Date.now() - 30 * 86400 * 1000).toISOString().slice(0, 10);
+    var jobs = {
+      rate: api("GET", "/rate_limit"),
+      repo: api("GET", base),
+      caches: api("GET", base + "/actions/caches?per_page=100"),
+      artifacts: api("GET", base + "/actions/artifacts?per_page=100"),
+      runs: api("GET", base + "/actions/runs?per_page=100&created=" + encodeURIComponent(">=" + since)),
+      pages: api("GET", base + "/pages"),
+      build: api("GET", base + "/pages/builds/latest"),
+      views: api("GET", base + "/traffic/views"),
+      clones: api("GET", base + "/traffic/clones")
+    };
+    var keys = Object.keys(jobs);
+    var settled = await Promise.allSettled(keys.map(function (k) { return jobs[k]; }));
+    var res = {}, errs = {};
+    keys.forEach(function (k, i) {
+      var s = settled[i];
+      if (s.status === "fulfilled") res[k] = s.value;
+      else errs[k] = (s.reason && s.reason.message) || "读取失败";
+    });
+
+    grid.innerHTML = "";
+    var tiles = [];
+
+    // 1. API 配额
+    if (res.rate && res.rate.resources && res.rate.resources.core) {
+      var core = res.rate.resources.core;
+      var ratio = core.limit ? core.remaining / core.limit : 0;
+      var resetStr = new Date(core.reset * 1000).toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" });
+      tiles.push(usageTile("GitHub API 配额（核心）", core.remaining + " / " + core.limit,
+        "重置于 " + resetStr + (res.rate.resources.graphql ? " · GraphQL 剩余 " + res.rate.resources.graphql.remaining : ""),
+        { bar: ratio, barTone: toneByRatio(1 - ratio), tone: core.remaining < 100 ? "err" : "" }));
+    } else {
+      tiles.push(usageTile("GitHub API 配额（核心）", "—", errs.rate || "读取失败", { tone: "err" }));
+    }
+
+    // 2. 仓库体积
+    if (res.repo) {
+      tiles.push(usageTile("仓库体积", fmtBytes(res.repo.size * 1024),
+        (res.repo.private ? "私有仓库" : "公开仓库") + " · 含 docs 静态站点与历史记录",
+        {}));
+    } else {
+      tiles.push(usageTile("仓库体积", "—", errs.repo || "读取失败", { tone: "err" }));
+    }
+
+    // 3. Actions 缓存
+    if (res.caches) {
+      var cacheBytes = (res.caches.actions_caches || []).reduce(function (a, c) { return a + (c.size_in_bytes || 0); }, 0);
+      var cacheQuota = 10 * 1024 * 1024 * 1024;
+      var cr = cacheBytes / cacheQuota;
+      tiles.push(usageTile("Actions 缓存", fmtBytes(cacheBytes) + " / 10 GB",
+        (res.caches.total_count || 0) + " 个缓存 · 每仓库免费额度 10 GB",
+        { bar: cr, barTone: toneByRatio(cr), tone: cr >= 0.9 ? "err" : (cr >= 0.7 ? "warn" : "") }));
+    } else {
+      tiles.push(usageTile("Actions 缓存", "—", errs.caches || "读取失败", { tone: "err" }));
+    }
+
+    // 4. Actions 产物
+    if (res.artifacts) {
+      var arts = res.artifacts.artifacts || [];
+      var artBytes = arts.reduce(function (a, x) { return a + (x.size_in_bytes || 0); }, 0);
+      var expired = arts.filter(function (x) { return x.expired; }).length;
+      var artQuota = 500 * 1024 * 1024;
+      var ar = artBytes / artQuota;
+      tiles.push(usageTile("Actions 产物（Artifacts）", fmtBytes(artBytes) + " / 500 MB",
+        (res.artifacts.total_count || 0) + " 个产物" + (expired ? "（其中 " + expired + " 个已过期）" : "") + " · 默认 90 天过期",
+        { bar: ar, barTone: toneByRatio(ar), tone: ar >= 0.9 ? "err" : (ar >= 0.7 ? "warn" : "") }));
+    } else {
+      tiles.push(usageTile("Actions 产物（Artifacts）", "—", errs.artifacts || "读取失败", { tone: "err" }));
+    }
+
+    // 5. 近 30 天 Actions 运行
+    if (res.runs && res.runs.workflow_runs) {
+      var runs = res.runs.workflow_runs;
+      var mins = 0, done = 0;
+      runs.forEach(function (r) {
+        var a = Date.parse(r.run_started_at || r.created_at || "");
+        var b = Date.parse(r.updated_at || "");
+        if (!isNaN(a) && !isNaN(b) && b >= a) {
+          mins += (b - a) / 60000;
+          if (r.status === "completed") done++;
+        }
+      });
+      var runCount = res.runs.total_count || runs.length;
+      tiles.push(usageTile("Actions 运行（近 30 天）", runCount + " 次 · " + mins.toFixed(1) + " 分钟",
+        "已完成 " + done + " 次 · 公开仓库分钟数免费", {}));
+    } else {
+      tiles.push(usageTile("Actions 运行（近 30 天）", "—", errs.runs || "读取失败", { tone: "err" }));
+    }
+
+    // 6. Pages 状态
+    if (res.pages) {
+      var pst = res.pages.status || "unknown";
+      var plabel = pst === "built" ? "正常（built）" : pst;
+      var build = res.build || {};
+      var bwhen = fmtAgo(build.updated_at || build.created_at);
+      var berr = build.error && build.error.message ? " · 最近错误：" + build.error.message : "";
+      tiles.push(usageTile("GitHub Pages", plabel,
+        (res.pages.cname || "") + " · HTTPS " + (res.pages.https_enforced ? "已强制" : "未强制") + (bwhen ? " · 最近构建 " + bwhen : "") + berr,
+        { tone: pst === "built" ? "ok" : (pst === "errored" ? "err" : "warn") }));
+    } else {
+      tiles.push(usageTile("GitHub Pages", "—",
+        (errs.pages || "读取失败") + "（Token 需额外开启 Pages 读取权限）", { tone: "" }));
+    }
+
+    // 7. 近 14 天流量
+    if (res.views) {
+      var cl = res.clones || {};
+      tiles.push(usageTile("仓库访问（近 14 天）", (res.views.count || 0) + " 次 · " + (res.views.uniques || 0) + " 人",
+        "克隆 " + (cl.count || 0) + " 次 · " + (cl.uniques || 0) + " 个独立克隆者（不含 Pages 页面统计）",
+        {}));
+    } else {
+      tiles.push(usageTile("仓库访问（近 14 天）", "—",
+        (errs.views || "读取失败") + "（需 push 权限）", { tone: "" }));
+    }
+
+    tiles.forEach(function (t) { grid.appendChild(t); });
+    setStatus(status, "更新于 " + new Date().toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" }), "ok");
+    btn.disabled = false;
   }
 
   function api(method, path, body) {
@@ -318,6 +526,8 @@ input::placeholder { color: #bdc1c6; }
       state.sha = file.sha;
       renderEditor(cfg);
       setStatus(el, "已连接 " + me.login + " · " + repo.full_name + "（" + repo.default_branch + "）", "ok");
+      $("usage-card").hidden = false;
+      loadUsage();
     } catch (err) {
       setStatus(el, "连接失败：" + err.message, "err");
     }
@@ -385,6 +595,7 @@ input::placeholder { color: #bdc1c6; }
     state.token = "";
     $("token").value = "";
     $("editor-card").hidden = true;
+    $("usage-card").hidden = true;
     setStatus($("auth-status"), "已清除本机保存的 Token", "ok");
   });
   $("btn-add").addEventListener("click", function () {
@@ -394,6 +605,7 @@ input::placeholder { color: #bdc1c6; }
     if (first) first.focus();
   });
   $("btn-save").addEventListener("click", saveAndRun);
+  $("btn-usage").addEventListener("click", loadUsage);
 
   if (state.token) connect();
 })();
