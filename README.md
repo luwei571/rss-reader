@@ -139,7 +139,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 
 - **自动时间**：`.github/workflows/monthly-backup.yml` 中 `cron: '30 1 1 * *'`（UTC 01:30 = 北京时间每月 1 日 09:30）；也支持 `workflow_dispatch` 手动触发。
 - **备份内容**：`docs/data/YYYY-MM-DD.json` 全部每日数据、`sources.json`、`seen.json`，以及记录统计的 `manifest.json`。不包含 HTML 静态页面（可用 `--render-only` 重建）。
-- **发布约定**：Tag 为 `backup-YYYY-MM`，Release 标题为 `RSS 阅读器数据备份 YYYY-MM`，附件为 `rss-reader-data-YYYY-MM.zip` 与 `.zip.sha256`；同月重跑会用 `--clobber` 覆盖附件并更新说明。Release 不设为 Latest，不影响仓库首页展示。
+- **发布约定**：Tag 为 `backup-YYYY-MM`，Release 标题为 `RSS 阅读器数据备份 YYYY-MM`，附件为 `rss-reader-data-YYYY-MM.zip` 与 `.zip.sha256`；同月重跑会用 `--clobber` 覆盖附件并更新说明。发布时传入 `--latest=false`，避免顶掉已有的 Latest Release（仓库的第一个 Release 仍可能被 GitHub 显示为 latest，这是 GitHub 的默认行为）。
 - **权限**：工作流使用内置 `GITHUB_TOKEN`（`permissions: contents: write`），无需配置额外 Secret；GitHub Actions 设置中保持默认的 Workflow permissions 可用即可（若组织/仓库把默认权限收紧为只读，请确认该 workflow 的 `contents: write` 允许）。
 - **手动运行**：
   - 后台登录后，「月度数据备份」卡片会列出最近 12 次备份、大小、下载 zip / SHA-256 / Release 链接；点「立即备份本月」触发工作流并轮询运行状态，点「刷新」重新读取 Releases。
