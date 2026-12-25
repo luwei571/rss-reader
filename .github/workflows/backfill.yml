@@ -1,0 +1,70 @@
+name: Backfill Blog Archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_name:
+        description: '来源名（需已在 sources.json 中）'
+        required: true
+        type: string
+      source_url:
+        description: '来源地址（RSS 或博客首页，自动适配）'
+        required: true
+        type: string
+      category:
+        description: '分类标签'
+        required: false
+        default: '资讯'
+        type: string
+      max_articles:
+        description: '最多收录文章数'
+        required: false
+        default: '3000'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-rss-digest
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Backfill all posts for source
+        env:
+          SOURCE_NAME: ${{ inputs.source_name }}
+          SOURCE_URL: ${{ inputs.source_url }}
+          CATEGORY: ${{ inputs.category }}
+          MAX_ARTICLES: ${{ inputs.max_articles }}
+        run: |
+          python news.py --backfill-source "$SOURCE_NAME" --backfill-url "$SOURCE_URL" --category "$CATEGORY" --max-articles "$MAX_ARTICLES" || { echo "第一次全量抓取失败，30 秒后重试"; sleep 30; python news.py --backfill-source "$SOURCE_NAME" --backfill-url "$SOURCE_URL" --category "$CATEGORY" --max-articles "$MAX_ARTICLES"; }
+
+      - name: Commit backfill results
+        env:
+          SOURCE_NAME: ${{ inputs.source_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs seen.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "feat: backfill ${SOURCE_NAME} archive"
+            git pull --rebase origin main
+            git push
+          fi

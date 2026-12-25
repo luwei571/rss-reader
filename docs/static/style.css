@@ -135,6 +135,41 @@ a:hover { text-decoration: underline; }
   font-weight: 600;
 }
 .archive-weekday { color: var(--faint); font-size: 12px; font-weight: 400; }
+.archive-more { margin: 6px 8px 0; font-size: 12.5px; }
+.archive-more a { color: var(--blue); }
+.archive-page { padding: 4px 22px 18px; }
+.archive-year { margin-top: 18px; }
+.archive-year:first-child { margin-top: 4px; }
+.archive-year h2 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.archive-all-list { list-style: none; margin: 0; padding: 0; }
+.archive-all-list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--text);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.archive-all-list li:last-child a { border-bottom: none; }
+.archive-all-list a:hover {
+  background: #f5f7fa;
+  color: var(--blue);
+  text-decoration: none;
+}
+.archive-all-list .archive-weekday { margin-left: auto; }
+.archive-count {
+  min-width: 48px;
+  text-align: right;
+  color: var(--faint);
+  font-size: 12px;
+}
 .side-note {
   margin: 10px 8px 2px;
   font-size: 12px;
@@ -343,6 +378,7 @@ a:hover { text-decoration: underline; }
   .brand-sub { display: none; }
   .content-head { padding: 14px 16px 12px; }
   .item { padding: 14px 16px; }
+  .archive-page { padding: 4px 16px 14px; }
   .pager { padding: 16px 12px 18px; gap: 10px; }
   .pager-jump { padding-left: 0; border-left: none; }
   .footer { padding: 4px 16px 28px; }

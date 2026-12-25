@@ -94,6 +94,7 @@ input::placeholder { color: #bdc1c6; }
 .source-row:first-of-type { border-top: none; }
 .source-row label { min-width: 0; }
 .source-row .btn { height: 36px; }
+.source-actions { display: flex; align-items: center; gap: 6px; }
 .source-head {
   display: grid;
   grid-template-columns: 110px minmax(0, 2.2fr) 100px 64px auto;
@@ -126,7 +127,7 @@ input::placeholder { color: #bdc1c6; }
   .source-row label:nth-child(1) { grid-column: 1 / 2; }
   .source-row label:nth-child(4) { grid-column: 2 / 3; }
   .source-row label:nth-child(2), .source-row label:nth-child(3) { grid-column: 1 / -1; }
-  .source-row .btn { grid-column: 1 / -1; justify-self: start; }
+  .source-row > .btn, .source-row .source-actions { grid-column: 1 / -1; justify-self: start; }
 }
 </style>
 </head>
@@ -182,7 +183,7 @@ input::placeholder { color: #bdc1c6; }
     </div>
 
     <h1>订阅源</h1>
-    <p class="hint" style="margin-top:-4px">分类只是条目前的小标签（如 国内科技 / AI 前沿 / 海外科技 / 商业科技 / 软件工具）；每期条数指每次抓取最多取该源最新几条。</p>
+    <p class="hint" style="margin-top:-4px">分类只是条目前的小标签（如 国内科技 / AI 前沿 / 海外科技 / 商业科技 / 软件工具）；每期条数指每次日常抓取最多取该源最新几条。<b>「全量抓取」</b>会自动适配 WordPress 接口、RSS / Atom、sitemap 或归档页，把该源的历史文章按原文发布日期归档进来（只存标题与短摘要，最多 3000 篇），已抓过的会自动跳过。</p>
     <div class="source-head">
       <span>来源名</span><span>RSS 地址</span><span>分类</span><span>每期条数</span><span></span>
     </div>
@@ -193,7 +194,7 @@ input::placeholder { color: #bdc1c6; }
       <button id="btn-save" class="btn primary" type="button">保存并立即更新</button>
       <span id="save-status" class="status"></span>
     </div>
-    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后 GitHub Pages 自动重建，1～2 分钟后阅读页生效。</p>
+    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后 GitHub Pages 自动重建，1～2 分钟后阅读页生效。<br>「全量抓取」= 先保存当前订阅源配置，再触发 Backfill Blog Archive 工作流；它会自动识别站点结构并抓取全部历史文章，通常需要 1～5 分钟，完成后 GitHub Pages 自动重建。</p>
   </section>
 </main>
 
@@ -489,6 +490,17 @@ input::placeholder { color: #bdc1c6; }
     row.querySelector('input[type="number"]').min = "1";
     row.querySelector('input[type="number"]').max = "30";
 
+    var actions = document.createElement("div");
+    actions.className = "source-actions";
+
+    var backfill = document.createElement("button");
+    backfill.type = "button";
+    backfill.className = "btn small";
+    backfill.textContent = "全量抓取";
+    backfill.title = "自动识别站点结构，抓取该源的全部历史文章";
+    backfill.addEventListener("click", function () { backfillSource(row, backfill); });
+    actions.appendChild(backfill);
+
     var del = document.createElement("button");
     del.type = "button";
     del.className = "btn small danger";
@@ -496,7 +508,8 @@ input::placeholder { color: #bdc1c6; }
     del.addEventListener("click", function () {
       if (confirm("确定删除这个订阅源？保存后生效。")) row.remove();
     });
-    row.appendChild(del);
+    actions.appendChild(del);
+    row.appendChild(actions);
     return row;
   }
 
@@ -543,8 +556,7 @@ input::placeholder { color: #bdc1c6; }
     }
   }
 
-  async function saveAndRun() {
-    var el = $("save-status");
+  function buildConfig() {
     var rows = Array.prototype.slice.call(document.querySelectorAll("#sources .source-row"));
     var sources = [];
     var seenNames = {};
@@ -555,13 +567,13 @@ input::placeholder { color: #bdc1c6; }
       var category = inputs[2].value.trim() || "资讯";
       var limit = parseInt(inputs[3].value, 10);
       if (!name && !url) continue;
-      if (!name || !url) { setStatus(el, "第 " + (i + 1) + " 行：来源名和 RSS 地址都要填", "err"); return; }
-      if (!/^https?:\/\//i.test(url)) { setStatus(el, "「" + name + "」的 RSS 地址要以 http:// 或 https:// 开头", "err"); return; }
-      if (seenNames[name]) { setStatus(el, "来源名重复：" + name, "err"); return; }
+      if (!name || !url) throw new Error("第 " + (i + 1) + " 行：来源名和 RSS 地址都要填");
+      if (!/^https?:\/\//i.test(url)) throw new Error("「" + name + "」的 RSS 地址要以 http:// 或 https:// 开头");
+      if (seenNames[name]) throw new Error("来源名重复：" + name);
       seenNames[name] = true;
       sources.push({ name: name, url: url, category: category, limit: isNaN(limit) ? 5 : Math.min(30, Math.max(1, limit)) });
     }
-    if (!sources.length) { setStatus(el, "至少要保留一个订阅源", "err"); return; }
+    if (!sources.length) throw new Error("至少要保留一个订阅源");
 
     var oldSite = (state.config && state.config.site) || {};
     var newSite = Object.assign({}, oldSite, {
@@ -571,27 +583,44 @@ input::placeholder { color: #bdc1c6; }
       summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260))
     });
     if (!("base_url" in newSite)) newSite.base_url = "";
-    var newCfg = { site: newSite, sources: sources };
+    return { site: newSite, sources: sources };
+  }
 
+  async function commitConfig(newCfg, message) {
+    var cur = await api("GET", repoPath() + "/contents/sources.json?ref=main");
+    var content = JSON.stringify(newCfg, null, 2) + "\n";
+    var resp = await api("PUT", repoPath() + "/contents/sources.json", {
+      message: message,
+      content: b64encode(content),
+      sha: cur.sha,
+      branch: "main"
+    });
+    state.config = newCfg;
+    if (resp && resp.content && resp.content.sha) state.sha = resp.content.sha;
+    return resp;
+  }
+
+  async function saveAndRun() {
+    var el = $("save-status");
     var btn = $("btn-save");
+    var newCfg;
+    try {
+      newCfg = buildConfig();
+    } catch (err) {
+      setStatus(el, err.message, "err");
+      return;
+    }
+
     btn.disabled = true;
     try {
       setStatus(el, "正在读取远端 sources.json…");
-      var cur = await api("GET", repoPath() + "/contents/sources.json?ref=main");
-      var content = JSON.stringify(newCfg, null, 2) + "\n";
-      setStatus(el, "正在提交到 GitHub…");
       try {
-        await api("PUT", repoPath() + "/contents/sources.json", {
-          message: "chore: 后台更新站点设置与订阅源",
-          content: b64encode(content),
-          sha: cur.sha,
-          branch: "main"
-        });
+        setStatus(el, "正在提交到 GitHub…");
+        await commitConfig(newCfg, "chore: 后台更新站点设置与订阅源");
       } catch (err) {
         setStatus(el, "提交 sources.json 失败：" + err.message + permHint(err.message), "err");
         return;
       }
-      state.config = newCfg;
       setStatus(el, "已提交，正在触发抓取工作流…");
       try {
         await api("POST", repoPath() + "/actions/workflows/daily.yml/dispatches", { ref: "main" });
@@ -602,6 +631,80 @@ input::placeholder { color: #bdc1c6; }
       setStatus(el, "已保存并触发更新，约 1～2 分钟后阅读页生效。", "ok");
     } catch (err) {
       setStatus(el, "保存失败：" + err.message, "err");
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function watchBackfillRun(el, sinceMs) {
+    for (var i = 0; i < 36; i++) {
+      await new Promise(function (resolve) { setTimeout(resolve, i === 0 ? 2500 : 4000); });
+      var runs;
+      try {
+        runs = await api("GET", repoPath() + "/actions/workflows/backfill.yml/runs?event=workflow_dispatch&per_page=10");
+      } catch (e) {
+        continue;
+      }
+      var list = (runs && runs.workflow_runs) || [];
+      var run = null;
+      for (var j = 0; j < list.length; j++) {
+        var t = Date.parse(list[j].created_at || "");
+        if (!isNaN(t) && t >= sinceMs) { run = list[j]; break; }
+      }
+      if (!run) {
+        setStatus(el, "已触发全量抓取，等待 GitHub Actions 启动…");
+        continue;
+      }
+      if (run.status === "completed") {
+        if (run.conclusion === "success") {
+          setStatus(el, "全量抓取完成，GitHub Pages 正在重建，约 1～2 分钟后阅读页生效。", "ok");
+        } else {
+          setStatus(el, "全量抓取结束（" + (run.conclusion || "失败") + "），请到 GitHub Actions 查看 Backfill Blog Archive 日志。", "err");
+        }
+        return;
+      }
+      setStatus(el, "全量抓取运行中（" + (run.status === "queued" ? "排队中" : "抓取中") + "），通常 1～5 分钟…");
+    }
+    setStatus(el, "全量抓取仍在 GitHub Actions 运行中；完成后会自动部署，也可到 Actions 查看进度。");
+  }
+
+  async function backfillSource(row, btn) {
+    var el = $("save-status");
+    var newCfg;
+    try {
+      newCfg = buildConfig();
+    } catch (err) {
+      setStatus(el, err.message, "err");
+      return;
+    }
+    var inputs = row.querySelectorAll("input");
+    var name = inputs[0].value.trim();
+    var url = inputs[1].value.trim();
+    var category = inputs[2].value.trim() || "资讯";
+    if (!confirm("确定全量抓取「" + name + "」的全部历史文章？\n\n会先保存当前配置，再触发 GitHub Actions 自动识别 WordPress / RSS / sitemap / 归档页；最多 3000 篇，通常需要 1～5 分钟。")) return;
+
+    btn.disabled = true;
+    try {
+      setStatus(el, "正在保存配置…");
+      try {
+        await commitConfig(newCfg, "chore: 后台更新配置并准备全量抓取");
+      } catch (err) {
+        setStatus(el, "提交 sources.json 失败：" + err.message + permHint(err.message), "err");
+        return;
+      }
+      setStatus(el, "正在触发全量抓取工作流…");
+      var sinceMs = Date.now() - 5000;
+      try {
+        await api("POST", repoPath() + "/actions/workflows/backfill.yml/dispatches", {
+          ref: "main",
+          inputs: { source_name: name, source_url: url, category: category, max_articles: "3000" }
+        });
+      } catch (err) {
+        setStatus(el, "触发全量抓取失败：" + err.message + permHint(err.message) + "。请确认仓库里已有 .github/workflows/backfill.yml。", "err");
+        return;
+      }
+      setStatus(el, "已触发「" + name + "」全量抓取，等待 GitHub Actions 启动…", "");
+      watchBackfillRun(el, sinceMs);
     } finally {
       btn.disabled = false;
     }

@@ -13,8 +13,9 @@
 
 ```
 rss-reader/
-├─ .github/workflows/daily.yml   # 每天定时抓取 + 提交生成结果
-├─ news.py                       # 抓取 / 去重 / 渲染主脚本
+├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交生成结果
+├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填
+├─ news.py                         # 抓取 / 自动适配 / 去重 / 渲染主脚本
 ├─ sources.json                  # 站点信息 + RSS 源配置
 ├─ seen.json                     # 跨天去重记录（自动维护，勿手改）
 ├─ requirements.txt
@@ -37,6 +38,9 @@ cd rss-reader
 python -m pip install -r requirements.txt
 python news.py                 # 抓取 + 生成 docs/
 python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
+
+# 全量抓取某个来源的历史文章（URL 可以是 RSS 地址，也可以是博客首页）
+python news.py --backfill-source "华立博客" --backfill-url "https://www.renhuali.cn/rss" --max-articles 3000
 ```
 
 打开 `docs/index.html` 即可预览。
@@ -89,7 +93,17 @@ python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
 
 - 每天右侧列表按 `site.page_size`（默认 20 条）分页，底部分页条含「上一页 / 页码 / 下一页」，以及「前往第 __ 页」输入框（输入数字回车或点跳转直接跳页）。
 - 第 1 页：首页 `/`（最新一天）与 `/d/YYYY-MM-DD/`（当天归档）；第 2 页起在 `/d/YYYY-MM-DD/p2/`、`p3/` …
-- 历史不删除：每天新增 `docs/d/YYYY-MM-DD/` 与 `docs/data/YYYY-MM-DD.json`，左侧「归档」列出所有有数据的日期（最多显示 30 天），旧文章一直在。
+- 历史不删除：每天新增 `docs/d/YYYY-MM-DD/` 与 `docs/data/YYYY-MM-DD.json`，旧文章一直在。侧栏「归档」显示最近 30 天，点「查看全部归档」进入 `/archive/` 查看全部日期。
+
+## 全量抓取（自动适配，不区分博客类型）
+
+后台每个订阅源右侧有「全量抓取」按钮：点击后先保存 `sources.json`，再触发 `Backfill Blog Archive` 工作流。
+
+- 自动识别顺序：WordPress REST 接口（`/wp-json/wp/v2/posts`）→ RSS/Atom（页面声明的 feed、常见 feed 路径、`rel=next` 分页）→ sitemap（`robots.txt` 声明、常见 sitemap 路径、`sitemapindex` 递归）→ 首页/归档/分页链接（用 feed 最新文章的链接模式去匹配旧文）。
+- 不区分具体博客程序；RSS、sitemap、WordPress 接口都没有时，会尝试遍历首页、常见归档页和分页链接，再按文章页元数据过滤非文章页面。
+- 回填文章按原文发布日期写入对应的 `docs/data/YYYY-MM-DD.json`，只保存标题、短摘要（`site.summary_limit`）、来源、分类、发布时间和原文链接。
+- 只按归一化 URL 去重，不走日更的相似标题合并；已存在的文章跳过，摘要更长时更新。
+- 单次最多 3000 篇（`--max-articles` / workflow 输入 `max_articles` 可调小）；旧文章写入后可通过顶栏/侧栏「查看全部归档」进入。
 
 ## 去重逻辑（news.py）
 
@@ -103,7 +117,7 @@ python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
 ## 自定义
 
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
-- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期；Token 只存在当前标签页的 sessionStorage，关闭标签页即失效，不会写入 localStorage），即可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流。不用时点「清除本机 Token」。
+- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期；Token 只存在当前标签页的 sessionStorage，关闭标签页即失效，不会写入 localStorage），即可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流；点每个源旁边的「全量抓取」会保存配置并触发 `backfill.yml` 回填该源全部历史文章。不用时点「清除本机 Token」。
 - 摘要长度：`sources.json` 里 `site.summary_limit`（默认 260 字），末尾的「查看全文 / 阅读全文 / Read more」等套话会自动去掉；抓取时还会给当天已收录条目补充更长摘要。
 - 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
