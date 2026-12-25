@@ -398,7 +398,7 @@ input::placeholder { color: #bdc1c6; }
         <button id="btn-rules-refresh" class="btn small" type="button">刷新</button>
       </div>
     </div>
-    <p class="hint">规则保存在仓库根目录 <code>rules.json</code>，展示在阅读页侧栏「站内规则」：包含词用空格分隔且全部命中，屏蔽词任一命中即排除，分类留空表示全站。保存后会触发一次「仅重渲染」，约 1 分钟后阅读页生效；命中统计来自 <code>docs/rules.json</code>。</p>
+    <p class="hint">规则保存在仓库根目录 <code>rules.json</code>，仅在后台管理，不在阅读页前台显示：包含词用空格分隔且全部命中，屏蔽词任一命中即排除，分类留空表示全站。保存后会触发一次「仅重渲染」，约 1 分钟后统计更新；命中统计来自 <code>docs/rules.json</code>。</p>
     <div id="rules-list" class="rules-list"></div>
     <div class="row">
       <button id="btn-add-rule" class="btn" type="button">+ 添加规则</button>

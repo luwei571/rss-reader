@@ -2047,7 +2047,7 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
 
 
 def render_sidebar(config, day, all_days, root: str, current_date: str, active_source: str = "",
-                   rules: list | None = None, cutoff: str = "") -> str:
+                   cutoff: str = "") -> str:
     counts = {}
     for it in day.get("items", []):
         counts[it["source"]] = counts.get(it["source"], 0) + 1
@@ -2078,29 +2078,6 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
         )
     arch_html = "\n".join(arch) or '        <li><span class="feed-name">暂无归档</span></li>'
 
-    rule_items = []
-    for rule in (rules or []):
-        if not rule.get("enabled", True):
-            continue
-        stats = rule.get("stats") or {}
-        rule_items.append(
-            f'      <button type="button" class="site-rule-btn" data-rule-id="{esc(rule.get("id", ""))}" '
-            f'data-include="{esc(rule.get("include", ""))}" data-exclude="{esc(rule.get("exclude", ""))}" '
-            f'data-category="{esc(rule.get("category", ""))}">'
-            f'<span class="site-rule-name">{esc(rule.get("name", ""))}</span>'
-            f'<span class="site-rule-count">今日 {int(stats.get("today", 0))} · 共 {int(stats.get("total", 0))}</span>'
-            f'</button>'
-        )
-    rules_block = ""
-    if rule_items:
-        rules_block = f"""    <div class="side-block" id="site-rules-block">
-      <h2 class="side-title">站内规则</h2>
-      <div class="site-rules-list" id="site-rules-list">
-{chr(10).join(rule_items)}
-      </div>
-    </div>
-"""
-
     has_feed = bool((config.get("site", {}).get("base_url") or "").strip())
     subscribe_block = ""
     if has_feed:
@@ -2126,7 +2103,7 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
       <div class="saved-views-list" id="saved-views-list"></div>
       <p class="side-note" id="saved-views-empty">在工具条点「保存为关注」，把关键词、分类和屏蔽词存成快捷入口。</p>
     </div>
-{rules_block}    <div class="side-block" id="archive">
+    <div class="side-block" id="archive">
       <h2 class="side-title">归档</h2>
       <ul class="archive-list">
 {arch_html}
@@ -2165,7 +2142,7 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
 
 
 # --------------------------------------------------------------------------
-# 站内筛选规则（rules.json -> 阅读页侧栏「站内规则」+ docs/rules.json 统计）
+# 站内筛选规则（rules.json -> 仅后台管理 + docs/rules.json 统计）
 # --------------------------------------------------------------------------
 
 def rule_terms(text) -> list:
@@ -2701,7 +2678,7 @@ def render_site(config) -> None:
             "PAGE_HEADING": esc(heading),
             "PAGE_SUB": esc(sub),
             "SIDEBAR": render_sidebar(config, day_for_side, days, root, current_date,
-                                       active_source=active_source, rules=rules_public, cutoff=cutoff),
+                                       active_source=active_source, cutoff=cutoff),
             "ITEMS": items_html,
             "PAGER": pager_html,
             "FEED_LINK": feed_link_html(root),

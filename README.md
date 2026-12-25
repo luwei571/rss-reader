@@ -138,7 +138,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 ## 更多阅读功能
 
 - **我的关注**：在工具条设好关键词 / 包含词 / 屏蔽词 / 分类后点「＋ 保存为关注」，侧栏会生成快捷入口并显示「今日 N」命中数；点击即恢复整套筛选条件，可随时删除。
-- **站内规则**：仓库根目录 `rules.json` 定义若干公开规则（包含词、屏蔽词、分类），构建时生成命中统计到 `docs/rules.json`，显示在侧栏「站内规则」；命中统计口径为全部 / 今日 / 近 7 天。
+- **站内规则**：仓库根目录 `rules.json` 定义若干筛选规则（包含词、屏蔽词、分类），构建时生成命中统计到 `docs/rules.json`，仅在后台「站内规则」卡片中查看和管理，不在前台侧栏或页面显示；命中统计口径为全部 / 今日 / 近 7 天。
 - **订阅本站**：页面 `<head>` 注入 RSS / Atom / JSON Feed 自动发现；侧栏提供 `/feed.xml`、`/atom.xml`、`/feed.json` 和分类订阅索引 `/feed/`（每个分类有独立 RSS / Atom / JSON Feed，取最新 60 条）。
 - **导出导入与书签清单**：侧栏「导出数据」把已读、收藏、稍后读、关注与外观设置导出为 JSON；「导入数据」按 URL 合并导入；「书签清单」生成 Netscape 书签 HTML（收藏 / 稍后读两个文件夹，可被浏览器导入）。
 - **外观设置**：字号（小 / 标准 / 大）、列表密度（舒适 / 紧凑）、主题（自动 / 浅色 / 深色），保存在本机浏览器。
@@ -176,7 +176,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
 - **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。不用时点「清除本机 Token」。
   - **订阅源管理**：在线增删改订阅源、来源启用 / 停用、上移 / 下移排序、改站名 / 每页条数 / 摘要长度 / 归档逐日保留天数；支持 **OPML 导出** 和 **OPML 导入**（按 RSS 地址去重合并，确认后点「保存并立即更新」生效）；点「保存并立即更新」提交 `sources.json` 并触发一次抓取。
-  - **站内规则**：读写仓库 `rules.json`，可增删改规则名、包含词、屏蔽词、分类、启用状态，并展示 `docs/rules.json` 的命中统计；保存后自动触发 `Site Maintenance` 的 `render` 任务。
+  - **站内规则**：读写仓库 `rules.json`，可增删改规则名、包含词、屏蔽词、分类、启用状态，并展示 `docs/rules.json` 的命中统计；仅后台可见，保存后自动触发 `Site Maintenance` 的 `render` 任务。
   - **快捷操作**：立即抓取（`daily.yml`）、仅重渲染（`maintenance.yml` `task=render`）、重建搜索索引（`maintenance.yml` `task=search`）、补跑今天（`watchdog.yml`，今天日报已存在时自动跳过）。
   - **资源占用与趋势**：展示 GitHub API 配额、仓库体积、Actions 缓存 / 产物 / 近 30 天运行分钟、Pages 状态、近 14 天访问；新增「站点体积与归档治理」（读取 `docs/data/site-stats.json` 的历史快照和归档指标）与「Pages 构建时长趋势」（读取 `/pages/builds` 最近 30 次构建）。
   - **来源健康**：异常源优先排序，支持查看历史趋势柱状和明细（含失败原因）。
