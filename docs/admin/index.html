@@ -151,7 +151,7 @@ input::placeholder { color: #bdc1c6; }
     <label>GitHub Token（Fine-grained PAT）
       <input id="token" type="password" placeholder="github_pat_…" autocomplete="off">
     </label>
-    <p class="hint">建议新建 Fine-grained token，只授权这个仓库：<b>Contents: Read and write</b>、<b>Actions: Read and write</b>、<b>Metadata: Read-only</b>，并设置较短的有效期（如 30～90 天）。</p>
+    <p class="hint">建议新建 Fine-grained token，只授权这个仓库：<b>Contents: Read and write</b>、<b>Actions: Read and write</b>、<b>Metadata: Read-only</b>，并设置较短的有效期（如 30～90 天）。如果只开了只读权限，可以连接和查看资源占用，但无法保存修改。</p>
     <div class="row">
       <button id="btn-connect" class="btn primary" type="button">保存并连接</button>
       <a class="btn" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">新建 Token</a>
@@ -279,6 +279,16 @@ input::placeholder { color: #bdc1c6; }
       tile.appendChild(s);
     }
     return tile;
+  }
+
+  function permHint(msg) {
+    if (/Resource not accessible by personal access token/i.test(msg || "")) {
+      return "（当前 Token 缺少写权限：请到 GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens，编辑该 Token，为 rss-reader 仓库勾选 Contents: Read and write 和 Actions: Read and write，保存后重新连接）";
+    }
+    if (/Repository rule violations/i.test(msg || "")) {
+      return "（main 分支规则拦截了本次提交，请检查仓库 Rulesets 设置）";
+    }
+    return "";
   }
 
   function toneByRatio(r) { return r >= 0.9 ? "err" : (r >= 0.7 ? "warn" : ""); }
@@ -570,15 +580,25 @@ input::placeholder { color: #bdc1c6; }
       var cur = await api("GET", repoPath() + "/contents/sources.json?ref=main");
       var content = JSON.stringify(newCfg, null, 2) + "\n";
       setStatus(el, "正在提交到 GitHub…");
-      await api("PUT", repoPath() + "/contents/sources.json", {
-        message: "chore: 后台更新站点设置与订阅源",
-        content: b64encode(content),
-        sha: cur.sha,
-        branch: "main"
-      });
+      try {
+        await api("PUT", repoPath() + "/contents/sources.json", {
+          message: "chore: 后台更新站点设置与订阅源",
+          content: b64encode(content),
+          sha: cur.sha,
+          branch: "main"
+        });
+      } catch (err) {
+        setStatus(el, "提交 sources.json 失败：" + err.message + permHint(err.message), "err");
+        return;
+      }
       state.config = newCfg;
       setStatus(el, "已提交，正在触发抓取工作流…");
-      await api("POST", repoPath() + "/actions/workflows/daily.yml/dispatches", { ref: "main" });
+      try {
+        await api("POST", repoPath() + "/actions/workflows/daily.yml/dispatches", { ref: "main" });
+      } catch (err) {
+        setStatus(el, "配置已提交，但触发抓取工作流失败：" + err.message + permHint(err.message) + "。可以等到点自动抓取，或到 GitHub Actions 手动运行 Daily RSS Digest。", "err");
+        return;
+      }
       setStatus(el, "已保存并触发更新，约 1～2 分钟后阅读页生效。", "ok");
     } catch (err) {
       setStatus(el, "保存失败：" + err.message, "err");
