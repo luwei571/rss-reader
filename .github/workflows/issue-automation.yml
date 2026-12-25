@@ -29,7 +29,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Guard against duplicate or already handled issues
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          SHOULD_RUN=$(gh issue view "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --json state,labels,comments --jq '
+            (.state == "OPEN")
+            and ([.labels[].name] | index("自动化已处理") | not)
+            and ([.labels[].name] | index("需人工处理") | not)
+            and ([.labels[].name] | index("已触发重跑") | not)
+            and ([.comments[].body] | map(contains("<!-- rss-reader-issue-bot -->")) | any | not)
+          ')
+          echo "run=$SHOULD_RUN" >> "$GITHUB_OUTPUT"
+          echo "guard should_run=$SHOULD_RUN"
+
       - name: Ensure labels exist
+        if: steps.guard.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -40,23 +57,28 @@ jobs:
           gh label create "需人工处理" --repo "$GITHUB_REPOSITORY" --color "fbca04" --description "需要维护者人工跟进" --force >/dev/null 2>&1 || true
           gh label create "已触发重跑" --repo "$GITHUB_REPOSITORY" --color "1d76db" --description "已触发 Daily RSS Digest 重跑" --force >/dev/null 2>&1 || true
 
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - if: steps.guard.outputs.run == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - name: Sync latest main before issue triage
+      - if: steps.guard.outputs.run == 'true'
+        name: Sync latest main before issue triage
         run: |
           git fetch origin main
           git reset --hard origin/main
 
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+      - if: steps.guard.outputs.run == 'true'
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements.txt
 
-      - name: Install dependencies
+      - if: steps.guard.outputs.run == 'true'
+        name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Analyze issue and update sources.json
+      - if: steps.guard.outputs.run == 'true'
+        name: Analyze issue and update sources.json
         id: analyze
         env:
           GH_TOKEN: ${{ github.token }}
@@ -67,7 +89,7 @@ jobs:
         run: python scripts/issue_automation.py
 
       - name: Commit new source
-        if: steps.analyze.outputs.action == 'added'
+        if: steps.guard.outputs.run == 'true' && steps.analyze.outputs.action == 'added'
         env:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           SOURCE_NAME: ${{ steps.analyze.outputs.source_name }}
@@ -98,13 +120,13 @@ jobs:
           done
 
       - name: Trigger daily digest
-        if: steps.analyze.outputs.trigger_daily == '1'
+        if: steps.guard.outputs.run == 'true' && steps.analyze.outputs.trigger_daily == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run daily.yml --repo "$GITHUB_REPOSITORY" --ref main
 
       - name: Comment, label and close issue
-        if: steps.analyze.outputs.action != 'skip'
+        if: steps.guard.outputs.run == 'true' && steps.analyze.outputs.action != 'skip'
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
