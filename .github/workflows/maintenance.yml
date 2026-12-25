@@ -1,0 +1,76 @@
+name: Site Maintenance
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "任务：render = 仅重渲染静态页；search = 重建全站搜索索引"
+        required: true
+        default: render
+        type: choice
+        options:
+          - render
+          - search
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-rss-digest
+  cancel-in-progress: false
+
+jobs:
+  maintenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Sync latest main before maintenance
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Rebuild static site
+        run: |
+          if [ "${{ inputs.task }}" = "search" ]; then
+            echo "清空旧搜索索引并全部重建…"
+            rm -rf docs/search
+          else
+            echo "仅重渲染静态页（不抓取）…"
+          fi
+          python news.py --render-only
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: maintenance (${{ inputs.task }}) $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            for attempt in 1 2 3; do
+              if ! git pull --rebase origin main; then
+                git rebase --abort 2>/dev/null || true
+                echo "拉取远端 main 时出现冲突，请手动查看"; exit 1
+              fi
+              if git push; then
+                exit 0
+              fi
+              if [ "$attempt" = "3" ]; then
+                echo "推送多次失败"; exit 1
+              fi
+              echo "推送失败，5 秒后重试（${attempt}/3）"
+              sleep 5
+            done
+          fi

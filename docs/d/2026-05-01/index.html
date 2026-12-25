@@ -5,11 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>2026年5月1日 周五 · RSS 读报</title>
-<link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../feed.xml">
+<link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../atom.xml">
+<link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../feed.json">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=b44d897f70">
+<link rel="stylesheet" href="../../static/style.css?v=3679938742">
+<script>
+(function () {
+  try {
+    var s = JSON.parse(localStorage.getItem("rssReaderStateV1") || "{}").settings || {};
+    var html = document.documentElement;
+    var font = s.font || "md";
+    var density = s.density || "comfortable";
+    var theme = s.theme || "auto";
+    html.setAttribute("data-font", font);
+    html.setAttribute("data-density", density);
+    var dark = theme === "dark" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    html.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
 </head>
-<body data-root="../../" data-search-ver="454f8be0a0">
+<body data-root="../../" data-search-ver="454f8be0a0" data-today-url="../../data/2026-12-25.json">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -27,29 +44,42 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row"><a class="feed-link" href="../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">7</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">47</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">6</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">10</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">38</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">18</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">28</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../source/src-db533d56/"><span class="feed-dot"></span><span class="feed-name">张智勇</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../source/src-297b5345/"><span class="feed-dot"></span><span class="feed-name">王建硕的博客</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-2490f404/"><span class="feed-dot"></span><span class="feed-name">阮一峰</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-2490f404/"><span class="feed-dot"></span><span class="feed-name">阮一峰</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../source/vps-8f6497db/"><span class="feed-dot"></span><span class="feed-name">VPS侦探</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-0fbfced6/"><span class="feed-dot"></span><span class="feed-name">开源中国</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-0fbfced6/"><span class="feed-dot"></span><span class="feed-name">开源中国</span><span class="feed-count">10</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">9</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../source/hellogithub-6617c6be/"><span class="feed-dot"></span><span class="feed-name">HelloGitHub</span><span class="feed-count">0</span></a></li>
       </ul>
+    </div>
+    <div class="side-block" id="saved-views-block">
+      <h2 class="side-title">我的关注</h2>
+      <div class="saved-views-list" id="saved-views-list"></div>
+      <p class="side-note" id="saved-views-empty">在工具条点「保存为关注」，把关键词、分类和屏蔽词存成快捷入口。</p>
+    </div>
+    <div class="side-block" id="site-rules-block">
+      <h2 class="side-title">站内规则</h2>
+      <div class="site-rules-list" id="site-rules-list">
+      <button type="button" class="site-rule-btn" data-rule-id="ai-frontier" data-include="" data-exclude="招聘 广告" data-category="AI 前沿"><span class="site-rule-name">AI 前沿</span><span class="site-rule-count">今日 12 · 共 12</span></button>
+      <button type="button" class="site-rule-btn" data-rule-id="dev-tools" data-include="开源" data-exclude="招聘" data-category="开发者"><span class="site-rule-name">开发与开源</span><span class="site-rule-count">今日 10 · 共 10</span></button>
+      <button type="button" class="site-rule-btn" data-rule-id="no-recruit" data-include="" data-exclude="招聘 内推" data-category=""><span class="site-rule-name">全站去招聘</span><span class="site-rule-count">今日 206 · 共 4017</span></button>
+      </div>
     </div>
     <div class="side-block" id="archive">
       <h2 class="side-title">归档</h2>
@@ -86,6 +116,43 @@
         <li><a href="../../d/2026-11-19/"><span>2026-11-19</span><span class="archive-weekday">周四</span></a></li>
       </ul>
       <p class="archive-more"><a href="../../archive/">查看全部归档 →</a></p>
+      <p class="archive-more"><a href="../../digest/">每日 / 每周简报 →</a></p>
+    </div>
+    <div class="side-block subscribe-block">
+      <h2 class="side-title">订阅本站</h2>
+      <div class="feed-links">
+        <a href="../../feed.xml">RSS</a>
+        <a href="../../atom.xml">Atom</a>
+        <a href="../../feed.json">JSON</a>
+        <a href="../../feed/">分类 Feed</a>
+      </div>
+    </div>
+    <div class="side-block data-block">
+      <h2 class="side-title">数据与备份</h2>
+      <div class="data-actions">
+        <button type="button" class="side-btn" id="btn-export-data">导出数据</button>
+        <button type="button" class="side-btn" id="btn-import-data">导入数据</button>
+        <button type="button" class="side-btn" id="btn-bookmark-list">书签清单</button>
+        <input type="file" id="import-file" accept=".json,application/json" hidden>
+      </div>
+      <p class="side-note" id="data-status" aria-live="polite">阅读状态和关注保存在本机浏览器；可导出备份或生成独立书签清单。</p>
+    </div>
+    <div class="side-block appearance-block">
+      <h2 class="side-title">外观</h2>
+      <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
+        <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>
+        <button type="button" class="appearance-btn is-active" data-setting="font" data-value="md">标准</button>
+        <button type="button" class="appearance-btn" data-setting="font" data-value="lg">大</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">密度</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="density" data-value="comfortable">舒适</button>
+        <button type="button" class="appearance-btn" data-setting="density" data-value="compact">紧凑</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">主题</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="theme" data-value="auto">自动</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="light">浅色</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="dark">深色</button>
+      </div></div>
       <p class="side-note">个人 RSS 阅读器，只保留标题、短摘要和原文链接。</p>
     </div>
   </aside>
@@ -119,6 +186,10 @@
         <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
           <button type="button" class="category-tab is-active" data-category="" aria-pressed="true">全部</button><button type="button" class="category-tab" data-category="国内科技" aria-pressed="false">国内科技</button><button type="button" class="category-tab" data-category="AI 前沿" aria-pressed="false">AI 前沿</button><button type="button" class="category-tab" data-category="软件工具" aria-pressed="false">软件工具</button><button type="button" class="category-tab" data-category="商业科技" aria-pressed="false">商业科技</button><button type="button" class="category-tab" data-category="资讯" aria-pressed="false">资讯</button><button type="button" class="category-tab" data-category="开发者" aria-pressed="false">开发者</button>
         </div>
+      </div>
+      <div class="reader-preset-row">
+        <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
+        <span class="reader-preset-hint" id="preset-hint">把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口</span>
       </div>
       <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
     </div>
@@ -178,6 +249,6 @@
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
-<script src="../../static/reader.js?v=15aa4313ae" defer></script>
+<script src="../../static/reader.js?v=c0aac96946" defer></script>
 </body>
 </html>

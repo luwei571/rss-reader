@@ -38,6 +38,21 @@ DIGEST_DIR = DOCS / "d"
 SEEN_FILE = ROOT / "seen.json"
 SOURCES_FILE = ROOT / "sources.json"
 HEALTH_FILE = DATA_DIR / "source-health.json"
+RULES_FILE = ROOT / "rules.json"
+SITE_STATS_FILE = DATA_DIR / "site-stats.json"
+FEED_DIR = DOCS / "feed"
+DIGEST_BRIEF_DIR = DOCS / "digest"
+ARCHIVE_DIR = DOCS / "archive"
+DEFAULT_ARCHIVE_KEEP_DAYS = 365
+
+CATEGORY_SLUGS = {
+    "国内科技": "domestic",
+    "AI 前沿": "ai",
+    "软件工具": "tools",
+    "商业科技": "business",
+    "资讯": "news",
+    "开发者": "dev",
+}
 
 CST = timezone(timedelta(hours=8))
 WEEKDAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
@@ -113,6 +128,44 @@ def is_safe_url(url: str) -> bool:
 
 def now_cst() -> datetime:
     return datetime.now(CST)
+
+
+def source_enabled(src: dict) -> bool:
+    """sources.json 中 enabled 缺省为 true；显式 false 才停用。"""
+    return src.get("enabled", True) is not False
+
+
+def enabled_sources(config: dict) -> list:
+    return [s for s in config.get("sources", []) if source_enabled(s)]
+
+
+def archive_keep_days(config: dict) -> int:
+    try:
+        value = int((config.get("site") or {}).get("archive_keep_days", DEFAULT_ARCHIVE_KEEP_DAYS))
+    except (TypeError, ValueError):
+        value = DEFAULT_ARCHIVE_KEEP_DAYS
+    return max(30, min(3650, value))
+
+
+def archive_cutoff(config: dict) -> str:
+    """早于该日期的日报不再生成逐日 HTML，改为并入年度归档页。"""
+    return (now_cst().date() - timedelta(days=archive_keep_days(config))).strftime("%Y-%m-%d")
+
+
+def day_page_href(date_str: str, root: str, cutoff: str) -> str:
+    if date_str >= cutoff:
+        return f"{root}d/{date_str}/"
+    return f"{root}archive/{date_str[:4]}/#day-{date_str}"
+
+
+def category_slug(category: str) -> str:
+    name = (category or "").strip()
+    if name in CATEGORY_SLUGS:
+        return CATEGORY_SLUGS[name]
+    ascii_part = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    if ascii_part:
+        return ascii_part[:32]
+    return "cat-" + hashlib.sha1(name.encode("utf-8")).hexdigest()[:8]
 
 
 def norm_url(url: str) -> str:
@@ -887,6 +940,7 @@ def _health_entry(prev, src: dict, status: str, error: str, entries_count: int,
         "new": int(new_items or 0),
         "entries": int(entries_count or 0),
         "ms": int(duration_ms or 0),
+        "error": (error or "")[:120],
     })
     if status == "ok":
         consecutive = 0
@@ -935,7 +989,8 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
     run_t0 = time.perf_counter()
     run_started_iso = now_cst().isoformat(timespec="seconds")
 
-    for src in config["sources"]:
+    active_sources = enabled_sources(config)
+    for src in active_sources:
         name = src["name"]
         url = src["url"]
         category = src.get("category", "资讯")
@@ -1055,7 +1110,7 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
             "started_at": run_started_iso,
             "finished_at": finished_iso,
             "duration_ms": int((time.perf_counter() - run_t0) * 1000),
-            "total": len(config["sources"]),
+            "total": len(active_sources),
             "ok": health_statuses.count("ok"),
             "empty": health_statuses.count("empty"),
             "failed": health_statuses.count("failed"),
@@ -1964,16 +2019,20 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
         time_str = dt.strftime("%Y-%m-%d %H:%M")
     else:
         time_str = dt.strftime("%H:%M") if dt.strftime("%Y-%m-%d") == day_date else dt.strftime("%m-%d %H:%M")
-    also = [s for s in it.get("also", []) if s and s != it["source"]]
+    also = []
+    for s in it.get("also", []):
+        if s and s != it["source"] and s not in also:
+            also.append(s)
     also_html = f'        <p class="item-also">其他来源：{esc("、".join(also))}</p>' if also else ""
     summary_html = f'        <p class="item-summary">{esc(it["summary"])}</p>' if it.get("summary") else ""
     cat = it.get("category", "")
     cat_html = f'<span class="chip chip-cat">{esc(cat)}</span>' if cat else ""
+    reports_html = f'<span class="chip chip-reports">共 {len(also) + 1} 家报道</span>' if also else ""
     item_date = day_date or dt.strftime("%Y-%m-%d")
     return f"""      <article class="item" data-url="{esc(it["url"])}" data-title="{esc(it["title"])}" data-source="{esc(it["source"])}" data-category="{esc(cat)}" data-summary="{esc(it.get("summary", ""))}" data-published="{int(it.get("published") or 0)}" data-date="{esc(item_date)}" data-also="{esc("、".join(also))}">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">{esc(it["source"])}</span>{cat_html}
+          <span class="chip">{esc(it["source"])}</span>{cat_html}{reports_html}
           <time class="item-time" datetime="{esc(dt.isoformat())}">{esc(time_str)}</time>
         </div>
         <h2 class="item-title"><a href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer nofollow">{esc(it["title"])}</a></h2>
@@ -1987,13 +2046,14 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
       </article>"""
 
 
-def render_sidebar(config, day, all_days, root: str, current_date: str, active_source: str = "") -> str:
+def render_sidebar(config, day, all_days, root: str, current_date: str, active_source: str = "",
+                   rules: list | None = None, cutoff: str = "") -> str:
     counts = {}
     for it in day.get("items", []):
         counts[it["source"]] = counts.get(it["source"], 0) + 1
 
     rows = []
-    for src in config["sources"]:
+    for src in enabled_sources(config):
         name = src["name"]
         c = counts.get(name, 0)
         cls = "feed-row has-items" if c else "feed-row"
@@ -2013,10 +2073,47 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
         wd = WEEKDAYS[datetime.strptime(ds, "%Y-%m-%d").weekday()]
         active = ' class="active"' if ds == current_date else ""
         arch.append(
-            f'        <li><a{active} href="{root}d/{ds}/"><span>{ds}</span>'
+            f'        <li><a{active} href="{day_page_href(ds, root, cutoff)}"><span>{ds}</span>'
             f'<span class="archive-weekday">{wd}</span></a></li>'
         )
     arch_html = "\n".join(arch) or '        <li><span class="feed-name">暂无归档</span></li>'
+
+    rule_items = []
+    for rule in (rules or []):
+        if not rule.get("enabled", True):
+            continue
+        stats = rule.get("stats") or {}
+        rule_items.append(
+            f'      <button type="button" class="site-rule-btn" data-rule-id="{esc(rule.get("id", ""))}" '
+            f'data-include="{esc(rule.get("include", ""))}" data-exclude="{esc(rule.get("exclude", ""))}" '
+            f'data-category="{esc(rule.get("category", ""))}">'
+            f'<span class="site-rule-name">{esc(rule.get("name", ""))}</span>'
+            f'<span class="site-rule-count">今日 {int(stats.get("today", 0))} · 共 {int(stats.get("total", 0))}</span>'
+            f'</button>'
+        )
+    rules_block = ""
+    if rule_items:
+        rules_block = f"""    <div class="side-block" id="site-rules-block">
+      <h2 class="side-title">站内规则</h2>
+      <div class="site-rules-list" id="site-rules-list">
+{chr(10).join(rule_items)}
+      </div>
+    </div>
+"""
+
+    has_feed = bool((config.get("site", {}).get("base_url") or "").strip())
+    subscribe_block = ""
+    if has_feed:
+        subscribe_block = f"""    <div class="side-block subscribe-block">
+      <h2 class="side-title">订阅本站</h2>
+      <div class="feed-links">
+        <a href="{root}feed.xml">RSS</a>
+        <a href="{root}atom.xml">Atom</a>
+        <a href="{root}feed.json">JSON</a>
+        <a href="{root}feed/">分类 Feed</a>
+      </div>
+    </div>
+"""
 
     return f"""    <div class="side-block">
       <h2 class="side-title">订阅源</h2>
@@ -2024,14 +2121,263 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
 {feeds_html}
       </ul>
     </div>
-    <div class="side-block" id="archive">
+    <div class="side-block" id="saved-views-block">
+      <h2 class="side-title">我的关注</h2>
+      <div class="saved-views-list" id="saved-views-list"></div>
+      <p class="side-note" id="saved-views-empty">在工具条点「保存为关注」，把关键词、分类和屏蔽词存成快捷入口。</p>
+    </div>
+{rules_block}    <div class="side-block" id="archive">
       <h2 class="side-title">归档</h2>
       <ul class="archive-list">
 {arch_html}
       </ul>
       <p class="archive-more"><a href="{root}archive/">查看全部归档 →</a></p>
+      <p class="archive-more"><a href="{root}digest/">每日 / 每周简报 →</a></p>
+    </div>
+{subscribe_block}    <div class="side-block data-block">
+      <h2 class="side-title">数据与备份</h2>
+      <div class="data-actions">
+        <button type="button" class="side-btn" id="btn-export-data">导出数据</button>
+        <button type="button" class="side-btn" id="btn-import-data">导入数据</button>
+        <button type="button" class="side-btn" id="btn-bookmark-list">书签清单</button>
+        <input type="file" id="import-file" accept=".json,application/json" hidden>
+      </div>
+      <p class="side-note" id="data-status" aria-live="polite">阅读状态和关注保存在本机浏览器；可导出备份或生成独立书签清单。</p>
+    </div>
+    <div class="side-block appearance-block">
+      <h2 class="side-title">外观</h2>
+      <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
+        <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>
+        <button type="button" class="appearance-btn is-active" data-setting="font" data-value="md">标准</button>
+        <button type="button" class="appearance-btn" data-setting="font" data-value="lg">大</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">密度</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="density" data-value="comfortable">舒适</button>
+        <button type="button" class="appearance-btn" data-setting="density" data-value="compact">紧凑</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">主题</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="theme" data-value="auto">自动</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="light">浅色</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="dark">深色</button>
+      </div></div>
       <p class="side-note">个人 RSS 阅读器，只保留标题、短摘要和原文链接。</p>
     </div>"""
+
+
+# --------------------------------------------------------------------------
+# 站内筛选规则（rules.json -> 阅读页侧栏「站内规则」+ docs/rules.json 统计）
+# --------------------------------------------------------------------------
+
+def rule_terms(text) -> list:
+    return [t for t in re.split(r"[\s,，、;；]+", str(text or "").lower()) if t]
+
+
+def normalize_rules(raw) -> list:
+    src = raw.get("rules") if isinstance(raw, dict) else (raw if isinstance(raw, list) else [])
+    rules = []
+    used = set()
+    for i, r in enumerate(src or []):
+        if not isinstance(r, dict):
+            continue
+        name = str(r.get("name") or "").strip() or f"规则 {i + 1}"
+        rid = str(r.get("id") or ("r-" + hashlib.sha1(name.encode("utf-8")).hexdigest()[:8])).strip()
+        if not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", rid) or rid in used:
+            base = "r-" + hashlib.sha1(rid.encode("utf-8")).hexdigest()[:8]
+            rid = base
+            n = 2
+            while rid in used:
+                rid = f"{base}-{n}"
+                n += 1
+        used.add(rid)
+        rules.append({
+            "id": rid,
+            "name": name,
+            "include": str(r.get("include") or "").strip(),
+            "exclude": str(r.get("exclude") or "").strip(),
+            "category": str(r.get("category") or "").strip(),
+            "enabled": r.get("enabled", True) is not False,
+        })
+    return rules
+
+
+def rule_matches_item(rule: dict, item: dict) -> bool:
+    cat = rule.get("category") or ""
+    if cat and (item.get("category") or "") != cat:
+        return False
+    hay = " ".join([
+        item.get("title") or "",
+        item.get("summary") or "",
+        item.get("source") or "",
+        item.get("category") or "",
+        " ".join(item.get("also") or []),
+    ]).lower()
+    for term in rule_terms(rule.get("include")):
+        if term not in hay:
+            return False
+    for term in rule_terms(rule.get("exclude")):
+        if term in hay:
+            return False
+    return True
+
+
+def rules_with_stats(days: list) -> list:
+    rules = normalize_rules(load_json(RULES_FILE, {"rules": []}))
+    if not rules:
+        return []
+    latest_date = days[0]["date"] if days else now_cst().strftime("%Y-%m-%d")
+    latest_dt = datetime.strptime(latest_date, "%Y-%m-%d")
+    week_start = (latest_dt - timedelta(days=6)).strftime("%Y-%m-%d")
+    out = []
+    for rule in rules:
+        total = today = last7 = 0
+        for day in days:
+            d = day.get("date", "")
+            for it in day.get("items", []):
+                if rule_matches_item(rule, it):
+                    total += 1
+                    if d == latest_date:
+                        today += 1
+                    if d >= week_start:
+                        last7 += 1
+        row = dict(rule)
+        row["stats"] = {"total": total, "today": today, "last7": last7}
+        out.append(row)
+    return out
+
+
+def write_public_rules(rules_public: list) -> str:
+    payload = {
+        "version": 1,
+        "generated_at": now_cst().isoformat(timespec="seconds"),
+        "rules": rules_public,
+    }
+    text = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+    (DOCS / "rules.json").write_text(text, encoding="utf-8")
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:10]
+
+
+# --------------------------------------------------------------------------
+# 本站 Feed 输出：RSS / Atom / JSON Feed + 分类 Feed
+# --------------------------------------------------------------------------
+
+def feed_items(days: list, category: str = "", max_items: int = 60) -> list:
+    rows = []
+    for day in days:
+        for it in day.get("items", []):
+            if category and (it.get("category") or "") != category:
+                continue
+            rows.append(it)
+            if len(rows) >= max_items * 3:
+                break
+        if len(rows) >= max_items * 3:
+            break
+    rows.sort(key=lambda it: int(it.get("published") or 0), reverse=True)
+    return rows[:max_items]
+
+
+def feed_category_names(config: dict, days: list) -> list:
+    names = []
+
+    def add(value):
+        v = (value or "").strip()
+        if v and v not in names:
+            names.append(v)
+
+    for src in enabled_sources(config):
+        add(src.get("category") or "资讯")
+    for day in reversed(days):
+        for it in day.get("items", []):
+            add(it.get("category"))
+    return names
+
+
+def _rss_xml(site: dict, base: str, feed_url: str, title: str, description: str, items: list) -> str:
+    entries = []
+    for it in items:
+        dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
+        also = [s for s in (it.get("also") or []) if s and s != it.get("source")]
+        desc = it.get("summary") or ""
+        if also:
+            desc = (desc + " " if desc else "") + f"（共 {len(also) + 1} 家报道）"
+        entries.append(f"""    <item>
+      <title>{esc(it.get("title", ""))}</title>
+      <link>{esc(it.get("url", ""))}</link>
+      <guid isPermaLink="true">{esc(it.get("url", ""))}</guid>
+      <pubDate>{esc(dt.strftime("%a, %d %b %Y %H:%M:%S %z"))}</pubDate>
+      <description>{esc(desc)}</description>
+      <category>{esc(it.get("category", ""))}</category>
+      <source>{esc(it.get("source", ""))}</source>
+    </item>""")
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{esc(title)}</title>
+    <link>{esc(base)}/</link>
+    <atom:link href="{esc(feed_url)}" rel="self" type="application/rss+xml"/>
+    <description>{esc(description)}</description>
+    <language>zh-cn</language>
+    <lastBuildDate>{esc(datetime.fromtimestamp(int(items[0].get("published") or 0), CST).strftime("%a, %d %b %Y %H:%M:%S %z") if items else now_cst().strftime("%a, %d %b %Y %H:%M:%S %z"))}</lastBuildDate>
+{chr(10).join(entries)}
+  </channel>
+</rss>
+"""
+
+
+def _atom_xml(site: dict, base: str, feed_url: str, title: str, description: str, items: list) -> str:
+    entries = []
+    for it in items:
+        dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
+        summary = it.get("summary") or ""
+        also = [s for s in (it.get("also") or []) if s and s != it.get("source")]
+        entries.append(f"""  <entry>
+    <id>{esc(it.get("url", ""))}</id>
+    <title>{esc(it.get("title", ""))}</title>
+    <link href="{esc(it.get("url", ""))}"/>
+    <updated>{esc(dt.isoformat())}</updated>
+    <published>{esc(dt.isoformat())}</published>
+    <summary>{esc(summary)}</summary>
+    <category term="{esc(it.get("category", ""))}"/>
+    <author><name>{esc(it.get("source", ""))}</name></author>
+  </entry>""")
+    updated = datetime.fromtimestamp(int(items[0].get("published") or 0), CST).isoformat() if items else now_cst().isoformat()
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{esc(title)}</title>
+  <subtitle>{esc(description)}</subtitle>
+  <link href="{esc(base)}/"/>
+  <link href="{esc(feed_url)}" rel="self"/>
+  <id>{esc(base)}/</id>
+  <updated>{esc(updated)}</updated>
+  <language>zh-CN</language>
+{chr(10).join(entries)}
+</feed>
+"""
+
+
+def _json_feed(site: dict, base: str, feed_url: str, title: str, description: str, items: list) -> str:
+    rows = []
+    for it in items:
+        dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
+        rows.append({
+            "id": it.get("url", ""),
+            "url": it.get("url", ""),
+            "title": it.get("title", ""),
+            "summary": it.get("summary", ""),
+            "content_text": it.get("summary", ""),
+            "date_published": dt.isoformat(),
+            "authors": [{"name": it.get("source", "")}],
+            "tags": [t for t in [it.get("category", ""), it.get("source", "")] if t],
+        })
+    payload = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": title,
+        "home_page_url": base + "/",
+        "feed_url": feed_url,
+        "description": description,
+        "language": "zh-CN",
+        "items": rows,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2)
 
 
 def write_feed(config, days) -> None:
@@ -2039,29 +2385,89 @@ def write_feed(config, days) -> None:
     if not base:
         return
     site = config.get("site", {})
-    entries = []
-    for day in days[:14]:
-        for it in day.get("items", []):
-            dt = datetime.fromtimestamp(it["published"], CST)
-            entries.append(f"""    <item>
-      <title>{esc(it["title"])}</title>
-      <link>{esc(it["url"])}</link>
-      <guid isPermaLink="true">{esc(it["url"])}</guid>
-      <pubDate>{dt.strftime("%a, %d %b %Y %H:%M:%S %z")}</pubDate>
-      <description>{esc(it.get("summary", ""))}</description>
-    </item>""")
-    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>{esc(site.get("title", "RSS 读报"))}</title>
-    <link>{esc(base)}/</link>
-    <description>{esc(site.get("subtitle", ""))}</description>
-    <language>zh-cn</language>
-{chr(10).join(entries)}
-  </channel>
-</rss>
+    site_title = site.get("title", "RSS 读报")
+    site_sub = site.get("subtitle", "每日科技新闻 · 自动抓取去重")
+    if FEED_DIR.exists():
+        shutil.rmtree(FEED_DIR)
+    FEED_DIR.mkdir(parents=True, exist_ok=True)
+
+    all_items = feed_items(days, max_items=60)
+    (DOCS / "feed.xml").write_text(_rss_xml(site, base, base + "/feed.xml", site_title, site_sub, all_items), encoding="utf-8")
+    (DOCS / "atom.xml").write_text(_atom_xml(site, base, base + "/atom.xml", site_title, site_sub, all_items), encoding="utf-8")
+    (DOCS / "feed.json").write_text(_json_feed(site, base, base + "/feed.json", site_title, site_sub, all_items), encoding="utf-8")
+
+    categories = feed_category_names(config, days)
+    feed_rows = [{
+        "name": "全站",
+        "category": "",
+        "slug": "",
+        "rss": "../feed.xml",
+        "atom": "../atom.xml",
+        "json": "../feed.json",
+        "count": len(all_items),
+    }]
+    for cat in categories:
+        slug = category_slug(cat)
+        items = feed_items(days, category=cat, max_items=60)
+        title = f"{site_title} · {cat}"
+        desc = f"{site_sub} · 分类：{cat}"
+        (FEED_DIR / f"{slug}.xml").write_text(_rss_xml(site, base, f"{base}/feed/{slug}.xml", title, desc, items), encoding="utf-8")
+        (FEED_DIR / f"{slug}.atom.xml").write_text(_atom_xml(site, base, f"{base}/feed/{slug}.atom.xml", title, desc, items), encoding="utf-8")
+        (FEED_DIR / f"{slug}.json").write_text(_json_feed(site, base, f"{base}/feed/{slug}.json", title, desc, items), encoding="utf-8")
+        feed_rows.append({
+            "name": cat,
+            "category": cat,
+            "slug": slug,
+            "rss": f"{slug}.xml",
+            "atom": f"{slug}.atom.xml",
+            "json": f"{slug}.json",
+            "count": len(items),
+        })
+
+    rows_html = []
+    for row in feed_rows:
+        rows_html.append(
+            f'      <div class="feed-index-row"><div class="feed-index-name">{esc(row["name"])}'
+            f'<span class="feed-index-count">{row["count"]} 条</span></div>'
+            f'<div class="feed-index-links">'
+            f'<a href="{esc(row["rss"])}">RSS</a>'
+            f'<a href="{esc(row["atom"])}">Atom</a>'
+            f'<a href="{esc(row["json"])}">JSON Feed</a>'
+            f'</div></div>'
+        )
+    page = f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>订阅 Feed · {esc(site_title)}</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../static/style.css">
+</head>
+<body data-root="../">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="../index.html">Reader</a><span class="brand-sep" aria-hidden="true"></span>
+  <span class="brand-sub">{esc(site_sub)}</span>
+  <div class="topbar-right"><a class="top-link" href="../index.html">返回阅读页</a></div>
+</div></header>
+<main class="feed-index-page">
+  <div class="content">
+    <div class="content-head">
+      <h1>本站订阅 Feed</h1>
+      <p class="content-sub">RSS 2.0 / Atom / JSON Feed，全站与各分类均可被外部阅读器订阅；只输出标题、短摘要和原文链接。</p>
+    </div>
+    <div class="feed-index-list">
+{chr(10).join(rows_html)}
+    </div>
+    <p class="feed-index-note">全站订阅地址：<code>{esc(base)}/feed.xml</code> · Atom：<code>{esc(base)}/atom.xml</code> · JSON：<code>{esc(base)}/feed.json</code></p>
+  </div>
+</main>
+<footer class="footer"><p>个人 RSS 阅读器，文章版权归原作者及原媒体所有。</p></footer>
+</body>
+</html>
 """
-    (DOCS / "feed.xml").write_text(xml, encoding="utf-8")
+    (FEED_DIR / "index.html").write_text(page, encoding="utf-8")
 
 
 def ensure_source_health(config) -> None:
@@ -2073,7 +2479,7 @@ def ensure_source_health(config) -> None:
     new_sources = {}
     changed = not HEALTH_FILE.exists()
     now_iso = now_cst().isoformat(timespec="seconds")
-    for src in config.get("sources", []):
+    for src in enabled_sources(config):
         name = src.get("name", "")
         url = src.get("url", "")
         category = src.get("category") or "资讯"
@@ -2180,7 +2586,7 @@ def build_category_tabs(config, days: list) -> str:
         if name and name not in categories:
             categories.append(name)
 
-    for src in config.get("sources", []):
+    for src in enabled_sources(config):
         add(src.get("category") or "资讯")
     for day in reversed(days):
         for it in day.get("items", []):
@@ -2236,6 +2642,10 @@ def render_site(config) -> None:
 
     days = load_days()
     ensure_source_health(config)
+    cutoff = archive_cutoff(config)
+    keep_days = archive_keep_days(config)
+    rules_public = rules_with_stats(days)
+    rules_ver = write_public_rules(rules_public)
     search_ver = build_search_index(days)
     category_tabs = build_category_tabs(config, days)
     site = config.get("site", {})
@@ -2245,6 +2655,60 @@ def render_site(config) -> None:
     today = now_cst().strftime("%Y-%m-%d")
     page_size = max(1, int(site.get("page_size", 20) or 20))
     sidebar_day = days[0] if days else {"date": today, "items": []}
+    active_source_count = len(enabled_sources(config))
+    footer_text = (
+        "本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，"
+        "文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新"
+    )
+
+    def feed_link_html(root: str) -> str:
+        return f'<a class="top-link" href="{root}feed.xml">RSS 订阅</a>' if has_feed else ""
+
+    def feed_alternate_html(root: str) -> str:
+        if not has_feed:
+            return ""
+        return (
+            f'<link rel="alternate" type="application/rss+xml" title="{esc(site_title)} RSS" href="{root}feed.xml">\n'
+            f'<link rel="alternate" type="application/atom+xml" title="{esc(site_title)} Atom" href="{root}atom.xml">\n'
+            f'<link rel="alternate" type="application/feed+json" title="{esc(site_title)} JSON Feed" href="{root}feed.json">'
+        )
+
+    def today_data_url(root: str) -> str:
+        if not days:
+            return ""
+        return f"{root}data/{sidebar_day['date']}.json"
+
+    def fill_template(tpl: str, repl: dict) -> str:
+        out = tpl
+        for k, v in repl.items():
+            out = out.replace("{{" + k + "}}", v)
+        return out
+
+    def common_repl(root: str, title_text: str, heading: str, sub: str, items_html: str,
+                    pager_html: str, current_date: str = "", active_source: str = "",
+                    sidebar_day_override: dict | None = None) -> dict:
+        day_for_side = sidebar_day_override or sidebar_day
+        return {
+            "TITLE": esc(title_text),
+            "SITE_TITLE": esc(site_title),
+            "SITE_SUBTITLE": esc(site_sub),
+            "ROOT": root,
+            "STYLE_VER": style_ver,
+            "APP_VER": app_ver,
+            "SEARCH_VER": search_ver,
+            "CATEGORY_TABS": category_tabs,
+            "TODAY_DATA_URL": esc(today_data_url(root)),
+            "PAGE_HEADING": esc(heading),
+            "PAGE_SUB": esc(sub),
+            "SIDEBAR": render_sidebar(config, day_for_side, days, root, current_date,
+                                       active_source=active_source, rules=rules_public, cutoff=cutoff),
+            "ITEMS": items_html,
+            "PAGER": pager_html,
+            "FEED_LINK": feed_link_html(root),
+            "FEED_ALTERNATE": feed_alternate_html(root),
+            "TODAY_LABEL": esc(today),
+            "FOOTER": esc(footer_text),
+        }
 
     def day_page_url(day_date: str, page: int, root: str, is_index: bool = False) -> str:
         """某天第 page 页的链接：第 1 页是日期目录，第 2 页起是 d/<date>/p<k>/。"""
@@ -2356,7 +2820,7 @@ def render_site(config) -> None:
             except Exception:
                 updated = ""
 
-        sub_parts = [f"共 {len(all_items)} 条", f"订阅 {len(config['sources'])} 个源"]
+        sub_parts = [f"共 {len(all_items)} 条", f"订阅 {active_source_count} 个源"]
         if total_pages > 1:
             sub_parts.append(f"第 {page} / {total_pages} 页")
         if updated:
@@ -2368,48 +2832,26 @@ def render_site(config) -> None:
             items_html = '      <p class="empty">今天还没有抓到新内容，稍后再来看看。</p>'
         pager_html = render_pager(d, page, total_pages, root, is_index)
 
-        feed_link = f'<a class="top-link" href="{root}feed.xml">RSS 订阅</a>' if has_feed else ""
-        feed_alternate = (
-            f'<link rel="alternate" type="application/rss+xml" title="{esc(site_title)}" href="{root}feed.xml">'
-            if has_feed else ""
-        )
-
         title_text = f"{heading} · {site_title}" if not is_index else f"{site_title} · {site_sub}"
         if page > 1:
             title_text = f"第 {page} 页 · {title_text}"
 
-        out = page_tpl
-        repl = {
-            "TITLE": esc(title_text),
-            "SITE_TITLE": esc(site_title),
-            "SITE_SUBTITLE": esc(site_sub),
-            "ROOT": root,
-            "STYLE_VER": style_ver,
-            "APP_VER": app_ver,
-            "SEARCH_VER": search_ver,
-            "CATEGORY_TABS": category_tabs,
-            "PAGE_HEADING": esc(heading),
-            "PAGE_SUB": esc(" · ".join(sub_parts)),
-            "SIDEBAR": render_sidebar(config, day, days, root, d),
-            "ITEMS": items_html,
-            "PAGER": pager_html,
-            "FEED_LINK": feed_link,
-            "FEED_ALTERNATE": feed_alternate,
-            "TODAY_LABEL": esc(today),
-            "FOOTER": esc(
-                "本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，"
-                "文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新"
-            ),
-        }
-        for k, v in repl.items():
-            out = out.replace("{{" + k + "}}", v)
-        return out
+        repl = common_repl(root, title_text, heading, " · ".join(sub_parts), items_html,
+                           pager_html, current_date=d)
+        return fill_template(page_tpl, repl)
 
+    # 近期逐日页面；早于 cutoff 的旧日期不再生成逐日 HTML（归档到 /archive/YYYY/）
+    recent_daily_days = []
     for day in days:
         d = day["date"]
+        out_dir = DIGEST_DIR / d
+        if d < cutoff:
+            if out_dir.exists():
+                shutil.rmtree(out_dir)
+            continue
+        recent_daily_days.append(day)
         total_pages = max(1, (len(day.get("items", [])) + page_size - 1) // page_size)
 
-        out_dir = DIGEST_DIR / d
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(
             build_page(day, "../../", is_index=False, page=1), encoding="utf-8"
@@ -2430,81 +2872,173 @@ def render_site(config) -> None:
                     f.unlink()
                 stale.rmdir()
 
-    # 全部归档页：让全量回填进去的旧文章也能从侧栏入口一路点到
-    archive_dir = DOCS / "archive"
+    # ------------------------------------------------------------------
+    # 全部归档：年历 / 按年月浏览（JS 切换年份）+ 年度归档页
+    # ------------------------------------------------------------------
+    archive_dir = ARCHIVE_DIR
+    if archive_dir.exists():
+        shutil.rmtree(archive_dir)
     archive_dir.mkdir(parents=True, exist_ok=True)
     total_items = sum(len(d.get("items", [])) for d in days)
     by_year = {}
-    for d in days:
-        ds = d["date"]
-        by_year.setdefault(ds[:4], []).append(d)
-    archive_blocks = []
-    for year in sorted(by_year.keys(), reverse=True):
-        rows = []
-        for d in by_year[year]:
-            ds = d["date"]
-            wd = WEEKDAYS[datetime.strptime(ds, "%Y-%m-%d").weekday()]
-            cnt = len(d.get("items", []))
-            rows.append(
-                f'          <li><a href="../d/{esc(ds)}/"><span>{esc(ds)}</span>'
-                f'<span class="archive-weekday">{wd}</span>'
-                f'<span class="archive-count">{cnt} 条</span></a></li>'
-            )
-        archive_blocks.append(
-            f'        <section class="archive-year">\n'
-            f'          <h2>{esc(year)}</h2>\n'
-            f'          <ul class="archive-all-list">\n{chr(10).join(rows)}\n          </ul>\n'
-            f'        </section>'
-        )
-    if not archive_blocks:
-        archive_items = '      <p class="empty">暂无归档。</p>'
-    else:
-        archive_items = '    <div class="archive-page">\n' + "\n".join(archive_blocks) + "\n    </div>"
-    archive_feed_link = '<a class="top-link" href="../feed.xml">RSS 订阅</a>' if has_feed else ""
-    archive_feed_alternate = (
-        f'<link rel="alternate" type="application/rss+xml" title="{esc(site_title)}" href="../feed.xml">'
-        if has_feed else ""
-    )
-    archive_out = page_tpl
-    archive_repl = {
-        "TITLE": esc(f"全部归档 · {site_title}"),
-        "SITE_TITLE": esc(site_title),
-        "SITE_SUBTITLE": esc(site_sub),
-        "ROOT": "../",
-        "STYLE_VER": style_ver,
-        "APP_VER": app_ver,
-        "SEARCH_VER": search_ver,
-        "CATEGORY_TABS": category_tabs,
-        "PAGE_HEADING": "全部归档",
-        "PAGE_SUB": esc(f"共 {len(days)} 天 · {total_items} 条"),
-        "SIDEBAR": render_sidebar(config, sidebar_day, days, "../", ""),
-        "ITEMS": archive_items,
-        "PAGER": "",
-        "FEED_LINK": archive_feed_link,
-        "FEED_ALTERNATE": archive_feed_alternate,
-        "TODAY_LABEL": esc(today),
-        "FOOTER": esc(
-            "本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，"
-            "文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新"
-        ),
-    }
-    for k, v in archive_repl.items():
-        archive_out = archive_out.replace("{{" + k + "}}", v)
-    (archive_dir / "index.html").write_text(archive_out, encoding="utf-8")
+    for day in days:
+        by_year.setdefault(day["date"][:4], []).append(day)
 
-    # 每个订阅源的详情页：/source/<slug>/，支持分页与跳页
+    archived_years = {}
+    for year, ydays in by_year.items():
+        old = [d for d in ydays if d["date"] < cutoff]
+        if old:
+            archived_years[year] = sorted(old, key=lambda x: x["date"])
+
+    years_sorted = sorted(by_year.keys(), reverse=True)
+    default_year = years_sorted[0] if years_sorted else today[:4]
+    year_tabs_html = []
+    year_panels_html = []
+    cal = calendar.Calendar(firstweekday=0)
+    for year in years_sorted:
+        ydays = by_year[year]
+        counts_by_date = {d["date"]: len(d.get("items", [])) for d in ydays}
+        year_total = sum(counts_by_date.values())
+        active = year == default_year
+        year_tabs_html.append(
+            f'<button type="button" class="archive-year-tab{" is-active" if active else ""}" '
+            f'data-year="{esc(year)}" aria-pressed="{"true" if active else "false"}">{esc(year)} 年</button>'
+        )
+        months_html = []
+        ynum = int(year)
+        for month in range(1, 13):
+            month_total = 0
+            month_days = 0
+            weeks_html = []
+            for week in cal.monthdayscalendar(ynum, month):
+                cells = []
+                for daynum in week:
+                    if daynum == 0:
+                        cells.append('<span class="calendar-day is-blank" aria-hidden="true"></span>')
+                        continue
+                    ds = f"{year}-{month:02d}-{daynum:02d}"
+                    if ds in counts_by_date:
+                        cnt = counts_by_date[ds]
+                        month_total += cnt
+                        month_days += 1
+                        heat = 0
+                        if cnt >= 20:
+                            heat = 4
+                        elif cnt >= 10:
+                            heat = 3
+                        elif cnt >= 4:
+                            heat = 2
+                        elif cnt > 0:
+                            heat = 1
+                        href = f"../d/{ds}/" if ds >= cutoff else f"{year}/#day-{ds}"
+                        cells.append(
+                            f'<a class="calendar-day has-day heat-{heat}" href="{esc(href)}" '
+                            f'title="{esc(ds)}：{cnt} 条" aria-label="{esc(ds)}，{cnt} 条">'
+                            f'<span class="calendar-daynum">{daynum}</span><span class="calendar-count">{cnt}</span></a>'
+                        )
+                    else:
+                        cells.append(f'<span class="calendar-day"><span class="calendar-daynum">{daynum}</span></span>')
+                weeks_html.append(f'<div class="calendar-week">{"".join(cells)}</div>')
+            months_html.append(
+                f'<div class="calendar-month">'
+                f'<div class="calendar-month-head"><span class="calendar-month-title">{month} 月</span>'
+                f'<span class="calendar-month-count">{month_days} 天 · {month_total} 条</span></div>'
+                f'<div class="calendar-weekdays"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>'
+                f'<div class="calendar-weeks">{"".join(weeks_html)}</div>'
+                f'</div>'
+            )
+        year_link = ""
+        if year in archived_years:
+            year_link = f'<a class="archive-year-link" href="{esc(year)}/">查看 {esc(year)} 年度归档页 →</a>'
+        year_panels_html.append(
+            f'<section class="archive-year-panel" data-year="{esc(year)}" data-total-days="{len(ydays)}" data-total-items="{year_total}"{"" if active else " hidden"}>'
+            f'<div class="archive-year-head"><h2>{esc(year)} 年</h2>'
+            f'<span class="archive-year-meta">{len(ydays)} 天 · {year_total} 条</span>{year_link}</div>'
+            f'<div class="calendar-grid">{"".join(months_html)}</div>'
+            f'</section>'
+        )
+
+    if year_panels_html:
+        archive_items = (
+            '    <div class="archive-page archive-calendar-page">\n'
+            '      <p class="archive-calendar-hint">按年份切换月历；带数字的日期可以点击查看当天条目，颜色越深表示当天条目越多。'
+            '早于逐日保留期的日期已并入年度归档页。</p>\n'
+            f'      <div class="archive-year-tabs" role="group" aria-label="选择归档年份">{"".join(year_tabs_html)}</div>\n'
+            f'      <div class="archive-year-panels">{"".join(year_panels_html)}</div>\n'
+            '    </div>\n'
+            "    <script>\n"
+            "(function () {\n"
+            "  var tabs = Array.prototype.slice.call(document.querySelectorAll('.archive-year-tab'));\n"
+            "  var panels = Array.prototype.slice.call(document.querySelectorAll('.archive-year-panel'));\n"
+            "  function showYear(year) {\n"
+            "    tabs.forEach(function (t) {\n"
+            "      var on = t.getAttribute('data-year') === year;\n"
+            "      t.classList.toggle('is-active', on);\n"
+            "      t.setAttribute('aria-pressed', on ? 'true' : 'false');\n"
+            "    });\n"
+            "    panels.forEach(function (p) { p.hidden = p.getAttribute('data-year') !== year; });\n"
+            "  }\n"
+            "  tabs.forEach(function (t) {\n"
+            "    t.addEventListener('click', function () { showYear(t.getAttribute('data-year')); });\n"
+            "  });\n"
+            "})();\n"
+            "</script>"
+        )
+    else:
+        archive_items = '      <p class="empty">暂无归档。</p>'
+    archive_repl = common_repl(
+        "../", f"全部归档 · {site_title}", "全部归档",
+        f"共 {len(days)} 天 · {total_items} 条 · 逐日保留最近 {keep_days} 天",
+        archive_items, "", current_date="",
+    )
+    (archive_dir / "index.html").write_text(fill_template(page_tpl, archive_repl), encoding="utf-8")
+
+    # 年度归档页（仅旧日期；新日期仍走 /d/YYYY-MM-DD/）
+    for year in sorted(archived_years.keys(), reverse=True):
+        old_days = archived_years[year]
+        blocks = []
+        year_items = 0
+        for day in old_days:
+            ds = day["date"]
+            its = day.get("items", [])
+            year_items += len(its)
+            wd = WEEKDAYS[datetime.strptime(ds, "%Y-%m-%d").weekday()]
+            items_html = "\n".join(render_item(it, ds, full_time=True) for it in its)
+            blocks.append(
+                f'      <section class="archive-day-block" id="day-{esc(ds)}">\n'
+                f'        <h2 class="archive-day-title"><span>{esc(fmt_date_cn(ds))}</span>'
+                f'<span class="archive-day-count">{len(its)} 条 · {wd}</span></h2>\n'
+                f'{items_html}\n'
+                f'      </section>'
+            )
+        if not blocks:
+            blocks.append('      <p class="empty">这一年暂无归档。</p>')
+        year_items_html = '<div class="archive-year-page">\n' + "\n".join(blocks) + '\n    </div>'
+        repl = common_repl(
+            "../../", f"{year} 年归档 · {site_title}", f"{year} 年归档",
+            f"{len(old_days)} 天 · {year_items} 条 · 已合并为年度归档页",
+            year_items_html, "", current_date="",
+        )
+        ydir = archive_dir / year
+        ydir.mkdir(parents=True, exist_ok=True)
+        (ydir / "index.html").write_text(fill_template(page_tpl, repl), encoding="utf-8")
+
+    # ------------------------------------------------------------------
+    # 每个订阅源的详情页：/source/<slug>/，支持分页与跳页（仅启用的源）
+    # ------------------------------------------------------------------
     source_root = DOCS / "source"
     if source_root.exists():
         shutil.rmtree(source_root)
     source_root.mkdir(parents=True, exist_ok=True)
-    items_by_source = {src["name"]: [] for src in config["sources"]}
+    active_sources = enabled_sources(config)
+    items_by_source = {src["name"]: [] for src in active_sources}
     for day in days:
         for it in day.get("items", []):
             nm = it.get("source")
             if nm in items_by_source:
                 items_by_source[nm].append((day["date"], it))
 
-    for src in config["sources"]:
+    for src in active_sources:
         name = src["name"]
         slug = source_slug(name)
         src_items = sorted(
@@ -2532,43 +3066,183 @@ def render_site(config) -> None:
                 sub_parts.append(f"第 {page} / {total_pages} 页")
             first_url = f"{page_root}source/{slug}/"
             pat = f"{page_root}source/{slug}/p{{n}}/"
-            src_feed_link = f'<a class="top-link" href="{page_root}feed.xml">RSS 订阅</a>' if has_feed else ""
-            src_feed_alt = (
-                f'<link rel="alternate" type="application/rss+xml" title="{esc(site_title)}" href="{page_root}feed.xml">'
-                if has_feed else ""
-            )
             page_title = f"{name} · {site_title}"
             if page > 1:
                 page_title = f"第 {page} 页 · {page_title}"
-            out = page_tpl
-            repl = {
-                "TITLE": esc(page_title),
-                "SITE_TITLE": esc(site_title),
-                "SITE_SUBTITLE": esc(site_sub),
-                "ROOT": page_root,
-                "STYLE_VER": style_ver,
-                "APP_VER": app_ver,
-                "SEARCH_VER": search_ver,
-                "CATEGORY_TABS": category_tabs,
-                "PAGE_HEADING": esc(name),
-                "PAGE_SUB": esc(" · ".join(sub_parts)),
-                "SIDEBAR": render_sidebar(config, sidebar_day, days, page_root, "", active_source=name),
-                "ITEMS": src_items_html,
-                "PAGER": render_pager_html(page, total_pages, first_url, pat),
-                "FEED_LINK": src_feed_link,
-                "FEED_ALTERNATE": src_feed_alt,
-                "TODAY_LABEL": esc(today),
-                "FOOTER": esc(
-                    "本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，"
-                    "文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新"
-                ),
-            }
-            for k, v in repl.items():
-                out = out.replace("{{" + k + "}}", v)
+            repl = common_repl(page_root, page_title, name, " · ".join(sub_parts),
+                               src_items_html, render_pager_html(page, total_pages, first_url, pat),
+                               current_date="", active_source=name)
             pdir = sdir if page == 1 else sdir / f"p{page}"
             pdir.mkdir(parents=True, exist_ok=True)
-            (pdir / "index.html").write_text(out, encoding="utf-8")
+            (pdir / "index.html").write_text(fill_template(page_tpl, repl), encoding="utf-8")
 
+    # ------------------------------------------------------------------
+    # 每日 / 每周简报
+    # ------------------------------------------------------------------
+    if DIGEST_BRIEF_DIR.exists():
+        shutil.rmtree(DIGEST_BRIEF_DIR)
+    DIGEST_BRIEF_DIR.mkdir(parents=True, exist_ok=True)
+
+    def brief_counts(items: list) -> tuple:
+        cats = {}
+        srcs = {}
+        for it in items:
+            c = it.get("category") or "未分类"
+            s = it.get("source") or "未知来源"
+            cats[c] = cats.get(c, 0) + 1
+            srcs[s] = srcs.get(s, 0) + 1
+        return cats, srcs
+
+    def brief_items_html(items: list, limit: int = 0) -> str:
+        rows = sorted(items, key=lambda it: int(it.get("published") or 0), reverse=True)
+        if limit:
+            rows = rows[:limit]
+        if not rows:
+            return '        <p class="empty">这个时间段没有条目。</p>'
+        lis = []
+        for it in rows:
+            dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
+            also = [s for s in (it.get("also") or []) if s and s != it.get("source")]
+            also_text = f' · 其他来源：{esc("、".join(also))}' if also else ""
+            summary = truncate_summary(it.get("summary") or "", 150)
+            summary_html = f'<p class="digest-item-summary">{esc(summary)}</p>' if summary else ""
+            lis.append(
+                f'        <li class="digest-article">'
+                f'<div class="digest-item-meta"><span class="chip">{esc(it.get("source", ""))}</span>'
+                f'<span class="chip chip-cat">{esc(it.get("category", ""))}</span>'
+                f'<time>{esc(dt.strftime("%m-%d %H:%M"))}</time>{also_text}</div>'
+                f'<a class="digest-item-title" href="{esc(it.get("url", ""))}" target="_blank" rel="noopener noreferrer nofollow">{esc(it.get("title", ""))}</a>'
+                f'{summary_html}</li>'
+            )
+        return '        <ul class="digest-article-list">\n' + "\n".join(lis) + '\n        </ul>'
+
+    def brief_body(days_subset: list, items: list, limit: int, back_href: str = "") -> str:
+        cats, srcs = brief_counts(items)
+        cat_chips = "".join(
+            f'<span class="digest-chip">{esc(k)} <b>{v}</b></span>'
+            for k, v in sorted(cats.items(), key=lambda kv: (-kv[1], kv[0]))
+        ) or '<span class="digest-chip">暂无分类</span>'
+        src_chips = "".join(
+            f'<span class="digest-chip">{esc(k)} <b>{v}</b></span>'
+            for k, v in sorted(srcs.items(), key=lambda kv: (-kv[1], kv[0]))[:10]
+        ) or '<span class="digest-chip">暂无来源</span>'
+        days_line = ""
+        if days_subset:
+            days_line = f'<p class="digest-days">覆盖日期：{esc("、".join(d["date"] for d in sorted(days_subset, key=lambda x: x["date"], reverse=True)))}</p>'
+        back_html = f'<p class="digest-back"><a href="{esc(back_href)}">← 返回简报首页</a></p>' if back_href else ""
+        return (
+            '<div class="digest-page">\n'
+            f'{back_html}\n'
+            f'      {days_line}\n'
+            '      <section class="digest-section"><h2>分类概览</h2>'
+            f'<div class="digest-chips">{cat_chips}</div></section>\n'
+            '      <section class="digest-section"><h2>活跃来源</h2>'
+            f'<div class="digest-chips">{src_chips}</div></section>\n'
+            f'      <section class="digest-section"><h2>最新条目{f"（展示最新 {min(limit, len(items))} / {len(items)} 条）" if limit and len(items) > limit else ""}</h2>\n'
+            f'{brief_items_html(items, limit)}\n'
+            '      </section>\n'
+            '    </div>'
+        )
+
+    digest_entries = []
+    daily_digest_entries = []
+    for day in days[:14]:
+        ds = day["date"]
+        its = day.get("items", [])
+        cats, srcs = brief_counts(its)
+        body = brief_body([day], its, 40, back_href="../../../digest/")
+        repl = common_repl(
+            "../../../", f"每日简报 {ds} · {site_title}", f"每日简报 · {ds}",
+            f"{len(its)} 条 · {len(cats)} 个分类 · {len(srcs)} 个来源",
+            body, "", current_date="",
+        )
+        ddir = DIGEST_BRIEF_DIR / "day" / ds
+        ddir.mkdir(parents=True, exist_ok=True)
+        (ddir / "index.html").write_text(fill_template(page_tpl, repl), encoding="utf-8")
+        daily_digest_entries.append({"date": ds, "count": len(its), "href": f"day/{ds}/"})
+
+    weeks = {}
+    for day in days:
+        ds = day["date"]
+        try:
+            dt = datetime.strptime(ds, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        iso = dt.isocalendar()
+        key = f"{iso[0]}-W{iso[1]:02d}"
+        weeks.setdefault(key, []).append(day)
+
+    recent_week_keys = sorted(
+        weeks.keys(),
+        key=lambda k: (int(k.split("-W")[0]), int(k.split("-W")[1])),
+        reverse=True,
+    )[:12]
+    weekly_digest_entries = []
+    for key in recent_week_keys:
+        wdays = sorted(weeks[key], key=lambda d: d["date"])
+        items = [it for d in wdays for it in d.get("items", [])]
+        cats, srcs = brief_counts(items)
+        date_range = f"{wdays[0]['date']} ~ {wdays[-1]['date']}" if wdays else key
+        body = brief_body(wdays, items, 60, back_href="../../../digest/")
+        repl = common_repl(
+            "../../../", f"每周简报 {key} · {site_title}", f"每周简报 · {key}",
+            f"{date_range} · {len(wdays)} 天 · {len(items)} 条",
+            body, "", current_date="",
+        )
+        wdir = DIGEST_BRIEF_DIR / "week" / key
+        wdir.mkdir(parents=True, exist_ok=True)
+        (wdir / "index.html").write_text(fill_template(page_tpl, repl), encoding="utf-8")
+        weekly_digest_entries.append({"key": key, "date_range": date_range, "count": len(items), "href": f"week/{key}/"})
+
+    # /digest/ 首页：今日简报 + 本周简报 + 历史入口
+    if days:
+        latest_day = days[0]
+        latest_date = latest_day["date"]
+        today_items = latest_day.get("items", [])
+        latest_iso = datetime.strptime(latest_date, "%Y-%m-%d").date().isocalendar()
+        cur_week_key = f"{latest_iso[0]}-W{latest_iso[1]:02d}"
+        week_days = sorted(weeks.get(cur_week_key, []), key=lambda d: d["date"])
+        week_items = [it for d in week_days for it in d.get("items", [])]
+        week_range = f"{week_days[0]['date']} ~ {week_days[-1]['date']}" if week_days else latest_date
+        today_cats, today_srcs = brief_counts(today_items)
+        week_cats, week_srcs = brief_counts(week_items)
+        history_daily = "".join(
+            f'<li><a href="{esc(e["href"])}"><span>{esc(e["date"])}</span><span class="archive-count">{e["count"]} 条</span></a></li>'
+            for e in daily_digest_entries
+        )
+        history_week = "".join(
+            f'<li><a href="{esc(e["href"])}"><span>{esc(e["key"])}</span><span class="digest-range">{esc(e["date_range"])}</span><span class="archive-count">{e["count"]} 条</span></a></li>'
+            for e in weekly_digest_entries
+        )
+        index_body = (
+            '<div class="digest-page digest-index">\n'
+            '      <section class="digest-card"><div class="digest-card-head"><h2>今日简报 · '
+            f'{esc(latest_date)}</h2><a href="day/{esc(latest_date)}/">查看完整日报 →</a></div>'
+            f'<p class="digest-summary-line">{len(today_items)} 条 · {len(today_cats)} 个分类 · {len(today_srcs)} 个来源</p>'
+            f'<div class="digest-chips">{"".join(f"<span class=digest-chip>{esc(k)} <b>{v}</b></span>" for k, v in sorted(today_cats.items(), key=lambda kv: (-kv[1], kv[0])))}</div>'
+            f'{brief_items_html(today_items, 5)}</section>\n'
+            '      <section class="digest-card"><div class="digest-card-head"><h2>本周简报 · '
+            f'{esc(cur_week_key)}</h2><a href="week/{esc(cur_week_key)}/">查看本周完整简报 →</a></div>'
+            f'<p class="digest-summary-line">{esc(week_range)} · {len(week_items)} 条 · {len(week_cats)} 个分类 · {len(week_srcs)} 个来源</p>'
+            f'<div class="digest-chips">{"".join(f"<span class=digest-chip>{esc(k)} <b>{v}</b></span>" for k, v in sorted(week_cats.items(), key=lambda kv: (-kv[1], kv[0])))}</div>'
+            f'{brief_items_html(week_items, 5)}</section>\n'
+            '      <div class="digest-history-grid">\n'
+            f'        <section class="digest-history"><h2>最近每日简报</h2><ul class="digest-history-list">{history_daily}</ul></section>\n'
+            f'        <section class="digest-history"><h2>最近每周简报</h2><ul class="digest-history-list">{history_week}</ul></section>\n'
+            '      </div>\n'
+            '    </div>'
+        )
+        digest_sub = f"今日 {latest_date} · {len(today_items)} 条 · 本周 {len(week_items)} 条"
+    else:
+        index_body = '<div class="digest-page"><p class="empty">暂无简报数据。</p></div>'
+        digest_sub = "暂无数据"
+    digest_index_repl = common_repl(
+        "../", f"每日 / 每周简报 · {site_title}", "每日 / 每周简报", digest_sub,
+        index_body, "", current_date="",
+    )
+    (DIGEST_BRIEF_DIR / "index.html").write_text(fill_template(page_tpl, digest_index_repl), encoding="utf-8")
+
+    # 首页：最新一期（仍放在最后写，确保使用最新数据）
     if days:
         (DOCS / "index.html").write_text(build_page(days[0], "", is_index=True, page=1), encoding="utf-8")
     else:
@@ -2578,6 +3252,53 @@ def render_site(config) -> None:
     if has_feed:
         write_feed(config, days)
 
+    # 站点体积 / 归档治理快照（后台看板展示趋势）
+    total_files = 0
+    total_bytes = 0
+    for p in DOCS.rglob("*"):
+        if p.is_file():
+            total_files += 1
+            try:
+                total_bytes += p.stat().st_size
+            except OSError:
+                pass
+    daily_dirs_count = 0
+    if DIGEST_DIR.exists():
+        daily_dirs_count = sum(1 for p in DIGEST_DIR.iterdir() if p.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name))
+    archived_days_count = sum(1 for d in days if d["date"] < cutoff)
+    prev_stats = load_json(SITE_STATS_FILE, {})
+    history = []
+    if isinstance(prev_stats, dict) and isinstance(prev_stats.get("history"), list):
+        history = [h for h in prev_stats["history"] if isinstance(h, dict) and h.get("date") and h.get("date") != today]
+    snap = {
+        "date": today,
+        "files": total_files,
+        "bytes": total_bytes,
+        "daily_pages": daily_dirs_count,
+        "archived_days": archived_days_count,
+        "year_pages": len(archived_years),
+        "total_days": len(days),
+        "total_items": total_items,
+    }
+    history.append(snap)
+    history.sort(key=lambda h: h.get("date", ""))
+    history = history[-30:]
+    save_json(SITE_STATS_FILE, {
+        "generated_at": now_cst().isoformat(timespec="seconds"),
+        "archive": {
+            "keep_days": keep_days,
+            "cutoff": cutoff,
+            "archived_days": archived_days_count,
+            "daily_days": len(recent_daily_days),
+            "daily_page_dirs": daily_dirs_count,
+            "year_pages": len(archived_years),
+            "total_files": total_files,
+            "total_bytes": total_bytes,
+            "rules_version": rules_ver,
+            "rules_count": len(rules_public),
+        },
+        "history": history,
+    })
 
 # --------------------------------------------------------------------------
 

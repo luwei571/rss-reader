@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>2014 年归档 · RSS 读报</title>
+<link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../feed.xml">
+<link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../atom.xml">
+<link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../feed.json">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../static/style.css?v=3679938742">
+<script>
+(function () {
+  try {
+    var s = JSON.parse(localStorage.getItem("rssReaderStateV1") || "{}").settings || {};
+    var html = document.documentElement;
+    var font = s.font || "md";
+    var density = s.density || "comfortable";
+    var theme = s.theme || "auto";
+    html.setAttribute("data-font", font);
+    html.setAttribute("data-density", density);
+    var dark = theme === "dark" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    html.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-root="../../" data-search-ver="454f8be0a0" data-today-url="../../data/2026-12-25.json">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../index.html">Reader</a>
+    <span class="brand-sep" aria-hidden="true"></span>
+    <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="topbar-right">
+      <a class="top-link" href="../../feed.xml">RSS 订阅</a>
+      <span class="today">2026-12-25</span>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="side-block">
+      <h2 class="side-title">订阅源</h2>
+      <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">7</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">47</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">6</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">10</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">38</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">18</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">28</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-db533d56/"><span class="feed-dot"></span><span class="feed-name">张智勇</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-297b5345/"><span class="feed-dot"></span><span class="feed-name">王建硕的博客</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-2490f404/"><span class="feed-dot"></span><span class="feed-name">阮一峰</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/vps-8f6497db/"><span class="feed-dot"></span><span class="feed-name">VPS侦探</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-0fbfced6/"><span class="feed-dot"></span><span class="feed-name">开源中国</span><span class="feed-count">10</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/hellogithub-6617c6be/"><span class="feed-dot"></span><span class="feed-name">HelloGitHub</span><span class="feed-count">0</span></a></li>
+      </ul>
+    </div>
+    <div class="side-block" id="saved-views-block">
+      <h2 class="side-title">我的关注</h2>
+      <div class="saved-views-list" id="saved-views-list"></div>
+      <p class="side-note" id="saved-views-empty">在工具条点「保存为关注」，把关键词、分类和屏蔽词存成快捷入口。</p>
+    </div>
+    <div class="side-block" id="site-rules-block">
+      <h2 class="side-title">站内规则</h2>
+      <div class="site-rules-list" id="site-rules-list">
+      <button type="button" class="site-rule-btn" data-rule-id="ai-frontier" data-include="" data-exclude="招聘 广告" data-category="AI 前沿"><span class="site-rule-name">AI 前沿</span><span class="site-rule-count">今日 12 · 共 12</span></button>
+      <button type="button" class="site-rule-btn" data-rule-id="dev-tools" data-include="开源" data-exclude="招聘" data-category="开发者"><span class="site-rule-name">开发与开源</span><span class="site-rule-count">今日 10 · 共 10</span></button>
+      <button type="button" class="site-rule-btn" data-rule-id="no-recruit" data-include="" data-exclude="招聘 内推" data-category=""><span class="site-rule-name">全站去招聘</span><span class="site-rule-count">今日 206 · 共 4017</span></button>
+      </div>
+    </div>
+    <div class="side-block" id="archive">
+      <h2 class="side-title">归档</h2>
+      <ul class="archive-list">
+        <li><a href="../../d/2026-12-25/"><span>2026-12-25</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-21/"><span>2026-12-21</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-20/"><span>2026-12-20</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-19/"><span>2026-12-19</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-18/"><span>2026-12-18</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-17/"><span>2026-12-17</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-16/"><span>2026-12-16</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-15/"><span>2026-12-15</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-12-14/"><span>2026-12-14</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-13/"><span>2026-12-13</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-12/"><span>2026-12-12</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-11/"><span>2026-12-11</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-10/"><span>2026-12-10</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-09/"><span>2026-12-09</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-08/"><span>2026-12-08</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-12-07/"><span>2026-12-07</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-06/"><span>2026-12-06</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-05/"><span>2026-12-05</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-04/"><span>2026-12-04</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-03/"><span>2026-12-03</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-02/"><span>2026-12-02</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-01/"><span>2026-12-01</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-11-29/"><span>2026-11-29</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-11-28/"><span>2026-11-28</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-11-27/"><span>2026-11-27</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-11-24/"><span>2026-11-24</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-11-23/"><span>2026-11-23</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-11-21/"><span>2026-11-21</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-11-20/"><span>2026-11-20</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-11-19/"><span>2026-11-19</span><span class="archive-weekday">周四</span></a></li>
+      </ul>
+      <p class="archive-more"><a href="../../archive/">查看全部归档 →</a></p>
+      <p class="archive-more"><a href="../../digest/">每日 / 每周简报 →</a></p>
+    </div>
+    <div class="side-block subscribe-block">
+      <h2 class="side-title">订阅本站</h2>
+      <div class="feed-links">
+        <a href="../../feed.xml">RSS</a>
+        <a href="../../atom.xml">Atom</a>
+        <a href="../../feed.json">JSON</a>
+        <a href="../../feed/">分类 Feed</a>
+      </div>
+    </div>
+    <div class="side-block data-block">
+      <h2 class="side-title">数据与备份</h2>
+      <div class="data-actions">
+        <button type="button" class="side-btn" id="btn-export-data">导出数据</button>
+        <button type="button" class="side-btn" id="btn-import-data">导入数据</button>
+        <button type="button" class="side-btn" id="btn-bookmark-list">书签清单</button>
+        <input type="file" id="import-file" accept=".json,application/json" hidden>
+      </div>
+      <p class="side-note" id="data-status" aria-live="polite">阅读状态和关注保存在本机浏览器；可导出备份或生成独立书签清单。</p>
+    </div>
+    <div class="side-block appearance-block">
+      <h2 class="side-title">外观</h2>
+      <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
+        <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>
+        <button type="button" class="appearance-btn is-active" data-setting="font" data-value="md">标准</button>
+        <button type="button" class="appearance-btn" data-setting="font" data-value="lg">大</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">密度</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="density" data-value="comfortable">舒适</button>
+        <button type="button" class="appearance-btn" data-setting="density" data-value="compact">紧凑</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">主题</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="theme" data-value="auto">自动</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="light">浅色</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="dark">深色</button>
+      </div></div>
+      <p class="side-note">个人 RSS 阅读器，只保留标题、短摘要和原文链接。</p>
+    </div>
+  </aside>
+
+  <section class="content">
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2014 年归档</h1>
+      <p class="content-sub" id="page-sub">9 天 · 15 条 · 已合并为年度归档页</p>
+    </div>
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <div class="reader-category-row">
+        <span class="filter-label">分类</span>
+        <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
+          <button type="button" class="category-tab is-active" data-category="" aria-pressed="true">全部</button><button type="button" class="category-tab" data-category="国内科技" aria-pressed="false">国内科技</button><button type="button" class="category-tab" data-category="AI 前沿" aria-pressed="false">AI 前沿</button><button type="button" class="category-tab" data-category="软件工具" aria-pressed="false">软件工具</button><button type="button" class="category-tab" data-category="商业科技" aria-pressed="false">商业科技</button><button type="button" class="category-tab" data-category="资讯" aria-pressed="false">资讯</button><button type="button" class="category-tab" data-category="开发者" aria-pressed="false">开发者</button>
+        </div>
+      </div>
+      <div class="reader-preset-row">
+        <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
+        <span class="reader-preset-hint" id="preset-hint">把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口</span>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+<div class="archive-year-page">
+      <section class="archive-day-block" id="day-2014-01-15">
+        <h2 class="archive-day-title"><span>2014年1月15日 周三</span><span class="archive-day-count">1 条 · 周三</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/jekyll-github-blog/" data-title="用jekyll和github写博客" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这些年写博客，用过免费博客平台（有的被墙，有的倒闭，有的被产品经理反人类的更新逼走……），也自架服务器用开源软件Blosxom、LifeType、Movable Type、WordPress、fluxbb搭过。最近尝试用jekyll和github配合写博客，感觉不错，比较适合爱折腾人士和码农： 无需备份，无需维护..." data-published="1389791962" data-date="2014-01-15" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-15T21:19:22+08:00">2014-01-15 21:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/jekyll-github-blog/" target="_blank" rel="noopener noreferrer nofollow">用jekyll和github写博客</a></h2>
+        <p class="item-summary">这些年写博客，用过免费博客平台（有的被墙，有的倒闭，有的被产品经理反人类的更新逼走……），也自架服务器用开源软件Blosxom、LifeType、Movable Type、WordPress、fluxbb搭过。最近尝试用jekyll和github配合写博客，感觉不错，比较适合爱折腾人士和码农： 无需备份，无需维护...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-01-18">
+        <h2 class="archive-day-title"><span>2014年1月18日 周六</span><span class="archive-day-count">5 条 · 周六</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-ciphercloud/" data-title="安全公司：CipherCloud" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="简介 CipherCloud成立于2010年，CipherCloud提供的是云网关，在客户数据被发送到云端前对其进行实时加密，数据在客户本地进行，然后才被传到云端。而密钥由客户管理，所以云供应商无法看到用户数据。 截至2012年底，CipherCloud已经累计了120万个用户和40个客户，其中包含了两个世界顶级..." data-published="1390045822" data-date="2014-01-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-18T19:50:22+08:00">2014-01-18 19:50</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-ciphercloud/" target="_blank" rel="noopener noreferrer nofollow">安全公司：CipherCloud</a></h2>
+        <p class="item-summary">简介 CipherCloud成立于2010年，CipherCloud提供的是云网关，在客户数据被发送到云端前对其进行实时加密，数据在客户本地进行，然后才被传到云端。而密钥由客户管理，所以云供应商无法看到用户数据。 截至2012年底，CipherCloud已经累计了120万个用户和40个客户，其中包含了两个世界顶级...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-halon/" data-title="安全公司：Halon" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在Four Cloud and Virtualization Security Startups to Watch in 2014中看到瑞典公司Halon，不过没怎么看懂。 Halon提供的产品有： 邮件安全网关 安全路由器 &amp; 负载均衡 最大的特色应该是所有产品都可以支持主流的虚拟化平台（VMware, KVM..." data-published="1390042222" data-date="2014-01-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-18T18:50:22+08:00">2014-01-18 18:50</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-halon/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Halon</a></h2>
+        <p class="item-summary">在Four Cloud and Virtualization Security Startups to Watch in 2014中看到瑞典公司Halon，不过没怎么看懂。 Halon提供的产品有： 邮件安全网关 安全路由器 &amp; 负载均衡 最大的特色应该是所有产品都可以支持主流的虚拟化平台（VMware, KVM...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-bromium/" data-title="安全公司：Bromium" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Bromium成立于2010年，使用虚拟化技术保护终端用户的安全。 简介 Bromium支持各种基于Intel CPU，可以运行在32/64位的Windows 7、苹果OSX上。能保护web、电子邮件（Outlook、Web-Mail及Lotus Notes）、USB、即时通信以及第三方或定制消息应用。 其创新技..." data-published="1390040362" data-date="2014-01-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-18T18:19:22+08:00">2014-01-18 18:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-bromium/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Bromium</a></h2>
+        <p class="item-summary">Bromium成立于2010年，使用虚拟化技术保护终端用户的安全。 简介 Bromium支持各种基于Intel CPU，可以运行在32/64位的Windows 7、苹果OSX上。能保护web、电子邮件（Outlook、Web-Mail及Lotus Notes）、USB、即时通信以及第三方或定制消息应用。 其创新技...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/posts/cloud-disk-encrypt/" data-title="云盘数据安全保障" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近几年，云盘大行其道。国外先行者Dropbox、微软Skydrive、Google Drive、Box都还是按G计算免费空间时，国内的百度网盘、腾讯微云、360云盘、金山快盘、华为网盘、新浪微盘、阿里酷盘都纷纷步入T时代，动辄送5T、10T的免费空间。而像同步盘、坚果云这些产品，则把目光投向了企业云盘。 国内网..." data-published="1390033162" data-date="2014-01-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-18T16:19:22+08:00">2014-01-18 16:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/cloud-disk-encrypt/" target="_blank" rel="noopener noreferrer nofollow">云盘数据安全保障</a></h2>
+        <p class="item-summary">最近几年，云盘大行其道。国外先行者Dropbox、微软Skydrive、Google Drive、Box都还是按G计算免费空间时，国内的百度网盘、腾讯微云、360云盘、金山快盘、华为网盘、新浪微盘、阿里酷盘都纷纷步入T时代，动辄送5T、10T的免费空间。而像同步盘、坚果云这些产品，则把目光投向了企业云盘。 国内网...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/posts/enterprise-cloud-disk-security/" data-title="企业云盘的安全特性" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Dropbox Dropbox可谓网盘中的王者，目前也推出了企业版。看起来，企业云盘逐步得到应用。他们企业版主页上的一句宣传很霸气：超过 200,000,000 用户和 4,000,000 家企业通过 Dropbox 实现智能工作。 企业相关的主要功能点有： 我所关心的部分安全功能/特性有： AES加密存储，保障..." data-published="1389979162" data-date="2014-01-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-18T01:19:22+08:00">2014-01-18 01:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/enterprise-cloud-disk-security/" target="_blank" rel="noopener noreferrer nofollow">企业云盘的安全特性</a></h2>
+        <p class="item-summary">Dropbox Dropbox可谓网盘中的王者，目前也推出了企业版。看起来，企业云盘逐步得到应用。他们企业版主页上的一句宣传很霸气：超过 200,000,000 用户和 4,000,000 家企业通过 Dropbox 实现智能工作。 企业相关的主要功能点有： 我所关心的部分安全功能/特性有： AES加密存储，保障...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-01-22">
+        <h2 class="archive-day-title"><span>2014年1月22日 周三</span><span class="archive-day-count">1 条 · 周三</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-bluebox/" data-title="安全公司：Bluebox" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="公司简介 Bluebox成立于2012年，目标是做移动BYOD安全。CEO Caleb Sima，曾任职于Armorize和HP，联合创始人Adam Ely曾任Salesforce的CISO，还领导建立TheWaltDisney的Web安全系统。 成立至今，产品还没有发布，目前能得到一点模糊信息的，就是Blueb..." data-published="1390357162" data-date="2014-01-22" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-01-22T10:19:22+08:00">2014-01-22 10:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-bluebox/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Bluebox</a></h2>
+        <p class="item-summary">公司简介 Bluebox成立于2012年，目标是做移动BYOD安全。CEO Caleb Sima，曾任职于Armorize和HP，联合创始人Adam Ely曾任Salesforce的CISO，还领导建立TheWaltDisney的Web安全系统。 成立至今，产品还没有发布，目前能得到一点模糊信息的，就是Blueb...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-02-01">
+        <h2 class="archive-day-title"><span>2014年2月1日 周六</span><span class="archive-day-count">1 条 · 周六</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-cloudlock/" data-title="安全公司：CloudLock" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="CloudLock（原名Aprigo）成立于2007年，原来专注存储分析软件的公司。2011年，该公司更名为CloudLock，业务方向也转向了云安全及云数据安全。 产品 CloudLock的主要产品是为云服务（如Google app、Salesforce）提供额外的安全、防泄密、合规性管理能力的「Collabo..." data-published="1391253562" data-date="2014-02-01" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-02-01T19:19:22+08:00">2014-02-01 19:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-cloudlock/" target="_blank" rel="noopener noreferrer nofollow">安全公司：CloudLock</a></h2>
+        <p class="item-summary">CloudLock（原名Aprigo）成立于2007年，原来专注存储分析软件的公司。2011年，该公司更名为CloudLock，业务方向也转向了云安全及云数据安全。 产品 CloudLock的主要产品是为云服务（如Google app、Salesforce）提供额外的安全、防泄密、合规性管理能力的「Collabo...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-02-04">
+        <h2 class="archive-day-title"><span>2014年2月4日 周二</span><span class="archive-day-count">1 条 · 周二</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-shapesecurity/" data-title="安全公司：ShapeSecurity" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="ShapeSecurity成立于2010年，由前Google对付点击欺诈的Shuman Ghosemajumder、思科应用交付部分的前VP、沃尔玛的前首席信息安全官、美国国防部网络创新的资深顾问Sumit等人组成。 产品：ShapeShifter ShapeShifter是硬件网站安全防御产品，主打理念是「代码..." data-published="1391512762" data-date="2014-02-04" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-02-04T19:19:22+08:00">2014-02-04 19:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-shapesecurity/" target="_blank" rel="noopener noreferrer nofollow">安全公司：ShapeSecurity</a></h2>
+        <p class="item-summary">ShapeSecurity成立于2010年，由前Google对付点击欺诈的Shuman Ghosemajumder、思科应用交付部分的前VP、沃尔玛的前首席信息安全官、美国国防部网络创新的资深顾问Sumit等人组成。 产品：ShapeShifter ShapeShifter是硬件网站安全防御产品，主打理念是「代码...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-02-05">
+        <h2 class="archive-day-title"><span>2014年2月5日 周三</span><span class="archive-day-count">3 条 · 周三</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-porticor/" data-title="安全公司：Porticor" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="简介 Porticor是一家致力云中数据安全保障的企业。Porticor的核心技术应该是「分离密钥」和「同态加密」。 前者应该就是公私钥体系，后者的维基百科描述是：同态加密是一种加密形式，它允许人们对密文进行特定的代数运算得到仍然是加密的结果，与对明文进行同样的运算再将结果加密一样。换言之，这项技术令人们可以在加..." data-published="1391566762" data-date="2014-02-05" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-02-05T10:19:22+08:00">2014-02-05 10:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-porticor/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Porticor</a></h2>
+        <p class="item-summary">简介 Porticor是一家致力云中数据安全保障的企业。Porticor的核心技术应该是「分离密钥」和「同态加密」。 前者应该就是公私钥体系，后者的维基百科描述是：同态加密是一种加密形式，它允许人们对密文进行特定的代数运算得到仍然是加密的结果，与对明文进行同样的运算再将结果加密一样。换言之，这项技术令人们可以在加...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-ionic-security/" data-title="安全公司：Ionic Security" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Ionic Security总部位于亚特兰大，旨在帮助企业员工使用任何设备来访问网络中的数据，而无需担心这些数据在「中途」会被盗取。 该公司目前暂时还没有任何产品发布。 Kleiner Perkins（凯鹏华盈）的合伙人Ted Schlein声称：Ionic的身份认证被称为「skeleton key」。用户得到一..." data-published="1391537962" data-date="2014-02-05" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-02-05T02:19:22+08:00">2014-02-05 02:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-ionic-security/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Ionic Security</a></h2>
+        <p class="item-summary">Ionic Security总部位于亚特兰大，旨在帮助企业员工使用任何设备来访问网络中的数据，而无需担心这些数据在「中途」会被盗取。 该公司目前暂时还没有任何产品发布。 Kleiner Perkins（凯鹏华盈）的合伙人Ted Schlein声称：Ionic的身份认证被称为「skeleton key」。用户得到一...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/posts/security-company-seculert/" data-title="安全公司：Seculert" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Seculert是一家以色列公司，他们的做法是通过大数据分析在僵尸网络中查询你的企业计算机IP地址等信息，如果找到，证明你的电脑遭受袭击。Seculert研发中心设立在以色列城市佩塔提克瓦，而销售部门则分布在美国和欧洲。 产品 2012年发布「Seculert Sense」的专有引擎，尝试利用Amazon Ela..." data-published="1391534362" data-date="2014-02-05" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-02-05T01:19:22+08:00">2014-02-05 01:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-seculert/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Seculert</a></h2>
+        <p class="item-summary">Seculert是一家以色列公司，他们的做法是通过大数据分析在僵尸网络中查询你的企业计算机IP地址等信息，如果找到，证明你的电脑遭受袭击。Seculert研发中心设立在以色列城市佩塔提克瓦，而销售部门则分布在美国和欧洲。 产品 2012年发布「Seculert Sense」的专有引擎，尝试利用Amazon Ela...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-02-06">
+        <h2 class="archive-day-title"><span>2014年2月6日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/posts/mac-software-list/" data-title="Mac优秀软件记录" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="记录一些我自己认为不错的Mac软件，适用OS X 10.9 Mavericks。也可以参考页面：https://github.com/hzlzh/Best-App。 办公相关 Evernote App Store，http://www.yinxiang.com 各种记录，PC与手机同步很方便 Keynote Ap..." data-published="1391685562" data-date="2014-02-06" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-02-06T19:19:22+08:00">2014-02-06 19:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/posts/mac-software-list/" target="_blank" rel="noopener noreferrer nofollow">Mac优秀软件记录</a></h2>
+        <p class="item-summary">记录一些我自己认为不错的Mac软件，适用OS X 10.9 Mavericks。也可以参考页面：https://github.com/hzlzh/Best-App。 办公相关 Evernote App Store，http://www.yinxiang.com 各种记录，PC与手机同步很方便 Keynote Ap...</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-03-01">
+        <h2 class="archive-day-title"><span>2014年3月1日 周六</span><span class="archive-day-count">1 条 · 周六</span></h2>
+      <article class="item" data-url="https://zyzhang.com/%E5%A6%82%E4%BD%95%E6%9C%89%E6%95%88%E7%9A%84%E8%BF%9B%E8%A1%8C%E9%9D%A2%E8%AF%95/" data-title="如何有效的进行面试" data-source="张智勇" data-category="资讯" data-summary="这一段时间面试比较多，为了更好的进行面试，给公司招到优秀的人才，特意去知乎看了一下问答，非常有帮助，整理了一下，留在这里备查。\n一、面试的技巧\n1、宝洁八问\n" data-published="1393647048" data-date="2014-03-01" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-03-01T12:10:48+08:00">2014-03-01 12:10</time>
+        </div>
+        <h2 class="item-title"><a href="https://zyzhang.com/%E5%A6%82%E4%BD%95%E6%9C%89%E6%95%88%E7%9A%84%E8%BF%9B%E8%A1%8C%E9%9D%A2%E8%AF%95/" target="_blank" rel="noopener noreferrer nofollow">如何有效的进行面试</a></h2>
+        <p class="item-summary">这一段时间面试比较多，为了更好的进行面试，给公司招到优秀的人才，特意去知乎看了一下问答，非常有帮助，整理了一下，留在这里备查。\n一、面试的技巧\n1、宝洁八问\n</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2014-03-17">
+        <h2 class="archive-day-title"><span>2014年3月17日 周一</span><span class="archive-day-count">1 条 · 周一</span></h2>
+      <article class="item" data-url="https://zyzhang.com/%E3%80%90%E8%BD%AC%E3%80%91%E6%A2%81%E5%AE%81%EF%BC%9A%E8%AF%B4%E5%A3%B0%E6%94%BE%E5%BC%83%E5%A4%AA%E5%AE%B9%E6%98%93/" data-title="【转】梁宁：说声放弃太容易" data-source="张智勇" data-category="资讯" data-summary="因某事，突然想起这篇文章，严格说是这句话“说声放弃太容易”。原出处找不着了，幸好有被人转载，同样，转过来防止没了。\n这里面的“朋友”，即方兴东，在这篇文章里，属于因不放弃而最终成功的，当然现在来看，方并不是传统意义的成功者，但这并不影响本文的主题。\n" data-published="1395047251" data-date="2014-03-17" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2014-03-17T17:07:31+08:00">2014-03-17 17:07</time>
+        </div>
+        <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%90%E8%BD%AC%E3%80%91%E6%A2%81%E5%AE%81%EF%BC%9A%E8%AF%B4%E5%A3%B0%E6%94%BE%E5%BC%83%E5%A4%AA%E5%AE%B9%E6%98%93/" target="_blank" rel="noopener noreferrer nofollow">【转】梁宁：说声放弃太容易</a></h2>
+        <p class="item-summary">因某事，突然想起这篇文章，严格说是这句话“说声放弃太容易”。原出处找不着了，幸好有被人转载，同样，转过来防止没了。\n这里面的“朋友”，即方兴东，在这篇文章里，属于因不放弃而最终成功的，当然现在来看，方并不是传统意义的成功者，但这并不影响本文的主题。\n</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+    </div>
+
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
+</footer>
+<script src="../../static/reader.js?v=c0aac96946" defer></script>
+</body>
+</html>

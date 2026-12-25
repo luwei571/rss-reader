@@ -40,6 +40,7 @@ def build(month: str, out_dir: Path) -> dict:
     data_files = sorted(data_dir.glob("????-??-??.json"))
     sources_path = ROOT / "sources.json"
     seen_path = ROOT / "seen.json"
+    rules_path = ROOT / "rules.json"
 
     if not data_files:
         raise SystemExit(f"没有找到每日数据：{data_dir}")
@@ -78,6 +79,7 @@ def build(month: str, out_dir: Path) -> dict:
             "manifest.json",
             "sources.json",
             "seen.json",
+            "rules.json",
             "data/YYYY-MM-DD.json",
         ],
     }
@@ -88,6 +90,8 @@ def build(month: str, out_dir: Path) -> dict:
         zf.writestr("manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
         zf.write(sources_path, "sources.json")
         zf.write(seen_path, "seen.json")
+        if rules_path.exists():
+            zf.write(rules_path, "rules.json")
         for path in data_files:
             zf.write(path, f"data/{path.name}")
 
@@ -111,13 +115,14 @@ def build(month: str, out_dir: Path) -> dict:
 - `manifest.json`：备份统计信息
 - `sources.json`：站点与订阅源配置
 - `seen.json`：跨天去重记录
+- `rules.json`：站内规则（如存在）
 - `data/YYYY-MM-DD.json`：全部每日文章数据
 
 ### 恢复方法
 
 1. 下载并解压 `{zip_path.name}`。
 2. 把 `data/` 下的文件复制到仓库的 `docs/data/`。
-3. 把 `sources.json`、`seen.json` 复制到仓库根目录。
+3. 把 `sources.json`、`seen.json`、`rules.json` 复制到仓库根目录。
 4. 执行 `python news.py --render-only` 重新生成静态页面。
 5. 提交并推送到 `main`，等待 GitHub Pages 自动部署。
 

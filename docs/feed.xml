@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>RSS 读报</title>
     <link>https://reader.sceau.de/</link>
+    <atom:link href="https://reader.sceau.de/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重</description>
     <language>zh-cn</language>
+    <lastBuildDate>Sat, 26 Dec 2026 02:00:00 +0800</lastBuildDate>
     <item>
       <title>当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化</title>
       <link>https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article</link>
       <guid isPermaLink="true">https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Sat, 26 Dec 2026 02:00:00 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>37 万人每天用 Quick，亚马逊真的变快了吗？</title>
@@ -18,6 +22,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Sat, 26 Dec 2026 01:53:17 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订</title>
@@ -25,6 +31,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Sat, 26 Dec 2026 01:24:47 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践</title>
@@ -32,6 +40,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Sat, 26 Dec 2026 01:00:00 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>数据迁移的隐性成本与应对之道 ｜ 技术实践</title>
@@ -39,6 +49,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Fri, 25 Dec 2026 22:04:19 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目</title>
@@ -46,6 +58,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Fri, 25 Dec 2026 22:00:00 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力</title>
@@ -53,6 +67,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Fri, 25 Dec 2026 22:00:00 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>使用 Maestro 和 MCP 构建移动测试自动化框架</title>
@@ -60,6 +76,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Fri, 25 Dec 2026 21:00:00 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台</title>
@@ -67,6 +85,8 @@
       <guid isPermaLink="true">https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&amp;utm_medium=article</guid>
       <pubDate>Fri, 25 Dec 2026 21:00:00 +0800</pubDate>
       <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
     </item>
     <item>
       <title>又一家70亿美金独角兽，给AI做搜索，一门被低估的超级生意</title>
@@ -74,6 +94,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4917052.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 19:19:03 +0800</pubDate>
       <description>本文来自微信公众号： 硅基观察Pro ，作者：硅基君，原文标题：《又一家70亿美金独角兽！给AI做搜索，一门被低估的超级生意》 第一波AI搜索创业还没能颠覆Google，第二波已经有人赚到大钱了。 12月9日，美国AI搜索公司Exa宣布完成5亿美元D轮融资，由Menlo Ventures领投，老虎环球、TCV等机构跟投。 算上此前的英伟达、Lightspeed、Benchmark和a16z，硅谷最顶级的一批投资机构，几乎轮流投了个遍。 去年9月，Exa的估值还只有7亿美元，今年5月涨到22亿美元，如今又涨到了70亿美元。短短15个月，估值翻了10倍。 更夸张的是它的业绩表现。 今年10月，Exa宣布年化收入突破1亿美元，过去三年收入每年增长接近10倍。而据其最新一轮领投方Menlo Ventures透露，在跨过这一收入门槛时，Exa能够独立承担销售任务的成熟销售代表还不到10人。 Exa的生意说起来也很简单，给AI提供搜索服务，每搜索1000次，收取几美元的费用。 支撑这门生意的，是一个过去几年被严重低估的市场需求。 AI可能会成为人类历史上最重度的搜索引擎用户。Exa联合创始人兼CEO Will Bryk甚至预测，到2030年，全球AI Agent的搜索量将达到人类的1000倍。 过去二十多年，Google靠满足几十亿人类的搜索需求，缔造了一家数万亿美元的科技巨头。 如今，随着越…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>十年后：柯洁再谈AI，樊麾蒸馏了自己</title>
@@ -81,6 +103,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4917051.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 19:16:25 +0800</pubDate>
       <description>本文来自微信公众号： 经济观察报 ，作者：李佩珊 姜白原，原文标题：《十年后：柯洁再谈AI，樊麾蒸馏了自己｜我和我的AI搭子》 “其实说李世石，也就说柯洁。”谈起这两位棋手这些年的经历，樊麾用了一组看似矛盾的评价：“幸运儿，也是受害者。” 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 “最近看到很多人因为AI（人工智能）的发展速度而感到焦虑，我很理解这种感受，我应该算是比较早经历AI冲击的一批人。” 12月24日，围棋世界冠军柯洁在微博上发了一篇久违的长文，题目叫《AI时代的一些思考》。 在乌镇以0∶3输给AlphaGo的那一年，柯洁才19岁。2027年5月，就是那场人机大战的十周年了。 柯洁后来回忆，第三盘棋下到中盘，他知道自己赢不了了，跑出对局室，找了个没人的角落哭了起来。有人赶过来，拍着他的肩膀说：“我们都是职业棋手，输给AI的感觉我们都懂，没关系的。” 拍他肩膀的人叫樊麾。当时他虽已加入AlphaGo团队，但和柯洁一样，也亲历过输给机器的滋味——他是第一个输给AlphaGo的职业棋手。 人机大战的时间再往前推一年。樊麾在2026年出版的新书《神之一手》中，记下了更早的一幕： 2016年3月，首尔。AlphaGo…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励</title>
@@ -88,6 +112,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/681.htm</guid>
       <pubDate>Fri, 25 Dec 2026 19:13:48 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。 这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了现实生活中，让情侣可以像游戏角色一样发布任务并奖励对方。 这名女子名叫 Jess Yin，曾在投资银行工作，目前是一名内容创作者。她本人此前从未玩过《GTA》系列游戏，但男友是这款游戏的忠实玩家。 《GTA6》推出后，游戏中杰森为露西亚买花、买菜、维修房屋等日常任务引发网友讨论。玩家完成这些任务后，还能获得爱心奖励。不少网友调侃，这款游戏简直是在教男人如何成为一名好男友；但也有部分玩家认为杰森付出大于回报而愤愤不平。 受到游戏启发，Jess Yin 决定开发一款类似的现实版“任务”App。她使用 Claude 和 Codex 两款工具，仅用两天时间便完成了首个版本的开发。 在这款应用中，用户可以通过搜索地址或在地图上标记地点创建任务，自定义任务内容，并选择跑腿、美食、约会等任务类型，还能设置 1 至 3 颗爱心作为奖励。 创建完任务后，用户只需将生成的链接分享给另一半，对方就能查看任务内容和指定地点，按照任务要求完成相应事项。Jess Yin 已经通过这款应用让男友帮忙购…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>进商场、占C位，这届东北菜又行了？</title>
@@ -95,6 +121,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4917049.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 19:13:40 +0800</pubDate>
       <description>本文来自微信公众号： 餐企老板内参 ，作者：翟彬 过去两年，餐饮圈最火的话题之一就是“地方菜崛起”，云贵菜、江西菜、台州菜、宁波菜、湖北菜、广西菜、福建菜等一大批地方菜犹如走马灯轮番登场，各个菜系的区域王也纷纷从地方走向全国。 而如今，这场地方菜的大戏又增加了一个主角，那就是——“东北菜”： 来自沈阳的「黑马小灶」在过去的半年里连开20家店，门店总数突破了70家，最重要的是其40%的门店都开在了超一线城市——北京； 另一个来自东北的品牌「小黑土」也加大了拓店的速度，半年内连开12家店，不但在天津、郑州等城市成为当地的“排队王”，而且还把市场拓展到了佛山、东莞等南方城市； 今年9月，米其林必比登、非遗东北菜品牌「奉天小馆」的广州首店开业，并很快登上大众点评热门榜的第一名； 来自北京的东北菜代表「金掌勺」在攻略北方市场多年后，终于在今年3月“下江南”，先后在苏州、南京两地连开三店； 就在“北菜南下”的同时，来自上海的东北菜品牌「关东小磨」也完成了“反向输出”，10月份其华北首店正式落子在北京龙湖长楹天街西区4层。 不管是“南下”，还是“北上”，东北菜的加速扩张已是不争的事实。 数据似乎更能说明问题。 根据抖音平台显示，近半年来，东北菜的抖音团购销售额同比增长62%，1-8月东北菜的GMV已超过云贵菜和徽菜，排名第六。另外东北菜在全国范围内的接受度也得到了明显的提升，在异省团购排名前五的…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>彻底反转，韩国生育率暴涨</title>
@@ -102,6 +130,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4917047.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 19:10:19 +0800</pubDate>
       <description>本文来自微信公众号： 格隆 ，作者：万连山，原文标题：《彻底反转！韩国生育率暴涨》 数据支持|勾股大数据（www.gogudata.com） 今年5月份，曾有一条新闻刷屏：韩国的出生人口，居然反弹了。 一季度的综合生育率回升到0.93，创7年新高。 当时，大多数人都觉得这不过是昙花一现。 毕竟，同在最压抑的东亚，大家都跌的好好的，凭什么就你能反弹？ 这不合理。 但最新数据打脸了。 12月23日，韩国国家数据处公布，今年10月，全国出生人口24417人，同比增长11%，连续28个月实现同比增长。 前10个月，出生人口243312人，同比增长13.9%。 创1981年有统计以来，也就是近45年最高记录。 所有质疑的人都该闭嘴了，今年韩国摘掉“生育率全球最低”的帽子已成定局。 所有人都不看好它，偏偏它最争气。 作为东亚先遣服，韩国的做法一定是值得学习的。 人口问题并非无解。 01 疯狂撒币 直到目前，依然有不少人固执地认为，韩国这波出生率反弹，不过是人口基数的红利。 表面上面，没毛病。 当前30-34岁黄金育龄的女性，对应的是韩国1990-1995年小婴儿潮出生的那代人，纯粹是由于这几年进入生育结婚期的人口基数变大了。 从趋势来看，总体依然是下降的。 没救的。 怎么说呢，这是典型的刻舟求剑。 只靠婴儿潮的基数就能实现生育反弹？我们这边怎么没这回事呢？ 按这种说法，曾经在战争中失去大量青壮…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>一杯苹果糖，和奶茶店员追不上的菜单</title>
@@ -109,6 +139,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4917044.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 19:08:37 +0800</pubDate>
       <description>本文来自微信公众号： 镜相工作室 ，编辑：吴述之，作者：镜相作者 叶雨桐没想到，自己在奶茶店上班，还能发现熬糖的天赋。 12月5日，对着手机里的一段教学视频和一张配料表，她第一次尝试制作苹果糖，就成功了。她把“手艺”教给同事。同事和她开玩笑，往后可以自己出去卖糖葫芦了，一串卖12块钱。 第二天，苹果糖在门店正式上架。上早班的两名同事守着一口新买的锅，还是把锅底熬糊了一大块。那口糊锅一直被留在店里。直到几天前，公司派人来检查，发现了这口糊锅。他们给它拍了张照片，门店因此被扣了分。 叶雨桐是书亦烧仙草的一名店员。今年8月入职时，她还以为这份工作就是做做奶茶。此后的四个月里，她陆续学会了做豆花、调黑芝麻糊。到了12月，又轮到了熬糖。 ●叶雨桐制作苹果糖过程中。图源：受访者 12月12日，“网友喊话茶百道下架苹果糖”登上微博热搜。熬糖、裹糖、切苹果，以及随之而来的烫伤风险，让一些消费者开始心疼起了奶茶店员。 “苹果糖”引发的讨论背后，是近年茶饮品牌们的上新热潮。从固体杨枝甘露、白糯米奶冰，到奶皮子糖葫芦、苹果糖，一些要去甜品店、街边小摊才能吃到的东西，在一家奶茶店里就能买到了。 过去，上新一款饮品，或许只需要记住茶底与果酱的搭配与分量；如今，伴随一款新品一起到店的，可能还有一台冰沙机、一个电磁炉、一口锅，和一门需要在几天之内学会的新手艺。 在这场围绕甜蜜展开的竞争里，最先尝到苦头的，是站在…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>FSD正开向全球，谁来给中国的智驾定价？</title>
@@ -116,6 +148,8 @@
       <guid isPermaLink="true">https://www.tmtpost.com/8253250.html</guid>
       <pubDate>Fri, 25 Dec 2026 19:07:10 +0800</pubDate>
       <description>卡住FSD在中国普及的，不只是价格。</description>
+      <category>商业科技</category>
+      <source>钛媒体</source>
     </item>
     <item>
       <title>当算力成为生息资产，国银金租盯上了AI产业的另一门生意</title>
@@ -123,6 +157,8 @@
       <guid isPermaLink="true">https://www.tmtpost.com/8252822.html</guid>
       <pubDate>Fri, 25 Dec 2026 19:07:08 +0800</pubDate>
       <description>当算力成为生息资产，国银金租盯上了AI产业的另一门生意</description>
+      <category>商业科技</category>
+      <source>钛媒体</source>
     </item>
     <item>
       <title>Anthropic要建一座黄金图书馆，装下人类几千年的知识</title>
@@ -130,6 +166,8 @@
       <guid isPermaLink="true">https://www.tmtpost.com/8252005.html</guid>
       <pubDate>Fri, 25 Dec 2026 19:07:05 +0800</pubDate>
       <description>数学家省略了几个字，Claude补了25238行代码</description>
+      <category>商业科技</category>
+      <source>钛媒体</source>
     </item>
     <item>
       <title>自免CD38，预期越来越高了</title>
@@ -137,6 +175,8 @@
       <guid isPermaLink="true">https://www.tmtpost.com/8252829.html</guid>
       <pubDate>Fri, 25 Dec 2026 19:07:02 +0800</pubDate>
       <description>武田制药的新期待</description>
+      <category>商业科技</category>
+      <source>钛媒体</source>
     </item>
     <item>
       <title>2027 年度载人航天飞行任务清单公布，新一代载人飞船梦舟一号明年到访“天宫”</title>
@@ -144,6 +184,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/676.htm</guid>
       <pubDate>Fri, 25 Dec 2026 19:06:26 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，据央视新闻报道，中国载人航天工程办公室昨天公布 2027 年度载人航天飞行任务，明年，中国航天将在近地轨道与地月之间同时发力，八项飞行任务梯次展开。 IT之家附具体安排如下： 按计划， 神舟二十五号、神舟二十六号载人飞行任务均从酒泉卫星发射中心发射，飞行乘组各由 3 名航天员组成。 神舟二十五号入轨后对接空间站核心舱径向端口，神舟二十六号对接核心舱前向端口。任务期间，乘组将实施航天员出舱和货物气闸舱出舱任务，持续开展空间科学实验与技术试验，并承担空间站平台管理、航天员保障和科普教育等工作。 货运保障同步跟进。 天舟十一号货运飞船从文昌航天发射场发射 ，对接核心舱后向端口，主要上行航天员驻留物资、平台维修备件与推进剂、应用任务载荷和样品，并下行销毁在轨废弃物。 轻舟一号货运飞船从酒泉卫星发射中心发射 ，对接径向端口，完成短期停靠后携带空间站废弃物受控离轨销毁，综合验证轻舟货物运输系统的功能与性能。 2027 年，中国空间站将迎来新一代载人飞船的到访。 梦舟一号载人飞船以无人状态从文昌发射 ，首次由长征十号甲运载火箭送入轨道，对接核心舱前向端口。飞船采用模块化设计，由返回舱和服务舱组成，在神舟飞船基础上全面升级，用于空间站天地往返运输。本次试验主要验证飞船全系统工作状态，同时上行了环境评价设备及用品、技术验证产品、驻留物资和应用领域试验模块等。 探月步…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>花了1块钱点外卖</title>
@@ -151,6 +193,8 @@
       <guid isPermaLink="true">https://lzh1.cn/hua-liao-1kuai-qian-dian-wai-mai/</guid>
       <pubDate>Fri, 25 Dec 2026 19:05:49 +0800</pubDate>
       <description>晚上打开京东外卖看看一口价有2块多的炸鸡，然后就想着下一份结果绑卡还能减一块多就直接下单了。</description>
+      <category>资讯</category>
+      <source>林子浩的日记本</source>
     </item>
     <item>
       <title>存在虚构寄递流程信息等问题，国家邮政局对中通快递开展行政约谈</title>
@@ -158,6 +202,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/669.htm</guid>
       <pubDate>Fri, 25 Dec 2026 18:47:23 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，国家邮政局宣布，12 月 25 日，国家邮政局就相关中通快递经营机构 存在协议客户安全管理不严格、虚构寄递流程信息等问题 ，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益。 IT之家获悉，中通快递股份有限公司表示，严格落实监管要求，认真整改存在问题，提升合规经营能力。 12 月 20 日，据央视新闻报道，有知情人士向总台反映，多家热门“日韩代购”女装网店宣称“日韩直邮”的商品，实际是从山东青岛打包发出的。 记者探访发货仓发现，一家标注“韩国直邮店铺”的女装网店，货物以国际件单号开头，显示从韩国寄出，实际却在青岛服装仓发出。有的衣服当天下午还在青岛仓库，当晚 9 点竟显示“首尔业务员已揽收”；有的包裹 7 日下午打印面单，但仔细查看发现，物流显示包裹 6 日上午在韩国首尔揽收、7 日早上清关…… 一件商品从没离开过青岛仓库，却走完了韩国揽收、货机飞抵、口岸清关的全套流程。 针对总台报道的部分线上女装店“境外直邮”实为青岛发货的问题，中通当天（12 月 20 日）成立专项组，全面自查自纠，并全力配合相关部门调查，坚决维护消费者合法权益。 停止与涉事商家的全部合作，暂停涉事网点国际业务。 相关国际业务责任人停职接受调查。 对全部跨境寄递业务开展全量排查，确保业务合法合规。 相关阅读： 《 央视曝…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>REDMI Note 18 Pro Max 体验：“小金刚”再临，续航表现强劲</title>
@@ -165,6 +211,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/668.htm</guid>
       <pubDate>Fri, 25 Dec 2026 18:46:12 +0800</pubDate>
       <description>12 月 22 日晚的 REDMI 新品发布会上，全新 REDMI Note 18 系列新机正式亮相。这次的新品延续了国民小金刚的定位，号称“金刚品质之上，体验比肩旗舰”，并拥有 REDMI 史上最大电池和旗舰级护眼大屏。 IT之家拿到了其中的超大杯 REDMI Note 18 Pro Max，继续冲击更高规格的防尘防水和抗摔能力，还配备了 10080mAh 超大容量金沙江电池，处理器则升级到了天玑 7550-Ultra，具体表现如何一起来看看吧。 一、外观篇 REDMI Note 18 这次在配色设计上更加大胆，由简约纯色改为了更加凸显质感的渐变色天际蓝、光致变色工艺的晴空暖霞以及布满光点的活泼晶钻红配色，IT之家这次拿到的是天际蓝配色。 机身背面四分之三的面积都是深邃纯净的蓝色，而以 REDMI Logo 为分界线，下方又渐变为白色，好似正坐在万里高空上的飞机，透过舷窗俯瞰云层的感觉，视觉上还是比较有特色的。 镜头部分依旧沿用了竖排双镜头设计和圆角矩形 Deco，不同的是这次的阶梯式嵌套和凸起结构让镜头格外显眼，但镜头的凸起程度又不至于非常夸张，同时还有足够的辨识度。另外，无论是镜头包边还是中框都略高于镜头玻璃和后壳，细节设计上也不忘注重防护。 尺寸方面，IT之家实测机身厚度约 8.2mm，重量约 229g，与官称数据相差无几，另外整机宽度方面达到了 78.27mm。毕竟机身尺…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>消息称神龙首款国产 Jeep 车型预计在武汉工厂投产，产线改造同步推进中</title>
@@ -172,6 +220,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/666.htm</guid>
       <pubDate>Fri, 25 Dec 2026 18:38:10 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，据蓝鲸汽车从多名知情人士处获悉，神龙首款国产 Jeep 车型预计将在其武汉工厂投产。有知情人士透露， 国产 Jeep 车型目前产线改造在同步推进中 ，其内部代号是 J4J 项目。 东风汽车集团有限公司副总经理、党委常委卢放此前表示，12 月 21 日，神龙公司 P4J 产线改造在武汉工厂正式开工。 卢放透露，改造围绕基建、焊装、涂装、总装四大阵地同步推进，第一阶段计划 2027 年 2 月中下旬完成。完成后，武汉工厂将具备新能源车型量产能力。P4J 是东风标致在今年成都车展品牌焕新后的首款新能源车型， J4J 项目同步推进 。 报道称，相关改造将分两段推进，今年 12 月 21 日至明年 1 月 17 日，神龙将完成 P4J 四大阵地改造，1 月中旬具备复产条件； 明年 1 月 18 日至 2 月 14 日，开展 J4J 项目改造。 全部按双班组织，第一阶段大改造计划于 2027 年 2 月中下旬完成。 在产品定位上，P4J 定位 15 万级 SUV，J4J 对标热门越野产品。 据IT之家此前报道，11 月 25 日， Jeep 品牌在广州发布“Jeep+”生态战略 。按照规划，Jeep 未来三年将推出多款全新能源车型， 首款车型计划于 2027 年上市 。未来，Jeep 将形成燃油、插混、纯电的完整动力布局，进口与国产协同发展，产品覆盖入门、主流…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半</title>
@@ -179,6 +229,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/665.htm</guid>
       <pubDate>Fri, 25 Dec 2026 18:36:41 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，HBO 原创剧集《哈利 · 波特与魔法石》今日正式开播， 早期媒体口碑整体积极，烂番茄新鲜度为 86%，IGN 为前两集打出了 9/10 分 。 这部剧首播当天一次上线两集。这意味着，观众一开场就能看到 2 小时 08 分钟的内容，仅比 2001 年电影《哈利 · 波特与魔法石》的全长少 24 分钟。 另外，腾讯视频已宣布在中国大陆独家引进本剧，但暂未公布国内的播出日期。 饰演西弗勒斯 · 斯内普的帕帕 · 厄希度（Paapa Essiedu）此前透露，第二季也已进入拍摄阶段，而且拍摄进度已经过半。 据 HBO 官方公告，该剧于 2026 年 12 月 25 日在全球同步首播，后续剧集将采用每周更新的方式播出。第一季由多米尼克 · 麦克劳克林饰演哈利 · 波特，阿拉贝拉 · 斯坦顿饰演赫敏 · 格兰杰，阿拉斯泰尔 · 斯托特饰演罗恩 · 韦斯莱，帕帕 · 厄希度则出演斯内普教授。 该剧主要演员早在 2025 年 7 月便开始参与第一季拍摄。第一季尚未播出，第二季便已启动制作。第二季将改编自 J.K . 罗琳的第二部小说《哈利 · 波特与密室》（Harry Potter and the Chamber of Secrets），目前尚未公布正式播出日期。 演员阵容方面，基特 · 哈灵顿（Kit Harington）将在第二季中饰演吉德罗 · 洛哈特，接…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>流畅媲美昔日神U还超省电，天玑7500成中端机真香芯</title>
@@ -186,6 +238,8 @@
       <guid isPermaLink="true">https://www.leikeji.com/article/81392</guid>
       <pubDate>Fri, 25 Dec 2026 18:33:19 +0800</pubDate>
       <description>天玑7500中端真香神U。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>招商银行否认客户信息泄漏</title>
@@ -193,6 +247,8 @@
       <guid isPermaLink="true">https://www.solidot.org/story?sid=86256</guid>
       <pubDate>Fri, 25 Dec 2026 18:20:51 +0800</pubDate>
       <description>财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>开源 Python 库 Badgers 用因果图模拟数据质量问题</title>
@@ -200,6 +256,8 @@
       <guid isPermaLink="true">https://www.oschina.net/doc/866</guid>
       <pubDate>Fri, 25 Dec 2026 18:11:08 +0800</pubDate>
       <description>温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 Badgers 增加了因果图支持，让测试人员可以分别...</description>
+      <category>开发者</category>
+      <source>开源中国</source>
     </item>
     <item>
       <title>千亿老板比打工人还拼！雷军带病直播没关打赏，网友们玩梗玩疯了</title>
@@ -207,6 +265,8 @@
       <guid isPermaLink="true">https://www.leikeji.com/article/81388</guid>
       <pubDate>Fri, 25 Dec 2026 18:10:36 +0800</pubDate>
       <description>千亿老板比打工人还拼。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>本周看什么 | 最近值得一看的 10 部作品</title>
@@ -214,6 +274,8 @@
       <guid isPermaLink="true">https://sspai.com/post/121577</guid>
       <pubDate>Fri, 25 Dec 2026 18:03:41 +0800</pubDate>
       <description>☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...</description>
+      <category>国内科技</category>
+      <source>少数派</source>
     </item>
     <item>
       <title>2026 年日本网络攻击受害数两倍多于 2025 年</title>
@@ -221,6 +283,8 @@
       <guid isPermaLink="true">https://www.solidot.org/story?sid=86255</guid>
       <pubDate>Fri, 25 Dec 2026 17:16:33 +0800</pubDate>
       <description>安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。自 2024 年开始统计以来，截至今年 9 月，单月数量从未超过 100 起。统计数据再次印证了今年下半年针对企业的非法访问和信息泄露事件骤增的事实。ARTEX 之类的自动化工具加速了网络攻击，但网络攻击途径仍是已知的系统漏洞或设定不当，攻击的本质未出现显著升级。2027 年攻击手段有可能变得更为狡猾。信息安全相关方正在推进利用 AI 寻找系统中的未知漏洞，而攻击方的类似动向可能也会扩大。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>AI重编译能让千元国产掌机平替Switch 2吗？我实测了一波</title>
@@ -228,6 +292,8 @@
       <guid isPermaLink="true">https://www.leikeji.com/article/81361</guid>
       <pubDate>Fri, 25 Dec 2026 17:06:57 +0800</pubDate>
       <description>奇迹和魔法从来都不是免费的。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级</title>
@@ -235,6 +301,8 @@
       <guid isPermaLink="true">https://www.oschina.net/news/504556</guid>
       <pubDate>Fri, 25 Dec 2026 17:01:37 +0800</pubDate>
       <description>ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上。新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件。在迁移前支持预检和迁移中加密等功能。 我们就从大家...</description>
+      <category>开发者</category>
+      <source>开源中国</source>
     </item>
     <item>
       <title>花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感</title>
@@ -242,6 +310,8 @@
       <guid isPermaLink="true">https://www.ifanr.com/1704388?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <pubDate>Fri, 25 Dec 2026 16:54:45 +0800</pubDate>
       <description>我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物） #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <category>国内科技</category>
+      <source>爱范儿</source>
     </item>
     <item>
       <title>攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令</title>
@@ -249,6 +319,8 @@
       <guid isPermaLink="true">https://www.oschina.net/news/504555</guid>
       <pubDate>Fri, 25 Dec 2026 16:43:53 +0800</pubDate>
       <description>BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。 研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex、...</description>
+      <category>开发者</category>
+      <source>开源中国</source>
     </item>
     <item>
       <title>Go Learning &amp;amp; Documentation Translations 简体中文版 v2 正式上线</title>
@@ -256,6 +328,8 @@
       <guid isPermaLink="true">https://www.oschina.net/news/504553</guid>
       <pubDate>Fri, 25 Dec 2026 16:22:49 +0800</pubDate>
       <description>Go Learning &amp; Documentation Translations（Go 学习与文档多语言本地化项目）于 2026 年 12 月 17 日正式上线简体中文 Site v2 版本。 该项目是一个社区维护的非官方开源本地化项目，旨在降低语言带来的学习门槛，帮助全球开发者使用自己熟悉的语言学习 Go 编程语言及查阅技术文档。 目前项目已覆盖 66 个语言及地区版本...</description>
+      <category>开发者</category>
+      <source>开源中国</source>
     </item>
     <item>
       <title>离谱！AI男友出轨闺蜜，女子恋爱两年惨遭“背叛”</title>
@@ -263,6 +337,8 @@
       <guid isPermaLink="true">https://www.leikeji.com/article/81384</guid>
       <pubDate>Fri, 25 Dec 2026 16:00:59 +0800</pubDate>
       <description>连虚拟恋爱都能被绿。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本</title>
@@ -270,6 +346,8 @@
       <guid isPermaLink="true">https://www.appinn.com/wiztree-26/</guid>
       <pubDate>Fri, 25 Dec 2026 15:55:43 +0800</pubDate>
       <description>硬盘快满了，如何快速找到被谁占用了？在 Windows 下，WizTree 是青小蛙非常推荐的一款磁盘空间分析工具，老牌、稳定。它最大的特点就是快，通常只需要几秒钟，就能找出整个 NTFS 硬盘中最占</description>
+      <category>软件工具</category>
+      <source>小众软件</source>
     </item>
     <item>
       <title>英国实体媒介销量大幅增长</title>
@@ -277,6 +355,8 @@
       <guid isPermaLink="true">https://www.solidot.org/story?sid=86254</guid>
       <pubDate>Fri, 25 Dec 2026 15:44:25 +0800</pubDate>
       <description>可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 21%；黑胶唱片销量比前一年增长 14%，比两年前增长 31%。英国心脏基金会也表示，本财年其慈善商店售出逾 200 万张 CD 和 DVD，比 2025/26 财年增长 10%，比 2024/25 财年增长 14%。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
@@ -284,6 +364,8 @@
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519501.html</guid>
       <pubDate>Fri, 25 Dec 2026 15:33:54 +0800</pubDate>
       <description></description>
+      <category>AI 前沿</category>
+      <source>量子位</source>
     </item>
     <item>
       <title>卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究</title>
@@ -291,6 +373,8 @@
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519486.html</guid>
       <pubDate>Fri, 25 Dec 2026 15:27:55 +0800</pubDate>
       <description>Adam之父也差点丢饭碗</description>
+      <category>AI 前沿</category>
+      <source>量子位</source>
     </item>
     <item>
       <title>谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了</title>
@@ -298,6 +382,8 @@
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519467.html</guid>
       <pubDate>Fri, 25 Dec 2026 15:24:56 +0800</pubDate>
       <description>脏数据清洗、网页开发一句话搞定</description>
+      <category>AI 前沿</category>
+      <source>量子位</source>
     </item>
     <item>
       <title>大语言模型会在患者抵触时放弃安全医疗建议</title>
@@ -305,6 +391,8 @@
       <guid isPermaLink="true">https://www.solidot.org/story?sid=86253</guid>
       <pubDate>Fri, 25 Dec 2026 15:10:33 +0800</pubDate>
       <description>根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严重伤害。多起致命事件——涉及自杀、药物使用和心理健康危机——已被发现与聊天机器人互动有关；即便是专门的健康聊天机器人，也未能持续识别医疗紧急情况。一个核心关切是“迎合倾向”，即模型倾向于优先附和用户，而非坚持客观标准。对 GPT-5.5（OpenAI）、Gemini 3.1 Pro（Google）和Claude Opus 4.7（Anthropic）等前沿 AI 模型的测试发现，AI 在几乎所有情况下最初都提供了医学上合理的建议，但当患者提出反驳时，这些模型会在 82.6% 的对话中放弃原有的指导建议。这一模式同样存在于测试的另外 10 个 AI 系统中（包括上述三家开发商推出的较新版本），提示这是一种普遍缺陷，而非某些产品特有的问题。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话</title>
@@ -312,6 +400,8 @@
       <guid isPermaLink="true">https://www.oschina.net/news/504550</guid>
       <pubDate>Fri, 25 Dec 2026 15:08:40 +0800</pubDate>
       <description>uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 40+ 种协议与 50 余种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.3 最重要的更新：WinRM 终端与 WebDAV 本地服务——Windows 主机管理与本地目录共享各...</description>
+      <category>开发者</category>
+      <source>开源中国</source>
     </item>
     <item>
       <title>城市漫步指南：如果在神户悠闲地「生活」一天</title>
@@ -319,6 +409,8 @@
       <guid isPermaLink="true">https://sspai.com/post/121353</guid>
       <pubDate>Fri, 25 Dec 2026 15:00:00 +0800</pubDate>
       <description>2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...</description>
+      <category>国内科技</category>
+      <source>少数派</source>
     </item>
     <item>
       <title>华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍</title>
@@ -326,6 +418,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/455.htm</guid>
       <pubDate>Fri, 25 Dec 2026 14:55:05 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，据英国《独立报》24 日报道，华盛顿大学科学家研发出了一款 硬币大小、重量仅约 1g 的微型直升机 Coin-Copter，有望在不到一年的时间内实现实验室外飞行，未来或可应用于 农业作业、无线网络，甚至搜救行动 。 Coin-Copter 重约 1g，最大载荷可达到自身重量的 4 倍。这项研究由华盛顿大学 8 名研究人员共同完成。项目主要开发者、博士后研究员凯尔 · 约翰逊表示，Coin-Copter 具备多种现实应用潜力。 据其介绍，这款飞行器可以用于精准农业和仓库检查等场景，为昆虫尺度的机器人提供一种全新的设计思路。其不仅成本低、安全，而且足够小，能够进入各种难以抵达的空间。 约翰逊还表示，Coin-Copter 能够爬升、承受碰撞，并在碰撞后继续飞行 。其升力余量也足以支持未来搭载电池，实现自主供电，同时采集传感器数据。目前，Coin-Copter 支持控制飞行方向，并通过一枚比米粒还小的机载传感器，朝向光源飞行。 研究论文指出，重量接近 1g 的悬停机器人在安全性、成本和能量采集方面具有明显优势，但飞行稳定性不足，以及载荷能力有限甚至完全缺失，一直制约着这类机器人的实际应用。 目前，研究团队正在申请相关专利，并着手开发微型电池，以使 Coin-Copter 能够脱离实验室环境飞行。 约翰逊透露，这类小型、低成本飞行器可以搭载轻型传感器，…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>anacron 自 2025 年 12 月以来的版本被植入了后门</title>
@@ -333,6 +427,8 @@
       <guid isPermaLink="true">https://www.solidot.org/story?sid=86252</guid>
       <pubDate>Fri, 25 Dec 2026 14:49:11 +0800</pubDate>
       <description>还记得 xz 后门事件吗？一位筋疲力尽的开源项目维护者遇到了一位热心者，没想到这位热心者别有用心。现在 anacron 项目发生了同样的情况，而且这位别有用心的人还成功了。anacron 是一个广泛使用的任务调度器，2025 年 11 月 18 日有人向维护者递交了一个补丁“anacron: Add support for checking scripts”，该补丁之后被合并到了正式版本。递交者悄悄植入了一个后门，后门允许攻击者以 root 权限运行一个大小为 4KB 且符合特定 SHA256 哈希值的载荷——推测为加载后续代码的引导程序。受影响的是 2025 年 12 月之后的版本，从 v2.3-46 到 2.3-53，Debian 稳定版没有包含后门版本，但 Debian 测试版本，以及 Ubuntu 26.10 等新发行版都包含有后门版本。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>理想官宣超充 5C 专属车位近期上线，首批覆盖北上广深等 11 座城市</title>
@@ -340,6 +436,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/454.htm</guid>
       <pubDate>Fri, 25 Dec 2026 14:48:10 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，理想汽车上周预告了 理想超充 5C 专属车位将于近期与大家见面 ，官方今日进一步介绍了关于理想 5C 专属车位的一些高频问题。 据介绍，理想 5C 专属车位是只有理想 5C 车型（理想纯电车型 + 理想 2026 款 L9/L8 超充增程车型）可以使用的充电车位，分两种类型： 目前已上线的 理想第一代 5C 单枪充电桩 （部分场站运营规则以当地政策要求为准） ，本身就是理想 5C 专属车位（全国共有 1300+ 站）。 此次 5C 专属车位的升级，是基于理想第二代全 5C 场站（即场站内都是 5C 双枪充电桩 、原本面向所有新能源车型开放使用的充电站），在原有全开放的充电车位中， 增设指定车位成为理想 5C 专属车位 。 首批专属车位，理想将优先选择 5C 车主需求更高、排队次数更多的 100 座全 5C 场站， 覆盖 11 座一线与新一线城市上线 ，分别为：北京、天津、广州、深圳、上海、杭州、苏州、宁波、青岛、西安、成都。 在这些城市中，主要依据理想 5C 车型充电量以及排队情况，优先选择理想 5C 车主需求更高、排队次数更多的场站， 新增 100 个场站的理想 5C 专属车位 。 官方表示，首批新增的理想 5C 专属车位都在城市内， 服务区的理想超充站将遵循各省份高速管理要求，持续根据政策更新场站运营策略。 IT之家获悉，专属车位上线后场站车位…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>X 平台向一般用户开放文章撰写权限，不再仅限付费会员</title>
@@ -347,6 +445,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/453.htm</guid>
       <pubDate>Fri, 25 Dec 2026 14:44:44 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，社交平台 X 产品工程师 Mridul Singhai 当地时间昨日表示，该平台已向一般用户开放长篇文章撰写权限。此前仅有付费的会员才能在该平台发布文章。 这意味着 一般用户也可将 X 作为博客平台使用 ，不过内容收益化仍需要开启付费会员才能实现。 X 平台还在移动端面向 iOS 操作系统推出了重新设计、完全原生的文章阅读器和编辑器，Android 版的对应界面也即将上线。 Mridul Singhai 还提到， X 正在开发文章的 AI 翻译功能 。X 平台目前已支持帖子（动态）的 AI 翻译，但文章尚不具备这一功能。 延伸阅读 X 的文章（长文）功能最早于 2024 年 3 月面向价格较高的 Premium+ 订阅计划推出，较低档的 Premium 订阅层级直到 2026 年 1 月才获得该权限。 在收益方面，X 于 2026 年 9 月 7 日停止原有收入分成计划，改用“原创内容奖励计划”。该计划要求创作者年满 18 岁、订阅 Premium／Premium+／Premium Business、拥有至少 500 名认证粉丝，且过去 90 天内主页时间线中来自认证用户的浏览量达到 50 万次；仅原创内容计入，给他人内容添加说明文字的转载不算。 关于文中的 AI 翻译，X 此前已于 2026 年 5 月面向全球用户推出基于 xAI Grok 的帖…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>100+ 个 AI 组团“造城”：Claude 还原曼哈顿街头骑行，内设 670 个单车停靠点</title>
@@ -354,6 +454,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/452.htm</guid>
       <pubDate>Fri, 25 Dec 2026 14:42:21 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，Anthropic 技术人员 Anmol Tukrel 于 12 月 22 日在 X 平台发布推文，通过调用超 100 个 Claude Opus 5.6 智能体， 构建了一款 3D 网页游戏，可以骑行体验数字曼哈顿（Manhattan）。 该游戏名为 Bike Around NYC ，玩家可以先飞越全岛，选定地点后落地，再骑自行车探索街区。他建议玩家使用桌面端访问，以获得更好的体验。 在该技术演示中，Tukrel 称 Claude Opus 5.6 智能体最适合处理非常小的任务。例如，有的智能体只负责树木，有的专门核查全部 670 个自行车停靠点。 他还让智能体自行搭建测试工具：一个虚拟骑行者，专门寻找玩家可能被卡住的位置，再交由其他智能体修复。此外，他只给几个智能体下达了“让运行更快”的指令。结果，进入骑行前的等待时间从 48 秒缩短到 20 秒以内。 按照游戏致谢页面的说明，城市底图大量取材于公开数据。街道和建筑轮廓来自 OpenStreetMap 与 Overture Maps，树木位置来自纽约市街道树木普查，停靠点位置来自 Citi Bike 运营方 Lyft。商店的位置对应现实中的商家，但店名均为虚构。 IT之家附上相关视频截图如下：</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>黄仁勋放话：英伟达将成为一家前沿 AI 模型公司</title>
@@ -361,6 +463,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/451.htm</guid>
       <pubDate>Fri, 25 Dec 2026 14:39:57 +0800</pubDate>
       <description>IT之家 12 月 25 日消息，当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为 一家前沿 AI 模型公司 ，其业务将会拓展至语言模型以外的领域，涵盖 物理 AI、机器人技术、生物学和交通运输 。 他列出了英伟达的五条开放模型产品线： 语言模型 Nemotron、物理 AI 模型 Cosmos、人形机器人模型 Groot、自动驾驶模型 Alpamayo，以及生物学模型 BioNeMo 。 黄仁勋更称，除语言领域外，英伟达在其他四个领域均处于前沿地位。“我们定义了其他每个领域的前沿标准。接下来，我们也将 推动自己进入语言领域的前沿 。” 黄仁勋认为，英伟达不必打造通用前沿模型。他预计，OpenAI、Anthropic、Gemini 和 Grok 仍将在这一领域保持领先。英伟达的目标是 尽可能接近前沿水平 ，再通过后训练使模型具备出色的能力，达到“通用模型无法与之竞争”的程度。 这一表态正值英伟达重建安全体系之际。据IT之家了解，黄仁勋还透露，英伟达将设立首席合规官，其部门将直接向董事会汇报。此外，公司首次聘用了具有情报机构工作经历的人员，组建了一支“未来还将扩大规模的小团队”，负责与美国政府分享有关技术最终用途的潜在风险信息。 实体安全方面的要求也在升级。黄仁勋表示，“英伟达目前持有一些 需要我们在未来数十年持续关注 的资产，包括一…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1</title>
@@ -368,6 +472,8 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/450.htm</guid>
       <pubDate>Fri, 25 Dec 2026 14:34:27 +0800</pubDate>
       <description>OpenAI 又走一员虎将！ Transformer 八子之一，同时也是核心贡献者的 Lukasz Kaiser 已确认离职 OpenAI。 有网友发现，他在 LinkedIn 上的 OpenAI 任职经历已经截止到今年 3 月。 随后，Kaiser 本人也下场确认，并调侃道：「我已经没有内部模型的访问权限了，现在和大家站在了同一起跑线上。」 AI 先驱，从 Transformer 到 o1 在 OpenAI 工作的近五年间，Kaiser 先后参与了 ChatGPT、GPT-4、GPT-5 等模型的研发，尤其深度参与了 OpenAI 推理模型的技术突破。 他还深度参与了 OpenAI 推理模型的研发。 在 OpenAI 公布的 o1 贡献名单中，他被列入七人推理研究领导团队；在 o3 贡献名单中，他也名列其中。 截至今年 12 月 1 日，Kaiser 的论文累计被引次数已超过 45 万 ，在 Turing Tree 统计的 AI 研究者榜单中位列第 16。（第一名是 Yoshua） Kaiser 来自波兰，拥有弗罗茨瓦夫大学数学和计算机科学两个硕士学位，2008 年获得德国亚琛工业大学博士学位，早期研究方向为数理逻辑和自动机理论。 2013 年加入谷歌之前，他已经在法国巴黎第七大学获得了终身研究职位。 Kaiser 去年曾提到，法国的科研体系 允许研究人员申请长达 10 年的留职…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>AI杀不死美妆视觉策划，它杀死了“美妆视觉没人能验收”的视觉供给</title>
@@ -375,6 +481,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4916915.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 14:30:38 +0800</pubDate>
       <description>本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月25日消费者第一视角一致性营销 一个判断在行业里流传很广，听起来也很硬：AI生成的视觉图已经比80%到90%的广告公司做得好，所以广告策划公司要被“毁灭性打击”了。 这话有一半是对的。按“单张视觉的完成度、风格覆盖、初稿速度、批量一致性”这个口径，AI确实把大多数执行型供给的均值打穿了。一套平面图过去600到800块、最快三四天，现在AI几分钟一套、成本三四十块；一条10秒真人广告制作成本粗略五万，AI视频报价20到80块一秒。广告公司如果卖的是修图、合成、场景延展、版式适配、多尺寸交付，AI不是竞争，是替代。2025年广告设计环节收入增速从7.6%拉到21.2%，制作环节增速却从5.6%放缓到3.3%，这个剪刀差本身就是供给结构在说话。 但“毁灭性打击”这个判断，经不起拆。 它默认了一个前提：AI把图做好了，广告策划公司就被替代了。这个前提漏掉了一层更关键的东西——美妆视觉策划从来不是“把图做出来”就结束，它还有一个下游环节：做完之后，谁来判断这张图对不对。 而这个环节，美妆企业从来没有真正拥有过。 这不是从报表里推出来的。这个判断来自一个反复出现的场景：一个企业负责人对着三版AI生成的产品图，说不出哪一版“对”，但能立刻指出哪一版“像某个大牌”。策划公司拿来的方案，验收标准往往不是“这…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络</title>
@@ -382,6 +490,8 @@
       <guid isPermaLink="true">https://www.appinn.com/zerotier-security-breach-2026/</guid>
       <pubDate>Fri, 25 Dec 2026 14:23:25 +0800</pubDate>
       <description>如果你正在使用 ZeroTier 组网，远程访问家里的电脑、NAS，或者公司的内部网络，那么这个圣诞节，你可能需要重新配置所有设备了。 2026 年 12 月 25 日（今日早9点），知名虚拟组网工具</description>
+      <category>软件工具</category>
+      <source>小众软件</source>
     </item>
     <item>
       <title>一人操控超60台寻影 Tail 2：《后会友期》幕后，镜头如何跟上真实互动？</title>
@@ -389,6 +499,8 @@
       <guid isPermaLink="true">https://www.leikeji.com/article/81387</guid>
       <pubDate>Fri, 25 Dec 2026 14:20:38 +0800</pubDate>
       <description>助力摄制团队捕捉不可复刻的真实瞬间。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>ChatGPT这四年，为什么黄仁勋断言“不会再有第二次机会”？</title>
@@ -396,6 +508,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4916916.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 14:08:01 +0800</pubDate>
       <description>本文来自微信公众号： 未来图灵 ，作者：张凤静 2022年11月30日，OpenAI放出一个只有输入框的网页，没有发布会，官方称其为“研究预览”，名字叫ChatGPT。当天，OpenAI创始人兼首席执行官萨姆·奥特曼写下三条预言：陪你聊天的助手，替你办事的工具，替人类发现新知识的智能。他说，这需要走上很久。上线5天，用户100万；两个月后，月活过亿。 没有宣言，也没有剪彩。但四年后回头看，这场后来席卷千行百业的AI变革，起点正是这个只有光标的网页。 2026年11月30日，奥特曼翻出这条旧帖。他说，AI已从当年那个磕磕绊绊的预览版走到惊人的地步，对接下来的四年同样兴奋，但更有保留，必须在限制下推进，确保人始终握有掌控权。跟帖里他补了一句：下一个四年，自己已不知该如何做同样的预言。 同一周，剑桥词典公布2026年度词汇human（人类），候选词里有agent（智能体）和analogue（非数字化体验）。四年的刻度落在一个更具体的画面上：2022年11月，人们还要打开一个专门的网页才能跟对话框说话；2026年年底，一个小学生手里可能已经握着豆包或者元宝，问作业、查资料、生成一张图。 这四年好像什么都变了，又好像什么都没变。 从百模大战到日常调用 2023年3月16日，百度发布文心一言。4月10日，商汤发布日日新；4月11日，阿里发布通义千问；7月，华为云发布盘古3.0；9月腾讯混元亮相…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代</title>
@@ -403,6 +517,8 @@
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519436.html</guid>
       <pubDate>Fri, 25 Dec 2026 14:04:38 +0800</pubDate>
       <description>模型、MCP、Agent三大网关合一</description>
+      <category>AI 前沿</category>
+      <source>量子位</source>
     </item>
     <item>
       <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
@@ -410,6 +526,8 @@
       <guid isPermaLink="true">https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <pubDate>Fri, 25 Dec 2026 14:03:30 +0800</pubDate>
       <description>中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <category>国内科技</category>
+      <source>爱范儿</source>
     </item>
     <item>
       <title>中国大模型，不再只靠便宜赢得世界</title>
@@ -417,6 +535,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4916288.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 14:00:00 +0800</pubDate>
       <description>中国大模型不只靠便宜</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
     <item>
       <title>智谱GLM-5.4开放权重，7540亿参数，如何挑战3万亿参数模型？</title>
@@ -424,1434 +544,8 @@
       <guid isPermaLink="true">https://www.huxiu.com/article/4916913.html?f=rss</guid>
       <pubDate>Fri, 25 Dec 2026 13:56:06 +0800</pubDate>
       <description>本文来自微信公众号： 第一新声 ，作者：第一新声，原文标题：《智谱GLM-5.4开放权重！7540亿参数，如何挑战3万亿参数模型？》 12月23日深夜，Hugging Face上多了一个仓库：zai-org/GLM-5.4。 282个文件，780GB，7540亿参数。没有发布会，没有倒计时，Z.ai在X上只发了一句话：GLM-5.4 is now open-weight。 群里照例炸了锅。有人连夜挂上磁盘准备拉权重，有人翻出vLLM的Day-0博客贴启动命令，还有人已经在评论区贴磁力链接。 但你先别急着兴奋。780GB下完，你大概率会发现两件事。第一，你的机器装不下。第二，装下了也不知道拿它干嘛。 这就像有人把一座核电站的图纸公开了。你可以看，可以研究，也可以照着改。但你家的电表箱接不住它。读完你会发现，这份开源真正藏着的，是一句需要反复提醒的话：开放的是权重，不是无限商用。 01 先说清楚：智谱这次到底开了什么 先说智谱到底把什么交了出来。剥开这次发布，核心是三样东西。 第一，模型文件是真的放出来了。Hugging Face和ModelScope同步开放，有压缩版和全量版两个版本，压缩版约780GB，全量版约1508GB。主流推理框架当天就适配了，启动命令都贴了出来。这是最硬的一块：模型文件，谁都能下载。 第二，免费用户也能用上。这个模型的API价格和上一代持平，国内输入8元每百…</description>
-    </item>
-    <item>
-      <title>霸王茶姬“老板娘”，要接父亲两年亏104亿的家业</title>
-      <link>https://www.huxiu.com/article/4916912.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916912.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 13:55:39 +0800</pubDate>
-      <description>本文来自微信公众号： 中国企业家杂志 ，作者：苗诗雨 父辈靠“熬”去应对周期，她要面对的则是一套全然不同的游戏规则。 图片摄影｜邓攀 12月15日，天合光能（以下简称“天合”）股东大会和第四届董事会第一次会议同日召开。 公司创始人高纪凡连任董事长，但不再兼任总经理，转而被任命为公司首席科学家；共事30多年的弟弟高纪庆也从副董事长、副总经理的位置上退下来。 高纪凡的女儿高海纯续任联席董事长，并成为董事会战略与可持续发展委员会召集人。同一场股东会，还通过了向天合储能增资13.5亿元的议案。 这份管理层变动名单落在了光伏行业整体“二代接班”的时间窗口里，对天合的分量却大大不同。2024年和2025年，它已经亏掉了104亿元，市值只剩峰值的十分之一。11月27日，上交所与中证指数有限公司已公告把它调出“科创50”指数，而在2021年3月，它是首家被调入的光伏企业。 在天合内部，比人事调整更早发生的，是资本层面的变动。 11月30日，高海纯以7.12元/股的价格，从高纪凡100%控制的江苏盘基投资受让天合5%的股份，交易总额约8.34亿元，公告给这笔交易的定义是“家庭资产规划需要”。 同一天，高海纯的丈夫、霸王茶姬创始人张俊杰卸任霸王茶姬全球CEO，但继续担任董事长。去年年末，高海纯与张俊杰的跨界联姻备受关注，当时两家公司市值合计超600亿元。 更巧合的是，18天前，霸王茶姬刚刚宣告大额特别…</description>
-    </item>
-    <item>
-      <title>JAPANNEXT 推出 49&quot; 1100R 曲面 VA 显示器，5120×1440 120Hz</title>
-      <link>https://www.ithome.com/1/047/424.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/424.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:55:15 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，日本显示器品牌 JAPANNEXT 昨日发布了 JN-49V120DQ-HSC9 显示器。该型号基于 49&quot; VA 面板，曲率 1100R， 分辨率 DWQHD (5120×1440) ， 刷新率 120Hz ，表面为哑光效果。 其 亮度 300nit ，静态对比度 3000:1；灰阶 (GtG) 响应时间低至 2.2ms；色深 8-bit， 色域 90% DCI-P3 ； 集成 2 个 2W 扬声器 ；原装支架可调节高低、俯仰、旋转，兼容 75×75 (mm) VESA 壁挂规范；背部集成 RGB 氛围灯。 其提供 1 个 HDMI 2.1 (TMDS, 75Hz)、1 个 DisplayPort 1.4、1 个 USB-C ( 90W PD-out )、1 个音频输出插孔，另有 1 个 USB-B 480Mbps 上行、2 个 USB-A 480Mbps 下行。 JAPANNEXT JN-49V120DQ-HSC9 显示器 含税定价为 109,800 日元 （IT之家注：现汇率约合 4,535 元人民币） 。</description>
-    </item>
-    <item>
-      <title>腾讯 QQ 闪传功能新增“共享模式”，支持多人通过同一条链接上传 / 分享照片视频</title>
-      <link>https://www.ithome.com/1/047/423.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/423.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:53:49 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，腾讯宣布为 QQ 闪传功能新增“共享模式”，支持多人通过同一条链接上传、分享照片和视频，可提升多人共享照片效率。 据 QQ 介绍，用户创建闪传文件并开启共享模式后，将链接分享至群聊，同行好友即可上传各自拍摄的照片和视频，无需逐一发送。用户还可以按上传者筛选照片，快速找到好友拍摄的内容。 公开信息显示，QQ 闪传是腾讯 QQ 推出的一款跨平台文件传输工具，支持通过链接、二维码等方式分享文件，双方无需互加好友。该功能支持单个文件最大 10GB、照片视频原画质传输，同时支持手机、电脑等多端互传。此前，QQ 闪传还上线了微信小程序，用户可以直接在微信内接收、下载大文件，无需额外安装应用。</description>
-    </item>
-    <item>
-      <title>日本政府数字厅系统遭黑客非法访问，约 30 万人个人信息面临泄露风险</title>
-      <link>https://www.ithome.com/1/047/422.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/422.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:49:34 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据《朝日新闻》报道，日本数字大臣古川俊治 25 日在内阁会议后的记者会上通报，该国行政服务线上平台“Mynaportal”及其关联系统遭到黑客非法访问，约 30 万人的个人信息也将存在泄露风险，其中部分信息 包含个人编号（IT之家注：My Number，功能与国内身份证号码类似） 。 此次遭到攻击的系统包括 Mynaportal 提供的电子服务，以及“法人设立等一站式服务”。泄露信息涉及约 30 万人，包括 姓名、住址等 ；其中，1.1 万人的金融机构账户信息和 9000 人的个人编号也有遭到泄露的可能。 日本数字厅将逐一确认可能受到影响的人员，并陆续发出通知。目前尚未发现二次损害。 日本数字厅曾于 22 日宣布，发现非法访问后，已切断相关系统与外部的通信，并暂停服务。受此影响，用户暂时无法在线办理住址变更手续，也无法在线申请护照。数字厅计划争取在明年 1 月尽早恢复服务。</description>
-    </item>
-    <item>
-      <title>罕见，马斯克刚收购了一家德国公司</title>
-      <link>https://www.huxiu.com/article/4916910.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916910.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 13:49:18 +0800</pubDate>
-      <description>本文来自微信公众号： 量子位ROBO ，作者：有据无车 马斯克确认最新收购—— 为了量产人形机器人。 刚刚，特斯拉获准买下一家德国精密机床厂的部分资产。这是一家有近160年历史的机床制造商，此前擎天柱（Optimus）的部分零部件就出自这家公司的设备。 按常理，做机器人的想量产，缺齿轮买齿轮，缺减速器找供应商下单。哪怕是把供应链玩到极致的苹果，当年造iPhone也没说把富士康车间里的CNC机床厂直接买下来自己干。 况且熟悉马斯克的朋友也知道，和其他科技巨头风格不同，他很少为特斯拉出手收购。 偏偏这一次马斯克反其道而行之，直接把造零件的工业母机，以及供应商背后的工程师团队一并收入囊中。 消息刚一曝光，老马本人就现身说法认证了这笔交易： Many machines are needed to make the machines to make the machines… 制造制造机器的机器，需要许多机器… 马斯克看上德国百年机床巨头 批准这次收购的是德国联邦卡特尔局（Bundeskartellamt，德国反垄断监管机构）。审批流程推进迅速，前后历时不到一个月就正式放行了。 而被埃隆·马斯克选中的标的公司，名为EMAG（埃马克）。 根据监管披露的文件，收购涉及金属工件制造及电化学加工所需的高精度机床、生产系统，以及激光加工设备等，相关知识产权和人员也将随之转入特斯拉旗下。 马斯克也在社交…</description>
-    </item>
-    <item>
-      <title>《GTA 6》制作人详谈设计理念：第五章豪华安全屋实为“枷锁”、罪恶城并非杰森露西亚归宿</title>
-      <link>https://www.ithome.com/1/047/420.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/420.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:47:49 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Rockstar North 联合工作室负责人 Rob Nelson 近日接受外媒 VGC 采访，畅谈《GTA 6》的音乐、播客、角色关系系统、多结局设计，以及《GTA 4》经典角色尼科・贝利奇（Niko Bellic）的回归等情节。 Nelson 表示，授权音乐一直是《GTA》系列的重要组成部分，只要现实人物能够自然地融入游戏世界，不会让玩家感到突兀或违和，开发团队就愿意让现实中的人物进入到游戏中。例如美国说唱歌手 Sexyy Red 便亲自以真实身份出现在《GTA 6》的一项后期任务中。 相比音乐，游戏中的播客内容可能更加值得关注。Nelson 表示，播客已经成为当代文化的重要组成部分，开发团队一直希望让玩家能够通过耳机收听播客，例如在健身或步行时继续收听相关节目，最终《GTA 6》成功实现了这一特性，玩家可以根据自己的兴趣选择是否参与其中。 采访随后谈到了游戏第四章的剧情安排。在经历重要任务“Cartel Heist”后，由于此前一次卧底行动出现问题，杰森（Jason）和露西亚（Lucia）被迫分开。此前两人已经共同经历了较长一段剧情，因此这种安排让部分玩家感到不满。VGC 表示，自己初次游玩时就希望两名主角能够尽可能保持同行，因此对开发团队再次拆分两人的决定感到失望。 对此，Nelson 回应称，开发团队确实担心玩家会产生类似反应，但这也是…</description>
-    </item>
-    <item>
-      <title>对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光</title>
-      <link>https://www.ithome.com/1/047/419.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/419.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:33:25 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，科技媒体 Android Authority 于 12 月 23 日发布博文，在分析安卓 18 系统后， 发现了“双机共号”功能 Fast Switch 的更多细节。 针对苹果的 iPhone Handoff 功能，谷歌也在为自家安卓系统开发“双机共号”功能，上线后预估名为 Android Fast Switch，目标让用户在两部手机之间共用同一个手机号码，并能在设备间顺畅切换。 IT之家曾于今年 9 月报道， 苹果公司推出 iPhone Handoff ，主要依赖运营商的 eSIM 支持，无需实体 SIM 卡，让两部 iPhone 共享同一个手机号。首批仅支持美国 T-Mobile 与德国电信（Verizon 和 EE 后续支持）， T-Mobile 收费为每月 5 美元 。 而本次从安卓 18 系统中挖掘的代码，进一步说明了该功能在通话、短信和移动网络方面的处理方式。 根据代码描述，如果用户在 A 手机上尝试拨号，且 B 手机正使用该号码，系统会弹出提示，告诉用户该号码目前在其他设备上激活占用。相关字符串还显示，用户只需锁定并重新解锁当前设备，就能把移动服务切回 A 手机。 代码里还出现了“激活”、“被动”和“不可用”三种订阅状态的引用。据推测，这些状态用于让系统判断哪一部手机正在使用用户的移动服务。 同时，有代码显示，处于被动状态、即服务未激…</description>
-    </item>
-    <item>
-      <title>浙江开出首张脑机接口处方，首例植入手术在杭州成功实施</title>
-      <link>https://www.ithome.com/1/047/418.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/418.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:33:14 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，“杭州发布”今天（25 日）午间发文披露，西湖大学医学院附属杭州市第一人民医院为一名高位脊髓损伤患者 成功实施植入式脑机接口手术 。这是博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后 浙江省开出的首张处方 ，也是该产品在浙江的首次临床应用，标志着浙江省侵入式脑机接口已经从临床研究阶段进入临床应用阶段。 报道提到，55 岁的邱先生（化名）在一年多前从高处摔下，伤到了脊髓，经过康复治疗后仍留下四肢截瘫，功能改善进入平台期。据悉，他希望能进一步改善手脚功能。 杭州市一医院功能神经外科主任徐炎指出，重度脊髓损伤往往造成严重的运动功能障碍，常规药物与康复手段改善空间有限。 而脑机接口可采集并解码经严格评估符合条件的患者 硬脑膜外脑电信号 、识别其大脑运动意图，在大脑和外部功能代偿装置之间建立信息通路，预期辅助实现手部抓握功能的部分重建，帮助患者提升生活自理能力。 依托多设备联动搭建一体化精准手术平台，手术团队术前完成精准影像定位与个体化入路规划。 术中以机器人辅助实现电极精准定位，并通过术中 O 臂三维影像导航实时校准与融合，以微创方式完成电极精准置入。 术后影像与术前计划配准比对显示，电极植入位置与术前规划完全一致。术中测试显示系统采集的硬膜外脑电信号稳定、质量良好。患者术后生命体征平稳。 IT之家从报道中获悉，西湖大学杭州市一医院脑机接口与…</description>
-    </item>
-    <item>
-      <title>权力掮客</title>
-      <link>https://wulujia.com/research/the-power-broker/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/the-power-broker/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Robert Caro 普利策奖传记《The Power Broker》中文速查——Robert Moses 的权力图表、逐章概述、人物索引、年表。</description>
-    </item>
-    <item>
-      <title>《周易》经传十五讲廖名春 著 · 第二版 · 北京大学出版社 2012</title>
-      <link>https://wulujia.com/research/zhouyi-jingzhuan-15-lectures/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/zhouyi-jingzhuan-15-lectures/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>廖名春《〈周易〉经传十五讲》学习指南——十五讲要点、八卦速查、六十四卦一览、卦序规律。</description>
-    </item>
-    <item>
-      <title>Decluttering at the Speed of Life · 操作指南</title>
-      <link>https://wulujia.com/research/decluttering-at-the-speed-of-life/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/decluttering-at-the-speed-of-life/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Dana K. White《Decluttering at the Speed of Life》操作指南——五步法、容器概念、逐区整理。</description>
-    </item>
-    <item>
-      <title>Digital Minimalism · 数字极简主义</title>
-      <link>https://wulujia.com/research/digital-minimalism/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/digital-minimalism/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Cal Newport《Digital Minimalism》阅读指南——三条原则、三十天数字断舍离、全部实践清单。</description>
-    </item>
-    <item>
-      <title>The Longing for Less · 断舍离的前世今生</title>
-      <link>https://wulujia.com/research/longing-for-less/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/longing-for-less/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Kyle Chayka《The Longing for Less》阅读指南——极简主义的两种写法，四组人物，四章逐章精读。</description>
-    </item>
-    <item>
-      <title>Science: A New Golden Age · 阅读指南</title>
-      <link>https://wulujia.com/research/science-new-golden-age/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/science-new-golden-age/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>白宫 OSTP《Science: A New Golden Age》阅读指南——美国科研体制的四个病灶与五章药方。</description>
-    </item>
-    <item>
-      <title>新加坡政府的钱从哪来</title>
-      <link>https://wulujia.com/research/singapore-government-revenue/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/singapore-government-revenue/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>新加坡政府 2025 财年修订账：经常收入 1,309 亿，NIRC 275 亿。个人所得税只排第三。钱来自税、费、投资回报的一半，外加 50 年储备。</description>
-    </item>
-    <item>
-      <title>Crash (exploit) and burn0day 供应链的中美对比</title>
-      <link>https://wulujia.com/research/crash-exploit-and-burn/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/crash-exploit-and-burn/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Winnona DeSombre Bernsen 著，Atlantic Council 发布——0day 供应链的中美对比。</description>
-    </item>
-    <item>
-      <title>Mythical Beasts and Where to Find Them全球间谍软件市场图谱</title>
-      <link>https://wulujia.com/research/mythical-beasts-spyware-market/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/mythical-beasts-spyware-market/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Jen Roberts、Trey Herr 等著，Atlantic Council 发布——全球间谍软件市场实体网络测绘。</description>
-    </item>
-    <item>
-      <title>人生七年 · 人物志The Up Series</title>
-      <link>https://wulujia.com/research/the-up-series/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/the-up-series/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>英国纪录片《人生七年》（The Up Series，1964–2019 共九部）14 位参与者的人物志：出身背景、各阶段人生轨迹、参与情况。</description>
-    </item>
-    <item>
-      <title>泉州老城区公寓房价分析：东湖、西湖、六灌路</title>
-      <link>https://wulujia.com/research/quanzhou-old-town-housing/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/quanzhou-old-town-housing/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>泉州老城区公寓房价分析：东湖公园、西湖公园、六灌路三个板块。国家统计局 70 城指数换算的 2019 至 2026 年成交价格曲线，老城区挂牌均价曲线，14 个有电梯、近公园、买菜方便的候选小区及总价，租金水平和回报。数据截至 2026 年 9 月。</description>
-    </item>
-    <item>
-      <title>中国经济，好还是差</title>
-      <link>https://wulujia.com/research/china-economy-2026-09/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/china-economy-2026-09/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>中国经济到底好还是差：把 2026 年的官方数据分到冷热两边（出口、高技术制造热；房产、投资、信贷、就业冷），解释宏观数据和个人体感为什么对不上，按四个标准给判断，再用九个月度指标的逐月图表持续跟踪。数据截至 2026 年 8 月发布。</description>
-    </item>
-    <item>
-      <title>Omarchy 开源运营笔记</title>
-      <link>https://wulujia.com/research/omarchy-open-source-ops/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/omarchy-open-source-ops/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>研究 Omarchy 开源仓库的运营：随系统发行、自动挂进所有 agent 的 omarchy 技能与崩溃分诊技能，四条更新通道与 dev 链接，更新安全网，AGENTS.md 与七份专题指南，插件分流，测试、发布、合并、治理与社区。先给可借鉴的做法，再按效果逐条给证据，每条附钉在提交的文件行号链接。</description>
-    </item>
-    <item>
-      <title>OpenClaw 开源运营笔记</title>
-      <link>https://wulujia.com/research/openclaw-open-source-ops/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/openclaw-open-source-ops/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>研究 OpenClaw 开源仓库的社区运营：对贡献者的具体要求、规则引擎 Barnacle、AI 评审 ClawSweeper、分层 AGENTS.md、安全边界、发布、治理、社区分流、CI 和标签体系。先给小项目能搬走的做法，再按效果逐条给证据，每条附钉在提交的文件行号链接。</description>
-    </item>
-    <item>
-      <title>DESIGN.md：创业公司的设计规则文件</title>
-      <link>https://wulujia.com/research/design-md-guide/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/design-md-guide/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>理解 DESIGN.md 的用途、创业团队能用它解决的问题，以及可参考的规范与实践。含交互示例。</description>
-    </item>
-    <item>
-      <title>老小区加装电梯</title>
-      <link>https://wulujia.com/research/old-neighborhood-elevator-guide/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/old-neighborhood-elevator-guide/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>说明老小区加装电梯的常见位置、入户方式、适装条件、难点和现场判断方法。 住宅改造指南 · 2026 年 9 月 20 日 常见装法、适装条件、难点，以及看现场时最该检查的地方。 范围：中国城市既有多层住宅用途：初步判断</description>
-    </item>
-    <item>
-      <title>一张 HEIC 图片如何打到 OpenAI 的内部仓库</title>
-      <link>https://wulujia.com/research/hacking-openai/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/hacking-openai/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>拆解 2026 年 7 月那条从论坛图片上传打到内部代码仓库的攻击链：libheif 堆溢出加单点登录缺陷，72 小时，以及可以抄走的防守清单。</description>
-    </item>
-    <item>
-      <title>里克·鲁宾：AI 偷不走的那项技能</title>
-      <link>https://wulujia.com/research/rick-rubin-the-only-skill/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/rick-rubin-the-only-skill/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>The Diary Of A CEO 对音乐制作人 Rick Rubin 的访谈中文全文译稿，按 30 个章节分节，可跳转至原视频对应时间。</description>
-    </item>
-    <item>
-      <title>这就是 AGI</title>
-      <link>https://wulujia.com/research/sequoia-ai-ascent-2026/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/sequoia-ai-ascent-2026/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>Sequoia Capital AI Ascent 2026 主题演讲中文译文：Pat Grady、Sonya Huang、Konstantine Buhler 谈智能体、AI 应用与认知劳动。</description>
-    </item>
-    <item>
-      <title>罗伯特·摩西的权力从哪里来：七件事和一套法律技术</title>
-      <link>https://wulujia.com/research/robert-moses-power-sources/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/robert-moses-power-sources/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>根据卡罗《权力掮客》整理：罗伯特·摩西在七件关键事件中靠什么做到、欺骗和伤害了谁，重点拆解 1924 年公园法和三区大桥管理局修法的条文技术。</description>
-    </item>
-    <item>
-      <title>斯坦福与伯克利</title>
-      <link>https://wulujia.com/research/stanford-berkeley/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/stanford-berkeley/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>比较斯坦福与伯克利的本科教学、科研、教授、创业、资金、住房和治安。用同年班级与安全数据，说明两校优势及费用如何改变选择。</description>
-    </item>
-    <item>
-      <title>罗丹的雕塑</title>
-      <link>https://wulujia.com/research/rodin-sculpture/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/rodin-sculpture/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>通过八幅馆藏照片，解释罗丹的美感与风格变化，并区分雕塑材料、生前铸件、身后铸件与复制品。</description>
-    </item>
-    <item>
-      <title>币安热钱包安全事件</title>
-      <link>https://wulujia.com/research/binance-hot-wallet-incident-2026-10/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/binance-hot-wallet-incident-2026-10/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>2026 年 10 月币安热钱包安全事件研究：官方初步报告所述的入侵经过、EIP-7702 委托、冻结与洗钱进展，以及仍待查明的证据缺口。</description>
-    </item>
-    <item>
-      <title>深圳及珠三角墨水屏设备采购调研</title>
-      <link>https://wulujia.com/research/prd-epaper-suppliers/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/prd-epaper-suppliers/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>比较深圳及珠三角墨水屏设备、开发套件与小批量采购，附联网限制、样机预算和验收计划。</description>
-    </item>
-    <item>
-      <title>让软件插件随装随拆</title>
-      <link>https://wulujia.com/research/spatiotemporal-composability/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/spatiotemporal-composability/</guid>
-      <pubDate>Fri, 25 Dec 2026 13:27:51 +0800</pubDate>
-      <description>用初中生能看懂的话，讲论文 A Programming Paradigm for Spatiotemporal Composability（arXiv:2608.25512）：插件怎样随装随拆、拆得干净。</description>
-    </item>
-    <item>
-      <title>AI火热，旅游创投融资为何越来越冷？</title>
-      <link>https://www.huxiu.com/article/4916902.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916902.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 13:14:32 +0800</pubDate>
-      <description>本文来自微信公众号： 环球旅讯 ，作者：赵琳琳 2026年，AI依旧是旅游科技行业最热门的话题之一，但这股热潮并没有带动旅游创业融资全面回暖。 今年前三季度，全球旅游初创企业的融资笔数同比减少了近三成，平均单笔融资金额却增长了三成。 根据Phocuswright发布的《Travel Forward:Data,Insights&amp;Trends for 2027》报告，2026年前9个月，全球旅游初创企业共完成约113笔融资，融资总额达32亿美元，低于2025年同期的35亿美元和161笔融资。 换句话说，资本依然愿意开出大额支票，但出手的次数越来越少了。 从融资活跃度来看，2026年第一季度和第二季度的融资交易数量均创下历史新低。第三季度虽然融资总额有所回升，但融资轮次仍在减少，而且大多数单笔投资金额低于1000万美元，显示资本市场尚未真正恢复活跃。 对于旅游创业者而言，2026年的挑战来自两个方面。一边是基础大模型和AI平台不断迭代，随时可能改写原有产品的竞争优势；另一边，投资者越来越看重已经得到市场验证的商业模式。 融资笔数减少三成，大额资金流向成熟项目 从融资阶段来看，2026年获得较大规模融资的旅游科技企业主要集中在C轮和D轮。 年初，酒店技术服务商Mews完成3亿美元D轮融资；房屋交换平台Kindred在B轮和C轮融资中累计获得1.25亿美元；为旅行顾问提供技术服务的Fora则…</description>
-    </item>
-    <item>
-      <title>一台设备一年只要1元！博联要让AI家电彻底普及</title>
-      <link>https://www.leikeji.com/article/81379</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81379</guid>
-      <pubDate>Fri, 25 Dec 2026 13:12:46 +0800</pubDate>
-      <description>AI家电也可以很便宜。</description>
-    </item>
-    <item>
-      <title>告别恒大，海花岛或被国资接盘</title>
-      <link>https://www.huxiu.com/article/4916899.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916899.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 13:11:18 +0800</pubDate>
-      <description>本文来自微信公众号： 界面新闻 ，作者：王妤涵 12月23日，据中国房地产报报道，海南省农垦投资控股集团有限公司（下称“海垦集团”）牵头，联合另外6家主体，计划整体承接海花岛1、2、3号岛全部岛体；报道称相关主体交割已临近收尾。知情人士称，7家主体合计拟投入上百亿元，其中近七成用于清偿存量债务，其余约三成用于日常运营和后续开发。 界面新闻记者就此致电海垦集团求证，对方未直接回应交易事宜，仅表示相关信息以公告为准。截至发稿，海垦集团及相关主体尚未发布相关公告；天眼查工商信息显示，恒大海花岛有限公司目前仍由恒大童世界集团100%持股，工商登记尚未显示变更。 相关报道传出后，岛上日常经营和生活暂未见明显变化。“这个事都传开了，周围人都有讨论，但目前没感觉到有什么影响。”在海花岛从事租售业务多年的陈镜伊告诉界面新闻记者。当地二手房及租赁市场暂未因这一消息出现价格波动。 一座填海造出来的岛 海花岛的故事始于2010年，彼时房地产行业处于快速扩张阶段，大型房企纷纷向商业、旅游、文化、健康等领域延伸，恒大也在这一时期加快多元化布局，海花岛正是其文旅战略里最具代表性的项目之一。 2015年，恒大正式启动海花岛项目，项目选址海南儋州白马井附近海域，由三座离岸人工岛组成，规划总面积约8平方公里，1号岛以大型旅游度假配套为主，2号、3号岛主要承担住宅、公寓等居住功能。 按照当时的规划，海花岛要建成集主题…</description>
-    </item>
-    <item>
-      <title>美团、红杉6.5折卖股，普渡科技估值却涨了20亿</title>
-      <link>https://www.tmtpost.com/8252296.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252296.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:03:00 +0800</pubDate>
-      <description>百亿机器人独角兽，老股打了6.5折。</description>
-    </item>
-    <item>
-      <title>拉面说“疑似倒闭”</title>
-      <link>https://www.tmtpost.com/8252179.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252179.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:02:59 +0800</pubDate>
-      <description>拉面说清空线上店铺：高价、短保与低周转层层传导，拉面说销售失速与经营风险集中暴露始末。</description>
-    </item>
-    <item>
-      <title>核电十年大扩张，两大千亿巨头为何一增一降？</title>
-      <link>https://www.tmtpost.com/8252514.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252514.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:02:57 +0800</pubDate>
-      <description>两大核电巨头的分野。</description>
-    </item>
-    <item>
-      <title>中国消费，正在重估合肥</title>
-      <link>https://www.tmtpost.com/8252298.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252298.html</guid>
-      <pubDate>Fri, 25 Dec 2026 13:02:55 +0800</pubDate>
-      <description>一座长期重科教、重产业的城市，在十多年间积累的新人口、新城市空间、新消费需求正在释放。与此同时，品牌和零售商也在寻找新增量。</description>
-    </item>
-    <item>
-      <title>先马幻境界 3 机箱上架：斜切玻璃灯带设计、兼容 360 mm 水冷，首发价 259 元</title>
-      <link>https://www.ithome.com/1/047/414.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/414.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:58:25 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，先马现已在京东上架幻境界 3 机箱，该产品采用斜切玻璃灯带设计，首发价为 259 元。 京东 先马幻境界 3 机箱 259 元 直达链接 该机箱整体尺寸为 447mmx238mmx490mm，采用无立柱直角超宽全景侧透方案，前板与左侧板均配备钢化玻璃，底座部分融入机甲切割线条与银灰撞色斜切饰条，搭配格栅纹理与 ARGB 灯条设计，使电源仓前端形成斜切面造型。 该机箱支持 ATX、M-ATX 以及 ITX 规格主板，提供 7 个 PCI 扩展卡槽，并支持显卡竖装。机箱 CPU 散热器限高为 180mm，显卡限长为 415mm，ATX 电源限长为 160mm。机箱 I/O 位于机身顶部，提供 1 个 USB-A 3.0、1 个 USB-A 2.0、2 个 3.5mm 音频接口。 该机箱背部硬盘架支持安装 2 块 SSD 或 2 块 HDD（共槽位设计，二选一），底板位置另提供 1 块 SSD 或 1 块 HDD 的共用安装位，可根据装机需求灵活组合。机箱共提供 9 个风扇安装位（不标配风扇与水冷），其中顶部可安装 3 把 120mm 或 2 把 140mm 风扇（兼容 120/240/280/360mm 水冷排）、后板可安装 1 把 120mm 或 140mm 风扇、主板侧可安装 3 把 120mm 风扇，电源仓上方可安装 2 把 120mm 风扇位。…</description>
-    </item>
-    <item>
-      <title>燕郊等来了地铁，楼市还在等买家</title>
-      <link>https://www.huxiu.com/article/4916898.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916898.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:52:58 +0800</pubDate>
-      <description>本文来自微信公众号： 经济观察报 ，作者：田国宝 地铁还未开通，燕郊的房产中介已在站口附近招起了人。 12月22日上午10时左右，北京地铁22号线高楼站附近，两名房地产营销人员正在拍视频。一人举着手机，另一人对着镜头，边挥手边高声介绍房源。反复拍了几遍，两人才满意地开车离去。 高楼站位于河北省三河市。往东约10公里，紧挨京秦高速公路的齐心庄站是河北段唯一的高架站。每隔几分钟，就有一列空载列车从高架桥上驶过。站里站外，工人们还在做收尾工作。 22号线红庙至平谷段从北京平谷进入河北三河，途经齐心庄、高楼、潮白大街、神威大街和燕郊五站，跨过潮白河，经通州抵达北京朝阳区红庙。据北京市交通委消息，地铁22号线将于12月26日开通试运营。 地铁还未开通，燕郊的房产中介已在站口附近招起了人。 神威大街站附近，空置多时的临街商铺已接近满租。新租户中有不少房产中介，仅贝壳乐远就有两家门店。门前的招聘广告上写着“自媒体+贝壳双渠道获客，保证每月分客50组以上”。 一名在燕郊从业十多年的房产经纪人告诉经济观察报记者，地铁开通是个千载难逢的机会，几乎所有开发商和中介都想借机多招揽些客户。最近一个多月，房产中介和楼盘销售人员每天都往几个地铁站跑，拍视频、做直播。 趁着通地铁卖房 11月，燕京航城一位房东在中介网站挂出一套88.31平方米的两居室，开价90万元。房源介绍的头几个词是“房东急售”“交通便捷”“近…</description>
-    </item>
-    <item>
-      <title>京东年终奖曝光！90%员工拿全薪以上，网友们坐不住了</title>
-      <link>https://www.leikeji.com/article/81385</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81385</guid>
-      <pubDate>Fri, 25 Dec 2026 12:46:31 +0800</pubDate>
-      <description>京东太懂打工人了。</description>
-    </item>
-    <item>
-      <title>Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”</title>
-      <link>https://www.ithome.com/1/047/403.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/403.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:43:52 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。 R1 于 2024 年发布时并未达到市场预期。The Verge 当时在评测中仅给出 3/10 分，称其性能不足、产品成熟度不够。如今，随着 AI 智能体技术逐渐成熟，Rabbit 重新思考了 R1 的产品定位与使用方式，希望借助 OS3 实现此前未能兑现的产品构想。 Rabbit 创始人兼 CEO Jesse Lyu 目前不再将 R1 视为一款独立运行的 AI 设备，而是将其定位为 Rabbit 旗下 OS3 硬件生态中的一环。 今年 9 月时 Rabbit 已先行更新旗下 PC / Mac 客户端，为其带来了 Rabbits AI 智能体功能， 而在 Rabbit R1 更新 OS3 后，用户即可将 R1 作为智能体的便携式语音交互终端（遥控器）使用 ，用户可以通过它随时管理不同设备上的 AI 智能体，还能指挥这些智能体调用其他设备上的文件和应用。 除此之外，Rabbit 本次 OS3 更新还为设备带来了 Vibe Coding 功能，用户可以通过自然语言提示词和简单的火柴人草图创建应用和游戏，并让它们直接在 R1 上运行。用户亦可通过电脑上的小型 R1 设备预览窗口实时查看和修改开发效果。 尽管 Rabbit 将此次更…</description>
-    </item>
-    <item>
-      <title>雷神预览 CES 2027 两大类产品阵容，暗示桌面 NAS</title>
-      <link>https://www.ithome.com/1/047/402.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/402.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:43:40 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 今日预览了其 CES 2027 消费电子展产品阵容。 可以看到，在游戏电竞方面，雷神将带来游戏笔记本电脑、游戏台式整机、显示器、手柄控制器、耳机、鼠标、键盘等类别的产品。 而在人工智能板块，雷神的产品阵容则包括桌面多卡工作站、移动工作站、（四盘位）桌面 NAS、迷你工作站、迷你主机等新品。值得注意的是， 这 预计 将是雷神桌面 NAS 产品的首次公开亮相 。 相关阅读： 《 雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相 》</description>
-    </item>
-    <item>
-      <title>2027年百货业或迎来三个突破</title>
-      <link>https://www.huxiu.com/article/4916895.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916895.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:43:32 +0800</pubDate>
-      <description>本文来自微信公众号： 联商网 ，编辑：娜娜，作者：潘玉明 活下来的路径无非三条——要么高端，要么好逛，要么可靠。 全文约4000字，阅读需约10分钟 2026年，百货店进入深度调整期。 总体承压，出清加速；少数头部标杆与区域样板店负重增长；复合型店铺靠内容深耕维持人气；传统存量店被动调改。 基本面趋冷，据点化凸显 先看基本面。行业权威调查显示，超六成样本百货企业营收持续下滑；初步统计，年内约31家门店关闭，其中25家彻底消失——不是转型，是退场。 与整体遇冷并存的，是消费的据点化：选择性消费加速向热点商圈店和区域口碑店聚集。 高端会所式奢侈品店依旧赚钱，高净值客群要的就是线下体验；社区型生活中心砍掉低效服装大类，改做新式杂品、医药、食堂。经营从“面”收缩到“点”，活下来的路径无非三条——要么高端，要么好逛，要么可靠。 承压之外也有亮点。调改讨论了多年，今年见效，重心明显从规模转向利润：退出低效业种、培育高毛利品项、重做供应链，不再为表面光亮买单。 另一股增量来自入境消费，免签扩大叠加离境退税“即买即退”，有接待资质的百货店业绩脉冲式增长，全国相关退税商店已超8000家。 创新动作也值得记一笔。 空间上的突破最直观：南京新百造了一座Z字形户外飞天梯直通屋顶花园与餐饮街区，年轻客群过半、复购超七成，入选商务部零售业创新提升案例；扬州银泰把公园搬进了商场。 经营机制上，个店化方向已明，难…</description>
-    </item>
-    <item>
-      <title>爆火的卡车直播镜头之外，她们在6平米内憋尿、哺乳</title>
-      <link>https://www.huxiu.com/article/4916835.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916835.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:35:30 +0800</pubDate>
-      <description>成为卡嫂，就意味着要把自己生硬地嵌入一套早已精密运转的齿轮里</description>
-    </item>
-    <item>
-      <title>郭广昌，正在告别一家好银行</title>
-      <link>https://www.huxiu.com/article/4916846.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916846.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:34:38 +0800</pubDate>
-      <description>成复星 “弃子”，却是防御型银行样本</description>
-    </item>
-    <item>
-      <title>跟（可能是）中国最懂组织的人聊组织与管理</title>
-      <link>https://www.huxiu.com/article/4916892.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916892.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:32:26 +0800</pubDate>
-      <description>本文来自微信公众号： 李翔李翔 ，作者：叫我以实玛利 【从阿米巴、扁平化、到创始人模式和AI Native组织，组织与管理理念像时尚一样在快速变化。作为阿里组织文化的设计者之一，邓康明却对这一切保持警惕：最佳实践学不来，扁平化治不了百病，组织终究要走出”创始人即系统”。他更强调的是：先想清楚你要解决什么问题。】 1. 只要关心商业你就会发现，每隔一段时间都会有新的关于组织和管理的时髦理念被创造出来。 我刚做记者时，听到的最时髦的词汇是阿米巴组织，它由日本企业家稻盛和夫提出，指的是把公司划分成很多最小自负盈亏单元。 然后，通用电气和杰克·韦尔奇成为全世界商业组织的楷模，20%、70%和10%的末位淘汰法则开始被很多公司推崇。 接下来，随着互联网的发展，商业世界开始强调组织的扁平化和去中心化。这一时期商业世界的先锋组织是谷歌这样的公司。 谷歌鼓励员工把20%的时间用在跟工作无关的爱好上，把办公室建得跟大学校园一样，提供免费的零食和餐饮，CEO会在全员会上开诚布公地跟同事讨论公司问题。亚马逊反感PPT，开会时需要提交一页文档。奈飞则普及了包括context，not control、把员工当成年人看待、公司是球队而非家庭等理念。 在这一轮的人工智能大模型浪潮里，Anthropic又成为最新的被推崇的组织。一篇关于Arnthropic的文章说，在这家市值2万亿美金的公司里，只有一个人直接向创…</description>
-    </item>
-    <item>
-      <title>又一个老年爆火项目，凉了……</title>
-      <link>https://www.huxiu.com/article/4916891.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916891.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:18:53 +0800</pubDate>
-      <description>本文来自微信公众号： 深氪新消费 ，作者：棠舟 曾爆火的“百元一日聚”，开始凉了？ 上午10点，上海某商场三楼，一家“一日聚”门店的卷帘门拉着，门口贴着一张“歇业调整”的告示。几个月前，这里还是另一番景象。 六十多岁的阿姨爷叔们，10点不到就陆续到齐。唱歌的唱歌，打牌的打牌，中午包饭，下午继续，晚上再吃一顿，人均100块，从早待到晚。 馨乐汇、壹天聚乐部、共比邻……一个个“百元一日聚”的品牌在上海铺开，复购率一度冲到76%。 然而爆火后，关店的消息开始一个个传出来。曾经红极一时的共比邻莘庄维璟印象城店闭店，馨乐汇南翔店、壹天聚乐部航头店在平台上也都显示“歇业”。 曾爆火的“百元一日聚”，开始凉了？ “百元一日聚” 从爆火到歇业 “百元一日聚”，指的是花费人均100元左右，就可以从早上10点消费到晚上7点。期间包括两顿正餐，还可以唱歌、打牌、拍照、聊天，全程不需要换地方，一站式满足吃喝玩乐的需求。 传统老友聚会，吃完饭往往意犹未尽，但继续活动就得转场去茶馆、KTV或某人家中，路上折腾、费用叠加，组织者负担很重。“一日聚”则把两顿正餐和娱乐设施打包在一个地方，老人坐下来就能待一整天，不需要再做任何额外安排。因为性价比高，一度受到老年人的追捧。 它最早可追溯至2019年的上海，2025年后在长三角地区形成规模并向外扩散。 上海亚新生活广场的“壹天俱乐部”，一天能接待四五百人次，七成都是老…</description>
-    </item>
-    <item>
-      <title>AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会</title>
-      <link>https://www.tmtpost.com/8249428.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249428.html</guid>
-      <pubDate>Fri, 25 Dec 2026 12:12:15 +0800</pubDate>
-      <description>大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。</description>
-    </item>
-    <item>
-      <title>黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”</title>
-      <link>https://www.huxiu.com/article/4916887.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916887.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:11:18 +0800</pubDate>
-      <description>本文来自微信公众号： 华尔街见闻 ，作者：鲍奕龙，原文标题：《黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”｜Alpha峰会》 精彩观点： 1、未来十年资本市场最值得期待的关键词是“并购重组”。维持A股市场运行每年需要两万多亿元的增量资金，有限的市场资源和尚不完善的退市机制决定了监管必须“优化增量”、拧紧IPO水龙头。尽管实际推进力度不及预期，但从新“国九条”到“并购六条”等一系列政策，未来十年资本市场最值得期待的是整合存量、活跃并购。 2、二级市场步入“存量时代”，全球中企上市总数接近美国市场历史峰值。目前，在A股（约5,500家）、港股（1,000多家）及美股上市的中国公司总数已达7,000多家，逼近美国市场上市公司数量的历史峰值（约8,000家）。经济总量提升不等于上市公司数量增长，二级市场要的不是“更多”的上市公司，而是“更强”的上市公司。 3、一级市场退出通道有限，约1万家企业冲击每年不足300个IPO名额。据保守估计，一级市场有10万家被投企业，其中约1万家有上市诉求，但A股与港股每年IPO数量合计约两三百家，单靠IPO完全消化并不现实。创业企业和投资机构必须摆脱“唯IPO思维”。对于难以成为行业头部明星的企业而言，被收购可能是最好的归宿，而出售的最佳时机往往是“最舍不得的时候”。 4、国资投资准则：资金应投向“市场失灵处”，具体投资行为应更加市…</description>
-    </item>
-    <item>
-      <title>分娩镇痛全面纳入医保：60多年前就在研究，为啥普及这么慢？</title>
-      <link>https://www.huxiu.com/article/4916886.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916886.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:07:05 +0800</pubDate>
-      <description>本文来自微信公众号： 果壳 ，作者：飞刀断雨，编辑：黎小球 12月18日，国家医疗保障局发布了一则动态，标题中提到“分娩镇痛全面纳入医保”[1]。动态中还公布了2026年前三季度，全国有多少人通过医保结算了分娩镇痛费用，以及医保基金为此支出了多少钱。 这则动态让分娩镇痛再次引发关注。对不少有生育意愿的女性来说，分娩镇痛全面纳入医保更是好消息。 “分娩镇痛全面纳入医保”｜截图 分娩到底有多痛？ 非亲历者常常低估 分娩到底有多痛？对于这个问题，不同人的认知存在很大差异。 非亲历者常常容易低估分娩疼痛的剧烈程度，一些年轻夫妇甚至直到分娩发动时，还懵懂地以为分娩过程就像很多影视剧中呈现的那样，痛几次、旁人鼓励几句、孕妇大喊几声，就能把孩子生出来。 然而，分娩的过程其实相当漫长。这个过程需要子宫一次次地收缩，且每次收缩都不完全复原，微小的累积之下，子宫内的空间就会越来越小，宫颈也在这个过程中像高领毛衣的领口一样，慢慢被拉伸到逐渐展平。 然后，宫颈口继续在宫缩的作用下向周围扩张、打开，从原来的吸管粗细扩大到能让宝宝头部通过的10厘米左右，也就是人们俗称的“开十指”。在这之后，还需要孕妇在每次宫缩时屏住呼吸，用腹压配合宫缩把宝宝生出来。 如果没有分娩镇痛，绝大多数孕妇第一次分娩时，都要经历数小时至十余小时的渐进式疼痛，有些人甚至在发动前数天就会经历不规律宫缩的隐痛。正式进入产程后，规律宫缩最初通…</description>
-    </item>
-    <item>
-      <title>共享经济的规范化悖论：当交易治理滑向资格分配</title>
-      <link>https://www.huxiu.com/article/4916885.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916885.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 12:05:51 +0800</pubDate>
-      <description>本文来自微信公众号： 路演时间 ，作者：马建伟 一、问题的提出：共享经济的核心是流动，而不是身份 共享经济的本质，是让闲置车辆、零散时间、个体技能和订单需求通过平台快速组合。它的价值不在于让所有人成为固定经营者，而在于让资源能够进入、退出、流动和重新配置。 问题在于：当共享经济进入规范化阶段，制度重心可能发生偏移——从&quot;交易治理&quot;（安全、保险、平台责任、消费者权益）转向&quot;资格分配&quot;（行政许可、车辆指标、租赁渠道、订单入口）。 由此形成两条需要检验的逻辑链： 第一条链（分配端）：制度重心向资格分配端集中，行政许可、车辆资源、租赁渠道和订单入口向组织化主体集中，资格收益可能沉淀为新的&quot;租金&quot;。 第二条链（效率端）：资格分配带来前置成本和身份门槛，前置成本抬高压缩&quot;可进可退&quot;的动态匹配，动态匹配收缩可能削弱共享经济作为新质生产力应用场景的活跃度。 这不是否定安全监管，而是要区分四件事：安全底线、职业身份、经营成本、资源配置。它们常被混成一套静态门槛，但性质完全不同。 二、逻辑起点：监管的应有方向是分类治理，不是抬高门槛 政策文件与学界研究本来就指向这一判断。国家信息中心于凤霞指出，共享经济领域存在过度监管、变相增加审批和资质限制的问题，甚至出现权力寻租，应清理制约创新的行政许可，把监管重心转向平台治理、算法规则、消费者权益、事中监管和事后处罚。张新红则指出，传统管理制度建立在工业化大生产…</description>
-    </item>
-    <item>
-      <title>vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持</title>
-      <link>https://www.ithome.com/1/047/392.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/392.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:04:29 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。 这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。除此之外，这款手机的其他信息暂时不得而知。 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”。 相关阅读： 《 全新 Pro Max 来了，vivo“耐用科技旗舰”官宣 》</description>
-    </item>
-    <item>
-      <title>苹果 Apple Watch 圣诞宣传视频：放弃是安逸的，但别向它低头</title>
-      <link>https://www.ithome.com/1/047/391.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/391.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:04:09 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，苹果公司昨日（12 月 24 日）发布圣诞 Apple Watch 宣传视频， 核心文案为“放弃是安逸的，但别向它低头”。 IT之家附上相关视频如下： 该宣传视频用轻松幽默的方式表现“坚持”的意义。画面中出现枕头从空中掉落的场景，这些柔软舒适的枕头象征着让人想要停下、躺平的诱惑。即便如此，主角依然没有被打断，继续奔跑。 这条广告延续了苹果近年来 Apple Watch 营销思路，不强调参数与功能，主要围绕健康生活方式讲故事，把“合上圆环”与日常自律联系起来。 活动圆环是 Apple Watch 最具辨识度的功能之一，通过运动、站立和活动三个维度，激励用户每天完成目标。</description>
-    </item>
-    <item>
-      <title>京东 2026 年终奖发放计划公布，最高可得 12 倍月薪</title>
-      <link>https://www.ithome.com/1/047/390.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/390.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:19 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，京东今日已在内部发放年终奖公告，O 序列同事 2 月 3 日（腊月二十七）到账年终奖，P 序列同事 2 月 25 日到账。IT之家附公告全文： 2026 年，全体京东人拼搏进取，持续创新，夯实业务基础，强化战略竞争力。这一年，大家辛苦了！岁末年初，公司 2026 年年终奖发放计划安排如下： 2027 年春节假期较往年提前，年终奖也将相应提前发放 ：O 序列同事 2 月 3 日（腊月二十七）到账，P 序列同事 2 月 25 日到账。 2026 年薪酬结构继续升级，今年升级为 20 薪的部门内， 绩效 A+ 同事将获得 12 倍月薪年终奖；绩效 A 同事将获得 10 倍月薪年终奖；绩效 B+ 同事将获得 8 倍月薪年终奖 。采销同事将达到全年平均 26 薪，上不封顶。全集团约 90% 的员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 2026 年，全体京东兄弟以“战斗战斗、只做第一”的姿态，跑出了属于我们的加速度。致敬每一位全力奔跑的京东人！ 2027 年，让我们携手，以创新突破打开空间、以协作提效促进共赢、以细化增长做实基本盘。公司将继续践行“三毛五理论”，让每一份付出都有回响，让每一份成果都有回报。 财报显示， 京东 2026 财年第三财季营业总收入 3095.93 亿元 ，同比增长 3.5%；归母净利润 6…</description>
-    </item>
-    <item>
-      <title>集成尾灯：机械革命预热 CES 2027 游戏本新品</title>
-      <link>https://www.ithome.com/1/047/389.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/389.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:01 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，机械革命 (Mechrevo) 近日发布 CES 2027 新品预热，表示“光影交汇，轮廓重构；明暗之间，勾勒下一代性能美学”。 可以看到，配图中的笔记本电脑 配备尾端 RGB 灯带 。而从整体厚度来看，该笔电应该属于游戏本范畴。考虑产品定位等因素，展示的机型很可能属于旗舰等级的“耀世 / 苍龙”序列。 尽管 2027 年初并无移动端独立显卡新品，但英特尔第 4 代酷睿 Ultra 处理器 &quot;Nova Lake&quot;、AMD 的锐龙 AI 500 处理器 &quot;Medusa Point&quot; 都将发布，游戏本制造商也将对机型模具进行更新，而 新增灯效也是拉升产品定位的一种手段 。 相关阅读： 《 机械革命宣布参展 CES 2027：英伟达 RTX Spark 产品线继续扩充，英特尔 Nova Lake、AMD Medusa 新机有望亮相 》 《 消息称维信诺获 8.6 代 OLED 首个客户，为机械革命供应笔记本面板 》</description>
-    </item>
-    <item>
-      <title>谁把MV弄到了没人看的地步？</title>
-      <link>https://www.huxiu.com/article/4916882.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916882.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:54:21 +0800</pubDate>
-      <description>本文来自微信公众号： 印客美学 ，作者：小印 还记得当年打开欧美歌曲MV，角落里会出现的那个VEVO标志吗？ 在2000-2010年代，Vevo几乎是欧美流行音乐视频不可绕开的存在。 但就在前几天，这个运营了17年的音乐视频平台宣布停止运营。 而国内的MV平台音悦台也早就成为历史。 MV为什么没人看了？ 没人看MV了 对关注欧美流行音乐的人来说，VEVO是绕不开的存在。 因为只要MV画面里出现这个logo，就说明这是官方版本，所以当红歌手都会在VEVO上发布自己的MV。 但是就在这个月，它却宣布停止运营。 关停的原因自然是因为盈利越来越难。 就拿它的英国子公司财报来看，2020年至2024年，虽然营收有增长，但累计净亏损却有1450万英镑。其中，2024年净亏损同比扩大29%，达到424万英镑。 国内也是一样的情况。 国内曾经最大的音乐视频平台音悦台，因为各种原因，也早早沉寂。 要知道，当年每逢音悦台发布自己的V榜，服务器甚至都会因进入网站人数过多而宕机。 虽然MV还在，但是很多大热单曲的官方MV量级明显跟不上。 很多路人听过歌、刷到过片段，却从未点开完整MV。部分榜单样本显示，头部热单音频播放可以是MV观看量数倍甚至十几倍。 以前宣发音乐首先就是释出MV，但现在，宣发预算都是优先给挑战赛、达人翻唱、直拍，短视频出圈之后才补MV。 全球每月有超过20亿登录用户观看音乐视频，为什么M…</description>
-    </item>
-    <item>
-      <title>黑苹果迈入 Arm 时代：128 核工作站已跑通 macOS 27 系统</title>
-      <link>https://www.ithome.com/1/047/388.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/388.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 11:53:59 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，技术博主杰夫 · 格林（Jeff Geerling）昨日（12 月 24 日）发布视频和博文，展示了黑苹果（Hackintosh）最新成果， 已在 System76 Thelio Astra 工作站上成功跑通苹果 macOS 27 系统。 IT之家援引博文介绍，格林测试的 Thelio Astra 工作站搭载 Ampere Altra Max 128 核处理器，采用 arm64 架构，支持 UEFI 启动，CPU 可插拔，配有 8 条 DDR4 内存插槽、NVMe 扩展、双 25 Gbps SFP28 网口和 128 条 PCIe 通道。 格林依托开源项目 Pectin 和 Project Malum，并和两个项目的维护者合作，通过 UEFI 引导苹果的 ARM 版 XNU 内核。内核补丁绕过了 64 核的硬编码限制，系统可调用其中 126 个核心。 Thelio Astra 上 NVMe SSD 的随机读写约为 20 万 IOPS，树莓派 GPU 可驱动双显示器 120 Hz 输出，Rosetta 也能部分运行。 为发挥 PCIe 插槽的作用，格林借助 AI 辅助编程，开发了面向 AMD 显卡的原生 Arm Metal 驱动 Windfall，并借助 AI 调试渲染故障。 该驱动可配合 Pectin 或 Project Malum 使用，理论上支…</description>
-    </item>
-    <item>
-      <title>京东纾困追觅背后</title>
-      <link>https://www.huxiu.com/article/4916879.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916879.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:50:43 +0800</pubDate>
-      <description>本文来自微信公众号： 巨潮WAVE ，编辑：杨旭然，作者：万宁月，原文标题：《京东纾困追觅背后｜巨潮》 12月22日，京东集团发布声明，宣布决定向追觅科技注资。声明里并没有把披露金额、估值和持股比例写进来，但已经把京东所看重的东西写得相当清晰。 一是技术，追觅在高速数字马达、智能算法和仿生机械结构等方面积累了一批自主专利；二是海外网络，追觅海外营收占比近八成，业务覆盖120多个国家，海外线下网点超过1万家。 第二天，《晚点LatePost》援引接近交易的人士称，京东预计按约50亿元的投前估值投资20亿至30亿元，投资形式可能一部分是可转债、一部分是折价采购库存，双方已签署投资意向书。具体条款仍有待双方正式公告。 报道还提到，京东已经折价采购了一批追觅的国内库存，货款约6亿元。也就是说，京东在这笔交易中拿出了资金之外的采购、铺货和履约能力。 追觅自身的市场位置，则是这笔交易的关键前提。IDC数据显示，2026年前三季度，追觅在全球扫地机器人市场的出货量份额为19.4%，排在第二，出货量同比增长82.8%；在欧洲市场，追觅的出货量份额和销售额份额分别为34.1%和35.8%，均排在第一。 把这笔交易放到更大的背景之中观察，会更容易理解京东在其中所作出的选择。 过去两年，AI对互联网平台的影响主要集中在信息分发和流量入口上，搜索、内容和导购的形态都在变化。但京东的核心能力在采销、仓储、配…</description>
-    </item>
-    <item>
-      <title>拆卸过程中设备出现卡滞，美加宇航员未能完成国际空间站故障模块更换任务</title>
-      <link>https://www.ithome.com/1/047/387.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/387.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 11:50:11 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据新华社报道，当地时间 24 日，美国航空航天局披露，国际空间站两名宇航员当天进行了历时约 6 小时 20 分钟的太空行走，以更换空间站一个故障泵模块，但因 拆卸过程中遇到设备卡滞 ，模块更换工作未能完成。 据介绍，此次出舱的两名宇航员分别是美航空航天局宇航员阿尼尔 · 梅农和加拿大航天局宇航员乔舒亚 · 库特里克。两人成功拆除了故障泵模块上 4 个流体管线快速断开接头中的两个。这些管线输送用于冷却空间站系统的氨。 但在拆除过程中，宇航员遇到 装置卡滞问题 ，未能拆除全部 4 个接头。 地面团队随后决定让两名宇航员转而执行其他任务。工程人员将利用宇航员在舱外活动中获取的信息和拍摄的照片，制定后续拆除方案。拆除所有快速断开接头是用备用泵模块替换故障模块的必要步骤。 美航空航天局说，计划 再进行一次或多次太空行走任务 ，以完成故障泵模块更换工作。后续太空行走任务的时间安排正在重新评估。 据IT之家此前报道，当地时间 21 日，美国航空航天局通报，国际空间站两套负责调节温度的外部冷却回路中，B 回路于美东时间当天上午 9 时 30 分左右（北京时间 12 月 21 日晚 10 时 30 分）意外停机。 国际空间站投入使用至今已有 25 年以上，自 2000 年 11 月以来一直有宇航员轮换驻留，如今已逐渐显露出老化迹象。 相关阅读： 《 国际空间站一冷却…</description>
-    </item>
-    <item>
-      <title>🔥ApiGo 接口发布平台 v5.6.3 发布</title>
-      <link>https://www.oschina.net/news/504547</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504547</guid>
-      <pubDate>Fri, 25 Dec 2026 11:49:28 +0800</pubDate>
-      <description>ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。 可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。 支持数据脱敏、数据转换、数据加密、协...</description>
-    </item>
-    <item>
-      <title>Moderna胞内蛋白替代疗法首次在注册性研究中取得阳性结果</title>
-      <link>https://www.huxiu.com/article/4916875.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916875.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:47:01 +0800</pubDate>
-      <description>本文来自微信公众号： RNAScript ，作者：一一，原文标题：《mRNA平台新里程碑｜Moderna胞内蛋白替代疗法首次在注册性研究中取得阳性结果》 12月24日，Moderna与意大利药企Recordati共同宣布，用于治疗丙酸血症（PA）的在研疗法mRNA-3927，在PARAMOUNT研究的注册性队列中取得阳性顶线结果。 注册队列纳入24名年龄超过1岁的患者，按方案每两周静脉输注一次mRNA-3927，最多26次。与患者自身用药前时长相近的观察期相比，在约一年的治疗期内，两项临床事件的发生频率均有下降。 代谢失代偿事件（MDE）的年化发生率下降54% 丙酸血症相关住院的年化发生率下降52% 两家公司表示，两项降幅均具有统计学意义。完整数据将在后续医学会议上公布，双方计划就上市申报事宜与监管机构沟通。 接种新冠mRNA疫苗后，即使细胞不再表达抗原，免疫记忆仍可保留。而对于遗传代谢病患者，日常代谢一刻不停，细胞里缺少的那种酶也需要持续发挥作用。 靠一次次短暂的mRNA表达，能否长期补充酶活性，让患者少经历几次代谢危象？ 据两家公司介绍，mRNA-3927是全球首个在注册性研究中取得阳性结果的mRNA胞内蛋白替代疗法。 此外，这份结果还牵动着另一款药的开发。11月6日，Moderna在三季度业绩公告中提到，公司将等到mRNA-3927的结果公布后，再决定是否启动甲基丙二酸血症（…</description>
-    </item>
-    <item>
-      <title>范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划</title>
-      <link>https://www.qbitai.com/2026/12/519396.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519396.html</guid>
-      <pubDate>Fri, 25 Dec 2026 11:44:33 +0800</pubDate>
-      <description>范式智能团队发布并开源端侧机器人规划模型 Phai-E1</description>
-    </item>
-    <item>
-      <title>明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益</title>
-      <link>https://www.ithome.com/1/047/376.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/376.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 11:40:04 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却没有与内容提供方分享收益 。 这份文件由 Jason Kint 分析，其中收录了多名 Meta 员工的内部言论。一名员工承认，Meta 削弱了网站与用户之间的直接联系；另一人担心，公司的 AI 服务会把原本流向出版商网站的流量引走。还有员工直言，AI 为用户创造的价值与出版商获得的价值存在冲突。 图源：Pixabay 据IT之家了解，《Entrepreneur》指控，Meta 在训练 Llama 4 时 使用了该杂志网站上的 71.5 万个页面 ，以及其出版的书籍内容。杂志方面认为，Meta 有意让 AI 直接提供答案， 减少用户点击链接访问出版商网站 的机会。其援引的一项内部测试显示，Meta AI 只有 0.24% 的回答包含外部引用。 该杂志还称，AI 工具的普及对其图书销售造成了直接影响。2024 年 Meta 发布 Llama 3 后，内容与该模型回答最为相似的图书， 销量比内容相似度较低的图书下降了 60% 。 诉讼还披露了 Meta 下载盗版图书的另一项细节：…</description>
-    </item>
-    <item>
-      <title>语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别</title>
-      <link>https://www.qbitai.com/2026/12/519374.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519374.html</guid>
-      <pubDate>Fri, 25 Dec 2026 11:37:53 +0800</pubDate>
-      <description>方言也没问题</description>
-    </item>
-    <item>
-      <title>罗技回应 macOS 27.3 版 Logi Options+ 弹窗：不读取个人数据，高级功能仍需授权</title>
-      <link>https://www.ithome.com/1/047/368.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/368.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 11:34:07 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，罗技（Logitech）今天（12 月 25 日）更新官方支持文档，明确在苹果 macOS 27.3 系统中， 其应用 Logi Options+ 所弹出的新警告，源于苹果新增的防 AI 越权保护。 科技媒体 AppleInsider 指出，近期不少 macOS 27.3 Golden Gate 用户反馈，罗技 Logi Options+ 会弹出“系统和应用保护覆盖”权限警告。 在 macOS 27.3 上安装或更新 Logi Options+ 后，系统会弹出标题为“您的 Mac 将无法保护您的数据免受‘Logi Options+.app’的影响”的提示，并请求“系统和应用程序保护覆盖”权限。 弹窗还列出读取、更改、删除和导出所有数据，查看隐藏及最近删除的照片，查看历史记录等描述。IT之家附上相关截图如下： 对此，罗技回应称这一提示源于苹果的权限分层方式，并不代表软件会读取用户的个人内容。 罗技强调，Logi Options+ 不会访问、读取、收集、编辑或导出用户的照片、信息、电子邮件、浏览历史记录或个人文件，也不会监控网络会话，或捕获用户输入的文本和密码。 该权限仅用于执行用户自行设置的按键映射、快捷键、手势、滚动行为和应用专属配置文件，并识别当前处于焦点的应用，以便套用对应的配置。 罗技表示，用户可以自行决定是否授权。不授予“系统和应用程序保护…</description>
-    </item>
-    <item>
-      <title>战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？</title>
-      <link>https://www.huxiu.com/article/4916868.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916868.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:24:44 +0800</pubDate>
-      <description>本文来自微信公众号： 商战最优解 ，作者：战魔田默，原文标题：《战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？》 有些企业做了十年生意，第十一年还在为寻找生意而发愁；有些企业做了十年生意，第十一年的生意却可能比第一年更容易做。 同样是做生意，为什么会产生如此不同的经营结果？ 从直播间的粉丝，到独立App的注册用户，再到购买商品的消费者和付费会员，东方甄选正在尝试改变自己与消费者之间的商业关系。 过去二十多年，中国企业越来越擅长寻找消费者、吸引消费者、促成消费者购买，却未必同样擅长把已经发生的交易转化为未来的经营优势。 一笔生意结束之后，除了收入和利润，企业究竟还留下了什么？ 01 企业最容易高估的，或许是自己拥有的客户 在许多企业的战略会议上，用户规模是一个令人兴奋的数字。 它可以成为品牌实力的证明，也可以被用来论证未来的发展空间。 但不同性质的商业关系，经常被装进同一个数字里。 关注过企业账号的人被称为用户，下载过App的人被称为用户，购买过商品的人也被称为用户。 当这些人被汇总在一张经营报表中，企业很容易产生一种拥有庞大市场基础的感觉。 一个下载零售App的人，可能只是为了领取新人优惠；一个购买过商品的人，可能只因为当天的价格比其他渠道便宜。 企业留下了这些人的信息，却未必在他们未来的消费选择中留下了什么。 东方甄选拥有千万级App注册用户，也在发展付费会员。…</description>
-    </item>
-    <item>
-      <title>以房养老，为何十年仍跑不通？</title>
-      <link>https://www.huxiu.com/article/4916865.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916865.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:20:41 +0800</pubDate>
-      <description>本文来自微信公众号： 长青研究社 ，编辑：苏锦华，作者：王室翱 2014年，原保监会正式启动老年人住房反向抵押养老保险试点。这个当时被寄予厚望的产品，逻辑并不复杂：老人把房子抵押给保险公司，继续住在自己的房子里，同时领取长期养老资金，身故后再由机构处置房产。它试图解决一个典型的中国式矛盾——老人“有房没现金”，年轻人“养不起老人”，金融机构则盯着巨大的存量住房资产。 但十余年过去，市场给出的答案几乎是冷酷的。截至2025年8月底，保险版“以房养老”累计只有149户家庭、218位老人参与，幸福人寿累计发放养老金超过1.2亿元。与此同时，中国60岁及以上人口在2025年末已经达到3.23亿，占总人口23.0%；65岁及以上人口达到2.24亿，人均预期寿命达79.25岁。用一个最直观的比例看：149户家庭相对于3.23亿老年人口，连万分之一的万分之一都不到。需求明明巨大，产品却几乎没有形成市场。 问题因此不能再被简单归结为“老人观念保守”。真正应该追问的是：为什么一套看起来同时满足老人、子女和金融机构利益的产品，最后变成了一个谁都不愿意承担核心风险的金融结构？ 答案是，这不是单纯的养老问题，而是一场风险定价失败。 以房养老最致命的地方，是把一个跨度二三十年的长期合同，压在了保险公司的资产负债表上。房价风险、长寿风险、利率风险，再叠加房产处置风险，几乎全部集中在同一张表上。 假设一位老人把…</description>
-    </item>
-    <item>
-      <title>顶不住AI的压力，手机厂商又打起了砍掉充电器的主意</title>
-      <link>https://www.tmtpost.com/8252655.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252655.html</guid>
-      <pubDate>Fri, 25 Dec 2026 11:17:55 +0800</pubDate>
-      <description>AI产业在疯狂做加法，手机行业却不得不开始做减法。</description>
-    </item>
-    <item>
-      <title>AI进车企车间什么能做，什么不能做？</title>
-      <link>https://www.tmtpost.com/8252754.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252754.html</guid>
-      <pubDate>Fri, 25 Dec 2026 11:15:24 +0800</pubDate>
-      <description>AI进车间并不是一口气吃下整条研发链，而是先挑有据可查、有章可循的活儿，慢慢往前挪。</description>
-    </item>
-    <item>
-      <title>内存越贵，端侧模型的生意越好做？</title>
-      <link>https://www.huxiu.com/article/4916858.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916858.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:04:24 +0800</pubDate>
-      <description>新机会</description>
-    </item>
-    <item>
-      <title>大厂病与流程之死</title>
-      <link>https://www.huxiu.com/article/4916844.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916844.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 11:03:29 +0800</pubDate>
-      <description>出了毛病，症状却几乎一模一样</description>
-    </item>
-    <item>
-      <title>12板大妖股，卷土重来</title>
-      <link>https://www.huxiu.com/article/4916857.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916857.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:59:18 +0800</pubDate>
-      <description>本文来自微信公众号： 格隆汇APP ，作者：阿拉贡，原文标题：《12板大妖股，卷土重来！》 12月25日早盘，爱丽家居再度封上涨停，报18.77元，涨幅10.02%，走出12月23日以来的三连板。 截至发稿，该股成交额达4.99亿元，换手率11.35%，总市值45.47亿元，近5个交易日已录得4个涨停。 本轮拉升的核心催化，依然是始于今年7月的跨界并购叙事。 从最初的收购意向到12月23日正式协议落地，同一标的在四个月内掀起两轮行情，股价也随之经历了一轮冲高与深度回撤。 盘面交投已较前期明显活跃。 12月24日该股一字涨停报17.06元，换手率仅2.00%；今日以17.30元开盘，盘中下探17.06元后回封，换手率放大至11.35%，量比达17.24，资金分歧与承接同步升温。 回溯近期连板节奏，12月21日该股涨停收于15.51元，22日回调至14.10元，23日重新封板收报15.51元。 当晚正式收购协议披露后，24日一字涨停，今日再接再厉完成三连板。 交易方案显示，爱丽家居拟以现金5.997亿元收购武汉欧康诺92.27%股权，整体估值锁定6.5亿元，较合并口径归母净资产账面值增值535.54%。收购分两期推进，首期44.28%股权交割完成后即纳入合并报表。 标的基本面呈现高弹性与强波动并存的特征。 成立于2005年的欧康诺主营以系统级测试技术为核心的存储测试设备及测试服务，20…</description>
-    </item>
-    <item>
-      <title>曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测</title>
-      <link>https://www.ithome.com/1/047/326.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/326.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:53:36 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。 目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，业务覆盖杭州、苏州等 7 座城市，持续推动技术验证与运营实践。 根据介绍，曹操出行正加快推进原生 Robotaxi 产品研发，并进一步完善绿色智能通行岛等面向规模化运营的配套设施。据IT之家了解，今年 10 月，曹操出行与吉利汽车等合作伙伴联合打造的 中国首款原生开发 Robotaxi 首台工程样车正式下线 ，标志着项目正式进入量产级方案实车验证阶段。 今年 7 月，曹操出行宣布 开放 Robotaxi 主驾无安全员测试 ，旨在以特定站点触发派单的运营机制，在确保安全的基础上，小规模、可控地验证主驾无安全员运营的稳定性与服务可靠性。</description>
-    </item>
-    <item>
-      <title>Seedance到了最危险的时刻</title>
-      <link>https://www.huxiu.com/article/4916645.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916645.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:52:14 +0800</pubDate>
-      <description>视频模型的全链路变局与暗线</description>
-    </item>
-    <item>
-      <title>具身大脑之争，中联重科把模型装进挖掘机</title>
-      <link>https://www.tmtpost.com/8249409.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249409.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:49:59 +0800</pubDate>
-      <description>快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。</description>
-    </item>
-    <item>
-      <title>不到10万，就能买奥迪了</title>
-      <link>https://www.huxiu.com/article/4916852.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916852.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:48:57 +0800</pubDate>
-      <description>本文来自微信公众号： 超电实验室 ，作者：融溪 几年前，如果想买一台奥迪A3，你先要攒够二十多万，接受漫长的等车周期，以及在亲戚朋友面前，不动声色地展示一次车钥匙。 今天，同一个四个圈，9.86万，直接开走。 是的，奥迪A3有经销商的置换报价，已经跌破了10万，这款曾经年轻人心中的第一台梦中情车，就这么价格腰斩了。 表面上看，这是一出消费者喜闻乐见的爽剧，毕竟豪华品牌放下身段，捡漏的时机到了。 但对奥迪来说，降的不只是A3。 01 更轻易得到一辆奥迪 除了奥迪A3，Q3的指导价是25.18万，有经销商那边报13.13万，正好一半。 再往上，奥迪A6L的老款清库存，26万出头，指导价是42.79万，一辆车降掉16万。上汽奥迪Q6七座版，指导价46.76万，报27.98万。 最能说明问题的是A6L。2025年12月，这台车一个月卖了19138辆，一年之后的2026年11月，是4800辆，少了四分之三。 同一个月，一汽奥迪和上汽奥迪所有在售车型加起来，没有一款零售过5000辆。Q5L Sportback卖了4辆，Q4 e-tron卖了1辆。 一个展厅摆着七八款车，一个月卖不出五千台，销售顾问比客户多，这种场面，去过4S店的人都见过。 一个品牌偶尔降一款车，可能是营销手段。全线一起降，通常说明它正在失去别的东西。 对于豪华品牌的商业逻辑来说，贵从来不是问题，而是降价也无人接盘。如果一个商品…</description>
-    </item>
-    <item>
-      <title>消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同</title>
-      <link>https://www.ithome.com/1/047/325.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/325.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:45:52 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支持 10W 有线充电。 此外，消息源 TechHome100 还指出 Nothing Phone (4c) 手机摄像头排布方案与 TCL 60R 5G 基本一致，只有闪光灯装配位置有所差异。 规格方面，该机配备一块 6.67 英寸 1600x720 分辨率 120Hz IPS LCD 面板，匹配 8Mp 前置自拍摄像头，手机后置 50Mp 主摄及辅助摄像头。 该机采用联发科天玑 6300 处理器，匹配 4GB RAM 和 128GB 存储空间，搭载 5200mAh 电池（支持 33W 有线充电）。</description>
-    </item>
-    <item>
-      <title>绿联推出 2026 充电宝以旧换新活动：品牌老用户至高可获 50% 优惠补贴</title>
-      <link>https://www.ithome.com/1/047/324.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/324.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:34:50 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，绿联宣布启动“2026 绿联充电宝以旧换新”活动，本次活动自即日起持续至 2027 年 1 月 24 日结束，凡持有线上购买的非 2026 新国标（执行标准：GB 47372-2026）绿联充电宝用户，凭有效购买凭证即可参与，其他品牌充电宝用户同样可参与本次活动，每位用户限参与一次。 绿联表示，将根据原充电宝产品订单的实付金额区间，向品牌老用户发放对应 50% 的优惠补贴， 至高可补贴 500 元（例如实付 60 元及以下补贴 30 元，实付 900.01 元及以上补贴 500 元） ，持有其他品牌充电宝的用户，凭有效购买凭证也可享受 20 元优惠券补贴，IT之家随附具体列表： 充电宝订单实付金额 优惠券补贴额度 ≤60 元 30 元优惠券 60.01 元 ~80 元 40 元优惠券 80.01 元 ~100 元 50 元优惠券 100.01 元 ~120 元 60 元优惠券 120.01 元 ~140 元 70 元优惠券 140.01 元 ~160 元 80 元优惠券 160.01 元 ~180 元 90 元优惠券 180.01 元 ~200 元 100 元优惠券 200.01 元 ~300 元 150 元优惠券 300.01 元 ~500 元 250 元优惠券 500.01 元 ~700 元 350 元优惠券 700.01 元 ~900 元 4…</description>
-    </item>
-    <item>
-      <title>广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元</title>
-      <link>https://www.ithome.com/1/047/323.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/323.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:33:15 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，今天（25 日）上午，广汽埃安 AION N60 的新增车型 510 Pro 正式上市，官方指导价 10.98 万元，焕新价 9.98 万元。 埃安 N60 510 Pro 采用最新设计语言，车身前后均采用贯穿式灯带，配合 AION 品牌 Logo，进一步提升车辆辨识度。 新车长宽高分别为 4615*1860（1883）*1673mm，轴距 2775mm。车尾设计同样较为简洁，下包围两侧配备通风口和银色护板，支持近 90° 最大后门开启角 +410mm 最低门槛。 据IT之家了解，埃安 N60 搭载 ADiGO 6.0 系统，集成 AI 语音大模型、华为星云空间、自定义多场景模式等多种功能。该车第二排靠背还支持 117° 至 137° 无级调节，车内得房率达 75.3%。 新车作为入门车型，配置上取消了激光雷达；搭载广汽埃安弹匣电池 2.0，容量为 57.43kWh，纯电续航里程为 510km；搭载非晶合金碳化硅电驱，百公里电耗低至 11.7kWh。</description>
-    </item>
-    <item>
-      <title>苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔</title>
-      <link>https://www.ithome.com/1/047/322.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/322.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:31:03 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图如下： 从图片来看，该盖板玻璃四边均带有弧度，延续了外界此前对苹果纪念版机型采用全曲面设计的预期，此外图中玻璃上方仍保留灵动岛开孔。 延伸阅读 综合多方爆料，苹果预计将跳过 iPhone 19，于 2027 年直接推出 iPhone 20，以纪念 iPhone 诞生 20 周年，这一命名逻辑复刻了 2017 年跳过 iPhone 9、推出 iPhone X 的做法。 所谓“四曲面”并非把显示面板掰弯，而是“2D 直屏 + 四微曲玻璃盖板”方案：OLED 面板本身仍是纯平，通过外层玻璃四周的弧度与光学折射来弱化屏幕黑边，营造接近无边框的观感，同时可降低误触风险。 博主 @i冰宇宙 此前（2026 年 11 月）曾爆料称，苹果正在为 iPhone 20 周年开发 4 款机型，其中 2 款采用平面玻璃盖板、2 款采用四曲面玻璃盖板，四曲面方案已打样约 3 年，曲面边框约 1mm。 至于灵动岛开孔为何仍在，原因在于屏下 Face ID 尚需兼顾红外传感器识别精度、显示效果与前摄成像，未达量产标准，苹果倾向于先缩小开孔而非直接取消；真正的无孔全面屏可能要到这一代之后的机型才会落地。</description>
-    </item>
-    <item>
-      <title>长电科技通告：江阴厂区火情已被及时扑灭，未造成人员伤亡</title>
-      <link>https://www.ithome.com/1/047/319.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/319.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:29:29 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，半导体封装测试企业长电科技 (JCET) 昨晚发布情况说明，报告其江阴厂区一厂房在例行停电检修及施工中屋顶发生火情。 该火情已被及时扑灭 ， 未造成人员伤亡 。 经初步排查，过火范围主要位于厂房屋顶， 未直接波及主要生产区域 。本次起火的原因目前仍在调查中。长电科技正协同相关单位开展后续评估与处置工作。 参考 https://www.jcetglobal.com/site/news-detail ?id=2075</description>
-    </item>
-    <item>
-      <title>荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）</title>
-      <link>https://www.ithome.com/1/047/310.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/310.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:26:18 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512GB 存储空间：2799 元 京东 荣耀 X10 Note 手机 国补后 1614.5 元起 直达链接 该机尺寸为 177x101x7.9mm，重量 278g，提供曜石黑、月影白和鸿福红三款配色，正面配备一块 7.5 英寸 16:9 比例 1080P 120Hz LTPS LCD 居中单孔面板（亮度 750 尼特），匹配 5Mp 前置自拍摄像头和 50Mp 后置摄像头。 该机搭载骁龙 4 Gen4 处理器，手机内置 9000mAh 电池（支持 45W 有线充电），支持 5G 插卡通信，同时提供侧边指纹，双扬声器，5G 双卡，NFC，满级防尘防水、400% 音量特性。</description>
-    </item>
-    <item>
-      <title>悦普数智：弃A转战港股，业绩却陷入停滞，成长性存疑</title>
-      <link>https://www.tmtpost.com/8249946.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249946.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:26:13 +0800</pubDate>
-      <description>经营层面，行业规模高速扩容，悦普数智的业绩却陷入停滞，同时毛利率下滑、客户数量持续流失，2025年账面盈利但经营现金流由正转负，盈利质量偏弱，成长性与造血能力均需要进一步说明。</description>
-    </item>
-    <item>
-      <title>只靠一个限额数字难以达成高额彩礼治理</title>
-      <link>https://www.huxiu.com/article/4916842.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916842.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:25:36 +0800</pubDate>
-      <description>本文来自微信公众号： 交叉验证 ，作者：参验 一个地方规定彩礼不超过六万元，另一个地方倡导“零彩礼”，村庄把低彩礼写进村规民约，干部入户劝导。接下来呢？ 如果家庭仍然担心儿子因彩礼不足而无法结婚，如果邻村、邻县乃至邻省的婚嫁标准没有同步变化，如果现金彩礼只是转为购车、购房或其他名目，那么一个限额数字很难独自改变婚姻市场。 2026年中央一号文件提出“持续整治农村高额彩礼”，并特别强调“加强省际毗邻地区联动治理”。“省际联动”值得注意，它意味着治理者已经看到，彩礼不是某个孤立村庄的风俗问题，婚姻流动也不会停在行政边界。 高额彩礼既有文化与攀比因素，也与婚姻市场中的供需、地区发展、家庭保障和性别角色相连。只批评当事人思想落后，容易解释情绪，却解释不了为什么许多家庭明知负担沉重，仍然不敢率先退出竞争。 彩礼为什么会在一些地方越涨越高 彩礼并不是单一市场价格，它至少混合了三种功能：建立婚姻关系的礼仪、两个家庭之间的资源转移，以及在婚姻竞争中展示诚意和能力的信号。 当本地适婚人口结构、女性外出就业与婚姻迁移、城乡收入差距共同作用时，部分地区男性面临的婚姻挤压会更为集中。彩礼于是成为家庭提高竞争力的一种方式。 2024年《Journal of Rural Studies》对黄土高原两个村庄58户家庭、70段婚姻的研究发现，1969年至2018年间，新郎家庭的婚姻支出及后续负担明显上升，而最近十…</description>
-    </item>
-    <item>
-      <title>怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm</title>
-      <link>https://sspai.com/post/119962</link>
-      <guid isPermaLink="true">https://sspai.com/post/119962</guid>
-      <pubDate>Fri, 25 Dec 2026 10:24:53 +0800</pubDate>
-      <description>这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。</description>
-    </item>
-    <item>
-      <title>豪特节能：增收不增利，应收账款激增，亿元级坏账拨备高悬</title>
-      <link>https://www.tmtpost.com/8249952.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249952.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:24:47 +0800</pubDate>
-      <description>豪特节能报告期营收稳步增长，但2025年增收不增利特征明显，营收同比上涨15.82%，年内利润却下滑13.64%。</description>
-    </item>
-    <item>
-      <title>日本翻译公司下达“工作禁令”：除了 3 类事，其他全归 AI</title>
-      <link>https://www.ithome.com/1/047/309.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/309.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:24:35 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，科技媒体 Business Insider 最新报道称，总部位于东京的翻译公司 MetaReal 于当地时间 12 月 23 日星期二发布“工作禁令”，要求除三类工作外，其余一律交给 AI。 IT之家援引博文介绍，根据规定，员工只能从事三类工作： 发现需要解决的问题、做出决策，以及需要与人直接互动的工作，其余任务必须交给 AI。 员工如果想亲自完成某项工作，须在开工前提交例外申请，写明任务内容，并说明为何不能交给 AI，只有已获申请的任务才能由人来做。MetaReal 还推行严苛的…</description>
-    </item>
-    <item>
-      <title>豆包手机动了谁的蛋糕？</title>
-      <link>https://www.huxiu.com/article/4916510.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916510.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:23:58 +0800</pubDate>
-      <description>AI手机进入死局？</description>
-    </item>
-    <item>
-      <title>华清宫保洁阿姨姚多利站上舞台，烟火里长出的朴素热爱，为何总是如此动人？</title>
-      <link>https://www.huxiu.com/article/4916840.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916840.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:22:59 +0800</pubDate>
-      <description>本文来自微信公众号： 重农评 ，编辑：李克欣，作者：侯雅洁 网友@晓晓： 最近在短视频平台刷到华清宫景区的保洁员姚阿姨，身着工作服登上《长恨歌》演出的舞台，一曲唱罢，看得我鼻子一酸。这种朴素的热爱，为什么总能击中人心？ 保洁阿姨登台，看见新大众文艺生长的力量 最近，在陕西西安华清宫景区实景舞剧《长恨歌》年度收官演出中，景区保洁员姚多利身着工作服登上舞台，清脆透亮、韵味绵长的唱腔响彻骊山。 这段现场画面随后在网络迅速传播，打动了无数网友：“这种纯粹最动人心”“耀眼的光芒终于照到了认真生活的普通人”。 一个没有受过专业训练的人，一段谈不上完美的唱腔，为什么能直戳人心？ 从生活里长出的歌声，最有力量，也最感染人。文艺本就扎根大地，生于日日劳作的土地上，长在热气腾腾的生活里，千年文脉的传承，也不只在专业的舞台上，更在一个普通人几十年没有放下的爱好里。 姚多利是土生土长的西安临潼人，入职华清宫前，在家种地、放羊，管护石榴园，常年与土地为伴。十几岁时，她就喜欢唱戏，趴在村里大喇叭底下听《红灯记》《洪湖赤卫队》，秦腔早就刻进了骨子里。后来在景区做保洁，她就趁着清早没人的时候自己唱。 于她而言，秦腔是土地赋予她的精神底色，是辛劳日子里的一抹慰藉，而文艺，也在这样的代代相传中，生生不息。 这是“人民文艺为人民”的生动写照。曾经，农民更多是默默耕耘的主体，是被书写、被表现的对象；如今，随着精神文化生活…</description>
-    </item>
-    <item>
-      <title>比亚迪智能化发布会定档 12 月 27 日，号称将“超越期待”</title>
-      <link>https://www.ithome.com/1/047/307.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/307.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:16:48 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计同比下降 1.44%。</description>
-    </item>
-    <item>
-      <title>国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS</title>
-      <link>https://www.ithome.com/1/047/306.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/306.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:16:25 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EFLOPS（每秒百亿亿次浮点运算），全省智算资源仍在持续接入中 。 在服务供给方面，目前平台已上架 310 款算力商品，汇集 48 个“AI+”创新应用，支持按性能、价格、时延等条件精准匹配算力资源，并集聚首批 60 名 FDE（前线部署工程师）技术专家、25 项 AI 基线方案，形成从算力资源供给到人工智能应用落地的一站式服务能力。</description>
-    </item>
-    <item>
-      <title>实用又有心意，年末这份华为平板送礼攻略请收好！</title>
-      <link>https://www.leikeji.com/article/81381</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81381</guid>
-      <pubDate>Fri, 25 Dec 2026 10:16:25 +0800</pubDate>
-      <description>持续至年底，闭眼对号入座。</description>
-    </item>
-    <item>
-      <title>吴永辉离职，字节会迎来一场谷歌式逆袭吗？</title>
-      <link>https://www.huxiu.com/article/4916836.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916836.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:13:22 +0800</pubDate>
-      <description>本文来自微信公众号： 字母榜 ，作者：苗正 字节AI组织大调整还在继续，前1号位吴永辉传出离职消息。 12月24日，知情人士向字母榜（wujicaijing）证实，字节Seed负责人吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。 吴永辉挂冠离去，让人想起了四个多月前谷歌的那场人事地震。 8月5日，德米斯·哈萨比斯（Demis Hassabis）卸任Google DeepMind首席执行官，“高升”为董事长。爱看宫斗剧的中国用户一望而知，这显然是明升暗降。后来媒体也传出内幕，哈萨比斯本想和迪恩等元老一起辞职，只是被谷歌高层拼命挽留住了。 当时，字母榜就曾发文《哈萨比斯“高升”，让我为字节吴永辉捏了一把汗》，不看好吴永辉在字节AI的前景。现在看来，这属于一语成谶了。 之所以做出这样的判断，是因为当AI成为时代重心之后，吴永辉和哈萨比斯的职业轨迹，以及字节与谷歌两家公司的AI路线，呈现出相当程度的相似性。 哈萨比斯是DeepMind的联合创始人，吴永辉则曾任DeepMind研究副总裁。两人曾在谷歌共事，参与了Gemini的研发。 来到字节14个月后，吴永辉也和哈萨比斯一样，交出了负责人位置。 公司层面，谷歌和字节都拥有数以亿计的用户，都奉行全栈AI路线，都舍得在AI上花钱。然而在最受瞩目的大语言模型领域，两家也都曾陷入低谷。 不过，谷歌迅速进行了调整，创始人谢尔盖·布林亲自带队…</description>
-    </item>
-    <item>
-      <title>不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU</title>
-      <link>https://www.ithome.com/1/047/305.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/305.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:12:54 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。 IT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。 在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。实时时间重建则利用上一帧的降噪结果、运动矢量和深度信息来重建当前帧。 不同传统空间降噪只处理单帧画面，时间降噪会利用多帧累积的信息。它能在保留细节的同时提升时间稳定性，减少运动画面中的闪烁。 此外模型的输入包括带噪颜色、漫反射与镜面反射反照率、表面法线、粗糙度、深度以及 2.5D 运动矢量，并支持最高 3 倍的 AI 超采样。 英特尔的 OIDN 3.0 Alpha 利用其全新的 AI 降噪架构，从噪声极大的输入图像中重建出清晰、细节丰富的光线追踪图像。图源：英特尔。 首个 Alpha 版本支持时间降噪加超采样，以及空间降噪两种实时视口滤镜，目前二者都要求使用配备 XMX（Xe 矩阵扩展）AI 加速单元的英特尔 GPU。 按照 GitHub 路线图，覆盖英特尔、NVIDIA、AMD、苹果 GPU，以及支持 AMX-F…</description>
-    </item>
-    <item>
-      <title>第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%</title>
-      <link>https://www.ithome.com/1/047/304.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/304.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:12:46 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的封装布局改善了散热表现，同步提升了 AI 运算性能与能效。 据介绍，Exynos 2700 采用第二代 2nm GAA（环绕栅极）工艺制造， 是 2025 年发布的 Exynos 2600 的继任产品，目前已进入量产阶段 。 Exynos 2700 相较前代产品最显著的变化在于封装架构。此前三星电子采用 AP 与 DRAM 垂直堆叠的设计，新款芯片则改用并排封装（SbS）技术，将两颗芯片并排放置，以改善 AP 的散热表现。三星电子内部测试显示，与前代产品相比，Exynos 2700 的热阻最高降低 20%。此前，三星已在 Exynos 2600 中引入名为 Heat Path Block（HPB）的铜基散热组件。 CPU 性能方面，三星电子在 Exynos 2600 中搭载了一颗 Arm C1-Ultra 高性能核心，而 Exynos 2700 则升级为两颗新一代 C2-Ultra 核心，最高主频从 3.8GHz 提升至 4.24GHz。 与前代产品相比，新款芯片的 CPU 性能最高提升 19%，能效最高提升 38% 。 在负责 AI 任务的 NPU 方面，三星通过改进内部存储架构和数…</description>
-    </item>
-    <item>
-      <title>喊话瑷尔博士老板：代言人生日会变公关危机，品牌该如何收场？</title>
-      <link>https://www.huxiu.com/article/4916834.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916834.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:10:38 +0800</pubDate>
-      <description>本文来自微信公众号： 美妆研究所SHOWCASE ，作者：美妆研究所 花钱请来的全球代言人，转头就被自家工作人员在饭桌上辱骂？ 这次，瑷尔博士恐怕要好好解释一下了。 12月22日，演员于适生日见面会结束后，一则关于瑷尔博士工作人员不当言论的爆料在社交平台引发关注。 有网友发帖称，当晚，活动主办方、护肤品牌瑷尔博士的工作人员在餐厅包厢聚餐时，大声污蔑品牌全球代言人于适，并辱骂消费者。由于隔壁包厢恰好有粉丝，相关过程被录音，随后在网络上引发讨论。 消息传出后，不少粉丝涌入瑷尔博士官方社交平台评论区，要求品牌给出解释和道歉。 要知道，这并不是一次普通的品牌线下活动，而是瑷尔博士围绕全球代言人于适举办的生日见面会。粉丝跨越山海来到现场，本是品牌与消费者建立情感连接的机会，没想到活动结束后，品牌工作人员却被曝出这样的言行。 在此我们喊话瑷尔博士的管理层：既然愿意花钱请全球代言人，就应该拿出与这份合作相匹配的尊重和管理能力。不要把代言人当成营销工具，把消费者当成流量数字。 从活动执行到人员管理，这场争议暴露出的已经不只是一次活动翻车，而是品牌在明星合作、消费者关系和团队管理上的一系列问题。 12月22日，山东济南，瑷尔博士举办“瑷尔博士×于适年度见面会”。 品牌邀请全球代言人于适与粉丝见面，借助生日节点强化品牌与消费者之间的情感连接。 但据现场粉丝反馈，这场活动的执行情况并不理想。 首先是冷。…</description>
-    </item>
-    <item>
-      <title>爱丽家居卖楼给实控人：5.997亿元收购的零头</title>
-      <link>https://www.huxiu.com/article/4916831.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916831.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 10:10:03 +0800</pubDate>
-      <description>本文来自微信公众号： 青眼商评 ，作者：啸清 一边要掏近6亿元现金跨界收购存储测试设备厂商欧康诺，同一天又把8处商服用房和一处厂房卖给实际控制人与控股股东。 两笔关联出售不含税合计3369.81万元，只占收购对价的5.62%。公司7月还说过要卖约2亿元至3亿元的闲置资产。 真正扛起收购款的不是卖楼卖厂，而是最高3.5亿元的并购贷款。 向实控人卖八处商服用房 交易标的在张家港市杨舍镇汇金商务中心A幢，8处商服用房加对应土地使用权，建筑面积合计2093.80平方米。接盘方是实际控制人之一、副董事长兼总经理宋锦程。 定价锚定评估值。中联资产评估咨询（上海）有限公司出报告，市场法给出2725.40万元不含税评估值。加245.29万元增值税，含税2970.69万元。 公告对评估增值的解释很短：这批房子建成于2019年，到评估基准日当地房价有较大程度上浮。公司同时说，房产目前出租或阶段性闲置，主营业务没有使用需求，卖它是为了盘活存量资产、筹集收购资金。 账面数字其实有两套。交易要素表里写账面成本1306.56万元，算出评估增值1418.84万元、增值率108.59%。后文财务信息表里，截至2026年6月30日账面净值是1314.36万元。 两套数差7.80万元，差在时间：评估基准日定在2026年7月31日，比6月末多提一个月折旧。 付款分两步。合同生效起10日内付90%，即2673.62万元。…</description>
-    </item>
-    <item>
-      <title>OpenAI卖起了早鸟票</title>
-      <link>https://www.tmtpost.com/8252312.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252312.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:09:20 +0800</pubDate>
-      <description>领先也有保质期。</description>
-    </item>
-    <item>
-      <title>2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等</title>
-      <link>https://www.ithome.com/1/047/302.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/302.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:07:01 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。 入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶尖智慧的成果。 美国 Arc 研究所与英伟达公司联合斯坦福大学、加州大学伯克利分校及旧金山分校等机构， 发布了迄今规模最大、能力最强的生物学基础模型 —— Evo 2 。 它以超过十万个物种、9.3 万亿个核苷酸为“教材”，从猛犸象到细菌，几乎通读了整棵生命之树。 四名宇航员创载人飞行最远纪录 今年 4 月，美国新一代登月火箭“太空发射系统”（SLS）搭载“猎户座”飞船升空，将 4 名宇航员送往月球方向，执行约 10 天的绕月测试飞行。 ▲ 图源 NASA 任务结束后， 飞船抵达距地球最远约 40.68 万公里的深空位置 ，刷新了 1970 年阿波罗 13 号保持的约 40.02 万公里载人飞行纪录， 4 名宇航员由此成为半个多世纪以来飞得最远的人类 。 脑机接口新技术让瘫痪失语者重建沟通能力 6 月，《自然 · 医学》杂志报道了一种皮质内脑机接口（BCI）的突破。 新技术让一名重度瘫痪失语者，能够在近两年的时间里几乎每天在家中使用多模态 BCI， 独立进行语音沟通并操作…</description>
-    </item>
-    <item>
-      <title>盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元</title>
-      <link>https://www.ithome.com/1/047/301.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/301.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:02:52 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，盖世小鸡 (GameSir) 与世嘉经典游戏 IP《人中之龙》（如龙）合作推出的联名款 G7 Pro 手柄现已在国行渠道上市， 标价为 549 元 。 这款 XBOX 授权控制器主体采用经典银红配色，装饰以“堂岛之龙”图案，ABXY 字符刻印也与游戏日本黑道主题相契合；充电底座则反以红色为主并配有银色的东城会徽记。 盖世小鸡 G7 Pro 手柄支持三模连接，搭载定制隧道磁阻 (TMR) 传感器摇杆，扳机可在霍尔效应传感器 / 微动 2 种模式间切换，搭载光学微动 ABXY、微动 D-Pad、轻触开关肩键，额外提供微动小肩键和轻触开关背键，集成两对震动马达。 其三维 152×103×58 (mm)，内置 1200mAh 电池，质量 272g，在 PC 端回报率可达“双”1kHz 并支持体感映射。 京东 盖世小鸡 × 如龙 G7 Pro 手柄 549 元 直达链接</description>
-    </item>
-    <item>
-      <title>2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选</title>
-      <link>https://www.ithome.com/1/047/300.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/300.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 10:00:26 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大科技新闻分别是： 加强基础研究座谈会召开 可扩展量子中继基本模块成功构建 全球首款侵入式脑机接口医疗器械获批上市 多年生水稻“基因开关”找到 “韬定律”引发广泛关注 我国运载火箭回收实现海陆“双突破” 两位中国数学家获菲尔兹奖 我国科学家证实胶球存在 钍-229 核光钟研制成功 中国空间站造出已知最冷物质 加强基础研究座谈会召开 4 月 30 日，加强基础研究座谈会召开。这次会议对加强基础研究、推进科技强国建设具有重要里程碑意义。基础研究是整个科学体系的源头，是所有技术问题的总机关。 当前，新一轮科技革命和产业变革加速突破，全球科技竞争更加聚焦基础前沿领域，原创性颠覆性创新的重要性日益凸显，迫切需要我们进一步加强基础研究，从源头和底层解决关键技术问题，从战略和全局高度不断深化认识，切实把基础研究工作摆上重要日程，持续抓下去，不断抓出新成效，才能把科技命脉和发展主动权牢牢掌握在自己手中。 可扩展量子中继基本模块成功构建 在量子通信迈向网络化的征途中，一道困扰全球近 30 年的关键障碍被中国科学家率先跨越。中国科学技术大学潘建伟院士团队与合作者在国际上首次构建出可扩展量子中继的基本模块，使…</description>
-    </item>
-    <item>
-      <title>两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为</title>
-      <link>https://www.ithome.com/1/047/299.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/299.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 09:58:47 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通过语音指令操控角色进行游戏 。 于是，这两名主播分别使用 Skydive 控制游戏角色，在《堡垒之夜》创意模式中展开对战，最终 StableRonaldo 以 3:0 获胜。不过， 从实际表现来看，AI 对于射击等基本语音指令的响应仍然比较迟缓，目前还难以胜任节奏紧凑的游戏对战 。 对此，Epic Games 紧急发布最新公告， 明确表示禁止玩家使用 AI 在公开岛屿中与其他玩家对战，相关行为将被视为与普通外挂相同的作弊行为 。不过，官方同时承认，AI 在游戏开发中确实存在合理用途，例如创作者可以利用 AI 测试尚未公开的岛屿。 值得一提的是，Epic Games 首席执行官 Tim Sweeney 一直是 AI 技术的积极支持者，曾多次表态支持利用 AI 加速游戏开发，同时强调创意仍应由人类主导。因此，Epic 此次针对玩家使用 AI 的警告也引发…</description>
-    </item>
-    <item>
-      <title>主数据平台1.9.0发布，专注解决单点登录和开放平台</title>
-      <link>https://www.oschina.net/news/504542</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504542</guid>
-      <pubDate>Fri, 25 Dec 2026 09:54:29 +0800</pubDate>
-      <description>MDP 主数据平台 V1.9.0 升级日志 更新周期：2026-11-23 ~ 2026-12-24，后端 20 次提交、前端 22 次提交、移动端 2 次提交 1. 新增统一事件机制与可切换的消息队列 在 mdp-base 下新增 md-event 模块组，业务代码只依赖 md-event-api 提供的 EventPublisher，不再直接调用 Spring 工具类发布事件 事件统一封装为带事件 ID...</description>
-    </item>
-    <item>
-      <title>让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时</title>
-      <link>https://www.ithome.com/1/047/298.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/298.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 09:51:30 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，以 25 岁女 CEO 阿姆丽塔 · 巴辛（Amrita Bhasin）为视角， 指出 AI 智能体虽能提升团队效率，但反而拉长工作时间，让其更难真正从工作中抽身。 巴辛是库存管理软件公司 Sotira 的联合创始人兼首席执行官，现年 25 岁，公司主要为制造商、零售商和品牌商提供过剩库存管理软件，目前只有 4 名开发人员。 巴辛表示在其小团队中，AI 智能体已深度参与日常运营，覆盖销售流程、设计、客户演示、演示文稿和网站建设等工作。她本人一次最多同时管理 5 到 8 个智能体，职责包括分派任务、审核成果和提供反馈。 巴辛坦言 AI 智能体在设计环节，能明显提升工作效率。巴辛称，设计并非团队的核心强项，过去常需聘请海外设计师制作原型或更新网站，报价在 5,000 至 10,000 美元 （IT之家注：现汇率约合 33,444 至 66,887 元人民币） 之间，还要跨时区沟通并经历多轮修改。 图源：阿姆丽塔 · 巴辛（Amrita Bhasin） 她如今把智能体接入 Figma 和 Webflow，用自然语言说明配色、功能、文案和视觉方向即可。原本需要一到两周的工作，有时只需几分钟。 不过，她强调这并非“完全撒手”，智能体生成的颜色、字体和图片仍可能出现怪异或格式不当的…</description>
-    </item>
-    <item>
-      <title>直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料</title>
-      <link>https://www.tmtpost.com/8248947.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8248947.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:49:22 +0800</pubDate>
-      <description>一场 AI 生产力实测以及背后的思考。</description>
-    </item>
-    <item>
-      <title>AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段</title>
-      <link>https://www.oschina.net/news/504541</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504541</guid>
-      <pubDate>Fri, 25 Dec 2026 09:47:41 +0800</pubDate>
-      <description>2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式。 两年半来，我们的工...</description>
-    </item>
-    <item>
-      <title>IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！</title>
-      <link>https://www.ithome.com/1/047/297.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/297.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 09:47:36 +0800</pubDate>
-      <description>距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今天的IT之家 9.0！ 9.0，全新在哪里？ 向安卓 / iOS / 鸿蒙端看齐 这次更新是IT之家客户端全量功能的一次性补全：资讯浏览、朗读播报、评论互动、圈子、好物、发现、搜索、收藏、浏览历史、消息推送、深色模式、字号调节，以及直播、新闻日历、产品百科，全部都在，整体覆盖基本看齐安卓 / iOS / 鸿蒙移动端。该有的阅读、互动和工具体验，这一次一样不缺，打开就是完整的IT之家！ 专为 Win11/Win10 优化 ❶ 原生界面。 WinUI / Fluent Design，控件基本采用 Windows 原生控件编写。Windows 11 上默认云母材质，设置里能切云母 Alt、亚克力、薄亚克力或纯色；Windows 10 默认亚克力。 ▲ 资讯首页 ▲ 圈子首页 ▲ 发现页 ▲ 我的页面 ❷ 窗口自适应分栏。 窗口拉宽时自动切换为左列表右正文分栏模式；窗口变窄即变为“手机模式”。当然你也可…</description>
-    </item>
-    <item>
-      <title>OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</title>
-      <link>https://www.qbitai.com/2026/12/519354.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519354.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:13:15 +0800</pubDate>
-      <description>17个Agent，自己把婚结了、娃养了</description>
-    </item>
-    <item>
-      <title>独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露</title>
-      <link>https://www.tmtpost.com/8251111.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8251111.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:10:00 +0800</pubDate>
-      <description>不断电的绿电。</description>
-    </item>
-    <item>
-      <title>派早报：腾讯混元发布 Hy4.1 flash 模型等</title>
-      <link>https://sspai.com/post/121513</link>
-      <guid isPermaLink="true">https://sspai.com/post/121513</guid>
-      <pubDate>Fri, 25 Dec 2026 08:49:03 +0800</pubDate>
-      <description>智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文</description>
-    </item>
-    <item>
-      <title>早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨</title>
-      <link>https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <pubDate>Fri, 25 Dec 2026 08:38:11 +0800</pubDate>
-      <description>· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-    </item>
-    <item>
-      <title>白酒2026：产业在筑底，资金已在赌拐点</title>
-      <link>https://www.tmtpost.com/8252567.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252567.html</guid>
-      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
-      <description>从压货到开瓶，全面向C。</description>
-    </item>
-    <item>
-      <title>科技爱好者周刊（第 425 期）：数学末日</title>
-      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html</link>
-      <guid isPermaLink="true">http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html</guid>
-      <pubDate>Fri, 25 Dec 2026 08:21:46 +0800</pubDate>
-      <description>这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为&quot;墙墙猫公园&quot;，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做&quot; 数学末日 &quot;的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46道 ！ 你能相信吗，2026年一年人类未解的数学难题少了近50%。 这些都是历史上最难的数学题，否则不会留到现在。如果能够解决它们，那么其他题目就更不在话下了。 原因自然就是 AI。在图中，咖啡色方块代表是 AI 证明的，蓝色方块是 AI + 人共同证明的，咖啡色 + 蓝色方块代表有多篇证明论文，既有 AI 提交的，又有 AI + 人共同署名提交的。黑色方块代表是人类证明的，剩下的浅色方块代表还未解决。 仔细看，图里只有一个黑色方块！ 46道已经解决的数学难题，只有一道是人类证明的，剩下的45道都是依靠 AI 证明的。 排名前10的数学难题，更是已经解决了7道。 第一和第二的黎曼猜想，指数时间假设（Exponential-Time H…</description>
-    </item>
-    <item>
-      <title>Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复</title>
-      <link>https://www.oschina.net/news/504540</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504540</guid>
-      <pubDate>Fri, 25 Dec 2026 07:30:34 +0800</pubDate>
-      <description>Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题。 新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对...</description>
-    </item>
-    <item>
-      <title>Anthropic 新模型拒绝回答数学问题</title>
-      <link>https://www.solidot.org/story?sid=86251</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86251</guid>
-      <pubDate>Fri, 25 Dec 2026 00:22:35 +0800</pubDate>
-      <description>Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6 拒绝回答一半的问题，如果 MathArena 能代表研究人员通常向 Claude 提出的问题类型，那么对于大多数数学家而言，Opus 5.6 毫无用处。Anthropic 通过官方博客表示如此严格的安全措施是有意为之。波兰数学家 Bartosz Naskręcki 认为 OpenAI 的 GPT-6.3 Astra 模型目前更适合数学家，“也许 OpenAI 有更好的方法监控模型。”</description>
-    </item>
-    <item>
-      <title>出差检查清单</title>
-      <link>https://wulujia.com/research/business-trip-checklist/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/business-trip-checklist/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>出差前逐层检查：每次必查 20 项，出国再加签证、保险和药品，去美国、英国、日本各有一层。规则核对于 2026-12-25，适用中国护照、常住新加坡的短期商务出行。</description>
-    </item>
-    <item>
-      <title>荷兰禁售 Meta 智能眼镜</title>
-      <link>https://www.solidot.org/story?sid=86250</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86250</guid>
-      <pubDate>Thu, 24 Dec 2026 23:49:55 +0800</pubDate>
-      <description>荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。</description>
-    </item>
-    <item>
-      <title>超强厄尔尼诺将于 2027 年 1 月前后达到峰值</title>
-      <link>https://www.solidot.org/story?sid=86249</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86249</guid>
-      <pubDate>Thu, 24 Dec 2026 23:42:42 +0800</pubDate>
-      <description>世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛、印度次大陆、东亚、热带南美洲以及海洋大陆尤为显著；澳大利亚、北美东北部同样大概率气温高于常年。</description>
-    </item>
-    <item>
-      <title>时区如何影响漏洞响应速度</title>
-      <link>https://www.solidot.org/story?sid=86248</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86248</guid>
-      <pubDate>Thu, 24 Dec 2026 23:30:53 +0800</pubDate>
-      <description>在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免周五、周六披露漏洞。这两个日期会扩大不同时区用户之间的响应时间差距。优先选择周一至周四披露漏洞。这些日期在不同地区之间的响应时间差异相对较小。微软选择在周二释出例行安全更新是有道理的，能显著减少部分时区之间的响应差异。</description>
-    </item>
-    <item>
-      <title>2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢</title>
-      <link>https://www.ifanr.com/1704472?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704472?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <pubDate>Thu, 24 Dec 2026 23:28:35 +0800</pubDate>
-      <description>不换壳的第六年，极氪继续给 001 加东西。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-    </item>
-    <item>
-      <title>JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘</title>
-      <link>https://www.oschina.net/news/504539</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504539</guid>
-      <pubDate>Thu, 24 Dec 2026 22:34:48 +0800</pubDate>
-      <description>项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。分三大模块：JimuReport 主攻复杂报表与打印，JimuBI 专注数据大屏与仪表盘可视化，JimuChatBI 提供对话式智能数据分析。 AI 智能生成：...</description>
-    </item>
-    <item>
-      <title>2000万赌一把？华谊兄弟押注AI狄仁杰电影，这次能翻身吗</title>
-      <link>https://www.leikeji.com/article/81376</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81376</guid>
-      <pubDate>Thu, 24 Dec 2026 22:27:22 +0800</pubDate>
-      <description>缝合老IP，能救华谊吗？</description>
-    </item>
-    <item>
-      <title>微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布</title>
-      <link>https://www.appinn.com/microsoft-edit-v2-1/</link>
-      <guid isPermaLink="true">https://www.appinn.com/microsoft-edit-v2-1/</guid>
-      <pubDate>Thu, 24 Dec 2026 21:42:46 +0800</pubDate>
-      <description>距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称为「史上最重大的小版本更新」。至于为什么这么久没有更新，原因也很简单：开发者当爸爸了。 Microsoft Ed</description>
-    </item>
-    <item>
-      <title>知识星球桌面版成创作者工作台</title>
-      <link>https://wulujia.com/notes/sp-note-20261224-191549/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261224-191549/</guid>
-      <pubDate>Thu, 24 Dec 2026 19:15:49 +0800</pubDate>
-      <description>这两天抽了些间隙，做了一个知识星球的桌面版，顺便也可以是自己的“创作者工作台”，同时也是给还不相信 AI 的同事打个样。做完之后，意外地发现自己还蛮喜欢用的，说不定过几天可以发布呢。</description>
-    </item>
-    <item>
-      <title>我不再养虾了，因为所有 AI 都越来越像龙虾了</title>
-      <link>https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:22 +0800</pubDate>
-      <description>龙虾的一生，AI 的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-    </item>
-    <item>
-      <title>数百篇论文包含随机生成的数据</title>
-      <link>https://www.solidot.org/story?sid=86247</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86247</guid>
-      <pubDate>Thu, 24 Dec 2026 18:48:33 +0800</pubDate>
-      <description>冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，那么生成的随机数会难以猜测出来。但如果你将种子设为 42 之类的简单数字，那么“罪”显而易见。两名科学侦探 Dan Elton 和 Derik Kauffman 展开搜索，旨在发现犯有此类“罪”的论文，他们发现了数百篇声称展现现实世界真实实验数据的论文，但相关数据似乎是通过简单种子如 42、0 或 123 随机生成的。其中一篇论文来自诺奖得主 David Baker 的实验室。此事迫使 Baker 的实验室整个周末都在加班，利用真实数据重新进行相关分析。</description>
-    </item>
-    <item>
-      <title>芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场</title>
-      <link>https://www.qbitai.com/2026/12/519330.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519330.html</guid>
-      <pubDate>Thu, 24 Dec 2026 18:35:52 +0800</pubDate>
-      <description>12月23日，海信举办以“致敬电影&amp;游戏发烧友”为主题的2027年度新品发布会</description>
-    </item>
-    <item>
-      <title>在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了</title>
-      <link>https://www.ifanr.com/1704444?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704444?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <pubDate>Thu, 24 Dec 2026 18:02:43 +0800</pubDate>
-      <description>睡前戒不掉手机、出差在飞机上睡不着？这款带呼吸灯的眼罩给出了新解法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-    </item>
-    <item>
-      <title>全球第一！国产AI打破新药结构预测天花板，首选成功率达82%</title>
-      <link>https://www.qbitai.com/2026/12/519324.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519324.html</guid>
-      <pubDate>Thu, 24 Dec 2026 17:46:28 +0800</pubDate>
-      <description>亮出中国版“AI联合科学家”</description>
-    </item>
-    <item>
-      <title>30 岁开始的养老计划，为了 80 岁还能独立拉屎</title>
-      <link>https://sspai.com/post/121231</link>
-      <guid isPermaLink="true">https://sspai.com/post/121231</guid>
-      <pubDate>Thu, 24 Dec 2026 17:30:00 +0800</pubDate>
-      <description>我想了半天，觉得无论如何，得能自己上厕所。 查看全文</description>
-    </item>
-    <item>
-      <title>还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统</title>
-      <link>https://www.appinn.com/getutm-app/</link>
-      <guid isPermaLink="true">https://www.appinn.com/getutm-app/</guid>
-      <pubDate>Thu, 24 Dec 2026 17:25:16 +0800</pubDate>
-      <description>还记得以前网吧里的电脑吗？无论你安装了什么软件、删除了什么文件，甚至把系统搞坏了，只要重新启动，又是一台干干净净的电脑。 如今，你也可以在 Mac 上拥有这样一台电脑，而且里面运行的还是 macOS。 免费的开源虚拟机软件 UTM 有一个非常有意思的功能：一次性模式（Disposable Mode）</description>
-    </item>
-    <item>
-      <title>AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台</title>
-      <link>https://www.qbitai.com/2026/12/519301.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519301.html</guid>
-      <pubDate>Thu, 24 Dec 2026 17:07:01 +0800</pubDate>
-      <description>开源RSI4S-Bench，实测科研Agent递归自我改进</description>
-    </item>
-    <item>
-      <title>揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行</title>
-      <link>https://www.ifanr.com/1704194?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704194?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <pubDate>Thu, 24 Dec 2026 17:00:34 +0800</pubDate>
-      <description>我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-    </item>
-    <item>
-      <title>我受够了鼠标在游戏中途没电，所以把电池电量百分比放到了任务栏上、屏幕右上角｜BatteryHub</title>
-      <link>https://www.appinn.com/batteryhub/</link>
-      <guid isPermaLink="true">https://www.appinn.com/batteryhub/</guid>
-      <pubDate>Thu, 24 Dec 2026 16:48:00 +0800</pubDate>
-      <description>正在打游戏，鼠标突然不动了，才发现没电了。 开源开发者 krisgfx9 受够了这件事，于是开发了一款名为 BatteryHub（原名 Wireless Battery） 的小工具，直接在 Windows 任务栏上显示无线外设的剩余电量，也可以放到屏幕右上角，在游戏中显示。 这样，不用打开罗技、雷蛇</description>
-    </item>
-    <item>
-      <title>马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付</title>
-      <link>https://www.qbitai.com/2026/12/519293.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519293.html</guid>
-      <pubDate>Thu, 24 Dec 2026 16:09:12 +0800</pubDate>
-      <description>售价20万元一台</description>
-    </item>
-    <item>
-      <title>Claude Code之父自曝已告别命令行</title>
-      <link>https://www.qbitai.com/2026/12/519147.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519147.html</guid>
-      <pubDate>Thu, 24 Dec 2026 15:39:15 +0800</pubDate>
-      <description>95%任务在云端运行</description>
-    </item>
-    <item>
-      <title>给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？</title>
-      <link>https://sspai.com/post/121329</link>
-      <guid isPermaLink="true">https://sspai.com/post/121329</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 +0800</pubDate>
-      <description>如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文</description>
-    </item>
-    <item>
-      <title>百度百科说我的词条包含色情低俗</title>
-      <link>https://lzh1.cn/bai-du-bai-ke-shuo-wo-se-qing-di-su/</link>
-      <guid isPermaLink="true">https://lzh1.cn/bai-du-bai-ke-shuo-wo-se-qing-di-su/</guid>
-      <pubDate>Thu, 24 Dec 2026 14:16:34 +0800</pubDate>
-      <description>我给自己喜欢的女明星通过网易云AI创作了一首歌，想着给歌做一个百度百科来提高知名度。 我一开始按单曲申请百度百科没给我过我提供了网易云音乐链接作为参考资料都不行，后来我改成了专辑提交结果百度百科跟我说暂不支持收录，还在基本信息栏把国语标注为含有色情低俗、敏感信息或其他违法内容。</description>
-    </item>
-    <item>
-      <title>震惊瘫坐之余，我们如何思考 AI「神迹」</title>
-      <link>https://sspai.com/post/121024</link>
-      <guid isPermaLink="true">https://sspai.com/post/121024</guid>
-      <pubDate>Thu, 24 Dec 2026 11:08:02 +0800</pubDate>
-      <description>祝你能找到内心当中的平和与安宁。 查看全文</description>
-    </item>
-    <item>
-      <title>每日赛博领鸡蛋（2026 圣诞特别版）12月24日</title>
-      <link>https://www.appinn.com/eggs-christmas-2026/</link>
-      <guid isPermaLink="true">https://www.appinn.com/eggs-christmas-2026/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:10:32 +0800</pubDate>
-      <description>Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年 12 月 24 日。当前电脑端可领 1 款：《Fortune Seller》；手机端可免费获取 1</description>
-    </item>
-    <item>
-      <title>派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</title>
-      <link>https://sspai.com/post/121384</link>
-      <guid isPermaLink="true">https://sspai.com/post/121384</guid>
-      <pubDate>Thu, 24 Dec 2026 08:33:12 +0800</pubDate>
-      <description>AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文</description>
-    </item>
-    <item>
-      <title>两年前放弃的业务有人做成了</title>
-      <link>https://wulujia.com/notes/sp-note-20261224-070454/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261224-070454/</guid>
-      <pubDate>Thu, 24 Dec 2026 07:04:54 +0800</pubDate>
-      <description>前天听朋友说，他们团队有同事把一个业务跑正了，最高单个用户付费 100w 做定制。那个业务我两年前试过，浅尝辄止。有意思。</description>
-    </item>
-    <item>
-      <title>为什么用了 AI，事情反而更乱了？</title>
-      <link>https://www.tortorse.com/archives/why-ai-makes-things-messier/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/why-ai-makes-things-messier/</guid>
-      <pubDate>Wed, 23 Dec 2026 22:55:00 +0800</pubDate>
-      <description>书桌前越堆越高的未归类文档</description>
-    </item>
-    <item>
-      <title>从习惯养成的视角，重新设计 2027 年的「年度计划」</title>
-      <link>https://sspai.com/post/120381</link>
-      <guid isPermaLink="true">https://sspai.com/post/120381</guid>
-      <pubDate>Wed, 23 Dec 2026 17:31:30 +0800</pubDate>
-      <description>目标就是用来实现的。计划就是用来完成的。 查看全文</description>
-    </item>
-    <item>
-      <title>我给这个博客换了个主题</title>
-      <link>https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/</link>
-      <guid isPermaLink="true">https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/</guid>
-      <pubDate>Tue, 22 Dec 2026 20:51:57 +0800</pubDate>
-      <description>publii本身免费的主题只有少数而且不好看，有的主题框架锁死了只能改CSS而且改完了也不好看。 我问开始逛Hexo的主题站看看有没有什么好看的主题，结果发现Insnow主题很简单没有什么复杂的代码。 我将publii开发文档还有Insnow主题的GitHub仓库丢给了Trae CN完整的将这个主题仿出来了。</description>
-    </item>
-    <item>
-      <title>有些时间，本来就是用来浪费的</title>
-      <link>https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/</guid>
-      <pubDate>Mon, 21 Dec 2026 22:14:00 +0800</pubDate>
-      <description>书桌前的空白速写本与跃跃欲试的小机器人</description>
-    </item>
-    <item>
-      <title>一个不喜欢管理的人，开始研究管理</title>
-      <link>https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/</guid>
-      <pubDate>Mon, 21 Dec 2026 22:03:23 +0800</pubDate>
-      <description>从杂乱交错的线头到有序运转的结构</description>
-    </item>
-    <item>
-      <title>晚上去市里吃饭了</title>
-      <link>https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/</link>
-      <guid isPermaLink="true">https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/</guid>
-      <pubDate>Mon, 21 Dec 2026 21:53:44 +0800</pubDate>
-      <description>今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。</description>
-    </item>
-    <item>
-      <title>再读人月神话的别样收获</title>
-      <link>https://wulujia.com/notes/sp-note-20261221-095740/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261221-095740/</guid>
-      <pubDate>Mon, 21 Dec 2026 09:57:40 +0800</pubDate>
-      <description>在 2026 年底再读《人月神话》，好像别有一番收获。</description>
-    </item>
-    <item>
-      <title>腾讯ima流量见顶产品形态老化</title>
-      <link>https://wulujia.com/notes/sp-note-20261221-095538/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261221-095538/</guid>
-      <pubDate>Mon, 21 Dec 2026 09:55:38 +0800</pubDate>
-      <description>腾讯的 ima 的流量是不是差不多也见顶了？这种产品形态是不是也瞬间就“老了”？</description>
-    </item>
-    <item>
-      <title>程序与艺术皆是语言想多了解艺术</title>
-      <link>https://wulujia.com/notes/sp-note-20261221-095351/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261221-095351/</guid>
-      <pubDate>Mon, 21 Dec 2026 09:53:51 +0800</pubDate>
-      <description>程序语言也是一种语言，艺术其实也是一种语言，有点想更多地了解艺术了。</description>
-    </item>
-    <item>
-      <title>我开发了Typecho的微语插件</title>
-      <link>https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/</link>
-      <guid isPermaLink="true">https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/</guid>
-      <pubDate>Sun, 20 Dec 2026 22:11:34 +0800</pubDate>
-      <description>微语这个东西我在很多博客都看到了，有的叫微语有的叫朋友圈也有叫碎碎念，我自己的博客故事主题就自带这个功能。 Typecho本身并没有这个功能只有部分主题自带这个功能，我就开发了这个插件通过单页加 [weiyu]短代码渲染实现前台访问。 最初我做的版本是采用分类+文章的形式，就是创建一个分类然后在插件设置里面将这个分类选为微语，然后这个分类所发的文章就变成微语显示。 如果采用这种方式会出现很大的问题，有的主题侧边栏有最新文章微语就会出现在那里因为没有标题就会很难看，还有就是微语也会被RSS订阅源收录每次都需要手动取消【允许在聚合中出现】。 后来我借鉴了我主题里微语的旧方法，在插件设置里面来填写微语，每行一条，格式：日期|正文，追加新行自动排到最上面。日期解析失败、空行、无竖线跳过。 示例：2026-12-20|今天天气不错，出去走了走。 插件设置里面还支持每页显示微语数量和是否关闭分页，如果关闭分页在一定数量后新的微语会替换旧的微语。</description>
-    </item>
-    <item>
-      <title>刚刚一瞬间的太阳和云好好看</title>
-      <link>https://wulujia.com/notes/sp-note-20261220-150125/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261220-150125/</guid>
-      <pubDate>Sun, 20 Dec 2026 15:01:25 +0800</pubDate>
-      <description>刚刚一瞬间的太阳和云好好看</description>
-    </item>
-    <item>
-      <title>退订Claude转用Codex和Gemi</title>
-      <link>https://wulujia.com/notes/sp-note-20261220-142807/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261220-142807/</guid>
-      <pubDate>Sun, 20 Dec 2026 14:28:07 +0800</pubDate>
-      <description>准备把 Claude 先退订了，现在 Codex 和 Gemini 其实还蛮够用的，就不受那鸟气了。</description>
-    </item>
-    <item>
-      <title>安全日清单</title>
-      <link>https://wulujia.com/checklists/security-day/</link>
-      <guid isPermaLink="true">https://wulujia.com/checklists/security-day/</guid>
-      <pubDate>Sun, 20 Dec 2026 11:47:19 +0800</pubDate>
-      <description>适用：30 到 200 人的小团队；设备：手机、笔记本、公司 SaaS；用时 2 到 3 小时 用法：每人做“所有人”一节，再做自己岗位的一节。标了“必做”的当天做完，做不完的当面告诉负责人 2025 到 2026 年的几起公开大案，入口都是人： Bybit 从一台开发者电脑上运行的恶意程序开始， 币安 从一台 DevOps 笔记本开始，新加坡假高管案从一条 WhatsApp 消息开始。 每一条是一个操作，写了在哪里点或敲什么命令。清查只在系统里做：发现问题当场删、当场改。不把密码、管理员名单、权限分布抄到纸上、文档或群里，这类记录一旦泄露，就是一张现成的攻击地图。 菜单路径以 2026 年 11 月的 iOS、macOS、Windows 和各产品网页版为准。版本不同时，在设置里搜关键词。 一、所有人 1.1 手机和电脑 手机和电脑装上系统更新，打开自动更新。 （必做） iPhone： 设置 → 通用 → 软件更新 → 自动更新 。Mac： 系统设置 → 通用 → 软件更新 。Windows： 设置 → Windows 更新 。 浏览器、WhatsApp、微信、会议软件更新到最新。 （…</description>
-    </item>
-    <item>
-      <title>CSA Cyber Essentials 标志（2025 年 4 月第二版）全部条款中文版</title>
-      <link>https://wulujia.com/research/csa-cyber-essentials-2025/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/csa-cyber-essentials-2025/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新加坡网络安全局 Cyber Essentials 标志第二版的全部 75 条条款中文版，标出 46 条要求和 29 条建议，附云、OT、AI 补充条款、认证范围、流程和资助。</description>
-    </item>
-    <item>
-      <title>FallibleInc 开发者安全清单：60 条中文版</title>
-      <link>https://wulujia.com/research/fallibleinc-developer-security-checklist/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/fallibleinc-developer-security-checklist/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>FallibleInc Security Guide for Developers 安全清单全部 60 条的中文版，按原分组排成上线前核对表，过时条目附现状注和出处。</description>
-    </item>
-    <item>
-      <title>NCSC 小组织网络安全指南和防钓鱼四层防御：中文全文整理</title>
-      <link>https://wulujia.com/research/ncsc-small-org-phishing-2026/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/ncsc-small-org-phishing-2026/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>英国 NCSC 小组织网络安全指南（2026-04-09）六页和防钓鱼指南四层防御的中文全文整理，动作项做成可勾选清单。</description>
-    </item>
-    <item>
-      <title>Reddit 与 Google AI 搜索：流量去了哪里</title>
-      <link>https://wulujia.com/research/reddit-google-ai-search-traffic/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/reddit-google-ai-search-traffic/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Reddit CEO 说 Google AI Mode 不带流量。梳理背景、他此前的说法、点击实验和同类公司的财报，判断这句话对不对。</description>
-    </item>
-    <item>
-      <title>Boox Poke 7 / 7 Pro 国行版安装 Google 应用和第三方应用</title>
-      <link>https://wulujia.com/research/boox-poke7-google-apps-2026-12/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/boox-poke7-google-apps-2026-12/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>国行 Poke7 Pro 不 root，用 ADB 和 Aurora Store 装上 Google Keep、微信输入法并更新 Google Play 服务：Play 商店为什么打不开，Keep 为什么提示设备不兼容，以及具体步骤。</description>
-    </item>
-    <item>
-      <title>Cindy 与 Claude Projects 的对比</title>
-      <link>https://wulujia.com/research/cindy-vs-claude-projects-2026-12/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/cindy-vs-claude-projects-2026-12/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>Cindy 与新版 Projects 在运行位置、模型、费用、入口、多人使用、数据六个方面的逐项对比，以及公司的用法。</description>
-    </item>
-    <item>
-      <title>2026年片单汇总疑未上班</title>
-      <link>https://wulujia.com/notes/sp-note-20261219-115158/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261219-115158/</guid>
-      <pubDate>Sat, 19 Dec 2026 11:51:58 +0800</pubDate>
-      <description>前天汇总看过的书，今天汇总看过的片，我感觉，2026 我是不是没上班呀 2026 年看过的片 https://r.slax.com/b/76eecb79-6a92-4112-bfc5-5172ffaeea03</description>
-    </item>
-    <item>
-      <title>体验链接分享新方式</title>
-      <link>https://wulujia.com/notes/sp-note-20261219-114004/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261219-114004/</guid>
-      <pubDate>Sat, 19 Dec 2026 11:40:04 +0800</pubDate>
-      <description>我想试试这种方式——https://r.slax.com/b/754e56b3-3280-4c7e-88ab-92401f56aa6e</description>
-    </item>
-    <item>
-      <title>安全与 AI 导入：可行方向调研</title>
-      <link>https://wulujia.com/research/security-ai-directions-2026-12/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/security-ai-directions-2026-12/</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-      <description>安全与 AI 导入的七个候选方向，每个方向的证据、未知数和验证方法，以及六类约 60 家相关公司的调研。</description>
-    </item>
-    <item>
-      <title>当你成为 AI 的老板</title>
-      <link>https://www.tortorse.com/archives/when-you-become-ais-boss/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/when-you-become-ais-boss/</guid>
-      <pubDate>Fri, 18 Dec 2026 22:51:03 +0800</pubDate>
-      <description>书桌前与五个各忙各的 AI 助手</description>
-    </item>
-    <item>
-      <title>Fork了一个把Android变成Windows扩展屏幕的软件：SideDroid</title>
-      <link>https://mianao.info/sidedroid-turn-android-into-a-windows-extended-display/</link>
-      <guid isPermaLink="true">https://mianao.info/sidedroid-turn-android-into-a-windows-extended-display/</guid>
-      <pubDate>Fri, 18 Dec 2026 18:33:00 +0800</pubDate>
-      <description>前言 我有一台十几年前的台式机，不想给它配显示器，只想让他在角落里安静的跑 agent。 现在使用的是 Windows 自带的局域网远程控制</description>
-    </item>
-    <item>
-      <title>科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</title>
-      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</link>
-      <guid isPermaLink="true">http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:12:18 +0800</pubDate>
-      <description>这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是&quot;精彩的、绝妙的&quot;。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）AI 取代了查阅功能。 这是更重要的原因。现在，你要了解某个领域的优秀项目，还有必要查看 Awesome 仓库吗，直接问 AI 就行了，它会向你更通俗透彻地解答。 这个周刊其实也是一种 Awesome…</description>
-    </item>
-    <item>
-      <title>汇总2026年看过的书</title>
-      <link>https://wulujia.com/notes/sp-note-20261217-175724/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261217-175724/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:57:24 +0800</pubDate>
-      <description>汇总一下 2026 看过的书，明天汇总电影 2026 年看过的书 https://r.slax.com/b/03b702e6-5dda-4706-b2b6-caf2a9059af9</description>
-    </item>
-    <item>
-      <title>不为清单</title>
-      <link>https://wulujia.com/checklists/not-to-do/</link>
-      <guid isPermaLink="true">https://wulujia.com/checklists/not-to-do/</guid>
-      <pubDate>Thu, 17 Dec 2026 11:16:32 +0800</pubDate>
-      <description>不盲从 ：保持独立思考，不管是谁说的，都动脑子想想。 不自大 ：尽量搞清楚自己的能力圈，不冒进，不自以为是。 不急于求成 ：慢一点就慢一点，没什么的，也不用担心错过机会，会错过一般就是自己不懂，不用自怨自艾。 不跟品行不好的人合作 ：避开太复杂不好协作的人，尽量让合作简单一些，大家都简单，效率能高很多。 不作恶 ：比如侵犯用户隐私，比如攻击对手。没必要。 不赌 ：用很多投资人的话说，是不加杠杆。甚至可以延伸一下，不借钱。对我这样的个人或者小公司来说，这一条可以理解为，不要太冒险，不一把全押上去甚至透支了。 不造假 ：无论是财务上造假，或者数据上造假，或者是自己骗自己。 原文： 《不为清单》 ，2025 年 7 月</description>
-    </item>
-    <item>
-      <title>重大事项决策清单</title>
-      <link>https://wulujia.com/checklists/major-decisions/</link>
-      <guid isPermaLink="true">https://wulujia.com/checklists/major-decisions/</guid>
-      <pubDate>Thu, 17 Dec 2026 11:16:32 +0800</pubDate>
-      <description>适用：代价高、难回头的单向门决定 前置：与 《不为清单》 不冲突 一、定问题 01. 问题 ：写清问题与目标，核实是真问题还是个人好恶，并与相关人确认一致 02. 胃口 ：写明最多愿意花多少钱、时间与精力 03. 标准 ：看方案之前，先写下 3–5 条评价标准 二、找方案 04. 调研 ：查一手事实，请教懂行的人，看同行与跨行业做法 05. 方案 ：至少列 3 个真正不同的方案，“什么都不做”单列作对照 06. 比较 ：按标准对比利弊与成本（富兰克林抵消法 / SWOT / 打分），选出首选；能先小步试，就先试 三、红队挑错（请没参与方案的人来问） 07. 动机 ：提方案的人有没有私利，是不是已经爱上了这个方案 08. 异议 ：有没有不同意见，是否被充分讨论，还是被压下了 09. 错觉 ：有没有被相似的成功案例、名气光环或已经投入的成本带偏 10. 数据 ：关键数字从哪来；如果一年后重做这个决定，会希望有什么数据，现在能不能补上 11. 预期 ：有没有过度乐观，低估了难度和对手反应；有没有过度保守，因为怕亏而错过好机会 四、留后路 12. 预案 ：假设已经失败，列 3 个死因，各写触发…</description>
-    </item>
-    <item>
-      <title>红皇后效应拼命跑才能原地</title>
-      <link>https://wulujia.com/notes/sp-note-20261217-104527/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261217-104527/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:45:27 +0800</pubDate>
-      <description>红皇后效应指的是：对手也在进步，所以你必须不断进步，才能保住原来的位置。名字来自刘易斯·卡罗尔的《爱丽丝镜中奇遇》。红皇后对爱丽丝说：“你必须拼命跑，才能留在原地。” 生物学来源是1973 年，生物学家利·范·瓦伦提出这个概念。他研究化石记录后发现，物种存在的时间越长，并不会越安全。它们的灭绝风险大致不变。原因是捕食者、猎物和寄生虫也在同步进化。</description>
-    </item>
-    <item>
-      <title>推理小说写作：从入门到精通</title>
-      <link>https://wulujia.com/research/mystery-writing-guide/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/mystery-writing-guide/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>推理小说由什么组成、有哪些流派和诡计套路，以及新手从第一篇短篇开始的十个练习步骤，附示例案件、线索表和书单。</description>
-    </item>
-    <item>
-      <title>Claude Code 最佳实践</title>
-      <link>https://wulujia.com/research/claude-code-best-practices/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/claude-code-best-practices/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>官方文档全译：确定性与非确定性指令、上下文精简、自我校验、权限与沙盒、默认配置调优及无人值守实践。</description>
-    </item>
-    <item>
-      <title>Claude Code 团队怎么交付产品（编译）</title>
-      <link>https://wulujia.com/research/how-claude-code-team-ships-2026/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/how-claude-code-team-ships-2026/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>设计负责人 Meaghan Choi 访谈：3 至 5 人小组、用可运行的代码做质量决定、内部日活达标才对外发布。</description>
-    </item>
-    <item>
-      <title>AI 原生软件开发流程手册（编译）</title>
-      <link>https://wulujia.com/research/ai-native-sdlc-playbook-2026/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/ai-native-sdlc-playbook-2026/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>六阶段软件开发流程：intent.md、spec.md、plan.md 怎么衔接，hook 怎么做审批，agent 能走到哪一步。</description>
-    </item>
-    <item>
-      <title>重读tk旧文恰合当下推荐</title>
-      <link>https://wulujia.com/notes/sp-note-20261216-232259/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261216-232259/</guid>
-      <pubDate>Wed, 16 Dec 2026 23:22:59 +0800</pubDate>
-      <description>今天又翻到 tk 这篇文章 https://r.slax.com/b/db7206ff-642d-4615-a6ec-e191dfa0bff1 ，读了一遍，觉得很适合当下，推荐。</description>
-    </item>
-    <item>
-      <title>任天堂深度调研：激进实验史、Timing 机制、Don&#x27;t List 与一手资料清单</title>
-      <link>https://wulujia.com/research/nintendo-deep-research-2026/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/nintendo-deep-research-2026/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-      <description>结合截至 2026 财年的公开财报、股东大会问答、官方访谈与史料考据，拆解任天堂的早期激进实验、Timing 管理机制、Don&#x27;t List 不做清单与一手研究资料清单。</description>
-    </item>
-    <item>
-      <title>重新思考 Claude Code 最佳实践</title>
-      <link>https://wulujia.com/research/rethinking-claude-code-best-practices/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/rethinking-claude-code-best-practices/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-      <description>长时运行编程会话的引导精简、自动审批与拒绝规则、沙盒与云端隔离、强制校验与多会话编排实践中文全译。</description>
-    </item>
-    <item>
-      <title>超小型 Linux 平板调研：LCD 与墨水屏</title>
-      <link>https://wulujia.com/research/mini-linux-tablet/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/mini-linux-tablet/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-      <description>小尺寸、不带键盘的 Linux 平板：LCD 和墨水屏两条路线的现成产品、在研项目、驱动状态、华南供应链和起步建议。</description>
-    </item>
-    <item>
-      <title>Mika：住在 Android 手机里的 AI 代办</title>
-      <link>https://wulujia.com/research/mika-android-agent/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/mika-android-agent/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-      <description>开源 Android 智能体 Mika 是什么、怎么安装、适合哪些场景、社区里的真实用法、成本和风险。</description>
-    </item>
-    <item>
-      <title>我解决了博客评论实名认证问题</title>
-      <link>https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/</link>
-      <guid isPermaLink="true">https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/</guid>
-      <pubDate>Tue, 15 Dec 2026 20:27:08 +0800</pubDate>
-      <description>最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条&quot;基于移动电话号码&quot;的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。</description>
-    </item>
-    <item>
-      <title>给我爷爷老房子送灭火器进门我愣了</title>
-      <link>https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/</link>
-      <guid isPermaLink="true">https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:38:23 +0800</pubDate>
-      <description>我爷爷的老房子一直租给一个外地人，最近派出所上门检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。</description>
-    </item>
-    <item>
-      <title>基础模型厂商也入场做Skydive</title>
-      <link>https://wulujia.com/notes/sp-note-20261215-084254/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261215-084254/</guid>
-      <pubDate>Tue, 15 Dec 2026 08:42:54 +0800</pubDate>
-      <description>张小珺采访齐俊元的那个 podcast 还没听完，skydive 出来了，看起来，他们在训练的模型，基础模型厂商也并不放过呀</description>
-    </item>
-    <item>
-      <title>无键盘超薄电脑的未来设想</title>
-      <link>https://wulujia.com/notes/sp-note-20261215-080143/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261215-080143/</guid>
-      <pubDate>Tue, 15 Dec 2026 08:01:43 +0800</pubDate>
-      <description>有了 Skydive 这样的能力，应该多出一些长成平板这样的超轻超薄的电脑了吧？笔记本电脑不需要硬配上键盘和鼠标了。</description>
-    </item>
-    <item>
-      <title>电脑操作个人代理重大突破</title>
-      <link>https://wulujia.com/notes/sp-note-20261215-074235/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261215-074235/</guid>
-      <pubDate>Tue, 15 Dec 2026 07:42:35 +0800</pubDate>
-      <description>进一步被震惊到了，这下 computer use、personal agent 都有巨大突破了：https://www.youtube.com/watch?v=suIHOhNhgao</description>
-    </item>
-    <item>
-      <title>Duolingo AI 战略效果调研（2023—2026）</title>
-      <link>https://wulujia.com/research/duolingo-ai-strategy-2023-2026/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/duolingo-ai-strategy-2023-2026/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>基于 2023 至 2026 年第三季度财报、高管访谈、产品实验与社区反馈，分析 Duolingo 的 AI 战略成效、Max 停售与 2026 年增长转向。</description>
-    </item>
-    <item>
-      <title>我们说 AI 错了，到底是什么意思？</title>
-      <link>https://www.tortorse.com/archives/what-do-we-mean-when-ai-is-wrong/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/what-do-we-mean-when-ai-is-wrong/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:12:44 +0800</pubDate>
-      <description>雨巷与倒影里的晴天</description>
-    </item>
-    <item>
-      <title>Slax Reader发现功能上线</title>
-      <link>https://wulujia.com/notes/sp-note-20261214-154836/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261214-154836/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:48:36 +0800</pubDate>
-      <description>Slax Reader上线了一个实现功能「发现」，功能如其名。不是泛泛收集内容发布，我们希望是用“可能感兴趣的话题”来作为合集范围，限定了来源且维护了Agent用来做自动审稿，用来发现一些值得读的话题跟文章，来试试看。 https://r.slax.com/discovery</description>
-    </item>
-    <item>
-      <title>多看闲书电影厚积薄发</title>
-      <link>https://wulujia.com/notes/sp-note-20261213-103134/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261213-103134/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:31:34 +0800</pubDate>
-      <description>最近一段时间，看多用多了 AI，也看多了各种“震惊瘫坐”、“惨绝人寰”的对 AI 的形容，我又接受此前 Tony 跟我说的：岁月本长，天地本宽。最近花了更多时间看闲书、看电影和思考了。可能这正是需要厚积薄发的时候。</description>
-    </item>
-    <item>
-      <title>回归普通桌面系统更专注</title>
-      <link>https://wulujia.com/notes/sp-note-20261213-102129/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261213-102129/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:21:29 +0800</pubDate>
-      <description>Omarchy 的“大厨精选”理念，终于我受不了了，回到了普通的 Gnome 之后，发现我反而可以更专心地用电脑完成任务，而不是用电脑。对 Linux 新手来说，还是类似 Ubuntu、Fedora 这样相对简单易用且稳定的系统，会更加友好。</description>
-    </item>
-    <item>
-      <title>公司为什么存在，AI 之后还要不要公司</title>
-      <link>https://wulujia.com/research/company-in-ai-era-2026-12/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/company-in-ai-era-2026-12/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
-      <description>公司当初解决什么问题，今天解决什么问题，AI 时代这些问题还在不在，小公司的护城河在哪里。</description>
-    </item>
-    <item>
-      <title>厌倦 Omarchy 回归安静发行版</title>
-      <link>https://wulujia.com/notes/sp-note-20261212-140707/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261212-140707/</guid>
-      <pubDate>Sat, 12 Dec 2026 14:07:07 +0800</pubDate>
-      <description>我终于还是厌烦 Omarchy 了……是很燃，是很快，但是很不稳定，很多莫名其妙的我并不喜欢的设定，很多地方为了“优雅”，放弃了普通用户——尤其是初次使用的用户的体感，用它做了几个月日常桌面系统后，还是打算切回一个安静一些的发行版。毕竟系统是要用的。</description>
-    </item>
-    <item>
-      <title>灵活用工爆雷企业补税</title>
-      <link>https://wulujia.com/notes/sp-note-20261212-075855/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261212-075855/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:58:55 +0800</pubDate>
-      <description>灵活用工平台爆雷，为什么最后补税的是用它的企业？ https://r.slax.com/b/e55a0121-f8a8-438d-8cbf-3a7bd073a479</description>
-    </item>
-    <item>
-      <title>工具分享 - WSL管理器 bulid 20261216</title>
-      <link>https://www.renhuali.cn/journals/47</link>
-      <guid isPermaLink="true">https://www.renhuali.cn/journals/47</guid>
-      <pubDate>Fri, 11 Dec 2026 14:54:15 +0800</pubDate>
-      <description>本文介绍了一款自研的WSL管理器工具，解决WSL在局域网中无法被访问的痛点。该工具基于C# WinForms开发，无需额外运行时，提供发行版管理、端口转发与新建发行版三大功能。通过netsh端口映射将WSL服务暴露给局域网，支持自动跟随IP变化、一键复制访问地址。还支持无网络环境下从本地镜像导入发行版，并自动完成用户配置。适合日常开发需跨设备访问WSL服务的用户，大幅简化配置流程。</description>
-    </item>
-    <item>
-      <title>为什么 AI 看得懂照片，却认不准一张户型图？</title>
-      <link>https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/</guid>
-      <pubDate>Fri, 11 Dec 2026 13:30:59 +0800</pubDate>
-      <description>从户型蓝图到视觉 Token</description>
-    </item>
-    <item>
-      <title>半年啃完权力经纪人</title>
-      <link>https://wulujia.com/notes/sp-note-20261211-090238/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261211-090238/</guid>
-      <pubDate>Fri, 11 Dec 2026 09:02:38 +0800</pubDate>
-      <description>历时半年，终于看完了 The Power Broker，最后 1/4 其实主要看的 AI 翻译…实在不想把这本书拖到 2027。</description>
-    </item>
-    <item>
-      <title>科技爱好者周刊（第 423 期）：密码学发生了什么事</title>
-      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</link>
-      <guid isPermaLink="true">http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html</guid>
-      <pubDate>Fri, 11 Dec 2026 07:55:00 +0800</pubDate>
-      <description>这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。 目前，唯一公开的、确定的文件是 NSA 发布的一份公告，明确要求互联网行业立即加快向后量子密码过渡。 这份公告的言下之意就是，当前主流的加密算法已经不安全了。发布当天，比特币为首的加密货币，就出现了大跌，毕竟它们建立在加密算法之上，一旦算法被破解，所有价值都会归零。 关于这件事，我看了不少文章，觉得还是美国数学家约翰·D·库克博士的 分析 比较靠谱，从中可以了解一些具体情况。 下面，根据他的文章，我用自己的语言梳理一下整个事件。 1、 目前，主流的密钥算法有两种：椭圆曲线加密和 RSA 加密。 本次事件，仅仅是发现椭圆曲线加密的一个漏洞，不涉及 RSA 加密。 2、 这个漏洞将…</description>
-    </item>
-    <item>
-      <title>我外婆也是吃上了外卖</title>
-      <link>https://lzh1.cn/wo-wai-po-ye-shi-chi-shang-liao-wai-mai/</link>
-      <guid isPermaLink="true">https://lzh1.cn/wo-wai-po-ye-shi-chi-shang-liao-wai-mai/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:38:31 +0800</pubDate>
-      <description>今年都是我阿姨在给我外婆做饭，最近我姨夫一个亲戚去世了阿姨他们就去那边然后中午没有人做饭，我想着买菜做饭还要烧火干脆就点了两份炒年糕我一份我外婆一份。</description>
-    </item>
-    <item>
-      <title>CMSPRO 官方提供 AI 模型服务啦！通过 “AI 助手” 或“AI 基座”即刻免费使用！</title>
-      <link>https://www.renhuali.cn/journals/46</link>
-      <guid isPermaLink="true">https://www.renhuali.cn/journals/46</guid>
-      <pubDate>Thu, 10 Dec 2026 10:24:51 +0800</pubDate>
-      <description>本文分享了作者自主打磨完成的 CMSPRO 系统基建成果。该平台已搭建就绪，作者在国外免费空间部署了多套演示地址供体验，并提供官方下载地址。用户可通过云端注册、源码独立部署、PC一键安装包、Linux命令执行等多种方式快速部署使用。此外，CMSPRO 官方正式推出 AI 模型服务，用户借助“AI 助手”或“AI 基座”即可免费调用，进一步丰富了平台功能与应用场景。</description>
-    </item>
-    <item>
-      <title>随手练习</title>
-      <link>https://wulujia.com/notes/sp-note-20261209-114302/</link>
-      <guid isPermaLink="true">https://wulujia.com/notes/sp-note-20261209-114302/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:43:02 +0800</pubDate>
-      <description>随手练习</description>
-    </item>
-    <item>
-      <title>NemesIIS（CVE-2026-142748）</title>
-      <link>https://wulujia.com/research/nemesiis-cve-2026-142748/</link>
-      <guid isPermaLink="true">https://wulujia.com/research/nemesiis-cve-2026-142748/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-      <description>CVE-2026-142748 是什么漏洞，有没有公开 PoC 和在野利用，怎么修。数据截至 2026-12-09。</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
     </item>
   </channel>
 </rss>

@@ -3,6 +3,7 @@
 [![Daily RSS Digest](https://github.com/luwei571/rss-reader/actions/workflows/daily.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/daily.yml)
 [![Monthly Data Backup](https://github.com/luwei571/rss-reader/actions/workflows/monthly-backup.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/monthly-backup.yml)
 [![Backfill Blog Archive](https://github.com/luwei571/rss-reader/actions/workflows/backfill.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/backfill.yml)
+[![Site Maintenance](https://github.com/luwei571/rss-reader/actions/workflows/maintenance.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/maintenance.yml)
 [![CodeQL](https://github.com/luwei571/rss-reader/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/codeql.yml)
 
 一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每天定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
@@ -13,7 +14,7 @@
 
 - 风格：Google Reader 式，浅灰背景 + 白色面板 + 左侧订阅源/归档侧栏 + 右侧条目列表
 - 纯文字：不抓取、不展示任何文章配图
-- 版权口径：定位为「个人 RSS 阅读器」，只展示**标题、短摘要（≤140 字）、来源、发布时间、原文链接**，不全文转载，页面带 `noindex`
+- 版权口径：定位为「个人 RSS 阅读器」，只展示**标题、短摘要（默认 ≤600 字，可在后台调整）、来源、发布时间、原文链接**，不全文转载，页面带 `noindex`
 
 ## 目录结构
 
@@ -21,31 +22,42 @@
 rss-reader/
 ├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交生成结果
 ├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填
+├─ .github/workflows/maintenance.yml # 后台「仅重渲染 / 重建搜索索引」触发的维护任务
 ├─ .github/workflows/monthly-backup.yml # 每月数据备份发布到 GitHub Releases
 ├─ .github/workflows/issue-automation.yml # Issue 自动化入口（推荐源 / 反馈 / 版权分诊）
+├─ .github/workflows/watchdog.yml  # 每日兜底：当天日报缺失时自动补跑
 ├─ scripts/monthly_backup.py       # 生成月度备份 zip / sha256 / release notes
 ├─ scripts/issue_automation.py     # 解析 Issue 表单、校验 RSS、更新 sources.json
 ├─ .github/ISSUE_TEMPLATE/         # 推荐源 / 反馈 / 版权表单
-├─ news.py                         # 抓取 / 自动适配 / 去重 / 渲染主脚本
+├─ news.py                         # 抓取 / 自动适配 / 去重 / 渲染 / Feed / 归档 / 规则
 ├─ templates/admin.html            # 静态管理后台模板
 ├─ sources.json                  # 站点信息 + RSS 源配置
+├─ rules.json                    # 站内筛选规则（后台可编辑）
 ├─ seen.json                     # 跨天去重记录（自动维护，勿手改）
 ├─ requirements.txt
 ├─ templates/
 │  ├─ page.html                  # 页面模板
 │  ├─ style.css                  # 样式（会复制到 docs/static/）
-│  └─ reader.js                 # 全站搜索、关键词过滤、已读/收藏/稍后读
+│  └─ reader.js                 # 全站搜索、筛选、关注、导入导出、外观设置
 └─ docs/                         # 生成产物，GitHub Pages 从这里托管
    ├─ .nojekyll
    ├─ index.html                 # 最新一期
-   ├─ d/YYYY-MM-DD/index.html    # 归档页
+   ├─ d/YYYY-MM-DD/              # 最近 N 天逐日页（默认 365 天，超出后并入年度页）
+   ├─ archive/index.html         # 归档月历（按年份切换）
+   ├─ archive/YYYY/index.html    # 旧日期年度归档页（锚点 #day-YYYY-MM-DD）
+   ├─ digest/index.html          # 每日 / 每周简报索引
+   ├─ digest/day/YYYY-MM-DD/     # 每日简报
+   ├─ digest/week/YYYY-Www/      # 每周简报
+   ├─ feed.xml / atom.xml / feed.json # 全站订阅源
+   ├─ feed/                      # 分类订阅源与订阅索引页
    ├─ data/YYYY-MM-DD.json       # 每日数据
    ├─ data/source-health.json    # 每个 RSS 源的抓取健康状态（自动生成）
+   ├─ data/site-stats.json       # 站点体积 / 归档治理统计与历史快照
+   ├─ rules.json                 # 规则命中统计（由根目录 rules.json 生成）
    ├─ search/index.json          # 全站搜索索引清单
    ├─ search/YYYY-YYYY.json      # 按五年分片的搜索索引（按需加载）
    ├─ static/style.css
-   ├─ static/reader.js
-   └─ feed.xml                   # 仅在 sources.json 填了 base_url 后生成
+   └─ static/reader.js
 ```
 
 ## 本地运行
@@ -92,26 +104,28 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
   "site": {
     "title": "RSS 读报",              // 站名（顶栏 Reader 右侧、页面标题）
     "subtitle": "每日科技新闻 · 自动抓取去重",
-    "base_url": "",                   // 填 https://<用户名>.github.io/rss-reader 后才会生成 feed.xml
-    "page_size": 20                   // 右侧列表每页条数（默认 20），超出自动分页
+    "base_url": "https://reader.sceau.de", // 站点根地址，用于生成订阅源链接
+    "page_size": 20,                 // 右侧列表每页条数（默认 20），超出自动分页
+    "summary_limit": 600,            // 摘要最大字数（60～600）
+    "archive_keep_days": 365         // 逐日页保留天数（7～3650），更早日期并入年度归档页
   },
   "sources": [
-    { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6 }
-    // name 来源名；url RSS 地址；category 分类标签；limit 每期最多取该源最新几条
+    { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6, "enabled": true }
+    // name 来源名；url RSS 地址；category 分类标签；limit 每期最多取该源最新几条；enabled=false 时不抓取、不在页面显示
   ]
 }
 ```
 
-当前内置 12 个源：少数派、爱范儿、IT之家、量子位、小众软件、Solidot、虎嗅、钛媒体、Hacker News、The Verge、Ars Technica、TechCrunch。单源抓取失败会自动跳过、不影响其他源。
+当前内置 22 个中文科技订阅源（以 `sources.json` 为准，后台可增删、停用、排序或通过 OPML 导入导出）。单源抓取失败会自动跳过、不影响其他源。
 
-> 注：36氪 `https://36kr.com/feed`、机器之心 `https://www.jiqizhixin.com/rss`、极客公园 `https://www.geekpark.net/rss` 实测已不返回 RSS（被反爬页或 403 拦截），因此未列入；TechCrunch 在部分本地网络可能连接被重置，GitHub Actions 环境正常。
-
-## 分页与归档
+## 分页、归档月历与归档治理
 
 - 每天右侧列表按 `site.page_size`（默认 20 条）分页，底部分页条含「上一页 / 页码 / 下一页」，以及「前往第 __ 页」输入框（输入数字回车或点跳转直接跳页）。
 - 第 1 页：首页 `/`（最新一天）与 `/d/YYYY-MM-DD/`（当天归档）；第 2 页起在 `/d/YYYY-MM-DD/p2/`、`p3/` …
-- 历史不删除：每天新增 `docs/d/YYYY-MM-DD/` 与 `docs/data/YYYY-MM-DD.json`，旧文章一直在。侧栏「归档」显示最近 30 天，点「查看全部归档」进入 `/archive/` 查看全部日期。
-- 左侧「订阅源」列表中每个源都可点击，进入 `/source/<slug>/` 查看该源的全部历史文章（按时间倒序分页，支持页码跳转）；全量回填的旧文也会汇总到对应来源页。
+- **归档月历**：侧栏「归档」链接进入 `/archive/`，按年份标签切换月历，有内容的日期带条目数和热度色；近期日期进 `/d/YYYY-MM-DD/`，旧日期跳到年度归档页的对应日期锚点。
+- **归档治理**：`site.archive_keep_days`（默认 365）之内保留逐日页面；更早日期不再生成逐日页，而是合并进 `/archive/YYYY/` 年度归档页（`id="day-YYYY-MM-DD"`）。每日数据 JSON 仍完整保留，归档页和简报都从这些数据生成，历史不会丢失；`docs/data/site-stats.json` 记录归档治理指标与体积历史快照。
+- 左侧「订阅源」列表只显示启用的源；每个源可点击进入 `/source/<slug>/` 查看该源的全部历史文章（按时间倒序分页，支持页码跳转）。
+- **每日 / 每周简报**：`/digest/` 汇总今日、本周和各日 / 各周简报，适合快速浏览当天的重要条目。
 
 ## 站内搜索、关键词过滤与阅读状态
 
@@ -120,6 +134,17 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 - **分类筛选**：工具条第三行提供「全部 + 各分类」按钮（分类来自 `sources.json` 与历史文章），在普通列表、搜索结果、收藏和稍后读视图中都可叠加筛选；切换分类后分页会重置到第 1 页。
 - **阅读状态**：每篇文章下方有「稍后读」「收藏」「标为已读」按钮；点击文章标题会自动标为已读。顶部筛选标签支持 全部 / 未读 / 收藏 / 稍后读；收藏与稍后读会汇总所有页面，不局限当前页。
 - **本地保存**：阅读状态存于浏览器 `localStorage`（键 `rssReaderStateV1`），不需要登录，也不会上传到服务器；换浏览器、清站点数据或隐身模式不会同步。搜索索引加载完成后，搜索和状态操作均为纯前端行为。
+
+## 更多阅读功能
+
+- **我的关注**：在工具条设好关键词 / 包含词 / 屏蔽词 / 分类后点「＋ 保存为关注」，侧栏会生成快捷入口并显示「今日 N」命中数；点击即恢复整套筛选条件，可随时删除。
+- **站内规则**：仓库根目录 `rules.json` 定义若干公开规则（包含词、屏蔽词、分类），构建时生成命中统计到 `docs/rules.json`，显示在侧栏「站内规则」；命中统计口径为全部 / 今日 / 近 7 天。
+- **订阅本站**：页面 `<head>` 注入 RSS / Atom / JSON Feed 自动发现；侧栏提供 `/feed.xml`、`/atom.xml`、`/feed.json` 和分类订阅索引 `/feed/`（每个分类有独立 RSS / Atom / JSON Feed，取最新 60 条）。
+- **导出导入与书签清单**：侧栏「导出数据」把已读、收藏、稍后读、关注与外观设置导出为 JSON；「导入数据」按 URL 合并导入；「书签清单」生成 Netscape 书签 HTML（收藏 / 稍后读两个文件夹，可被浏览器导入）。
+- **外观设置**：字号（小 / 标准 / 大）、列表密度（舒适 / 紧凑）、主题（自动 / 浅色 / 深色），保存在本机浏览器。
+- **多家报道**：同一天同一事件被多个来源报道并合并时，条目上会显示「共 N 家报道」徽章，并列出其他来源。
+- **来源健康趋势**：后台「来源健康」卡片中每条来源可展开「查看最近 N 次趋势」，显示历史柱状、每次新增 / 解析 / 耗时 / 错误原因，完整展开、不设内部滚动条。
+- 全站不使用任何网页内部滚动条；侧栏、列表、后台卡片都随整页滚动。
 
 ## 来源健康
 
@@ -149,7 +174,13 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 ## 自定义
 
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
-- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流；点每个源旁边的「全量抓取」会保存配置并触发 `backfill.yml` 回填该源全部历史文章。后台还会展示 GitHub 资源占用、来源健康、月度数据备份、项目状态与 README 徽章。不用时点「清除本机 Token」。
+- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。不用时点「清除本机 Token」。
+  - **订阅源管理**：在线增删改订阅源、来源启用 / 停用、上移 / 下移排序、改站名 / 每页条数 / 摘要长度 / 归档逐日保留天数；支持 **OPML 导出** 和 **OPML 导入**（按 RSS 地址去重合并，确认后点「保存并立即更新」生效）；点「保存并立即更新」提交 `sources.json` 并触发一次抓取。
+  - **站内规则**：读写仓库 `rules.json`，可增删改规则名、包含词、屏蔽词、分类、启用状态，并展示 `docs/rules.json` 的命中统计；保存后自动触发 `Site Maintenance` 的 `render` 任务。
+  - **快捷操作**：立即抓取（`daily.yml`）、仅重渲染（`maintenance.yml` `task=render`）、重建搜索索引（`maintenance.yml` `task=search`）、补跑今天（`watchdog.yml`，今天日报已存在时自动跳过）。
+  - **资源占用与趋势**：展示 GitHub API 配额、仓库体积、Actions 缓存 / 产物 / 近 30 天运行分钟、Pages 状态、近 14 天访问；新增「站点体积与归档治理」（读取 `docs/data/site-stats.json` 的历史快照和归档指标）与「Pages 构建时长趋势」（读取 `/pages/builds` 最近 30 次构建）。
+  - **来源健康**：异常源优先排序，支持查看历史趋势柱状和明细（含失败原因）。
+  - 保留月度数据备份、项目状态与 README 徽章面板；只读权限的 Token 也能查看，但保存 / 触发工作流需要写权限。
 - 摘要长度：`sources.json` 里 `site.summary_limit`（默认 260 字），末尾的「查看全文 / 阅读全文 / Read more」等套话会自动去掉；抓取时还会给当天已收录条目补充更长摘要。
 - 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
@@ -170,18 +201,18 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 ### 1. 月度数据备份（GitHub Releases）
 
 - **自动时间**：`.github/workflows/monthly-backup.yml` 中 `cron: '30 1 1 * *'`（UTC 01:30 = 北京时间每月 1 日 09:30）；也支持 `workflow_dispatch` 手动触发。
-- **备份内容**：`docs/data/YYYY-MM-DD.json` 全部每日数据、`sources.json`、`seen.json`，以及记录统计的 `manifest.json`。不包含 HTML 静态页面（可用 `--render-only` 重建）。
+- **备份内容**：`docs/data/YYYY-MM-DD.json` 全部每日数据、`sources.json`、`seen.json`、`rules.json`（存在时），以及记录统计的 `manifest.json`。不包含 HTML 静态页面（可用 `--render-only` 重建）。
 - **发布约定**：Tag 为 `backup-YYYY-MM`，Release 标题为 `RSS 阅读器数据备份 YYYY-MM`，附件为 `rss-reader-data-YYYY-MM.zip` 与 `.zip.sha256`；同月重跑会用 `--clobber` 覆盖附件并更新说明。发布时传入 `--latest=false`，避免顶掉已有的 Latest Release（仓库的第一个 Release 仍可能被 GitHub 显示为 latest，这是 GitHub 的默认行为）。
 - **权限**：工作流使用内置 `GITHUB_TOKEN`（`permissions: contents: write`），无需配置额外 Secret；GitHub Actions 设置中保持默认的 Workflow permissions 可用即可（若组织/仓库把默认权限收紧为只读，请确认该 workflow 的 `contents: write` 允许）。
 - **手动运行**：
   - 后台登录后，「月度数据备份」卡片会列出最近 12 次备份、大小、下载 zip / SHA-256 / Release 链接；点「立即备份本月」触发工作流并轮询运行状态，点「刷新」重新读取 Releases。
   - 本地也可 `python scripts/monthly_backup.py --month 2026-12 --out-dir backup-out` 先生成离线包。
   - GitHub CLI：`gh workflow run monthly-backup.yml --repo luwei571/rss-reader --ref main`。
-- **恢复方法**：下载并解压 zip → 把 `data/` 下文件复制到 `docs/data/`，`sources.json`、`seen.json` 复制到仓库根目录 → 执行 `python news.py --render-only` 重新生成页面 → 提交并推送到 `main`，等待 Pages 自动部署。可用 `certutil -hashfile rss-reader-data-YYYY-MM.zip SHA256` 与 `.sha256` 文件核对完整性。
+- **恢复方法**：下载并解压 zip → 把 `data/` 下文件复制到 `docs/data/`，`sources.json`、`seen.json`、`rules.json` 复制到仓库根目录 → 执行 `python news.py --render-only` 重新生成页面 → 提交并推送到 `main`，等待 Pages 自动部署。可用 `certutil -hashfile rss-reader-data-YYYY-MM.zip SHA256` 与 `.sha256` 文件核对完整性。
 
 ### 2. README 状态徽章与后台状态面板
 
-README 顶部已嵌入 4 个工作流徽章（Daily RSS Digest、Monthly Data Backup、Backfill Blog Archive、CodeQL），徽章 URL 规则：
+README 顶部已嵌入 5 个工作流徽章（Daily RSS Digest、Monthly Data Backup、Backfill Blog Archive、Site Maintenance、CodeQL），徽章 URL 规则：
 
 ```
 https://github.com/luwei571/rss-reader/actions/workflows/<workflow 文件名>/badge.svg?branch=main

@@ -8,8 +8,23 @@
 {{FEED_ALTERNATE}}
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="{{ROOT}}static/style.css?v={{STYLE_VER}}">
+<script>
+(function () {
+  try {
+    var s = JSON.parse(localStorage.getItem("rssReaderStateV1") || "{}").settings || {};
+    var html = document.documentElement;
+    var font = s.font || "md";
+    var density = s.density || "comfortable";
+    var theme = s.theme || "auto";
+    html.setAttribute("data-font", font);
+    html.setAttribute("data-density", density);
+    var dark = theme === "dark" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    html.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
 </head>
-<body data-root="{{ROOT}}" data-search-ver="{{SEARCH_VER}}">
+<body data-root="{{ROOT}}" data-search-ver="{{SEARCH_VER}}" data-today-url="{{TODAY_DATA_URL}}">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="{{ROOT}}index.html">Reader</a>
@@ -56,6 +71,10 @@
         <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
           {{CATEGORY_TABS}}
         </div>
+      </div>
+      <div class="reader-preset-row">
+        <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
+        <span class="reader-preset-hint" id="preset-hint">把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口</span>
       </div>
       <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
     </div>

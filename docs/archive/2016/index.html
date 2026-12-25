@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>2016 年归档 · RSS 读报</title>
+<link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../feed.xml">
+<link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../atom.xml">
+<link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../feed.json">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../static/style.css?v=3679938742">
+<script>
+(function () {
+  try {
+    var s = JSON.parse(localStorage.getItem("rssReaderStateV1") || "{}").settings || {};
+    var html = document.documentElement;
+    var font = s.font || "md";
+    var density = s.density || "comfortable";
+    var theme = s.theme || "auto";
+    html.setAttribute("data-font", font);
+    html.setAttribute("data-density", density);
+    var dark = theme === "dark" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    html.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-root="../../" data-search-ver="454f8be0a0" data-today-url="../../data/2026-12-25.json">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../index.html">Reader</a>
+    <span class="brand-sep" aria-hidden="true"></span>
+    <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="topbar-right">
+      <a class="top-link" href="../../feed.xml">RSS 订阅</a>
+      <span class="today">2026-12-25</span>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="side-block">
+      <h2 class="side-title">订阅源</h2>
+      <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">7</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">47</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">6</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">10</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">38</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">18</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">28</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-db533d56/"><span class="feed-dot"></span><span class="feed-name">张智勇</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-297b5345/"><span class="feed-dot"></span><span class="feed-name">王建硕的博客</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-2490f404/"><span class="feed-dot"></span><span class="feed-name">阮一峰</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/vps-8f6497db/"><span class="feed-dot"></span><span class="feed-name">VPS侦探</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-0fbfced6/"><span class="feed-dot"></span><span class="feed-name">开源中国</span><span class="feed-count">10</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/hellogithub-6617c6be/"><span class="feed-dot"></span><span class="feed-name">HelloGitHub</span><span class="feed-count">0</span></a></li>
+      </ul>
+    </div>
+    <div class="side-block" id="saved-views-block">
+      <h2 class="side-title">我的关注</h2>
+      <div class="saved-views-list" id="saved-views-list"></div>
+      <p class="side-note" id="saved-views-empty">在工具条点「保存为关注」，把关键词、分类和屏蔽词存成快捷入口。</p>
+    </div>
+    <div class="side-block" id="site-rules-block">
+      <h2 class="side-title">站内规则</h2>
+      <div class="site-rules-list" id="site-rules-list">
+      <button type="button" class="site-rule-btn" data-rule-id="ai-frontier" data-include="" data-exclude="招聘 广告" data-category="AI 前沿"><span class="site-rule-name">AI 前沿</span><span class="site-rule-count">今日 12 · 共 12</span></button>
+      <button type="button" class="site-rule-btn" data-rule-id="dev-tools" data-include="开源" data-exclude="招聘" data-category="开发者"><span class="site-rule-name">开发与开源</span><span class="site-rule-count">今日 10 · 共 10</span></button>
+      <button type="button" class="site-rule-btn" data-rule-id="no-recruit" data-include="" data-exclude="招聘 内推" data-category=""><span class="site-rule-name">全站去招聘</span><span class="site-rule-count">今日 206 · 共 4017</span></button>
+      </div>
+    </div>
+    <div class="side-block" id="archive">
+      <h2 class="side-title">归档</h2>
+      <ul class="archive-list">
+        <li><a href="../../d/2026-12-25/"><span>2026-12-25</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-21/"><span>2026-12-21</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-20/"><span>2026-12-20</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-19/"><span>2026-12-19</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-18/"><span>2026-12-18</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-17/"><span>2026-12-17</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-16/"><span>2026-12-16</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-15/"><span>2026-12-15</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-12-14/"><span>2026-12-14</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-13/"><span>2026-12-13</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-12/"><span>2026-12-12</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-11/"><span>2026-12-11</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-10/"><span>2026-12-10</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-09/"><span>2026-12-09</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-08/"><span>2026-12-08</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-12-07/"><span>2026-12-07</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-06/"><span>2026-12-06</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-05/"><span>2026-12-05</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-04/"><span>2026-12-04</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-03/"><span>2026-12-03</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-02/"><span>2026-12-02</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-01/"><span>2026-12-01</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-11-29/"><span>2026-11-29</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-11-28/"><span>2026-11-28</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-11-27/"><span>2026-11-27</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-11-24/"><span>2026-11-24</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-11-23/"><span>2026-11-23</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-11-21/"><span>2026-11-21</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-11-20/"><span>2026-11-20</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-11-19/"><span>2026-11-19</span><span class="archive-weekday">周四</span></a></li>
+      </ul>
+      <p class="archive-more"><a href="../../archive/">查看全部归档 →</a></p>
+      <p class="archive-more"><a href="../../digest/">每日 / 每周简报 →</a></p>
+    </div>
+    <div class="side-block subscribe-block">
+      <h2 class="side-title">订阅本站</h2>
+      <div class="feed-links">
+        <a href="../../feed.xml">RSS</a>
+        <a href="../../atom.xml">Atom</a>
+        <a href="../../feed.json">JSON</a>
+        <a href="../../feed/">分类 Feed</a>
+      </div>
+    </div>
+    <div class="side-block data-block">
+      <h2 class="side-title">数据与备份</h2>
+      <div class="data-actions">
+        <button type="button" class="side-btn" id="btn-export-data">导出数据</button>
+        <button type="button" class="side-btn" id="btn-import-data">导入数据</button>
+        <button type="button" class="side-btn" id="btn-bookmark-list">书签清单</button>
+        <input type="file" id="import-file" accept=".json,application/json" hidden>
+      </div>
+      <p class="side-note" id="data-status" aria-live="polite">阅读状态和关注保存在本机浏览器；可导出备份或生成独立书签清单。</p>
+    </div>
+    <div class="side-block appearance-block">
+      <h2 class="side-title">外观</h2>
+      <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
+        <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>
+        <button type="button" class="appearance-btn is-active" data-setting="font" data-value="md">标准</button>
+        <button type="button" class="appearance-btn" data-setting="font" data-value="lg">大</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">密度</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="density" data-value="comfortable">舒适</button>
+        <button type="button" class="appearance-btn" data-setting="density" data-value="compact">紧凑</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">主题</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="theme" data-value="auto">自动</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="light">浅色</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="dark">深色</button>
+      </div></div>
+      <p class="side-note">个人 RSS 阅读器，只保留标题、短摘要和原文链接。</p>
+    </div>
+  </aside>
+
+  <section class="content">
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2016 年归档</h1>
+      <p class="content-sub" id="page-sub">23 天 · 24 条 · 已合并为年度归档页</p>
+    </div>
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <div class="reader-category-row">
+        <span class="filter-label">分类</span>
+        <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
+          <button type="button" class="category-tab is-active" data-category="" aria-pressed="true">全部</button><button type="button" class="category-tab" data-category="国内科技" aria-pressed="false">国内科技</button><button type="button" class="category-tab" data-category="AI 前沿" aria-pressed="false">AI 前沿</button><button type="button" class="category-tab" data-category="软件工具" aria-pressed="false">软件工具</button><button type="button" class="category-tab" data-category="商业科技" aria-pressed="false">商业科技</button><button type="button" class="category-tab" data-category="资讯" aria-pressed="false">资讯</button><button type="button" class="category-tab" data-category="开发者" aria-pressed="false">开发者</button>
+        </div>
+      </div>
+      <div class="reader-preset-row">
+        <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
+        <span class="reader-preset-hint" id="preset-hint">把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口</span>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+<div class="archive-year-page">
+      <section class="archive-day-block" id="day-2016-05-19">
+        <h2 class="archive-day-title"><span>2016年5月19日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://zyzhang.com/%E5%A4%A7%E7%90%86%E4%B8%80%E6%97%A5/" data-title="大理一日" data-source="张智勇" data-category="资讯" data-summary="斑驳的古城 满天的云\n歇业的蝶恋花 停演的戏楼\n沿街的店铺 叫买的小贩\n沁香的梅酒 来两瓶\n海面的长亭 海里的树\n欢叫的布谷鸟 自由的海鸥\n田里的房车 停泊的船\n风骚的小车 向前开\n" data-published="1463655207" data-date="2016-05-19" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-05-19T18:53:27+08:00">2016-05-19 18:53</time>
+        </div>
+        <h2 class="item-title"><a href="https://zyzhang.com/%E5%A4%A7%E7%90%86%E4%B8%80%E6%97%A5/" target="_blank" rel="noopener noreferrer nofollow">大理一日</a></h2>
+        <p class="item-summary">斑驳的古城 满天的云\n歇业的蝶恋花 停演的戏楼\n沿街的店铺 叫买的小贩\n沁香的梅酒 来两瓶\n海面的长亭 海里的树\n欢叫的布谷鸟 自由的海鸥\n田里的房车 停泊的船\n风骚的小车 向前开\n</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-08-12">
+        <h2 class="archive-day-title"><span>2016年8月12日 周五</span><span class="archive-day-count">1 条 · 周五</span></h2>
+      <article class="item" data-url="https://www.renhuali.cn/journals/13" data-title="定江山后的《背后势力》" data-source="华立博客" data-category="资讯" data-summary="本文由观看三国及历史解说视频有感而发，深入探讨了“背后势力”这一概念。文章指出，背后势力是打江山稳定后衍生出的新生派系，如历史上的左右派。作者从“前”与“后”两个维度剖析其由来，并辩证分析其利弊：既能助力初期快速建设，也可能带来致命伤害。最后提出，因其因利益而生，可通过利益手段进行有效掌控，以避免利益受损，为组织稳定提供深思。" data-published="1470965820" data-date="2016-08-12" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-08-12T09:37:00+08:00">2016-08-12 09:37</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.renhuali.cn/journals/13" target="_blank" rel="noopener noreferrer nofollow">定江山后的《背后势力》</a></h2>
+        <p class="item-summary">本文由观看三国及历史解说视频有感而发，深入探讨了“背后势力”这一概念。文章指出，背后势力是打江山稳定后衍生出的新生派系，如历史上的左右派。作者从“前”与“后”两个维度剖析其由来，并辩证分析其利弊：既能助力初期快速建设，也可能带来致命伤害。最后提出，因其因利益而生，可通过利益手段进行有效掌控，以避免利益受损，为组织稳定提供深思。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-10-20">
+        <h2 class="archive-day-title"><span>2016年10月20日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-001/" data-title="创业笔记 01：启动" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="7 月建收费圈「WLJ 的小圈子」，运营三个月，觉得这件事能坚持做下去，也很有价值。最近一段时间仔细考虑后，对我的输出做重新定位： 内容围绕创业、管理； 每周三、周六更新（其余时候可能会有些「片段」输出）； 我会邀请一些大咖坐堂，欢迎向我或" data-published="1476893003" data-date="2016-10-20" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-10-20T00:03:23+08:00">2016-10-20 00:03</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-001/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 01：启动</a></h2>
+        <p class="item-summary">7 月建收费圈「WLJ 的小圈子」，运营三个月，觉得这件事能坚持做下去，也很有价值。最近一段时间仔细考虑后，对我的输出做重新定位： 内容围绕创业、管理； 每周三、周六更新（其余时候可能会有些「片段」输出）； 我会邀请一些大咖坐堂，欢迎向我或</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-10-22">
+        <h2 class="archive-day-title"><span>2016年10月22日 周六</span><span class="archive-day-count">1 条 · 周六</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-002/" data-title="创业笔记 02：下一个功能做什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有些人做产品时会烦恼：需求很多，不知该先做哪个。 https://baremetrics.com/blog/feature-framework 这篇博客给出了一种「数据化」的方法，你可以看看是否适用于你的环境（使用了 Google 表格，需" data-published="1477150724" data-date="2016-10-22" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-10-22T23:38:44+08:00">2016-10-22 23:38</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-002/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 02：下一个功能做什么</a></h2>
+        <p class="item-summary">有些人做产品时会烦恼：需求很多，不知该先做哪个。 https://baremetrics.com/blog/feature-framework 这篇博客给出了一种「数据化」的方法，你可以看看是否适用于你的环境（使用了 Google 表格，需</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-10-27">
+        <h2 class="archive-day-title"><span>2016年10月27日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-003/" data-title="创业笔记 03：保护好你的 SIM 卡" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天看了一篇文章，讲小偷如何解锁偷盗的iPhone。 http://mp.weixin.qq.com/s?__biz=MzI4MjA1MzkyNA==&amp;mid=2655294511&amp;idx=1&amp;sn=3896f0a023820bb3b22" data-published="1477497696" data-date="2016-10-27" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-10-27T00:01:36+08:00">2016-10-27 00:01</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-003/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 03：保护好你的 SIM 卡</a></h2>
+        <p class="item-summary">前几天看了一篇文章，讲小偷如何解锁偷盗的iPhone。 http://mp.weixin.qq.com/s?__biz=MzI4MjA1MzkyNA==&amp;mid=2655294511&amp;idx=1&amp;sn=3896f0a023820bb3b22</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-10-30">
+        <h2 class="archive-day-title"><span>2016年10月30日 周日</span><span class="archive-day-count">1 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-004/" data-title="创业笔记 04：警惕破窗效应" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="维基百科里是这么说破窗效应的： 以一幢有少许破窗的建筑为例，如果那些窗不被修理好，可能将会有破坏者破坏更多的窗户。最终他们甚至会闯入建筑内，如果发现无人居住，也许就在那里占领、定居或者纵火。 又或想像一条人行道有些许纸屑，如果无人清理，不久" data-published="1477757800" data-date="2016-10-30" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-10-30T00:16:40+08:00">2016-10-30 00:16</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-004/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 04：警惕破窗效应</a></h2>
+        <p class="item-summary">维基百科里是这么说破窗效应的： 以一幢有少许破窗的建筑为例，如果那些窗不被修理好，可能将会有破坏者破坏更多的窗户。最终他们甚至会闯入建筑内，如果发现无人居住，也许就在那里占领、定居或者纵火。 又或想像一条人行道有些许纸屑，如果无人清理，不久</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-03">
+        <h2 class="archive-day-title"><span>2016年11月3日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-005/" data-title="创业笔记 05：推荐 Google Art &amp; Culture" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="还是不要每次都写严肃的内容了，创业者也得有生活嘛。看，现在都 00:20 了，我还在为「周三、周六各一篇」在电脑前面枯坐着 :) 推荐 Google 的艺术与文化产品： 网站：https://www.google.com/culturali" data-published="1478104531" data-date="2016-11-03" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-03T00:35:31+08:00">2016-11-03 00:35</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-005/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 05：推荐 Google Art &amp; Culture</a></h2>
+        <p class="item-summary">还是不要每次都写严肃的内容了，创业者也得有生活嘛。看，现在都 00:20 了，我还在为「周三、周六各一篇」在电脑前面枯坐着 :) 推荐 Google 的艺术与文化产品： 网站：https://www.google.com/culturali</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-06">
+        <h2 class="archive-day-title"><span>2016年11月6日 周日</span><span class="archive-day-count">1 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-006/" data-title="创业笔记 06：痛并快乐着" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="说出来大家可能会笑——其实，小密圈被 @Fenng 推荐的前几次，都给搞死了。 第一次死的原因是，每个用户登录的时候，都会一次性把圈子里的用户列表拉回来，几千个用户通讯录信息、头像，几千个人同时拉——嗯，在我们还是单服务器的时候，瞬间就雪崩" data-published="1478365119" data-date="2016-11-06" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-06T00:58:39+08:00">2016-11-06 00:58</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-006/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 06：痛并快乐着</a></h2>
+        <p class="item-summary">说出来大家可能会笑——其实，小密圈被 @Fenng 推荐的前几次，都给搞死了。 第一次死的原因是，每个用户登录的时候，都会一次性把圈子里的用户列表拉回来，几千个用户通讯录信息、头像，几千个人同时拉——嗯，在我们还是单服务器的时候，瞬间就雪崩</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-10">
+        <h2 class="archive-day-title"><span>2016年11月10日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-007/" data-title="创业笔记 07：我买了一台徕卡 M3" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我是个刚入门的摄影爱好者、产品控。一直很喜欢徕卡相机的感觉，又想试试胶片，所以前些天下单在闲鱼买了一台已经几十岁的徕卡 M3。 要用一台比我年纪还大甚至不带测光的胶片相机拍照，我做好了充分的准备——比如我很认真地学习了测光，比如说我在 yo" data-published="1478708874" data-date="2016-11-10" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-10T00:27:54+08:00">2016-11-10 00:27</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-007/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 07：我买了一台徕卡 M3</a></h2>
+        <p class="item-summary">我是个刚入门的摄影爱好者、产品控。一直很喜欢徕卡相机的感觉，又想试试胶片，所以前些天下单在闲鱼买了一台已经几十岁的徕卡 M3。 要用一台比我年纪还大甚至不带测光的胶片相机拍照，我做好了充分的准备——比如我很认真地学习了测光，比如说我在 yo</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-13">
+        <h2 class="archive-day-title"><span>2016年11月13日 周日</span><span class="archive-day-count">1 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-009/" data-title="创业笔记 09：两个营销案例" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一、Mix 透明照 手机能拍「透明照」，就这个细节，让很多大咖拿到手机之后，就在微博晒一张透明照，很有面子很酷炫。Tony 评价是「天才的营销」。 做营销，还真不一定花钱就能做好，脑子还是最关键的啊。 二、双十一时腾讯给在职员工发股票和红包" data-published="1478969873" data-date="2016-11-13" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-13T00:57:53+08:00">2016-11-13 00:57</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-009/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 09：两个营销案例</a></h2>
+        <p class="item-summary">一、Mix 透明照 手机能拍「透明照」，就这个细节，让很多大咖拿到手机之后，就在微博晒一张透明照，很有面子很酷炫。Tony 评价是「天才的营销」。 做营销，还真不一定花钱就能做好，脑子还是最关键的啊。 二、双十一时腾讯给在职员工发股票和红包</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-17">
+        <h2 class="archive-day-title"><span>2016年11月17日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-008/" data-title="创业笔记 08：直接把事情交给他" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="腾讯生日那天（11.11），有幸跟产品大神吃了顿早餐（还有合影，哈哈，随身带相机的好处啊），得到了很多对小密圈的建议。除此之外，还有一个「暴力带人」的建议——当年他也是这样被逼出来的。 故事是这样的：" data-published="1479356219" data-date="2016-11-17" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-17T12:16:59+08:00">2016-11-17 12:16</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-008/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 08：直接把事情交给他</a></h2>
+        <p class="item-summary">腾讯生日那天（11.11），有幸跟产品大神吃了顿早餐（还有合影，哈哈，随身带相机的好处啊），得到了很多对小密圈的建议。除此之外，还有一个「暴力带人」的建议——当年他也是这样被逼出来的。 故事是这样的：</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-19">
+        <h2 class="archive-day-title"><span>2016年11月19日 周六</span><span class="archive-day-count">1 条 · 周六</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-010/" data-title="创业笔记 10：安全漏洞" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="11 月 17 日，有小密圈的用户加我微信（我的微信作为小密圈公开的产品反馈渠道了）报告一个安全漏洞——小密圈某个版本的 API 接口未做认证，恶意用户可以通过该版本 API 获得未加入的圈子文件。 时间线如下：" data-published="1479566825" data-date="2016-11-19" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-19T22:47:05+08:00">2016-11-19 22:47</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-010/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 10：安全漏洞</a></h2>
+        <p class="item-summary">11 月 17 日，有小密圈的用户加我微信（我的微信作为小密圈公开的产品反馈渠道了）报告一个安全漏洞——小密圈某个版本的 API 接口未做认证，恶意用户可以通过该版本 API 获得未加入的圈子文件。 时间线如下：</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-23">
+        <h2 class="archive-day-title"><span>2016年11月23日 周三</span><span class="archive-day-count">1 条 · 周三</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-011/" data-title="创业笔记 11：山" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天，有位朋友在小密圈里提了个速配交友类型的产品「如故」，先手机注册，然后做十道选择题判断你的类型，然后索取你的地理位置——然后给你速配一些可能的对象。 手机注册，会拦下一堆已经下载的人； 做题，再拦下一大半； 地理位置，再拦下一部分。 最" data-published="1479897175" data-date="2016-11-23" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-23T18:32:55+08:00">2016-11-23 18:32</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-011/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 11：山</a></h2>
+        <p class="item-summary">昨天，有位朋友在小密圈里提了个速配交友类型的产品「如故」，先手机注册，然后做十道选择题判断你的类型，然后索取你的地理位置——然后给你速配一些可能的对象。 手机注册，会拦下一堆已经下载的人； 做题，再拦下一大半； 地理位置，再拦下一部分。 最</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-11-27">
+        <h2 class="archive-day-title"><span>2016年11月27日 周日</span><span class="archive-day-count">1 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-012/" data-title="创业笔记 12：备份这件事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天，在某微信群里收到了这样的消息： 请教各位专家，我一个朋友公司服务器托管在三线城市的 IDC，昨晚DB被黑进去删了 200G 数据，留了个 QQ 号说备份在云上，给几千块就恢复，但 IDC 没看到有那么大流量。请问怎么处理较为合适？" data-published="1480176444" data-date="2016-11-27" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-11-27T00:07:24+08:00">2016-11-27 00:07</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-012/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 12：备份这件事</a></h2>
+        <p class="item-summary">前些天，在某微信群里收到了这样的消息： 请教各位专家，我一个朋友公司服务器托管在三线城市的 IDC，昨晚DB被黑进去删了 200G 数据，留了个 QQ 号说备份在云上，给几千块就恢复，但 IDC 没看到有那么大流量。请问怎么处理较为合适？</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-01">
+        <h2 class="archive-day-title"><span>2016年12月1日 周四</span><span class="archive-day-count">1 条 · 周四</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-013/" data-title="创业笔记 13 ：数据" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一个产品上线以前都要定义一些关键指标，做一些dashboard展示出来，才能知道产品上线后表现如何进而持续改进。 三个必须的dashboard：用户通过什么渠道进来的、用户与产品如何互动的（如点了哪些按钮）、盈利相关的（广告展示次数、转化率" data-published="1480525681" data-date="2016-12-01" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-01T01:08:01+08:00">2016-12-01 01:08</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-013/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 13 ：数据</a></h2>
+        <p class="item-summary">一个产品上线以前都要定义一些关键指标，做一些dashboard展示出来，才能知道产品上线后表现如何进而持续改进。 三个必须的dashboard：用户通过什么渠道进来的、用户与产品如何互动的（如点了哪些按钮）、盈利相关的（广告展示次数、转化率</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-02">
+        <h2 class="archive-day-title"><span>2016年12月2日 周五</span><span class="archive-day-count">1 条 · 周五</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-014/" data-title="创业笔记 14：创业要有好身体" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今年我的运气不太好，做了一次手术，之后右脚因为跟腱炎瘸了半年，好不容易右脚快好了，这几天左脚又莫名其妙的疼了起来，看症状有点像痛风。 所以今天我就不说那么多了，简单一句话：创业很可能是个持久战，需要有好的身体。 吃好喝好，保证休息，坚持锻炼" data-published="1480654214" data-date="2016-12-02" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-02T12:50:14+08:00">2016-12-02 12:50</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-014/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 14：创业要有好身体</a></h2>
+        <p class="item-summary">今年我的运气不太好，做了一次手术，之后右脚因为跟腱炎瘸了半年，好不容易右脚快好了，这几天左脚又莫名其妙的疼了起来，看症状有点像痛风。 所以今天我就不说那么多了，简单一句话：创业很可能是个持久战，需要有好的身体。 吃好喝好，保证休息，坚持锻炼</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-04">
+        <h2 class="archive-day-title"><span>2016年12月4日 周日</span><span class="archive-day-count">1 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-015/" data-title="创业笔记 15：到底做不做语音 / 直播" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="好多人提起希望在小密圈里添加语音和直播功能。 语音的场景有： 类似千聊、知乎 Live 这样做微课堂； 微信群里，群主每天语音和群友们说一段。 直播的场景主要是微课堂。 这几天脑子里转的一直是这个，到底做不做？如果做，怎样的形态最简单？" data-published="1480782748" data-date="2016-12-04" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-04T00:32:28+08:00">2016-12-04 00:32</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-015/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 15：到底做不做语音 / 直播</a></h2>
+        <p class="item-summary">好多人提起希望在小密圈里添加语音和直播功能。 语音的场景有： 类似千聊、知乎 Live 这样做微课堂； 微信群里，群主每天语音和群友们说一段。 直播的场景主要是微课堂。 这几天脑子里转的一直是这个，到底做不做？如果做，怎样的形态最简单？</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-07">
+        <h2 class="archive-day-title"><span>2016年12月7日 周三</span><span class="archive-day-count">1 条 · 周三</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-016/" data-title="创业笔记 16：知识变现？服务变现？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这又是一个没有答案的问题。 之前小密圈被认为是「知识变现」工具，因为知识性大 V 可以建圈子，输出 &amp; 激发大家共同输出，变现且进步。最近有些朋友在小密圈里做这样的尝试： 提供酒店升级、航班升舱限次包年服务； 提供企业法律、知识产权、商标事" data-published="1481124222" data-date="2016-12-07" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-07T23:23:42+08:00">2016-12-07 23:23</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-016/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 16：知识变现？服务变现？</a></h2>
+        <p class="item-summary">这又是一个没有答案的问题。 之前小密圈被认为是「知识变现」工具，因为知识性大 V 可以建圈子，输出 &amp; 激发大家共同输出，变现且进步。最近有些朋友在小密圈里做这样的尝试： 提供酒店升级、航班升舱限次包年服务； 提供企业法律、知识产权、商标事</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-11">
+        <h2 class="archive-day-title"><span>2016年12月11日 周日</span><span class="archive-day-count">1 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-017/" data-title="创业笔记 17：怎么对付违规用户" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="小密圈里面已经出现少量政治、色情、盗版等内容了，对违反国家法律法规的，只能一律对圈子做封禁处理。但其实还有些细节问题没有处理好： 一、 「度」怎么把握？ 举例来说，就「裸露身体」而言，怎样算艺术，怎样算色情？其实在一定程度上，我认为露点并不" data-published="1481470238" data-date="2016-12-11" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-11T23:30:38+08:00">2016-12-11 23:30</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-017/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 17：怎么对付违规用户</a></h2>
+        <p class="item-summary">小密圈里面已经出现少量政治、色情、盗版等内容了，对违反国家法律法规的，只能一律对圈子做封禁处理。但其实还有些细节问题没有处理好： 一、 「度」怎么把握？ 举例来说，就「裸露身体」而言，怎样算艺术，怎样算色情？其实在一定程度上，我认为露点并不</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-18">
+        <h2 class="archive-day-title"><span>2016年12月18日 周日</span><span class="archive-day-count">2 条 · 周日</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-019/" data-title="创业笔记 19：拖延症" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="绝对不止我一个人有拖延症。 我的手还算比较快，所以经常拖到最后一刻，还可以不太降低质量地完成承诺的事情，但自己其实清楚，还可以做得更好。 我现在给自己的治疗方案是：找一个 Todolist 工具，把计划要做的事情都输进去。看着长长的列表，给" data-published="1482076277" data-date="2016-12-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-18T23:51:17+08:00">2016-12-18 23:51</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-019/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 19：拖延症</a></h2>
+        <p class="item-summary">绝对不止我一个人有拖延症。 我的手还算比较快，所以经常拖到最后一刻，还可以不太降低质量地完成承诺的事情，但自己其实清楚，还可以做得更好。 我现在给自己的治疗方案是：找一个 Todolist 工具，把计划要做的事情都输进去。看着长长的列表，给</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-018/" data-title="创业笔记 18：又一个瓶颈" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="10 月份，小密圈有了一小波增长之后，又「平静」下来了。虽然我们完善了网页版、微信版，努力试图向更多人推荐小密圈，目前每天的用户增长保持平稳，但并不快。 所以最近有些焦虑——究竟应该做些什么，才能最有效地促进小密圈的用户增长？ 是改进产品吗" data-published="1482075429" data-date="2016-12-18" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-18T23:37:09+08:00">2016-12-18 23:37</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-018/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 18：又一个瓶颈</a></h2>
+        <p class="item-summary">10 月份，小密圈有了一小波增长之后，又「平静」下来了。虽然我们完善了网页版、微信版，努力试图向更多人推荐小密圈，目前每天的用户增长保持平稳，但并不快。 所以最近有些焦虑——究竟应该做些什么，才能最有效地促进小密圈的用户增长？ 是改进产品吗</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-23">
+        <h2 class="archive-day-title"><span>2016年12月23日 周五</span><span class="archive-day-count">1 条 · 周五</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-020/" data-title="创业笔记 20：我试图这样说动他" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一位作家，我想拉他进小密圈，跟他和他的经纪人聊了许久，最后他们还需要再开个小会讨论一下，我把小密圈对他们可能有的价值再总结一下，再发给他们，尽量简单地说清楚，顺便也记录到圈子里。 小密圈的口号是「连接一千位铁杆粉丝」。创作者可以创建收费或免" data-published="1482424141" data-date="2016-12-23" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-23T00:29:01+08:00">2016-12-23 00:29</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-020/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 20：我试图这样说动他</a></h2>
+        <p class="item-summary">一位作家，我想拉他进小密圈，跟他和他的经纪人聊了许久，最后他们还需要再开个小会讨论一下，我把小密圈对他们可能有的价值再总结一下，再发给他们，尽量简单地说清楚，顺便也记录到圈子里。 小密圈的口号是「连接一千位铁杆粉丝」。创作者可以创建收费或免</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-26">
+        <h2 class="archive-day-title"><span>2016年12月26日 周一</span><span class="archive-day-count">1 条 · 周一</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-021/" data-title="创业笔记 21：换位" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="经历了 7 个月的跟腱炎 + 痛风，总算可以直立行走了，昨天测试了摩拜单车、OFO、小鸣单车——是的，因为一直行动不便，我现在才玩。 之前和媳妇开车时总是很难理解那些骑着自行车、电动车跑到机动车道的人，觉得很奇怪：明明有自行车道/人行道，你" data-published="1482716583" data-date="2016-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-26T09:43:03+08:00">2016-12-26 09:43</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-021/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 21：换位</a></h2>
+        <p class="item-summary">经历了 7 个月的跟腱炎 + 痛风，总算可以直立行走了，昨天测试了摩拜单车、OFO、小鸣单车——是的，因为一直行动不便，我现在才玩。 之前和媳妇开车时总是很难理解那些骑着自行车、电动车跑到机动车道的人，觉得很奇怪：明明有自行车道/人行道，你</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+      <section class="archive-day-block" id="day-2016-12-27">
+        <h2 class="archive-day-title"><span>2016年12月27日 周二</span><span class="archive-day-count">1 条 · 周二</span></h2>
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-022/" data-title="创业笔记 22：舍不得？舍得？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天，我们把微信里的 HTML5 邀请页面做了个升级。升级前，露出了部分用户头像及圈内用户数量。升级后，露出了 5 条圈内最新消息（片段）。我们考虑，这样升级后，能够带来的好处是： 露出部分圈子里的内容，可以吸引用户加入圈子； 对部分「观" data-published="1482829658" data-date="2016-12-27" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2016-12-27T17:07:38+08:00">2016-12-27 17:07</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-022/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 22：舍不得？舍得？</a></h2>
+        <p class="item-summary">前几天，我们把微信里的 HTML5 邀请页面做了个升级。升级前，露出了部分用户头像及圈内用户数量。升级后，露出了 5 条圈内最新消息（片段）。我们考虑，这样升级后，能够带来的好处是： 露出部分圈子里的内容，可以吸引用户加入圈子； 对部分「观</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      </section>
+    </div>
+
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
+</footer>
+<script src="../../static/reader.js?v=c0aac96946" defer></script>
+</body>
+</html>

@@ -4,6 +4,7 @@
   var body = document.body;
   var root = body.getAttribute("data-root") || "";
   var searchVer = body.getAttribute("data-search-ver") || "";
+  var todayUrl = body.getAttribute("data-today-url") || "";
   var STATE_KEY = "rssReaderStateV1";
   var PAGE_SIZE = 20;
 
@@ -17,6 +18,13 @@
   var statusEl = document.getElementById("reader-tools-status");
   var headingEl = document.getElementById("page-heading");
   var subEl = document.getElementById("page-sub");
+  var presetSaveBtn = document.getElementById("preset-save");
+  var presetHint = document.getElementById("preset-hint");
+  var presetsList = document.getElementById("saved-views-list");
+  var presetsEmpty = document.getElementById("saved-views-empty");
+  var dataStatus = document.getElementById("data-status");
+  var importFile = document.getElementById("import-file");
+  var rulesList = document.getElementById("site-rules-list");
 
   var origHeading = headingEl ? headingEl.textContent : "";
   var origSub = subEl ? subEl.textContent : "";
@@ -33,12 +41,44 @@
   var currentEmptyText = "";
   var allSearchItems = null;
   var indexPromise = null;
+  var todayItems = null;
+  var todayPromise = null;
+  var currentPresetId = "";
+  var currentRuleId = "";
   var state = loadState();
 
   function $(id) { return document.getElementById(id); }
 
+  function defaultSettings() {
+    return { font: "md", density: "comfortable", theme: "auto" };
+  }
+
+  function normalizeSettings(raw) {
+    var s = defaultSettings();
+    if (raw && typeof raw === "object") {
+      if (raw.font === "sm" || raw.font === "md" || raw.font === "lg") s.font = raw.font;
+      if (raw.density === "comfortable" || raw.density === "compact") s.density = raw.density;
+      if (raw.theme === "auto" || raw.theme === "light" || raw.theme === "dark") s.theme = raw.theme;
+    }
+    return s;
+  }
+
+  function normalizePreset(raw) {
+    if (!raw || typeof raw !== "object") return null;
+    var name = String(raw.name || "").trim();
+    if (!name) return null;
+    return {
+      id: String(raw.id || ("p-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6))),
+      name: name,
+      query: String(raw.query || "").trim(),
+      include: String(raw.include || "").trim(),
+      exclude: String(raw.exclude || "").trim(),
+      category: String(raw.category || "").trim()
+    };
+  }
+
   function emptyState() {
-    return { read: {}, fav: {}, later: {}, meta: {} };
+    return { read: {}, fav: {}, later: {}, meta: {}, presets: [], settings: defaultSettings() };
   }
 
   function loadState() {
@@ -49,6 +89,10 @@
         ["read", "fav", "later", "meta"].forEach(function (k) {
           if (raw[k] && typeof raw[k] === "object" && !Array.isArray(raw[k])) s[k] = raw[k];
         });
+        if (Array.isArray(raw.presets)) {
+          raw.presets.forEach(function (p) { var n = normalizePreset(p); if (n) s.presets.push(n); });
+        }
+        s.settings = normalizeSettings(raw.settings);
       }
       return s;
     } catch (e) {
@@ -158,6 +202,370 @@
     return !currentCategory || String(item.category || "") === currentCategory;
   }
 
+  function itemHaystack(item) {
+    return [
+      item.title || "",
+      item.summary || "",
+      item.source || "",
+      item.category || "",
+      (item.also || []).join(" ")
+    ].join(" ").toLowerCase();
+  }
+
+  function fieldsMatch(item, fields) {
+    if (fields.category && String(item.category || "") !== fields.category) return false;
+    var hay = itemHaystack(item);
+    var inc = parseTerms(fields.include);
+    var exc = parseTerms(fields.exclude);
+    var i;
+    for (i = 0; i < inc.length; i++) if (hay.indexOf(inc[i]) === -1) return false;
+    for (i = 0; i < exc.length; i++) if (hay.indexOf(exc[i]) !== -1) return false;
+    return true;
+  }
+
+  function presetMatches(item, preset) {
+    if (!fieldsMatch(item, preset)) return false;
+    var terms = parseTerms(preset.query);
+    var hay = itemHaystack(item);
+    for (var i = 0; i < terms.length; i++) if (hay.indexOf(terms[i]) === -1) return false;
+    return true;
+  }
+
+  function pageItemsMeta() {
+    return pageItems.map(metaFromEl);
+  }
+
+  function loadTodayData() {
+    if (todayItems) return Promise.resolve(todayItems);
+    if (!todayUrl) {
+      todayItems = pageItemsMeta();
+      renderPresets();
+      return Promise.resolve(todayItems);
+    }
+    if (todayPromise) return todayPromise;
+    todayPromise = fetch(todayUrl, { cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (day) {
+        var date = (day && day.date) || "";
+        todayItems = ((day && day.items) || []).map(function (it) {
+          return {
+            url: it.url || "",
+            title: it.title || "",
+            summary: it.summary || "",
+            source: it.source || "",
+            category: it.category || "",
+            date: date,
+            published: Number(it.published) || 0,
+            also: Array.isArray(it.also) ? it.also.filter(Boolean) : []
+          };
+        });
+        renderPresets();
+        return todayItems;
+      })
+      .catch(function () {
+        todayItems = pageItemsMeta();
+        renderPresets();
+        return todayItems;
+      });
+    return todayPromise;
+  }
+
+  function presetTodayCount(preset) {
+    var source = todayItems || pageItemsMeta();
+    var n = 0;
+    source.forEach(function (item) { if (presetMatches(item, preset)) n++; });
+    return n;
+  }
+
+  function highlightPresetButtons() {
+    Array.prototype.forEach.call(document.querySelectorAll(".saved-view-btn"), function (btn) {
+      btn.classList.toggle("is-active", !!currentPresetId && btn.getAttribute("data-preset-id") === currentPresetId);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".site-rule-btn"), function (btn) {
+      btn.classList.toggle("is-active", !!currentRuleId && btn.getAttribute("data-rule-id") === currentRuleId);
+    });
+  }
+
+  function setPresetHint(text) {
+    if (presetHint) presetHint.textContent = text || "把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口";
+  }
+
+  function renderPresets() {
+    if (!presetsList) return;
+    presetsList.innerHTML = "";
+    var list = state.presets || [];
+    if (presetsEmpty) presetsEmpty.hidden = list.length > 0;
+    list.forEach(function (preset) {
+      var row = document.createElement("div");
+      row.className = "saved-view";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "saved-view-btn";
+      btn.setAttribute("data-preset-id", preset.id);
+      btn.title = [
+        preset.query ? "搜索：" + preset.query : "",
+        preset.include ? "包含：" + preset.include : "",
+        preset.exclude ? "屏蔽：" + preset.exclude : "",
+        preset.category ? "分类：" + preset.category : ""
+      ].filter(Boolean).join(" · ") || "全部文章";
+      var name = document.createElement("span");
+      name.className = "saved-view-name";
+      name.textContent = preset.name;
+      var cnt = document.createElement("span");
+      cnt.className = "saved-view-count";
+      cnt.textContent = "今日 " + presetTodayCount(preset);
+      btn.appendChild(name);
+      btn.appendChild(cnt);
+      var del = document.createElement("button");
+      del.type = "button";
+      del.className = "saved-view-del";
+      del.setAttribute("data-preset-del", preset.id);
+      del.setAttribute("aria-label", "删除关注 " + preset.name);
+      del.title = "删除关注";
+      del.textContent = "×";
+      row.appendChild(btn);
+      row.appendChild(del);
+      presetsList.appendChild(row);
+    });
+    highlightPresetButtons();
+  }
+
+  function applyPreset(preset) {
+    if (!preset) return;
+    query = preset.query || "";
+    kwInclude = preset.include || "";
+    kwExclude = preset.exclude || "";
+    currentCategory = preset.category || "";
+    currentFilter = "all";
+    currentPage = 1;
+    currentPresetId = preset.id;
+    currentRuleId = "";
+    if (searchInput) searchInput.value = query;
+    if (includeInput) includeInput.value = kwInclude;
+    if (excludeInput) excludeInput.value = kwExclude;
+    updateToolsUi();
+    if (query || kwInclude || kwExclude) {
+      runSearch(true);
+    } else {
+      showPageView();
+    }
+    setStatus("已应用关注：" + preset.name + "（今日 " + presetTodayCount(preset) + " 条）");
+  }
+
+  function applySiteRule(btn) {
+    if (!btn) return;
+    query = "";
+    kwInclude = btn.getAttribute("data-include") || "";
+    kwExclude = btn.getAttribute("data-exclude") || "";
+    currentCategory = btn.getAttribute("data-category") || "";
+    currentFilter = "all";
+    currentPage = 1;
+    currentPresetId = "";
+    currentRuleId = btn.getAttribute("data-rule-id") || "";
+    if (searchInput) searchInput.value = "";
+    if (includeInput) includeInput.value = kwInclude;
+    if (excludeInput) excludeInput.value = kwExclude;
+    updateToolsUi();
+    runSearch(true);
+  }
+
+  function savePreset() {
+    if (!query && !kwInclude && !kwExclude && !currentCategory) {
+      setPresetHint("当前没有筛选条件：先输入关键词、包含/屏蔽词或选择分类，再保存为关注。");
+      return;
+    }
+    var parts = [];
+    if (query) parts.push(query);
+    if (kwInclude) parts.push(kwInclude);
+    if (currentCategory) parts.push(currentCategory);
+    var defaultName = parts.join(" · ").slice(0, 24) || "我的关注";
+    var name = prompt("给这个关注起个名字：", defaultName);
+    if (name === null) return;
+    name = name.trim();
+    if (!name) { setPresetHint("名称不能为空。"); return; }
+    var existing = null;
+    (state.presets || []).forEach(function (p) { if (p.name === name) existing = p; });
+    if (existing) {
+      if (!confirm("已有关注「" + name + "」，用当前筛选条件覆盖它？")) return;
+      existing.query = query;
+      existing.include = kwInclude;
+      existing.exclude = kwExclude;
+      existing.category = currentCategory;
+      currentPresetId = existing.id;
+    } else {
+      var preset = normalizePreset({
+        id: "p-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        name: name,
+        query: query,
+        include: kwInclude,
+        exclude: kwExclude,
+        category: currentCategory
+      });
+      if (!preset) return;
+      state.presets.push(preset);
+      currentPresetId = preset.id;
+    }
+    currentRuleId = "";
+    saveState();
+    loadTodayData();
+    renderPresets();
+    updateToolsUi();
+    setPresetHint("已保存关注「" + name + "」，可在左侧栏一键切换。");
+  }
+
+  function resetPresetSelection() {
+    currentPresetId = "";
+    currentRuleId = "";
+    setPresetHint("");
+  }
+
+  function setDataStatus(text) {
+    if (dataStatus) dataStatus.textContent = text || "";
+  }
+
+  function downloadText(filename, text, mime) {
+    var blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1200);
+  }
+
+  function todayStamp() {
+    var d = new Date();
+    function pad(n) { return String(n).padStart(2, "0"); }
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+
+  function exportData() {
+    var payload = {
+      app: "rss-reader",
+      version: 1,
+      exported_at: new Date().toISOString(),
+      read: state.read,
+      fav: state.fav,
+      later: state.later,
+      meta: state.meta,
+      presets: state.presets,
+      settings: state.settings
+    };
+    downloadText("rss-reader-data-" + todayStamp() + ".json", JSON.stringify(payload, null, 2), "application/json;charset=utf-8");
+    setDataStatus("已导出：" + Object.keys(state.fav).length + " 条收藏、" + Object.keys(state.later).length +
+      " 条稍后读、" + (state.presets || []).length + " 个关注。");
+  }
+
+  function importDataText(text) {
+    var data;
+    try { data = JSON.parse(text); } catch (e) { throw new Error("不是有效的 JSON 文件"); }
+    var raw = data && data.state && typeof data.state === "object" ? data.state : data;
+    if (!raw || typeof raw !== "object") throw new Error("文件内容为空");
+    var hasAny = ["read", "fav", "later", "meta"].some(function (k) { return raw[k] && typeof raw[k] === "object"; }) ||
+      (Array.isArray(raw.presets) && raw.presets.length > 0);
+    if (!hasAny) throw new Error("没有找到阅读数据（read / fav / later / meta / presets）");
+    if (!confirm("合并导入这份数据？本机已有的收藏、稍后读和已读状态会保留，相同条目会合并。")) return false;
+    var added = { fav: 0, later: 0, read: 0, presets: 0 };
+    ["read", "fav", "later", "meta"].forEach(function (k) {
+      if (!raw[k] || typeof raw[k] !== "object" || Array.isArray(raw[k])) return;
+      Object.keys(raw[k]).forEach(function (url) {
+        if (!(url in state[k])) {
+          state[k][url] = raw[k][url];
+          if (k === "fav" || k === "later" || k === "read") added[k]++;
+        }
+      });
+    });
+    Object.keys(state.fav).forEach(function (url) { if (state.meta[url]) return; if (raw.meta && raw.meta[url]) state.meta[url] = raw.meta[url]; });
+    if (Array.isArray(raw.presets)) {
+      raw.presets.forEach(function (p) {
+        var n = normalizePreset(p);
+        if (!n) return;
+        var dup = (state.presets || []).some(function (x) { return x.id === n.id || x.name === n.name; });
+        if (!dup) { state.presets.push(n); added.presets++; }
+      });
+    }
+    if (raw.settings) state.settings = normalizeSettings(raw.settings);
+    saveState();
+    applySettings();
+    renderPresets();
+    loadTodayData().then(renderPresets);
+    refreshCurrentView(true);
+    setDataStatus("导入完成：新增收藏 " + added.fav + " 条、稍后读 " + added.later + " 条、已读 " + added.read + " 条、关注 " + added.presets + " 个。");
+    return true;
+  }
+
+  function escapeHtmlText(value) {
+    return String(value || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function bookmarkListHtml() {
+    var stamp = Math.floor(Date.now() / 1000);
+    function attr(value) {
+      return escapeHtmlText(value).replace(/\n/g, " ");
+    }
+    function folder(kind, title) {
+      var items = [];
+      Object.keys(state[kind] || {}).forEach(function (url) {
+        var it = state.meta[url];
+        if (it && it.url) items.push(it);
+      });
+      items.sort(function (a, b) { return (b.published || 0) - (a.published || 0); });
+      var rows = items.map(function (it) {
+        var added = Number(state[kind][it.url]) > 0 ? Math.floor(Number(state[kind][it.url]) / 1000) : stamp;
+        var tags = [it.source, it.category].filter(Boolean).join(",");
+        return '        <DT><A HREF="' + attr(it.url) + '" ADD_DATE="' + added + '"' +
+          (tags ? ' TAGS="' + attr(tags) + '"' : '') + '>' + escapeHtmlText(it.title || it.url) + '</A>' +
+          (it.summary ? '\n        <DD>' + escapeHtmlText(it.summary) : '');
+      }).join("\n");
+      return '    <DT><H3 ADD_DATE="' + stamp + '" LAST_MODIFIED="' + stamp + '">' + escapeHtmlText(title) +
+        '（' + items.length + '）</H3>\n    <DL><p>\n' + rows + (rows ? '\n' : '') + '    </DL><p>';
+    }
+    return '<!DOCTYPE NETSCAPE-Bookmark-file-1>\n' +
+      '<!-- This is an automatically generated file. It will be read and overwritten. DO NOT EDIT! -->\n' +
+      '<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">\n' +
+      '<TITLE>RSS 读报 · 书签清单</TITLE>\n' +
+      '<H1>RSS 读报 · 书签清单</H1>\n' +
+      '<DL><p>\n' +
+      folder("fav", "收藏") + '\n' +
+      folder("later", "稍后读") + '\n' +
+      '</DL><p>\n';
+  }
+
+  function downloadBookmarkList() {
+    downloadText("rss-reader-bookmarks-" + todayStamp() + ".html", bookmarkListHtml(), "text/html;charset=utf-8");
+    setDataStatus("已生成书签文件（可导入浏览器）：收藏 " + Object.keys(state.fav).length + " 条、稍后读 " + Object.keys(state.later).length + " 条。");
+  }
+
+  function applySettings() {
+    var s = normalizeSettings(state.settings);
+    var html = document.documentElement;
+    html.setAttribute("data-font", s.font);
+    html.setAttribute("data-density", s.density);
+    var dark = s.theme === "dark" || (s.theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    html.setAttribute("data-theme", dark ? "dark" : "light");
+    Array.prototype.forEach.call(document.querySelectorAll(".appearance-btn"), function (btn) {
+      var on = s[btn.getAttribute("data-setting")] === btn.getAttribute("data-value");
+      btn.classList.toggle("is-active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
+  function setSetting(key, value) {
+    var s = normalizeSettings(state.settings);
+    if (key === "font" && (value === "sm" || value === "md" || value === "lg")) s.font = value;
+    else if (key === "density" && (value === "comfortable" || value === "compact")) s.density = value;
+    else if (key === "theme" && (value === "auto" || value === "light" || value === "dark")) s.theme = value;
+    else return;
+    state.settings = s;
+    saveState();
+    applySettings();
+  }
+
   function toggleMap(kind, url) {
     if (!state[kind] || typeof state[kind] !== "object") state[kind] = {};
     if (state[kind][url]) delete state[kind][url];
@@ -240,6 +648,12 @@
       cat.textContent = item.category;
       meta.appendChild(cat);
     }
+    if (item.also && item.also.length) {
+      var reports = document.createElement("span");
+      reports.className = "chip chip-reports";
+      reports.textContent = "共 " + (item.also.length + 1) + " 家报道";
+      meta.appendChild(reports);
+    }
     var time = document.createElement("time");
     time.className = "item-time";
     time.textContent = item.date || "";
@@ -307,6 +721,7 @@
       tab.classList.toggle("is-active", on);
       tab.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    highlightPresetButtons();
   }
 
   function applyPageHighlights(terms) {
@@ -630,6 +1045,7 @@
   }
 
   function setFilter(kind) {
+    resetPresetSelection();
     currentFilter = kind;
     currentPage = 1;
     updateToolsUi();
@@ -647,6 +1063,7 @@
   }
 
   function setCategory(category) {
+    resetPresetSelection();
     currentCategory = category || "";
     currentPage = 1;
     updateToolsUi();
@@ -678,6 +1095,7 @@
   }
 
   function clearAll() {
+    resetPresetSelection();
     query = "";
     kwInclude = "";
     kwExclude = "";
@@ -691,6 +1109,7 @@
   }
 
   function submitSearch() {
+    resetPresetSelection();
     query = searchInput ? searchInput.value.trim() : "";
     currentPage = 1;
     updateToolsUi();
@@ -769,6 +1188,7 @@
   }
   if (searchInput) {
     searchInput.addEventListener("input", function () {
+      resetPresetSelection();
       var v = searchInput.value.trim();
       updateToolsUi();
       if (!v && query) {
@@ -787,6 +1207,7 @@
 
   var kwTimer = null;
   function onKeywordInput() {
+    resetPresetSelection();
     kwInclude = includeInput ? includeInput.value.trim() : "";
     kwExclude = excludeInput ? excludeInput.value.trim() : "";
     updateToolsUi();
@@ -811,6 +1232,86 @@
     });
   });
 
+  if (presetSaveBtn) presetSaveBtn.addEventListener("click", savePreset);
+
+  if (presetsList) {
+    presetsList.addEventListener("click", function (e) {
+      var del = e.target.closest ? e.target.closest("[data-preset-del]") : null;
+      if (del) {
+        var id = del.getAttribute("data-preset-del");
+        var target = null;
+        (state.presets || []).forEach(function (p) { if (p.id === id) target = p; });
+        if (target && confirm("删除关注「" + target.name + "」？")) {
+          state.presets = state.presets.filter(function (p) { return p.id !== id; });
+          if (currentPresetId === id) resetPresetSelection();
+          saveState();
+          renderPresets();
+          updateToolsUi();
+          setPresetHint("已删除关注「" + target.name + "」。");
+        }
+        return;
+      }
+      var btn = e.target.closest ? e.target.closest(".saved-view-btn") : null;
+      if (!btn) return;
+      var pid = btn.getAttribute("data-preset-id");
+      var preset = null;
+      (state.presets || []).forEach(function (p) { if (p.id === pid) preset = p; });
+      applyPreset(preset);
+    });
+  }
+
+  if (rulesList) {
+    rulesList.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest(".site-rule-btn") : null;
+      if (btn) applySiteRule(btn);
+    });
+  }
+
+  var exportBtn = $("btn-export-data");
+  if (exportBtn) exportBtn.addEventListener("click", exportData);
+  var importBtn = $("btn-import-data");
+  if (importBtn && importFile) importBtn.addEventListener("click", function () {
+    importFile.value = "";
+    importFile.click();
+  });
+  if (importFile) importFile.addEventListener("change", function () {
+    var file = importFile.files && importFile.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        importDataText(String(reader.result || ""));
+      } catch (err) {
+        setDataStatus("导入失败：" + (err && err.message ? err.message : "文件读取失败"));
+      }
+      importFile.value = "";
+    };
+    reader.onerror = function () {
+      setDataStatus("导入失败：无法读取文件");
+      importFile.value = "";
+    };
+    reader.readAsText(file);
+  });
+  var bookmarkBtn = $("btn-bookmark-list");
+  if (bookmarkBtn) bookmarkBtn.addEventListener("click", downloadBookmarkList);
+
+  Array.prototype.forEach.call(document.querySelectorAll(".appearance-btn"), function (btn) {
+    btn.addEventListener("click", function () {
+      setSetting(btn.getAttribute("data-setting"), btn.getAttribute("data-value"));
+    });
+  });
+  if (window.matchMedia) {
+    var darkMedia = window.matchMedia("(prefers-color-scheme: dark)");
+    var onDarkChange = function () {
+      if (normalizeSettings(state.settings).theme === "auto") applySettings();
+    };
+    if (darkMedia.addEventListener) darkMedia.addEventListener("change", onDarkChange);
+    else if (darkMedia.addListener) darkMedia.addListener(onDarkChange);
+  }
+
+  applySettings();
+  renderPresets();
+  if ((state.presets || []).length) loadTodayData();
   pageItems.forEach(syncItemElement);
   updateToolsUi();
   updateCounts();

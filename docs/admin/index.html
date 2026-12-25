@@ -95,19 +95,74 @@ input::placeholder { color: #bdc1c6; }
 .status.err { color: var(--red); }
 .source-row {
   display: grid;
-  grid-template-columns: 110px minmax(0, 2.2fr) 100px 64px auto;
+  grid-template-columns: 110px minmax(0, 2fr) 100px 64px 76px auto;
   gap: 8px; align-items: end;
   padding: 12px 0; border-top: 1px solid var(--line-soft);
 }
 .source-row:first-of-type { border-top: none; }
 .source-row label { min-width: 0; }
 .source-row .btn { height: 36px; }
-.source-actions { display: flex; align-items: center; gap: 6px; }
+.source-actions { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 .source-head {
   display: grid;
-  grid-template-columns: 110px minmax(0, 2.2fr) 100px 64px auto;
+  grid-template-columns: 110px minmax(0, 2fr) 100px 64px 76px auto;
   gap: 8px; padding: 0 0 6px; font-size: 12px; color: var(--faint);
 }
+.enabled-field {
+  display: flex; align-items: center; gap: 6px; height: 36px;
+  padding: 0 8px; border: 1px solid var(--line); border-radius: 8px;
+  background: #fff; color: var(--text); font-size: 13px; cursor: pointer;
+  white-space: nowrap;
+}
+.enabled-field input[type="checkbox"] {
+  display: inline-block; width: 16px; height: 16px; min-width: 16px;
+  margin: 0; padding: 0; flex: 0 0 16px; accent-color: var(--blue);
+}
+.source-row.is-disabled { background: #fafbfc; }
+.source-row.is-disabled input[data-field="name"],
+.source-row.is-disabled input[data-field="url"] { color: var(--faint); }
+.opml-row { margin-top: 10px; }
+.rules-list { display: grid; gap: 10px; margin-top: 10px; }
+.rule-row {
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr 1.3fr 110px 76px auto;
+  gap: 8px; align-items: end;
+  padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; background: #fbfcfe;
+}
+.rule-row .enabled-field { height: 36px; }
+.rule-side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.rule-stats { font-size: 11.5px; color: var(--faint); text-align: right; line-height: 1.45; }
+.action-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-top: 12px; }
+.action-btn {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  padding: 11px 13px; border: 1px solid var(--line); border-radius: 9px;
+  background: #fbfcfe; color: var(--text); font: inherit; text-align: left; cursor: pointer;
+  transition: border-color .15s, background-color .15s;
+}
+.action-btn:hover { border-color: #c9dcfb; background: #f5f9ff; }
+.action-btn b { font-size: 13.5px; font-weight: 600; color: var(--blue); }
+.action-btn span { font-size: 12px; color: var(--faint); line-height: 1.5; }
+.action-btn[disabled] { opacity: .55; pointer-events: none; }
+.trend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.trend-box { border: 1px solid var(--line); border-radius: 9px; padding: 12px 14px; background: #fbfcfe; min-width: 0; }
+.trend-box h2 { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: var(--text); }
+.trend-summary { font-size: 12.5px; color: var(--muted); line-height: 1.75; }
+.trend-chart { display: grid; grid-template-columns: repeat(auto-fit, minmax(34px, 1fr)); gap: 4px; align-items: end; margin-top: 8px; }
+.trend-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; min-width: 0; }
+.trend-bar { width: 100%; max-width: 22px; border-radius: 3px 3px 0 0; background: #8ab4f8; min-height: 3px; }
+.trend-bar.ok { background: #34a853; }
+.trend-bar.warn { background: #e8a33d; }
+.trend-bar.err { background: var(--red); }
+.trend-label { font-size: 10px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.trend-notes { margin-top: 7px; font-size: 12px; color: var(--faint); line-height: 1.65; }
+.health-trend { margin-top: 8px; font-size: 12px; color: var(--muted); }
+.health-trend summary { cursor: pointer; color: var(--blue); width: fit-content; }
+.health-trend-chart { display: grid; grid-template-columns: repeat(auto-fit, minmax(34px, 1fr)); gap: 4px; align-items: end; margin-top: 8px; }
+.health-trend-list { display: grid; gap: 4px; margin-top: 8px; }
+.health-trend-item { display: flex; flex-wrap: wrap; gap: 4px 8px; padding: 4px 0; border-top: 1px solid var(--line-soft); line-height: 1.55; overflow-wrap: anywhere; }
+.health-trend-item:first-child { border-top: none; }
+.health-trend-item .ht-date { font-weight: 500; color: var(--text); }
+.health-trend-item .ht-err { color: var(--red); }
 .footnote { margin: 14px 0 0; font-size: 12px; color: var(--faint); }
 .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
 .card-head h1 { margin: 0; }
@@ -208,8 +263,14 @@ input::placeholder { color: #bdc1c6; }
   }
   .source-row label:nth-child(1) { grid-column: 1 / 2; }
   .source-row label:nth-child(4) { grid-column: 2 / 3; }
+  .source-row label:nth-child(5) { grid-column: 1 / 2; }
   .source-row label:nth-child(2), .source-row label:nth-child(3) { grid-column: 1 / -1; }
   .source-row > .btn, .source-row .source-actions { grid-column: 1 / -1; justify-self: start; }
+  .rule-row { grid-template-columns: 1fr 1fr; }
+  .rule-row label { grid-column: 1 / -1; }
+  .rule-row .enabled-field { grid-column: 1 / 2; }
+  .rule-side { grid-column: 2 / 3; justify-content: flex-end; }
+  .trend-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -253,6 +314,19 @@ input::placeholder { color: #bdc1c6; }
       </div>
     </div>
     <div id="usage-grid" class="usage-grid"></div>
+    <div class="trend-grid" id="usage-trends">
+      <div class="trend-box">
+        <h2>站点体积与归档治理</h2>
+        <div id="stats-summary" class="trend-summary"></div>
+        <div id="repo-trend" class="trend-chart"></div>
+        <div id="repo-trend-notes" class="trend-notes"></div>
+      </div>
+      <div class="trend-box">
+        <h2>Pages 构建时长趋势</h2>
+        <div id="build-trend" class="trend-chart"></div>
+        <div id="build-trend-notes" class="trend-notes"></div>
+      </div>
+    </div>
     <p class="hint">公开仓库的 Actions 运行分钟数免费；缓存每仓库上限 10 GB；Actions 产物（Artifacts）免费账户 500 MB、默认 90 天过期。数据来自 GitHub REST API 实时查询，部分指标取决于 Token 权限（如 Pages、Traffic 需额外读取权限）。</p>
   </section>
 
@@ -264,7 +338,7 @@ input::placeholder { color: #bdc1c6; }
         <button id="btn-health-refresh" class="btn small" type="button">刷新</button>
       </div>
     </div>
-    <p class="hint">每次日常抓取会写入 <code>docs/data/source-health.json</code>：记录每个源最近一次的状态、最近成功时间、连续失败次数、解析条目数、新增条数与耗时。异常源优先排在上面；数据读取自仓库最新提交，未运行过抓取的源显示「未检测」。</p>
+    <p class="hint">每次日常抓取会写入 <code>docs/data/source-health.json</code>：记录每个源最近一次的状态、最近成功时间、连续失败次数、解析条目数、新增条数与耗时。异常源优先排在上面；数据读取自仓库最新提交，未运行过抓取的源显示「未检测」。展开每条来源的「查看趋势」可以看历史柱状与明细（含失败原因）。</p>
     <div id="health-summary" class="usage-grid"></div>
     <div id="health-list" class="health-list"></div>
   </section>
@@ -302,6 +376,37 @@ input::placeholder { color: #bdc1c6; }
     <div id="workflow-status" class="workflow-status"></div>
   </section>
 
+  <section class="card" id="actions-card" hidden>
+    <div class="card-head">
+      <h1>快捷操作</h1>
+      <span id="actions-status" class="status"></span>
+    </div>
+    <p class="hint">不修改配置、直接触发 GitHub Actions 工作流。触发后可在 <a href="#" id="actions-runs-link" target="_blank" rel="noopener noreferrer">GitHub Actions</a> 查看运行进度与日志。</p>
+    <div class="action-grid">
+      <button class="action-btn" id="act-daily" type="button"><b>立即抓取</b><span>运行 Daily RSS Digest：抓取全部启用的订阅源并重新生成页面</span></button>
+      <button class="action-btn" id="act-render" type="button"><b>仅重渲染</b><span>只重新生成静态页面，不联网抓取；修改规则或模板后用</span></button>
+      <button class="action-btn" id="act-search" type="button"><b>重建搜索索引</b><span>清空旧的 search 索引并重新生成，标题或摘要变化后用</span></button>
+      <button class="action-btn" id="act-watchdog" type="button"><b>补跑今天</b><span>检查今天日报是否已提交；缺失时才触发补跑，已有则跳过</span></button>
+    </div>
+  </section>
+
+  <section class="card" id="rules-card" hidden>
+    <div class="card-head">
+      <h1>站内规则</h1>
+      <div class="row" style="margin-top:0">
+        <span id="rules-status" class="status"></span>
+        <button id="btn-rules-refresh" class="btn small" type="button">刷新</button>
+      </div>
+    </div>
+    <p class="hint">规则保存在仓库根目录 <code>rules.json</code>，展示在阅读页侧栏「站内规则」：包含词用空格分隔且全部命中，屏蔽词任一命中即排除，分类留空表示全站。保存后会触发一次「仅重渲染」，约 1 分钟后阅读页生效；命中统计来自 <code>docs/rules.json</code>。</p>
+    <div id="rules-list" class="rules-list"></div>
+    <div class="row">
+      <button id="btn-add-rule" class="btn" type="button">+ 添加规则</button>
+      <button id="btn-save-rules" class="btn primary" type="button">保存规则并重渲染</button>
+      <span id="rules-save-status" class="status"></span>
+    </div>
+  </section>
+
   <section class="card" id="editor-card" hidden>
     <h1>站点设置</h1>
     <div class="grid2">
@@ -309,14 +414,21 @@ input::placeholder { color: #bdc1c6; }
       <label>副标题<input id="site-subtitle"></label>
       <label>每页条数<input id="site-page-size" type="number" min="5" max="100" step="1"></label>
       <label>摘要长度（字）<input id="site-summary-limit" type="number" min="60" max="600" step="10"></label>
+      <label>归档逐日保留天数（7～3650）<input id="site-archive-keep" type="number" min="7" max="3650" step="1"></label>
     </div>
 
     <h1>订阅源</h1>
-    <p class="hint" style="margin-top:-4px">分类只是条目前的小标签（如 国内科技 / AI 前沿 / 海外科技 / 商业科技 / 软件工具）；每期条数指每次日常抓取最多取该源最新几条。<b>「全量抓取」</b>会自动适配 WordPress 接口、RSS / Atom、sitemap 或归档页，把该源的历史文章按原文发布日期归档进来（只存标题与短摘要，最多 3000 篇），已抓过的会自动跳过。</p>
+    <p class="hint" style="margin-top:-4px">分类只是条目前的小标签（如 国内科技 / AI 前沿 / 海外科技 / 商业科技 / 软件工具）；每期条数指每次日常抓取最多取该源最新几条；取消「启用」后该源不再抓取、也不显示在阅读页侧栏（可从 OPML 导入或导出）。<b>「全量抓取」</b>会自动适配 WordPress 接口、RSS / Atom、sitemap 或归档页，把该源的历史文章按原文发布日期归档进来（只存标题与短摘要，最多 3000 篇），已抓过的会自动跳过。</p>
     <div class="source-head">
-      <span>来源名</span><span>RSS 地址</span><span>分类</span><span>每期条数</span><span></span>
+      <span>来源名</span><span>RSS 地址</span><span>分类</span><span>每期条数</span><span>启用</span><span>操作</span>
     </div>
     <div id="sources"></div>
+    <div class="row opml-row">
+      <button id="btn-export-opml" class="btn" type="button">导出 OPML</button>
+      <button id="btn-import-opml" class="btn" type="button">导入 OPML</button>
+      <input id="opml-file" type="file" accept=".opml,.xml,text/xml,application/xml" hidden>
+      <span id="opml-status" class="status"></span>
+    </div>
 
     <div class="row">
       <button id="btn-add" class="btn" type="button">+ 添加订阅源</button>
@@ -332,7 +444,7 @@ input::placeholder { color: #bdc1c6; }
   var KEY = "rssReaderAdmin";
   var TOKEN_KEY = "rssReaderAdminToken";
   var NAME_RE = /^[A-Za-z0-9_.-]+$/;
-  var state = { owner: "luwei571", repo: "rss-reader", token: "", sha: null, config: null, branch: "main" };
+  var state = { owner: "luwei571", repo: "rss-reader", token: "", sha: null, config: null, branch: "main", rulesSha: null, rulesStats: {} };
   function $(id) { return document.getElementById(id); }
 
   function setStatus(el, text, kind) {
@@ -456,6 +568,9 @@ input::placeholder { color: #bdc1c6; }
       runs: api("GET", base + "/actions/runs?per_page=100&created=" + encodeURIComponent(">=" + since)),
       pages: api("GET", base + "/pages"),
       build: api("GET", base + "/pages/builds/latest"),
+      builds: api("GET", base + "/pages/builds?per_page=30"),
+      siteStats: api("GET", base + "/contents/docs/data/site-stats.json?ref=" + encodeURIComponent(state.branch || "main"))
+        .then(function (file) { return JSON.parse(b64decode(file.content)); }),
       views: api("GET", base + "/traffic/views"),
       clones: api("GET", base + "/traffic/clones")
     };
@@ -564,8 +679,111 @@ input::placeholder { color: #bdc1c6; }
     }
 
     tiles.forEach(function (t) { grid.appendChild(t); });
+    renderSiteStats(res.siteStats, errs.siteStats);
+    renderBuildTrend(res.builds, errs.builds);
     setStatus(status, "更新于 " + new Date().toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" }), "ok");
     btn.disabled = false;
+  }
+
+  function renderSiteStats(stats, err) {
+    var summary = $("stats-summary");
+    var chart = $("repo-trend");
+    var notes = $("repo-trend-notes");
+    summary.innerHTML = "";
+    chart.innerHTML = "";
+    notes.textContent = "";
+    if (!stats || typeof stats !== "object") {
+      summary.textContent = "读取 docs/data/site-stats.json 失败" + (err ? "：" + err : "") + "。下一次重渲染后会自动生成。";
+      return;
+    }
+    var arc = stats.archive || {};
+    var history = Array.isArray(stats.history) ? stats.history : [];
+    var latest = history[history.length - 1] || {};
+    summary.appendChild(document.createTextNode(
+      "当前 docs：" + (latest.files || arc.total_files || 0) + " 个文件 · " + fmtBytes(latest.bytes || arc.total_bytes || 0) +
+      " · 共 " + (latest.total_days || 0) + " 天 / " + (latest.total_items || 0) + " 条"
+    ));
+    summary.appendChild(document.createElement("br"));
+    summary.appendChild(document.createTextNode(
+      "归档治理：逐日保留 " + (arc.keep_days || "—") + " 天（" + (arc.daily_days || 0) + " 天逐日页）" +
+      " · 旧日期 " + (arc.archived_days || 0) + " 天并入 " + (arc.year_pages || 0) + " 个年度页" +
+      (arc.cutoff ? " · 归档截止 " + arc.cutoff : "") +
+      " · 规则 " + (arc.rules_count !== undefined ? arc.rules_count : "—") + " 条"
+    ));
+    if (!history.length) {
+      notes.textContent = "还没有体积历史快照。";
+      return;
+    }
+    var maxBytes = Math.max.apply(null, history.map(function (h) { return Number(h.bytes) || 0; }).concat([1]));
+    history.forEach(function (h) {
+      var col = document.createElement("div");
+      col.className = "trend-col";
+      col.title = (h.date || "") + "：" + (h.files || 0) + " 个文件 · " + fmtBytes(h.bytes || 0);
+      var bar = document.createElement("div");
+      bar.className = "trend-bar";
+      bar.style.height = Math.max(3, Math.round((Number(h.bytes) || 0) / maxBytes * 64)) + "px";
+      col.appendChild(bar);
+      var label = document.createElement("div");
+      label.className = "trend-label";
+      label.textContent = String(h.date || "").slice(5);
+      col.appendChild(label);
+      chart.appendChild(col);
+    });
+    var first = history[0], last = history[history.length - 1];
+    var deltaBytes = (Number(last.bytes) || 0) - (Number(first.bytes) || 0);
+    var deltaFiles = (Number(last.files) || 0) - (Number(first.files) || 0);
+    notes.textContent = "历史快照 " + history.length + " 条（" + (first.date || "") + " ~ " + (last.date || "") + "）：文件 " +
+      (deltaFiles >= 0 ? "+" : "") + deltaFiles + " · 体积 " + (deltaBytes >= 0 ? "+" : "") + fmtBytes(Math.abs(deltaBytes)) +
+      (history.length < 2 ? "；每天渲染会追加一条，后续可看增长趋势。" : "。");
+  }
+
+  function renderBuildTrend(data, err) {
+    var chart = $("build-trend");
+    var notes = $("build-trend-notes");
+    chart.innerHTML = "";
+    notes.textContent = "";
+    if (!data) {
+      notes.textContent = "读取 Pages 构建记录失败" + (err ? "：" + err : "") + "（需要 Pages 读取权限）。";
+      return;
+    }
+    var builds = Array.isArray(data) ? data.slice() : [];
+    builds.reverse();
+    builds = builds.slice(-30);
+    if (!builds.length) {
+      notes.textContent = "还没有 Pages 构建记录。";
+      return;
+    }
+    function buildMs(b) {
+      if (b.duration !== undefined && b.duration !== null && !isNaN(Number(b.duration))) return Number(b.duration);
+      var a = Date.parse(b.created_at || ""), z = Date.parse(b.updated_at || "");
+      return (!isNaN(a) && !isNaN(z) && z >= a) ? (z - a) : 0;
+    }
+    var maxMs = Math.max.apply(null, builds.map(buildMs).concat([1]));
+    var total = 0, okCount = 0;
+    builds.forEach(function (b) {
+      var ms = buildMs(b);
+      total += ms;
+      var good = b.status === "built" || b.status === "success" || !b.error;
+      if (good) okCount++;
+      var col = document.createElement("div");
+      col.className = "trend-col";
+      col.title = fmtDateTime(b.created_at || b.updated_at) + " · " + (b.status || "unknown") + " · " + fmtDuration(ms) +
+        (b.error && b.error.message ? " · " + b.error.message : "");
+      var bar = document.createElement("div");
+      bar.className = "trend-bar " + (good ? "ok" : "err");
+      bar.style.height = Math.max(3, Math.round((ms / maxMs) * 64)) + "px";
+      col.appendChild(bar);
+      var label = document.createElement("div");
+      label.className = "trend-label";
+      var dt = new Date(Date.parse(b.created_at || b.updated_at || "") || Date.now());
+      label.textContent = String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
+      col.appendChild(label);
+      chart.appendChild(col);
+    });
+    var latest = builds[builds.length - 1];
+    notes.textContent = "最近 " + builds.length + " 次构建 · 平均 " + fmtDuration(Math.round(total / builds.length)) +
+      " · 最近一次 " + fmtDuration(buildMs(latest)) + "（" + (latest.status || "unknown") + "）" +
+      (okCount < builds.length ? " · 异常 " + (builds.length - okCount) + " 次" : "");
   }
 
   // ---------- 月度数据备份 ----------
@@ -735,6 +953,66 @@ input::placeholder { color: #bdc1c6; }
         meta2.appendChild(dots);
       }
       main.appendChild(meta2);
+
+      var trendHist = Array.isArray(item.history) ? item.history.slice(-30) : [];
+      if (trendHist.length) {
+        var details = document.createElement("details");
+        details.className = "health-trend";
+        var sum = document.createElement("summary");
+        sum.textContent = "查看最近 " + trendHist.length + " 次趋势" + (item.error ? "（最近错误：" + item.error + "）" : "");
+        details.appendChild(sum);
+        var chart = document.createElement("div");
+        chart.className = "health-trend-chart";
+        var maxNew = Math.max.apply(null, trendHist.map(function (h) { return Number(h && h.new) || 0; }).concat([1]));
+        trendHist.forEach(function (h) {
+          var hm = healthStatusMeta(h && h.status);
+          var col = document.createElement("div");
+          col.className = "trend-col";
+          var newN = Number(h && h.new) || 0;
+          col.title = (h && h.date ? h.date + "：" : "") + hm.label + " · 新增 " + newN + " 条" +
+            (h && h.entries !== undefined ? " · 解析 " + h.entries + " 条" : "") +
+            (h && h.ms !== undefined ? " · " + fmtDuration(h.ms) : "") +
+            (h && h.error ? " · " + h.error : "");
+          var bar = document.createElement("div");
+          bar.className = "trend-bar " + (hm.tone === "ok" ? "ok" : (hm.tone === "failed" ? "err" : "warn"));
+          bar.style.height = Math.max(3, Math.round(newN / maxNew * 44)) + "px";
+          col.appendChild(bar);
+          var lab = document.createElement("div");
+          lab.className = "trend-label";
+          lab.textContent = String((h && h.date) || "").slice(5);
+          col.appendChild(lab);
+          chart.appendChild(col);
+        });
+        details.appendChild(chart);
+        var trendList = document.createElement("div");
+        trendList.className = "health-trend-list";
+        trendHist.slice().reverse().forEach(function (h) {
+          var hm = healthStatusMeta(h && h.status);
+          var line = document.createElement("div");
+          line.className = "health-trend-item";
+          var d = document.createElement("span");
+          d.className = "ht-date";
+          d.textContent = (h && h.date) || "—";
+          line.appendChild(d);
+          var st = document.createElement("span");
+          st.textContent = hm.label;
+          line.appendChild(st);
+          var nums = document.createElement("span");
+          nums.textContent = "新增 " + (h && h.new !== undefined ? h.new : "—") + " 条 · 解析 " +
+            (h && h.entries !== undefined ? h.entries : "—") + " 条" +
+            (h && h.ms !== undefined ? " · 耗时 " + fmtDuration(h.ms) : "");
+          line.appendChild(nums);
+          if (h && h.error) {
+            var er = document.createElement("span");
+            er.className = "ht-err";
+            er.textContent = "错误：" + h.error;
+            line.appendChild(er);
+          }
+          trendList.appendChild(line);
+        });
+        details.appendChild(trendList);
+        main.appendChild(details);
+      }
 
       if (item.error && (item.status === "failed" || item.status === "empty")) {
         var err = document.createElement("div");
@@ -922,6 +1200,7 @@ input::placeholder { color: #bdc1c6; }
     { file: "daily.yml", name: "Daily RSS Digest" },
     { file: "monthly-backup.yml", name: "Monthly Data Backup" },
     { file: "backfill.yml", name: "Backfill Blog Archive" },
+    { file: "maintenance.yml", name: "Site Maintenance" },
     { file: "codeql.yml", name: "CodeQL" }
   ];
 
@@ -1088,14 +1367,17 @@ input::placeholder { color: #bdc1c6; }
   }
 
   function sourceRow(src) {
+    src = src || {};
     var row = document.createElement("div");
     row.className = "source-row";
+    if (src.enabled === false) row.classList.add("is-disabled");
 
-    function field(labelText, value, type, placeholder) {
+    function field(labelText, fieldName, value, type, placeholder) {
       var label = document.createElement("label");
       label.textContent = labelText;
       var input = document.createElement("input");
       input.type = type || "text";
+      input.setAttribute("data-field", fieldName);
       input.value = value === undefined || value === null ? "" : value;
       if (placeholder) input.placeholder = placeholder;
       label.appendChild(input);
@@ -1103,15 +1385,53 @@ input::placeholder { color: #bdc1c6; }
       return input;
     }
 
-    field("来源名", src.name, "text", "例如 36氪");
-    field("RSS 地址", src.url, "url", "https://example.com/feed");
-    field("分类", src.category || "资讯", "text", "资讯");
-    field("每期条数", src.limit || 5, "number");
-    row.querySelector('input[type="number"]').min = "1";
-    row.querySelector('input[type="number"]').max = "30";
+    field("来源名", "name", src.name, "text", "例如 36氪");
+    field("RSS 地址", "url", src.url, "url", "https://example.com/feed");
+    field("分类", "category", src.category || "资讯", "text", "资讯");
+    var limitInput = field("每期条数", "limit", src.limit || 5, "number");
+    limitInput.min = "1";
+    limitInput.max = "30";
+
+    var enabledLabel = document.createElement("label");
+    enabledLabel.className = "enabled-field";
+    enabledLabel.title = "取消启用后不抓取该源，也不在阅读页显示";
+    var enabled = document.createElement("input");
+    enabled.type = "checkbox";
+    enabled.setAttribute("data-field", "enabled");
+    enabled.checked = src.enabled !== false;
+    enabled.addEventListener("change", function () {
+      row.classList.toggle("is-disabled", !enabled.checked);
+    });
+    enabledLabel.appendChild(enabled);
+    enabledLabel.appendChild(document.createTextNode("启用"));
+    row.appendChild(enabledLabel);
 
     var actions = document.createElement("div");
     actions.className = "source-actions";
+
+    var up = document.createElement("button");
+    up.type = "button";
+    up.className = "btn small";
+    up.textContent = "↑";
+    up.title = "上移";
+    up.setAttribute("aria-label", "上移这个订阅源");
+    up.addEventListener("click", function () {
+      var prev = row.previousElementSibling;
+      if (prev) row.parentNode.insertBefore(row, prev);
+    });
+    actions.appendChild(up);
+
+    var down = document.createElement("button");
+    down.type = "button";
+    down.className = "btn small";
+    down.textContent = "↓";
+    down.title = "下移";
+    down.setAttribute("aria-label", "下移这个订阅源");
+    down.addEventListener("click", function () {
+      var next = row.nextElementSibling;
+      if (next) row.parentNode.insertBefore(next, row);
+    });
+    actions.appendChild(down);
 
     var backfill = document.createElement("button");
     backfill.type = "button";
@@ -1133,6 +1453,22 @@ input::placeholder { color: #bdc1c6; }
     return row;
   }
 
+  function readSourceRow(row) {
+    function val(name) {
+      var el = row.querySelector('[data-field="' + name + '"]');
+      return el ? el.value.trim() : "";
+    }
+    var limit = parseInt(val("limit"), 10);
+    var chk = row.querySelector('[data-field="enabled"]');
+    return {
+      name: val("name"),
+      url: val("url"),
+      category: val("category") || "资讯",
+      limit: isNaN(limit) ? 5 : Math.min(30, Math.max(1, limit)),
+      enabled: chk ? !!chk.checked : true
+    };
+  }
+
   function renderEditor(cfg) {
     state.config = cfg;
     var site = cfg.site || {};
@@ -1140,6 +1476,7 @@ input::placeholder { color: #bdc1c6; }
     $("site-subtitle").value = site.subtitle || "";
     $("site-page-size").value = site.page_size || 20;
     $("site-summary-limit").value = site.summary_limit || 260;
+    $("site-archive-keep").value = site.archive_keep_days || 365;
     var box = $("sources");
     box.innerHTML = "";
     (cfg.sources || []).forEach(function (src) { box.appendChild(sourceRow(src)); });
@@ -1174,10 +1511,15 @@ input::placeholder { color: #bdc1c6; }
       $("health-card").hidden = false;
       $("backup-card").hidden = false;
       $("badge-card").hidden = false;
+      $("actions-card").hidden = false;
+      $("rules-card").hidden = false;
+      var runsLink = $("actions-runs-link");
+      if (runsLink) runsLink.href = repoBaseUrl() + "/actions";
       loadUsage();
       loadHealth();
       loadBackups();
       loadBadges();
+      loadRules();
     } catch (err) {
       setStatus(el, "连接失败：" + err.message, "err");
     }
@@ -1187,18 +1529,23 @@ input::placeholder { color: #bdc1c6; }
     var rows = Array.prototype.slice.call(document.querySelectorAll("#sources .source-row"));
     var sources = [];
     var seenNames = {};
+    var seenUrls = {};
+    var oldByUrl = {};
+    ((state.config && state.config.sources) || []).forEach(function (s) { if (s && s.url) oldByUrl[s.url] = s; });
     for (var i = 0; i < rows.length; i++) {
-      var inputs = rows[i].querySelectorAll("input");
-      var name = inputs[0].value.trim();
-      var url = inputs[1].value.trim();
-      var category = inputs[2].value.trim() || "资讯";
-      var limit = parseInt(inputs[3].value, 10);
+      var src = readSourceRow(rows[i]);
+      var name = src.name, url = src.url, category = src.category, limit = src.limit;
       if (!name && !url) continue;
       if (!name || !url) throw new Error("第 " + (i + 1) + " 行：来源名和 RSS 地址都要填");
       if (!/^https?:\/\//i.test(url)) throw new Error("「" + name + "」的 RSS 地址要以 http:// 或 https:// 开头");
       if (seenNames[name]) throw new Error("来源名重复：" + name);
+      if (seenUrls[url]) throw new Error("RSS 地址重复：" + url);
       seenNames[name] = true;
-      sources.push({ name: name, url: url, category: category, limit: isNaN(limit) ? 5 : Math.min(30, Math.max(1, limit)) });
+      seenUrls[url] = true;
+      var merged = Object.assign({}, oldByUrl[url] || {}, {
+        name: name, url: url, category: category, limit: limit, enabled: src.enabled !== false
+      });
+      sources.push(merged);
     }
     if (!sources.length) throw new Error("至少要保留一个订阅源");
 
@@ -1207,7 +1554,8 @@ input::placeholder { color: #bdc1c6; }
       title: $("site-title").value.trim() || "RSS 读报",
       subtitle: $("site-subtitle").value.trim(),
       page_size: Math.min(100, Math.max(5, parseInt($("site-page-size").value, 10) || 20)),
-      summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260))
+      summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260)),
+      archive_keep_days: Math.min(3650, Math.max(7, parseInt($("site-archive-keep").value, 10) || 365))
     });
     if (!("base_url" in newSite)) newSite.base_url = "";
     return { site: newSite, sources: sources };
@@ -1247,6 +1595,317 @@ input::placeholder { color: #bdc1c6; }
       }
     }
     throw lastErr;
+  }
+
+  async function commitJsonFile(filePath, obj, message) {
+    var content = JSON.stringify(obj, null, 2) + "\n";
+    var lastErr = null;
+    for (var attempt = 0; attempt < 4; attempt++) {
+      var cur = null;
+      try {
+        cur = await api("GET", repoPath() + "/contents/" + filePath + "?ref=main");
+      } catch (err) {
+        if (!err || err.status !== 404) throw err;
+      }
+      try {
+        var body = { message: message, content: b64encode(content), branch: "main" };
+        if (cur && cur.sha) body.sha = cur.sha;
+        var resp = await api("PUT", repoPath() + "/contents/" + filePath, body);
+        if (resp && resp.content && resp.content.sha) {
+          if (filePath === "rules.json") state.rulesSha = resp.content.sha;
+        }
+        return resp;
+      } catch (err) {
+        lastErr = err;
+        if (!isShaConflict(err) || attempt === 3) throw err;
+        await new Promise(function (resolve) { setTimeout(resolve, 400 + attempt * 400); });
+      }
+    }
+    throw lastErr;
+  }
+
+  async function triggerWorkflow(file, inputs) {
+    var body = { ref: "main" };
+    if (inputs) body.inputs = inputs;
+    return api("POST", repoPath() + "/actions/workflows/" + file + "/dispatches", body);
+  }
+
+  function todayStampLocal() {
+    var d = new Date();
+    function pad(n) { return String(n).padStart(2, "0"); }
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+
+  function downloadFile(filename, text, mime) {
+    var blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  // ---------- OPML 导入导出 ----------
+  function xmlEscape(v) {
+    return String(v === undefined || v === null ? "" : v)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+  }
+
+  function exportOpml() {
+    var el = $("opml-status");
+    var rows = Array.prototype.slice.call(document.querySelectorAll("#sources .source-row"));
+    var outlines = [];
+    rows.forEach(function (row) {
+      var s = readSourceRow(row);
+      if (!s.name || !s.url) return;
+      outlines.push('    <outline type="rss" text="' + xmlEscape(s.name) + '" title="' + xmlEscape(s.name) +
+        '" xmlUrl="' + xmlEscape(s.url) + '" category="' + xmlEscape(s.category) + '" />');
+    });
+    if (!outlines.length) {
+      setStatus(el, "没有可导出的订阅源（先填写来源名和 RSS 地址）", "err");
+      return;
+    }
+    var xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
+      '<opml version="2.0">\n' +
+      '  <head>\n    <title>RSS 读报 · 订阅源</title>\n    <dateCreated>' + new Date().toUTCString() + '</dateCreated>\n  </head>\n' +
+      '  <body>\n' + outlines.join("\n") + '\n  </body>\n</opml>\n';
+    downloadFile("rss-reader-sources-" + todayStampLocal() + ".opml", xml, "text/xml;charset=utf-8");
+    setStatus(el, "已导出 " + outlines.length + " 个订阅源（OPML）", "ok");
+  }
+
+  function importOpmlText(text) {
+    var doc = new DOMParser().parseFromString(text, "text/xml");
+    if (!doc || doc.getElementsByTagName("parsererror").length) throw new Error("不是有效的 OPML / XML 文件");
+    var outlines = Array.prototype.slice.call(doc.getElementsByTagName("outline"));
+    var existingUrls = {};
+    var existingNames = {};
+    Array.prototype.slice.call(document.querySelectorAll("#sources .source-row")).forEach(function (row) {
+      var s = readSourceRow(row);
+      if (s.url) existingUrls[s.url] = true;
+      if (s.name) existingNames[s.name] = true;
+    });
+    var box = $("sources");
+    var added = 0, skipped = 0;
+    outlines.forEach(function (o) {
+      var url = (o.getAttribute("xmlUrl") || o.getAttribute("xmlurl") || "").trim();
+      if (!url) return;
+      if (!/^https?:\/\//i.test(url)) { skipped++; return; }
+      if (existingUrls[url]) { skipped++; return; }
+      var name = (o.getAttribute("text") || o.getAttribute("title") || url).trim();
+      var category = (o.getAttribute("category") || "").trim();
+      if (!category) {
+        var p = o.parentNode;
+        while (p && p.tagName && String(p.tagName).toLowerCase() === "outline") {
+          var ptext = (p.getAttribute("text") || p.getAttribute("title") || "").trim();
+          if (ptext) { category = ptext; break; }
+          p = p.parentNode;
+        }
+      }
+      if (!category) category = "资讯";
+      var baseName = name || url;
+      var n = 2, finalName = baseName;
+      while (existingNames[finalName]) { finalName = baseName + "（" + n + "）"; n++; }
+      existingNames[finalName] = true;
+      existingUrls[url] = true;
+      box.appendChild(sourceRow({ name: finalName, url: url, category: category, limit: 5, enabled: true }));
+      added++;
+    });
+    setStatus($("opml-status"), added
+      ? "已导入 " + added + " 个订阅源" + (skipped ? "（跳过 " + skipped + " 个重复或无效项）" : "") + "，请点「保存并立即更新」生效。"
+      : "没有新增订阅源" + (skipped ? "（" + skipped + " 个重复或无效项被跳过）" : ""), added ? "ok" : "");
+    return added;
+  }
+
+  // ---------- 站内规则管理 ----------
+  function ruleStatsText(rule) {
+    var stats = rule && rule.id && state.rulesStats ? state.rulesStats[rule.id] : null;
+    if (!stats) return "暂无命中统计";
+    var parts = ["命中 " + (stats.total || 0) + " 条"];
+    if (stats.today !== undefined) parts.push("今日 " + stats.today);
+    if (stats.last7 !== undefined) parts.push("近 7 天 " + stats.last7);
+    return parts.join(" · ");
+  }
+
+  function ruleRow(rule) {
+    rule = rule || {};
+    var row = document.createElement("div");
+    row.className = "rule-row";
+    row.setAttribute("data-rule-id", rule.id || "");
+
+    function field(labelText, fieldName, value, placeholder) {
+      var label = document.createElement("label");
+      label.textContent = labelText;
+      var input = document.createElement("input");
+      input.type = "text";
+      input.setAttribute("data-field", fieldName);
+      input.value = value === undefined || value === null ? "" : value;
+      if (placeholder) input.placeholder = placeholder;
+      label.appendChild(input);
+      row.appendChild(label);
+      return input;
+    }
+
+    field("规则名", "name", rule.name || "", "例如 AI 前沿");
+    field("包含词（空格分隔，全部命中）", "include", rule.include || "", "如 开源 AI");
+    field("屏蔽词（任一命中即排除）", "exclude", rule.exclude || "", "如 招聘 广告");
+    field("分类", "category", rule.category || "", "留空 = 全站");
+
+    var enabledLabel = document.createElement("label");
+    enabledLabel.className = "enabled-field";
+    var enabled = document.createElement("input");
+    enabled.type = "checkbox";
+    enabled.setAttribute("data-field", "enabled");
+    enabled.checked = rule.enabled !== false;
+    enabledLabel.appendChild(enabled);
+    enabledLabel.appendChild(document.createTextNode("启用"));
+    row.appendChild(enabledLabel);
+
+    var side = document.createElement("div");
+    side.className = "rule-side";
+    var stats = document.createElement("span");
+    stats.className = "rule-stats";
+    stats.textContent = ruleStatsText(rule);
+    side.appendChild(stats);
+    var del = document.createElement("button");
+    del.type = "button";
+    del.className = "btn small danger";
+    del.textContent = "删除";
+    del.addEventListener("click", function () {
+      if (confirm("删除这条站内规则？保存后生效。")) row.remove();
+    });
+    side.appendChild(del);
+    row.appendChild(side);
+    return row;
+  }
+
+  function renderRules(rules) {
+    var box = $("rules-list");
+    box.innerHTML = "";
+    (rules || []).forEach(function (rule) { box.appendChild(ruleRow(rule)); });
+  }
+
+  async function loadRules() {
+    var status = $("rules-status");
+    var btn = $("btn-rules-refresh");
+    if (!state.token || !state.owner || !state.repo) return;
+    btn.disabled = true;
+    setStatus(status, "正在读取站内规则…");
+    try {
+      var file = await api("GET", repoPath() + "/contents/rules.json?ref=" + encodeURIComponent(state.branch || "main"));
+      state.rulesSha = file && file.sha ? file.sha : null;
+      var data = JSON.parse(b64decode(file.content));
+      var statsData = null;
+      try {
+        var sf = await api("GET", repoPath() + "/contents/docs/rules.json?ref=" + encodeURIComponent(state.branch || "main"));
+        statsData = JSON.parse(b64decode(sf.content));
+      } catch (e) { statsData = null; }
+      state.rulesStats = {};
+      if (statsData && Array.isArray(statsData.rules)) {
+        statsData.rules.forEach(function (r) { if (r && r.id) state.rulesStats[r.id] = r.stats || {}; });
+      }
+      renderRules(data && Array.isArray(data.rules) ? data.rules : []);
+      setStatus(status, "已读取 " + ((data && data.rules) || []).length + " 条规则" + (statsData ? "（含命中统计）" : ""), "ok");
+    } catch (err) {
+      if (err && err.status === 404) {
+        state.rulesStats = {};
+        renderRules([]);
+        setStatus(status, "仓库还没有 rules.json，可添加规则后保存", "");
+      } else {
+        setStatus(status, "读取规则失败：" + err.message + permHint(err.message), "err");
+      }
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  function buildRulesPayload() {
+    var rows = Array.prototype.slice.call(document.querySelectorAll("#rules-list .rule-row"));
+    var rules = [];
+    var usedIds = {};
+    rows.forEach(function (row, i) {
+      function val(name) {
+        var el = row.querySelector('[data-field="' + name + '"]');
+        return el ? el.value.trim() : "";
+      }
+      var name = val("name");
+      if (!name) throw new Error("第 " + (i + 1) + " 条规则：规则名不能为空");
+      var id = row.getAttribute("data-rule-id") || "";
+      if (!id) {
+        var slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 24);
+        id = slug || ("rule-" + Date.now().toString(36) + "-" + i);
+      }
+      var baseId = id, n = 2;
+      while (usedIds[id]) { id = baseId + "-" + n; n++; }
+      usedIds[id] = true;
+      var chk = row.querySelector('[data-field="enabled"]');
+      rules.push({
+        id: id,
+        name: name,
+        include: val("include"),
+        exclude: val("exclude"),
+        category: val("category"),
+        enabled: chk ? !!chk.checked : true
+      });
+    });
+    return { version: 1, updated_at: new Date().toISOString(), rules: rules };
+  }
+
+  async function saveRules() {
+    var el = $("rules-save-status");
+    var btns = [$("btn-save-rules"), $("btn-add-rule"), $("btn-rules-refresh")];
+    var payload;
+    try {
+      payload = buildRulesPayload();
+    } catch (err) {
+      setStatus(el, err.message, "err");
+      return;
+    }
+    btns.forEach(function (b) { b.disabled = true; });
+    try {
+      setStatus(el, "正在提交 rules.json…");
+      try {
+        await commitJsonFile("rules.json", payload, "chore: 后台更新站内规则");
+      } catch (err) {
+        setStatus(el, "提交 rules.json 失败：" + err.message + permHint(err.message), "err");
+        return;
+      }
+      var rows = Array.prototype.slice.call(document.querySelectorAll("#rules-list .rule-row"));
+      rows.forEach(function (row, i) {
+        if (payload.rules[i]) row.setAttribute("data-rule-id", payload.rules[i].id);
+      });
+      setStatus(el, "规则已保存，正在触发重渲染…");
+      try {
+        await triggerWorkflow("maintenance.yml", { task: "render" });
+      } catch (err) {
+        setStatus(el, "规则已提交，但触发重渲染失败：" + err.message + permHint(err.message) + "。可到 Actions 手动运行 Site Maintenance。", "err");
+        return;
+      }
+      setStatus(el, "规则已保存并触发重渲染，约 1 分钟后阅读页生效。", "ok");
+    } catch (err) {
+      setStatus(el, "保存规则失败：" + err.message, "err");
+    } finally {
+      btns.forEach(function (b) { b.disabled = false; });
+    }
+  }
+
+  // ---------- 快捷操作 ----------
+  async function runQuickAction(btn, workflow, inputs, label) {
+    var el = $("actions-status");
+    var all = document.querySelectorAll(".action-btn");
+    for (var i = 0; i < all.length; i++) all[i].disabled = true;
+    setStatus(el, "正在触发「" + label + "」…");
+    try {
+      await triggerWorkflow(workflow, inputs);
+      setStatus(el, "已触发「" + label + "」，可到 GitHub Actions 查看运行进度；GitHub Pages 会自动重建。", "ok");
+    } catch (err) {
+      setStatus(el, "触发「" + label + "」失败：" + err.message + permHint(err.message), "err");
+    } finally {
+      for (var j = 0; j < all.length; j++) all[j].disabled = false;
+    }
   }
 
   async function saveAndRun() {
@@ -1326,10 +1985,10 @@ input::placeholder { color: #bdc1c6; }
       setStatus(el, err.message, "err");
       return;
     }
-    var inputs = row.querySelectorAll("input");
-    var name = inputs[0].value.trim();
-    var url = inputs[1].value.trim();
-    var category = inputs[2].value.trim() || "资讯";
+    var src = readSourceRow(row);
+    var name = src.name;
+    var url = src.url;
+    var category = src.category;
     if (!confirm("确定全量抓取「" + name + "」的全部历史文章？\n\n会先保存当前配置，再触发 GitHub Actions 自动识别 WordPress / RSS / sitemap / 归档页；最多 3000 篇，通常需要 1～5 分钟。")) return;
 
     setBusy(true);
@@ -1374,6 +2033,8 @@ input::placeholder { color: #bdc1c6; }
     $("health-card").hidden = true;
     $("backup-card").hidden = true;
     $("badge-card").hidden = true;
+    $("actions-card").hidden = true;
+    $("rules-card").hidden = true;
     setStatus($("auth-status"), "已清除本机保存的 Token", "ok");
   });
   $("btn-add").addEventListener("click", function () {
@@ -1389,6 +2050,43 @@ input::placeholder { color: #bdc1c6; }
   $("btn-backup-now").addEventListener("click", triggerMonthlyBackup);
   $("btn-badge-refresh").addEventListener("click", loadBadges);
   $("btn-copy-badges").addEventListener("click", copyBadgeMarkdown);
+  $("btn-export-opml").addEventListener("click", exportOpml);
+  $("btn-import-opml").addEventListener("click", function () {
+    var f = $("opml-file");
+    f.value = "";
+    f.click();
+  });
+  $("opml-file").addEventListener("change", function () {
+    var file = $("opml-file").files && $("opml-file").files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        importOpmlText(String(reader.result || ""));
+      } catch (err) {
+        setStatus($("opml-status"), "导入 OPML 失败：" + (err && err.message ? err.message : "文件读取失败"), "err");
+      }
+      $("opml-file").value = "";
+    };
+    reader.onerror = function () {
+      setStatus($("opml-status"), "导入 OPML 失败：无法读取文件", "err");
+      $("opml-file").value = "";
+    };
+    reader.readAsText(file);
+  });
+  $("btn-rules-refresh").addEventListener("click", loadRules);
+  $("btn-save-rules").addEventListener("click", saveRules);
+  $("btn-add-rule").addEventListener("click", function () {
+    var box = $("rules-list");
+    box.appendChild(ruleRow({ name: "", include: "", exclude: "", category: "", enabled: true }));
+    var row = box.lastElementChild;
+    var first = row ? row.querySelector('[data-field="name"]') : null;
+    if (first) first.focus();
+  });
+  $("act-daily").addEventListener("click", function () { runQuickAction(this, "daily.yml", null, "立即抓取"); });
+  $("act-render").addEventListener("click", function () { runQuickAction(this, "maintenance.yml", { task: "render" }, "仅重渲染"); });
+  $("act-search").addEventListener("click", function () { runQuickAction(this, "maintenance.yml", { task: "search" }, "重建搜索索引"); });
+  $("act-watchdog").addEventListener("click", function () { runQuickAction(this, "watchdog.yml", null, "补跑今天"); });
 
   if (state.token) connect();
 })();
