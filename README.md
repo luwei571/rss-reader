@@ -2,6 +2,9 @@
 
 一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每天定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
 
+- 在线地址：<https://luwei571.github.io/rss-reader/>
+- 仓库：<https://github.com/luwei571/rss-reader>
+
 - 风格：Google Reader 式，浅灰背景 + 白色面板 + 左侧订阅源/归档侧栏 + 右侧条目列表
 - 纯文字：不抓取、不展示任何文章配图
 - 版权口径：定位为「个人 RSS 阅读器」，只展示**标题、短摘要（≤140 字）、来源、发布时间、原文链接**，不全文转载，页面带 `noindex`
