@@ -27,9 +27,10 @@
 <body data-root="{{ROOT}}" data-search-ver="{{SEARCH_VER}}" data-today-url="{{TODAY_DATA_URL}}">
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="{{ROOT}}index.html">Reader</a>
-    <span class="brand-sep" aria-hidden="true"></span>
-    <span class="brand-sub">{{SITE_SUBTITLE}}</span>
+    <div class="brand-wrap">
+      <a class="brand" href="{{ROOT}}index.html">Reader<span class="brand-pill">.de</span></a>
+      <span class="brand-sub">{{SITE_SUBTITLE}}</span>
+    </div>
     <div class="topbar-right">
       {{FEED_LINK}}
       <span class="today">{{TODAY_LABEL}}</span>

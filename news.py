@@ -2452,8 +2452,10 @@ def write_feed(config, days) -> None:
 </head>
 <body data-root="../">
 <header class="topbar"><div class="topbar-inner">
-  <a class="brand" href="../index.html">Reader</a><span class="brand-sep" aria-hidden="true"></span>
-  <span class="brand-sub">{esc(site_sub)}</span>
+  <div class="brand-wrap">
+    <a class="brand" href="../index.html">Reader<span class="brand-pill">.de</span></a>
+    <span class="brand-sub">{esc(site_sub)}</span>
+  </div>
   <div class="topbar-right"><a class="top-link" href="../index.html">返回阅读页</a></div>
 </div></header>
 <main class="feed-index-page">
