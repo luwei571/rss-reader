@@ -22,7 +22,10 @@ rss-reader/
 ├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交生成结果
 ├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填
 ├─ .github/workflows/monthly-backup.yml # 每月数据备份发布到 GitHub Releases
+├─ .github/workflows/issue-automation.yml # Issue 自动化入口（推荐源 / 反馈 / 版权分诊）
 ├─ scripts/monthly_backup.py       # 生成月度备份 zip / sha256 / release notes
+├─ scripts/issue_automation.py     # 解析 Issue 表单、校验 RSS、更新 sources.json
+├─ .github/ISSUE_TEMPLATE/         # 推荐源 / 反馈 / 版权表单
 ├─ news.py                         # 抓取 / 自动适配 / 去重 / 渲染主脚本
 ├─ templates/admin.html            # 静态管理后台模板
 ├─ sources.json                  # 站点信息 + RSS 源配置
@@ -132,6 +135,16 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 - 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
 - 页面不设任何内部滚动条，侧栏和列表都随整页滚动，移动端自动变为单列（内容在上、侧栏在下）。
+
+## Issue 自动化入口
+
+仓库公开 Issues 入口，`config.yml` 关闭空白 Issue，只保留下面的表单。提交后 `.github/workflows/issue-automation.yml` 会自动处理：
+
+- **推荐 RSS 源**（标签 `推荐源`，标题 `[推荐源] ...`）：解析表单里的来源名、RSS 地址、分类；校验地址是否为可访问的公网 RSS/Atom、是否与现有来源重复。通过后自动写入 `sources.json`（分类非法时回退为 `资讯`，每期 5 条），提交并推送 `main`，再触发一次 `Daily RSS Digest`，评论校验结果并关闭 Issue，标签改为 `自动化已处理`。重复源直接评论并关闭；校验失败或来源名冲突会评论原因、标记 `需人工处理` 并保持打开。
+- **反馈 / 纠错**（标签 `反馈`，标题 `[反馈] ...`）：选「坏源 / 抓取失败」时用表单里的来源名或链接匹配 `sources.json`，逐个测试并评论诊断结果。全部可正常解析时触发一次 `Daily RSS Digest` 重跑并标记 `已触发重跑`；有源确实抓取失败则标记 `需人工处理`；重复条目、显示异常等其他类型直接标记 `需人工处理`。
+- **版权 / 下架**（标签 `版权`，标题 `[下架] ...`）：只自动评论确认并标记 `需人工处理`，**不会自动删除**任何数据或订阅源，必须由维护者人工核实。
+
+自动化所需权限都来自工作流内置 `GITHUB_TOKEN`（`contents: write`、`issues: write`、`actions: write`），不需要额外 Secret；工作流第一步会确保 `推荐源`、`反馈`、`版权`、`自动化已处理`、`需人工处理`、`已触发重跑` 这几个标签存在。为避免重复处理，已带上上述处理标签的 Issue 不会再次运行（如需重新诊断，由维护者移除标签后重新打开或加回表单标签）。
 
 ## 月度数据备份与 README 徽章（部署说明）
 

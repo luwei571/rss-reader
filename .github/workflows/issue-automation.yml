@@ -1,0 +1,123 @@
+name: Issue Automation
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: issue-automation-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    if: >
+      github.event.issue.state == 'open' &&
+      !contains(github.event.issue.labels.*.name, '自动化已处理') &&
+      !contains(github.event.issue.labels.*.name, '需人工处理') &&
+      !contains(github.event.issue.labels.*.name, '已触发重跑') &&
+      (contains(github.event.issue.labels.*.name, '推荐源') ||
+       contains(github.event.issue.labels.*.name, '反馈') ||
+       contains(github.event.issue.labels.*.name, '版权') ||
+       startsWith(github.event.issue.title, '[推荐源]') ||
+       startsWith(github.event.issue.title, '[反馈]') ||
+       startsWith(github.event.issue.title, '[下架]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Ensure labels exist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create "推荐源" --repo "$GITHUB_REPOSITORY" --color "1d76db" --description "推荐新的 RSS 源" --force >/dev/null 2>&1 || true
+          gh label create "反馈" --repo "$GITHUB_REPOSITORY" --color "d93f0b" --description "反馈 / 纠错" --force >/dev/null 2>&1 || true
+          gh label create "版权" --repo "$GITHUB_REPOSITORY" --color "b60205" --description "版权 / 下架请求" --force >/dev/null 2>&1 || true
+          gh label create "自动化已处理" --repo "$GITHUB_REPOSITORY" --color "0e8a16" --description "Issue 已由自动化处理" --force >/dev/null 2>&1 || true
+          gh label create "需人工处理" --repo "$GITHUB_REPOSITORY" --color "fbca04" --description "需要维护者人工跟进" --force >/dev/null 2>&1 || true
+          gh label create "已触发重跑" --repo "$GITHUB_REPOSITORY" --color "1d76db" --description "已触发 Daily RSS Digest 重跑" --force >/dev/null 2>&1 || true
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Sync latest main before issue triage
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Analyze issue and update sources.json
+        id: analyze
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+        run: python scripts/issue_automation.py
+
+      - name: Commit new source
+        if: steps.analyze.outputs.action == 'added'
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SOURCE_NAME: ${{ steps.analyze.outputs.source_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.json
+          if git diff --cached --quiet; then
+            echo "sources.json 无变化"
+            exit 0
+          fi
+          git commit -m "feat: issue #${ISSUE_NUMBER} 添加订阅源 ${SOURCE_NAME}"
+          for attempt in 1 2 3; do
+            if ! git pull --rebase origin main; then
+              git rebase --abort 2>/dev/null || true
+              echo "拉取远端 main 时出现冲突，请手动查看"
+              exit 1
+            fi
+            if git push; then
+              exit 0
+            fi
+            if [ "$attempt" = "3" ]; then
+              echo "推送多次失败"
+              exit 1
+            fi
+            echo "推送失败，5 秒后重试（${attempt}/3）"
+            sleep 5
+          done
+
+      - name: Trigger daily digest
+        if: steps.analyze.outputs.trigger_daily == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+      - name: Comment, label and close issue
+        if: steps.analyze.outputs.action != 'skip'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ACTION: ${{ steps.analyze.outputs.action }}
+          LABEL: ${{ steps.analyze.outputs.label }}
+          CLOSE_ISSUE: ${{ steps.analyze.outputs.close }}
+        run: |
+          if [ -f issue-comment.md ]; then
+            gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file issue-comment.md
+          fi
+          if [ -n "$LABEL" ]; then
+            gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label "$LABEL"
+          fi
+          if [ "$CLOSE_ISSUE" = "1" ]; then
+            gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason completed
+          fi

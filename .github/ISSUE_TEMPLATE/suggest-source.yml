@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        请提供可用的 RSS / Atom 地址（不是网站首页）。会在本地验证能正常解析后加入 `sources.json`。
+        请提供可用的 RSS / Atom 地址（不是网站首页）。提交后机器人会自动校验：解析成功且不重复时，直接写入 `sources.json` 并触发一次抓取，随后自动关闭本 Issue；校验失败或来源名冲突时会评论原因并标记「需人工处理」。
   - type: input
     id: name
     attributes:
