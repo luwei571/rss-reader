@@ -6,7 +6,79 @@
     <atom:link href="https://reader.sceau.de/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:26:11 +0800</lastBuildDate>
+    <item>
+      <title>潜伏一年多未被发现：Linux 定时任务工具 Anacron 曝出后门，Ubuntu 26.10 桌面版等中招</title>
+      <link>https://www.ithome.com/1/047/772.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/772.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:26:11 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日公开披露 Linux 定时任务工具 Anacron 中存在一处后门，相应后门已潜伏一年多未被发现。 目前，受影响的软件包已经进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版本。其中尤为值得注意的是， Ubuntu 26.10 桌面版默认安装了受影响的 Anacron 软件包 。不过，Debian 13「Trixie」、Ubuntu 26.04 LTS 及更早版本的 Ubuntu 均不受影响。 公开信息显示，Anacron 主要负责在计算机关机期间错过的定时任务，并在系统重新启动后执行。此次后门事件主要影响 Anacron 2.3-46 至 2.3-53 版本，攻击者可以通过构造特殊载荷，使其以 Root 权限执行任意代码。 具体来看，该事件可以追溯至 2025 年 12 月 16 日。当时一份包含恶意代码的补丁被合并进 Anacron 代码库，相应补丁原本声称要解决一个软件问题，并为 Anacron 增加基于加密哈希值的文件完整性验证功能，但后门代码就隐藏在这项新增功能之中。 目前，攻击者原本打算执行什么操作仍不得而知。研究人员使用替代载荷验证了后门的可利用性，但尚…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>OpenAI AI 额度二次重置最迟北京时间明日 8 时落地</title>
+      <link>https://www.ithome.com/1/047/771.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/771.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:24:27 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。 因多次手动为全体用户重置 Codex 使用额度，Tibo 被网友戏称为「重置之神」「掌管额度重置的赛博义父」。他曾在播客中透露，Codex 的重置按钮实际是一个物理实体按钮。 此次重置与 GPT-6.3 Astra 有关。OpenAI 于 2026 年 12 月 11 日发布该旗舰模型；12 月 12 日 Tibo 曾宣布重置用户额度，当天恰逢 OpenAI 成立 11 周年，且当时 GPT-6.3 Astra 提供…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”</title>
+      <link>https://www.ithome.com/1/047/770.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/770.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:20:57 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能赢得市场。” 据悉，两家德国企业还参与了 Humanoid 今年 7 月的 1.52 亿美元 （IT之家注：现汇率约合 10.17 亿元人民币） 融资。舍弗勒计划到 2032 年在各项业务中部署 1000 至 2000 台机器人。 对 Humanoid 而言，舍弗勒集供应商、投资者和客户三重身份于一身，让公司得以 在真实的工作环境中打磨产品 。模拟工业生产流程、搭建专门的训练场地来训练机器人，既费时又费钱，能直接进入运转中的生产线尤为难得。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限</title>
+      <link>https://www.ithome.com/1/047/769.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/769.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:17:23 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 PlayStation Portal 上运行，用户也能够安装任意 Android 应用，不过目前这些修改无法在设备重启后保留。根据其说法，目前能够持续保留的是 ADB 功能，用户可以通过电脑对设备进行控制。 对于大多数 PlayStation Portal 用户而言，目前还无法直接利用这些成果实现设备破解。一直停留在旧版固件也存在一定风险，索尼提醒用户，跳过系统更新可能使设备面临安全风险，甚至导致其无法连接在线服务。 索尼此前也曾修复过类似漏洞。2024 年，安全研究人员曾利用相关漏洞，通过 PSP 模拟器在 PlayStation Portal 上运行《侠盗猎车手：自由城故事》。不过，索尼随后在系统软件 2.06 版本中修复了这一漏洞。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车</title>
+      <link>https://www.huxiu.com/article/4917134.html?f=rss</link>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917134.html?f=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 07:11:36 +0800</pubDate>
+      <description>本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2017年8月号，《汽车商业评论》做过一期封面故事，叫《杀死传统汽车》。 这篇长达6万字的文章用了相当大的篇幅来论证，未来人们为什么没有必要再购买汽车了。 九年后的12月23日，一个美国人在自家门口收到了他向特斯拉购买的一辆无人驾驶出租车。 这是特斯拉首批交付给个人的Cybercab中的一辆。两个座位，没有方向盘和制动踏板，售价29990美元，每月还要另外缴纳299美元的自动驾驶订阅费。 特斯拉既然已经自己经营无人驾驶出租车了，为什么还要把这样的汽车卖给个人？ 买车的这个美国人叫马特·霍尔姆（Matt Holm），是得克萨斯州奥斯汀的一位房地产经纪人，也是当地特斯拉车主俱乐部的创始人兼主席。此前，他已经买过9辆特斯拉汽车。 今年11月，特斯拉开始接受个人购买Cybercab的预订，只有受邀者才有资格购买。 这次交付多少还有点儿戏的成分。 2024年10月，马斯克发布Cybercab的时候，美国科技博主马奎斯·布朗利（Marques Brownlee，网名MKBHD）曾经打赌，如果特斯拉能够在2027年之前以不超过3万美元的价格把这样一辆没有方向盘的汽车交付给普通消费者，他就当着观众的面把自己的头发剃光。 特斯拉赶在12月23日交了车，售价比3万美元低了10美元。马斯克在12月初举行的年度股东大会上也不讳言，…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
+    </item>
+    <item>
+      <title>粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道</title>
+      <link>https://www.ithome.com/1/047/768.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/768.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:07:43 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可以通过赢得比赛收集积木、组装专属赛车的玩法，仍然吸引了一批忠实玩家。 事实上，许多游戏在正式发售时都无法完整实现最初规划的全部内容，而早在上世纪 90 年代，就有玩家对《Lego Racers》的最终对决设计感到疑惑：游戏封面重点宣传的最终对手 Rocket Racer，最终却只出现在一条赛道中。 对此，Navigator Sharp 在 Reddit 上表示，原版开发团队实际上曾计划加入名为 Time Twisters 的主题，并希望以此串联游戏中的全部内容。他认为，能够帮助游戏补回部分最初构想，是一件令人欣慰的事。后续其将为游戏推出更多赛道。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>安踏去NBA抢人</title>
+      <link>https://www.huxiu.com/article/4917133.html?f=rss</link>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917133.html?f=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 07:06:48 +0800</pubDate>
+      <description>本文来自微信公众号： 涌流商业 ，作者：林耕 12月17日，费城76人队的杰伦·布朗伤愈复出。眼尖的球迷发现，他换了一双鞋。 一双黑色的安踏篮球鞋。 布朗换鞋引起关注，是因为他自己就是一家运动鞋公司的老板。 两年前，为了创办这家公司，布朗放弃了超过5000万美元的球鞋代言机会。 一周后，安踏和布朗公布了合作计划。 布朗将出任安踏篮球首席创新官（Chief Innovation Officer）。安踏帮他研发、生产运动鞋，把他的个人品牌741卖到世界各地。 布朗保留741的全部所有权和知识产权。 双方还在敲定正式协议，预计2027年年中推出首批合作产品。 布朗是安踏篮球近三年来迎来的第二位NBA高管。 2023年7月，安踏签下了刚刚与耐克分手的凯里·欧文，给了他一个首席创意官（Chief Creative Officer）的职位。 NBA总冠军卖鞋 2016年，19岁的布朗以探花身份进入NBA，加盟波士顿凯尔特人队。他的第一份球鞋代言合同来自阿迪达斯。 2021年，合同到期。此后一段时间，布朗经常穿着其他球星的签名鞋打比赛，尤其喜欢耐克的科比系列。他用胶带把鞋子上的品牌标志遮起来，有时还会在鞋面上画些自己设计的图案。 2022年，布朗成为第一位签约美国说唱歌手坎耶·韦斯特旗下经纪公司Donda Sports的NBA球员。 当时，韦斯特与阿迪达斯合作的Yeezy系列运动鞋风靡全球。布朗…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
+    </item>
+    <item>
+      <title>马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型</title>
+      <link>https://www.ithome.com/1/047/767.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/767.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 06:59:49 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。 推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。 普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
     <item>
       <title>当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化</title>
       <link>https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article</link>
@@ -15,6 +87,15 @@
       <description>点击</description>
       <category>开发者</category>
       <source>InfoQ 中文</source>
+    </item>
+    <item>
+      <title>写在言泉输入法项目启动一周年 续</title>
+      <link>https://nicrosoft.net/blog/2355/</link>
+      <guid isPermaLink="true">https://nicrosoft.net/blog/2355/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:58:13 +0800</pubDate>
+      <description>上一篇《写在言泉输入法项目启动一周年》里，我写了这一年来 Vibe Coding 的感受，也谈了 AI 能力的 […]</description>
+      <category>资讯</category>
+      <source>农码生涯</source>
     </item>
     <item>
       <title>37 万人每天用 Quick，亚马逊真的变快了吗？</title>
@@ -44,6 +125,24 @@
       <source>InfoQ 中文</source>
     </item>
     <item>
+      <title>上海最大的贸易伙伴，换人了</title>
+      <link>https://www.huxiu.com/article/4917131.html?f=rss</link>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917131.html?f=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 00:36:09 +0800</pubDate>
+      <description>本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，上海与东盟之间多做了2237.9亿元的生意，相当于同期上海全部外贸增量的28.4%。 东南亚究竟从哪里接下了这么多订单？ 拆开上海海关的进出口数据，会发现一个容易被忽略的事实。 今年前三季度，在上海与东盟新增的贸易额中，上海人买回来的商品，贡献比卖出去的还要大。 01德国人的工厂，做起了东南亚的生意 威图成立于1961年，总部位于德国黑博恩，是全球工业机柜和配电设备领域的重要制造商。 普通消费者很少接触这家公司的产品。走进一家汽车工厂、一座数据中心，或者一间工业配电室，就有机会见到它生产的机柜。 这些看起来平平无奇的金属柜子，里面安装着各种工业控制器、配电组件、服务器和电子设备。根据使用环境的…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
+    </item>
+    <item>
+      <title>A厂“焚书”记</title>
+      <link>https://www.huxiu.com/article/4917130.html?f=rss</link>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917130.html?f=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 00:29:47 +0800</pubDate>
+      <description>本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着Anthropic收书85万公斤挂上微博热搜第一，这家做出Claude的公司两年间在东亚买书的事，才被卖书人和普罗大众看清楚。 一方面，卖了两年的书，大多数卖家到此刻才知道买家是谁。韩国出版文化协会此前公布的调查显示，121家出版社有28家接过陌生客户的大宗订单，其中有22家发了货，而当时猜到对方要拿去训练AI的只有8家，有人甚至以为是在给图书馆供货。 另一方面，人们对Anthropic表面道德说教、实则道貌岸然的观感进一步加剧。不论国内还是国外，对这家AI大厂心生厌恶的人群不在少数。 韩国的出版社该不该拒单，日本的批发商算不算失职，这些问题在851吨被“蒸馏”的人类知识精华面前，已经显得没那么重要。 真正要紧的是，Anthropic表面高举反蒸馏、闭源、安全限制的大旗，干的却似是偷鸡摸狗的勾当。就比如这批85万公斤图书到达美国之后的去向是，书脊被切掉，书页送进扫描仪，纸张则由回收公司当垃圾收走。 Anthropic为何要坚持这么做？ 先谈授权，后按吨买 网友们给Anthropic此类行为取了一个恰当的比喻，即现代版“焚书”，而这件事要从一个人说起。 2024年2月，Anthropic请来汤姆·特维，他在谷歌负责过图书扫描项目的对外合作，A厂交给他的任务是在尽量少惹法律和商业麻烦的前提下，拿到全世界所有的图书。 特维最先去找大型出版…</description>
+      <category>商业科技</category>
+      <source>虎嗅</source>
+    </item>
+    <item>
       <title>世界第一大港，开始用飞机运汽车了？</title>
       <link>https://www.huxiu.com/article/4917129.html?f=rss</link>
       <guid isPermaLink="true">https://www.huxiu.com/article/4917129.html?f=rss</guid>
@@ -69,6 +168,15 @@
       <description>&quot;We look for companies that history books will be written about, like a Tesla or a SpaceX,&quot; said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.</description>
       <category>商业科技</category>
       <source>钛媒体</source>
+    </item>
+    <item>
+      <title>好奇号漫游车创造火星表面运行时长记录</title>
+      <link>https://www.solidot.org/story?sid=86259</link>
+      <guid isPermaLink="true">https://www.solidot.org/story?sid=86259</guid>
+      <pubDate>Sat, 26 Dec 2026 00:09:56 +0800</pubDate>
+      <description>本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>终于把奔驰宝马们熬便宜了</title>
@@ -438,114 +546,6 @@
       <description>IT之家 12 月 25 日消息，长鑫科技今日公告，公司于 2026 年 12 月 25 日通过集中竞价交易方式 首次回购股份 1352.04 万股 ，占总股本比例 0.02%，回购成交最高价 37.41 元 / 股，最低价 36.53 元 / 股， 支付资金总额约 5 亿元 （不含交易费用）。 IT之家获悉，本次回购股份用于减少注册资本、员工持股计划或股权激励及维护公司价值及股东权益。 据悉，长鑫科技三季度（2026 年 7 月～2026 年 9 月）营业总收入 1187.14 亿元，同比增长 613.18%，环比增长 19.3%；毛利润 1062.85 亿元，毛利率 89.53%；归母净利润 544.35 亿元，同比扭亏为盈，环比增长 3.01%。 相关阅读： 《 长鑫科技等入列，科创 50 调样正式生效 》 《 长鑫科技：已与多家头部客户协商长期供货协议 》 《 上市满三个月，长鑫科技正式被纳入上证指数位列第一大权重股 》</description>
       <category>国内科技</category>
       <source>IT之家</source>
-    </item>
-    <item>
-      <title>拆解理想L9、对标问界M9：奔驰大电池混动新车，要对齐“中国速度”？</title>
-      <link>https://www.leikeji.com/article/81389</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81389</guid>
-      <pubDate>Fri, 25 Dec 2026 20:09:25 +0800</pubDate>
-      <description>中国团队主导，救不了奔驰。</description>
-      <category>国内科技</category>
-      <source>雷科技</source>
-    </item>
-    <item>
-      <title>科学家研发自供电纱布：无需电池也能促进伤口愈合，小鼠伤口再上皮化时间由 14 天缩短至 8 天</title>
-      <link>https://www.ithome.com/1/047/728.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/728.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 20:02:34 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，美国威斯康星大学麦迪逊分校研究团队联合开发出一种新型电刺激纱布。这种纱布能够将人体呼吸、心跳和肌肉运动产生的微小机械形变转化为电信号，在不使用电池或外接电源的情况下，为伤口提供持续电刺激。 在动物实验中，使用这种新型纱布后，伤口表皮再生速度明显加快，约 8 天即可完成再上皮化，而使用普通棉纱布的对照组则需要约 14 天。 这项研究由威斯康星大学麦迪逊分校材料科学与工程教授王旭东（Xudong Wang）、外科副教授 Angela Gibson，以及科罗拉多大学丹佛分校安舒茨医学院生物医学工程教授 Kristyn Masters 等人参与完成，研究成果于 12 月 9 日发表在《Science Advances》上。 研究团队希望开发一种能够保留传统棉纱布舒适性、透气性和吸湿能力，同时具备主动促进伤口愈合功能的敷料。 与部分需要外部电源或复杂设备的电刺激治疗方案不同，这种纱布可以直接包裹伤口，并利用人体自身运动产生电能。 在材料方面，研究人员以具有压电效应的聚偏二氟乙烯（PVDF）为基础材料。这种生物相容性聚合物在弯曲、扭转或拉伸时能够产生电荷。研究团队通过加入多巴胺盐酸盐、1,3-二氨基丙烷交联剂和聚丙烯酸等材料，改善纤维的压电性能、机械强度和亲水性，随后将复合材料加工成细纱并编织成薄型纱布。 实验结果显示，这种压电纱布在机械强度、柔韧性和吸水能力…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>什么样的辅助驾驶，才值得付费？</title>
-      <link>https://www.ifanr.com/1704616?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <guid isPermaLink="true">https://www.ifanr.com/1704616?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <pubDate>Fri, 25 Dec 2026 19:58:42 +0800</pubDate>
-      <description>辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <category>国内科技</category>
-      <source>爱范儿</source>
-    </item>
-    <item>
-      <title>可灵/Seedance/HappyWan/PixV谁是真王？烧光万元Token我把视频模型测爆了</title>
-      <link>https://www.leikeji.com/article/81375</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81375</guid>
-      <pubDate>Fri, 25 Dec 2026 19:56:42 +0800</pubDate>
-      <description>能够按照创作者的想法完成一段真正连贯的视频越来越重要。</description>
-      <category>国内科技</category>
-      <source>雷科技</source>
-    </item>
-    <item>
-      <title>又一家70亿美金独角兽，给AI做搜索，一门被低估的超级生意</title>
-      <link>https://www.huxiu.com/article/4917052.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917052.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 19:19:03 +0800</pubDate>
-      <description>本文来自微信公众号： 硅基观察Pro ，作者：硅基君，原文标题：《又一家70亿美金独角兽！给AI做搜索，一门被低估的超级生意》 第一波AI搜索创业还没能颠覆Google，第二波已经有人赚到大钱了。 12月9日，美国AI搜索公司Exa宣布完成5亿美元D轮融资，由Menlo Ventures领投，老虎环球、TCV等机构跟投。 算上此前的英伟达、Lightspeed、Benchmark和a16z，硅谷最顶级的一批投资机构，几乎轮流投了个遍。 去年9月，Exa的估值还只有7亿美元，今年5月涨到22亿美元，如今又涨到了70亿美元。短短15个月，估值翻了10倍。 更夸张的是它的业绩表现。 今年10月，Exa宣布年化收入突破1亿美元，过去三年收入每年增长接近10倍。而据其最新一轮领投方Menlo Ventures透露，在跨过这一收入门槛时，Exa能够独立承担销售任务的成熟销售代表还不到10人。 Exa的生意说起来也很简单，给AI提供搜索服务，每搜索1000次，收取几美元的费用。 支撑这门生意的，是一个过去几年被严重低估的市场需求。 AI可能会成为人类历史上最重度的搜索引擎用户。Exa联合创始人兼CEO Will Bryk甚至预测，到2030年，全球AI Agent的搜索量将达到人类的1000倍。 过去二十多年，Google靠满足几十亿人类的搜索需求，缔造了一家数万亿美元的科技巨头。 如今，随着越…</description>
-      <category>商业科技</category>
-      <source>虎嗅</source>
-    </item>
-    <item>
-      <title>十年后：柯洁再谈AI，樊麾蒸馏了自己</title>
-      <link>https://www.huxiu.com/article/4917051.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917051.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 19:16:25 +0800</pubDate>
-      <description>本文来自微信公众号： 经济观察报 ，作者：李佩珊 姜白原，原文标题：《十年后：柯洁再谈AI，樊麾蒸馏了自己｜我和我的AI搭子》 “其实说李世石，也就说柯洁。”谈起这两位棋手这些年的经历，樊麾用了一组看似矛盾的评价：“幸运儿，也是受害者。” 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业的运转，也改变着普通人的工作与生活。《经济观察报》本年度的年终特刊，以40多位人物与其“AI搭子”的故事，呈现AI进入中国经济与社会现实的真实切面。 “最近看到很多人因为AI（人工智能）的发展速度而感到焦虑，我很理解这种感受，我应该算是比较早经历AI冲击的一批人。” 12月24日，围棋世界冠军柯洁在微博上发了一篇久违的长文，题目叫《AI时代的一些思考》。 在乌镇以0∶3输给AlphaGo的那一年，柯洁才19岁。2027年5月，就是那场人机大战的十周年了。 柯洁后来回忆，第三盘棋下到中盘，他知道自己赢不了了，跑出对局室，找了个没人的角落哭了起来。有人赶过来，拍着他的肩膀说：“我们都是职业棋手，输给AI的感觉我们都懂，没关系的。” 拍他肩膀的人叫樊麾。当时他虽已加入AlphaGo团队，但和柯洁一样，也亲历过输给机器的滋味——他是第一个输给AlphaGo的职业棋手。 人机大战的时间再往前推一年。樊麾在2026年出版的新书《神之一手》中，记下了更早的一幕： 2016年3月，首尔。AlphaGo…</description>
-      <category>商业科技</category>
-      <source>虎嗅</source>
-    </item>
-    <item>
-      <title>女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励</title>
-      <link>https://www.ithome.com/1/047/681.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/681.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 19:13:48 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。 这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了现实生活中，让情侣可以像游戏角色一样发布任务并奖励对方。 这名女子名叫 Jess Yin，曾在投资银行工作，目前是一名内容创作者。她本人此前从未玩过《GTA》系列游戏，但男友是这款游戏的忠实玩家。 《GTA6》推出后，游戏中杰森为露西亚买花、买菜、维修房屋等日常任务引发网友讨论。玩家完成这些任务后，还能获得爱心奖励。不少网友调侃，这款游戏简直是在教男人如何成为一名好男友；但也有部分玩家认为杰森付出大于回报而愤愤不平。 受到游戏启发，Jess Yin 决定开发一款类似的现实版“任务”App。她使用 Claude 和 Codex 两款工具，仅用两天时间便完成了首个版本的开发。 在这款应用中，用户可以通过搜索地址或在地图上标记地点创建任务，自定义任务内容，并选择跑腿、美食、约会等任务类型，还能设置 1 至 3 颗爱心作为奖励。 创建完任务后，用户只需将生成的链接分享给另一半，对方就能查看任务内容和指定地点，按照任务要求完成相应事项。Jess Yin 已经通过这款应用让男友帮忙购…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>进商场、占C位，这届东北菜又行了？</title>
-      <link>https://www.huxiu.com/article/4917049.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917049.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 19:13:40 +0800</pubDate>
-      <description>本文来自微信公众号： 餐企老板内参 ，作者：翟彬 过去两年，餐饮圈最火的话题之一就是“地方菜崛起”，云贵菜、江西菜、台州菜、宁波菜、湖北菜、广西菜、福建菜等一大批地方菜犹如走马灯轮番登场，各个菜系的区域王也纷纷从地方走向全国。 而如今，这场地方菜的大戏又增加了一个主角，那就是——“东北菜”： 来自沈阳的「黑马小灶」在过去的半年里连开20家店，门店总数突破了70家，最重要的是其40%的门店都开在了超一线城市——北京； 另一个来自东北的品牌「小黑土」也加大了拓店的速度，半年内连开12家店，不但在天津、郑州等城市成为当地的“排队王”，而且还把市场拓展到了佛山、东莞等南方城市； 今年9月，米其林必比登、非遗东北菜品牌「奉天小馆」的广州首店开业，并很快登上大众点评热门榜的第一名； 来自北京的东北菜代表「金掌勺」在攻略北方市场多年后，终于在今年3月“下江南”，先后在苏州、南京两地连开三店； 就在“北菜南下”的同时，来自上海的东北菜品牌「关东小磨」也完成了“反向输出”，10月份其华北首店正式落子在北京龙湖长楹天街西区4层。 不管是“南下”，还是“北上”，东北菜的加速扩张已是不争的事实。 数据似乎更能说明问题。 根据抖音平台显示，近半年来，东北菜的抖音团购销售额同比增长62%，1-8月东北菜的GMV已超过云贵菜和徽菜，排名第六。另外东北菜在全国范围内的接受度也得到了明显的提升，在异省团购排名前五的…</description>
-      <category>商业科技</category>
-      <source>虎嗅</source>
-    </item>
-    <item>
-      <title>彻底反转，韩国生育率暴涨</title>
-      <link>https://www.huxiu.com/article/4917047.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917047.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 19:10:19 +0800</pubDate>
-      <description>本文来自微信公众号： 格隆 ，作者：万连山，原文标题：《彻底反转！韩国生育率暴涨》 数据支持|勾股大数据（www.gogudata.com） 今年5月份，曾有一条新闻刷屏：韩国的出生人口，居然反弹了。 一季度的综合生育率回升到0.93，创7年新高。 当时，大多数人都觉得这不过是昙花一现。 毕竟，同在最压抑的东亚，大家都跌的好好的，凭什么就你能反弹？ 这不合理。 但最新数据打脸了。 12月23日，韩国国家数据处公布，今年10月，全国出生人口24417人，同比增长11%，连续28个月实现同比增长。 前10个月，出生人口243312人，同比增长13.9%。 创1981年有统计以来，也就是近45年最高记录。 所有质疑的人都该闭嘴了，今年韩国摘掉“生育率全球最低”的帽子已成定局。 所有人都不看好它，偏偏它最争气。 作为东亚先遣服，韩国的做法一定是值得学习的。 人口问题并非无解。 01 疯狂撒币 直到目前，依然有不少人固执地认为，韩国这波出生率反弹，不过是人口基数的红利。 表面上面，没毛病。 当前30-34岁黄金育龄的女性，对应的是韩国1990-1995年小婴儿潮出生的那代人，纯粹是由于这几年进入生育结婚期的人口基数变大了。 从趋势来看，总体依然是下降的。 没救的。 怎么说呢，这是典型的刻舟求剑。 只靠婴儿潮的基数就能实现生育反弹？我们这边怎么没这回事呢？ 按这种说法，曾经在战争中失去大量青壮…</description>
-      <category>商业科技</category>
-      <source>虎嗅</source>
-    </item>
-    <item>
-      <title>一杯苹果糖，和奶茶店员追不上的菜单</title>
-      <link>https://www.huxiu.com/article/4917044.html?f=rss</link>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917044.html?f=rss</guid>
-      <pubDate>Fri, 25 Dec 2026 19:08:37 +0800</pubDate>
-      <description>本文来自微信公众号： 镜相工作室 ，编辑：吴述之，作者：镜相作者 叶雨桐没想到，自己在奶茶店上班，还能发现熬糖的天赋。 12月5日，对着手机里的一段教学视频和一张配料表，她第一次尝试制作苹果糖，就成功了。她把“手艺”教给同事。同事和她开玩笑，往后可以自己出去卖糖葫芦了，一串卖12块钱。 第二天，苹果糖在门店正式上架。上早班的两名同事守着一口新买的锅，还是把锅底熬糊了一大块。那口糊锅一直被留在店里。直到几天前，公司派人来检查，发现了这口糊锅。他们给它拍了张照片，门店因此被扣了分。 叶雨桐是书亦烧仙草的一名店员。今年8月入职时，她还以为这份工作就是做做奶茶。此后的四个月里，她陆续学会了做豆花、调黑芝麻糊。到了12月，又轮到了熬糖。 ●叶雨桐制作苹果糖过程中。图源：受访者 12月12日，“网友喊话茶百道下架苹果糖”登上微博热搜。熬糖、裹糖、切苹果，以及随之而来的烫伤风险，让一些消费者开始心疼起了奶茶店员。 “苹果糖”引发的讨论背后，是近年茶饮品牌们的上新热潮。从固体杨枝甘露、白糯米奶冰，到奶皮子糖葫芦、苹果糖，一些要去甜品店、街边小摊才能吃到的东西，在一家奶茶店里就能买到了。 过去，上新一款饮品，或许只需要记住茶底与果酱的搭配与分量；如今，伴随一款新品一起到店的，可能还有一台冰沙机、一个电磁炉、一口锅，和一门需要在几天之内学会的新手艺。 在这场围绕甜蜜展开的竞争里，最先尝到苦头的，是站在…</description>
-      <category>商业科技</category>
-      <source>虎嗅</source>
-    </item>
-    <item>
-      <title>FSD正开向全球，谁来给中国的智驾定价？</title>
-      <link>https://www.tmtpost.com/8253250.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8253250.html</guid>
-      <pubDate>Fri, 25 Dec 2026 19:07:10 +0800</pubDate>
-      <description>卡住FSD在中国普及的，不只是价格。</description>
-      <category>商业科技</category>
-      <source>钛媒体</source>
-    </item>
-    <item>
-      <title>当算力成为生息资产，国银金租盯上了AI产业的另一门生意</title>
-      <link>https://www.tmtpost.com/8252822.html</link>
-      <guid isPermaLink="true">https://www.tmtpost.com/8252822.html</guid>
-      <pubDate>Fri, 25 Dec 2026 19:07:08 +0800</pubDate>
-      <description>当算力成为生息资产，国银金租盯上了AI产业的另一门生意</description>
-      <category>商业科技</category>
-      <source>钛媒体</source>
     </item>
   </channel>
 </rss>

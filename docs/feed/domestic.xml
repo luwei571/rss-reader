@@ -6,7 +6,70 @@
     <atom:link href="https://reader.sceau.de/feed/domestic.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重 · 分类：国内科技</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:25:32 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:26:11 +0800</lastBuildDate>
+    <item>
+      <title>潜伏一年多未被发现：Linux 定时任务工具 Anacron 曝出后门，Ubuntu 26.10 桌面版等中招</title>
+      <link>https://www.ithome.com/1/047/772.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/772.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:26:11 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日公开披露 Linux 定时任务工具 Anacron 中存在一处后门，相应后门已潜伏一年多未被发现。 目前，受影响的软件包已经进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版本。其中尤为值得注意的是， Ubuntu 26.10 桌面版默认安装了受影响的 Anacron 软件包 。不过，Debian 13「Trixie」、Ubuntu 26.04 LTS 及更早版本的 Ubuntu 均不受影响。 公开信息显示，Anacron 主要负责在计算机关机期间错过的定时任务，并在系统重新启动后执行。此次后门事件主要影响 Anacron 2.3-46 至 2.3-53 版本，攻击者可以通过构造特殊载荷，使其以 Root 权限执行任意代码。 具体来看，该事件可以追溯至 2025 年 12 月 16 日。当时一份包含恶意代码的补丁被合并进 Anacron 代码库，相应补丁原本声称要解决一个软件问题，并为 Anacron 增加基于加密哈希值的文件完整性验证功能，但后门代码就隐藏在这项新增功能之中。 目前，攻击者原本打算执行什么操作仍不得而知。研究人员使用替代载荷验证了后门的可利用性，但尚…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>OpenAI AI 额度二次重置最迟北京时间明日 8 时落地</title>
+      <link>https://www.ithome.com/1/047/771.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/771.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:24:27 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。 因多次手动为全体用户重置 Codex 使用额度，Tibo 被网友戏称为「重置之神」「掌管额度重置的赛博义父」。他曾在播客中透露，Codex 的重置按钮实际是一个物理实体按钮。 此次重置与 GPT-6.3 Astra 有关。OpenAI 于 2026 年 12 月 11 日发布该旗舰模型；12 月 12 日 Tibo 曾宣布重置用户额度，当天恰逢 OpenAI 成立 11 周年，且当时 GPT-6.3 Astra 提供…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”</title>
+      <link>https://www.ithome.com/1/047/770.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/770.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:20:57 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能赢得市场。” 据悉，两家德国企业还参与了 Humanoid 今年 7 月的 1.52 亿美元 （IT之家注：现汇率约合 10.17 亿元人民币） 融资。舍弗勒计划到 2032 年在各项业务中部署 1000 至 2000 台机器人。 对 Humanoid 而言，舍弗勒集供应商、投资者和客户三重身份于一身，让公司得以 在真实的工作环境中打磨产品 。模拟工业生产流程、搭建专门的训练场地来训练机器人，既费时又费钱，能直接进入运转中的生产线尤为难得。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限</title>
+      <link>https://www.ithome.com/1/047/769.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/769.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:17:23 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 PlayStation Portal 上运行，用户也能够安装任意 Android 应用，不过目前这些修改无法在设备重启后保留。根据其说法，目前能够持续保留的是 ADB 功能，用户可以通过电脑对设备进行控制。 对于大多数 PlayStation Portal 用户而言，目前还无法直接利用这些成果实现设备破解。一直停留在旧版固件也存在一定风险，索尼提醒用户，跳过系统更新可能使设备面临安全风险，甚至导致其无法连接在线服务。 索尼此前也曾修复过类似漏洞。2024 年，安全研究人员曾利用相关漏洞，通过 PSP 模拟器在 PlayStation Portal 上运行《侠盗猎车手：自由城故事》。不过，索尼随后在系统软件 2.06 版本中修复了这一漏洞。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道</title>
+      <link>https://www.ithome.com/1/047/768.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/768.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 07:07:43 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可以通过赢得比赛收集积木、组装专属赛车的玩法，仍然吸引了一批忠实玩家。 事实上，许多游戏在正式发售时都无法完整实现最初规划的全部内容，而早在上世纪 90 年代，就有玩家对《Lego Racers》的最终对决设计感到疑惑：游戏封面重点宣传的最终对手 Rocket Racer，最终却只出现在一条赛道中。 对此，Navigator Sharp 在 Reddit 上表示，原版开发团队实际上曾计划加入名为 Time Twisters 的主题，并希望以此串联游戏中的全部内容。他认为，能够帮助游戏补回部分最初构想，是一件令人欣慰的事。后续其将为游戏推出更多赛道。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型</title>
+      <link>https://www.ithome.com/1/047/767.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/767.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 06:59:49 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。 推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。 普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>好奇号漫游车创造火星表面运行时长记录</title>
+      <link>https://www.solidot.org/story?sid=86259</link>
+      <guid isPermaLink="true">https://www.solidot.org/story?sid=86259</guid>
+      <pubDate>Sat, 26 Dec 2026 00:09:56 +0800</pubDate>
+      <description>本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
+    </item>
     <item>
       <title>AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</title>
       <link>https://www.ithome.com/1/047/762.htm</link>
@@ -483,69 +546,6 @@
       <description>IT之家 12 月 25 日消息，腾讯宣布为 QQ 闪传功能新增“共享模式”，支持多人通过同一条链接上传、分享照片和视频，可提升多人共享照片效率。 据 QQ 介绍，用户创建闪传文件并开启共享模式后，将链接分享至群聊，同行好友即可上传各自拍摄的照片和视频，无需逐一发送。用户还可以按上传者筛选照片，快速找到好友拍摄的内容。 公开信息显示，QQ 闪传是腾讯 QQ 推出的一款跨平台文件传输工具，支持通过链接、二维码等方式分享文件，双方无需互加好友。该功能支持单个文件最大 10GB、照片视频原画质传输，同时支持手机、电脑等多端互传。此前，QQ 闪传还上线了微信小程序，用户可以直接在微信内接收、下载大文件，无需额外安装应用。</description>
       <category>国内科技</category>
       <source>IT之家</source>
-    </item>
-    <item>
-      <title>日本政府数字厅系统遭黑客非法访问，约 30 万人个人信息面临泄露风险</title>
-      <link>https://www.ithome.com/1/047/422.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/422.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:49:34 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据《朝日新闻》报道，日本数字大臣古川俊治 25 日在内阁会议后的记者会上通报，该国行政服务线上平台“Mynaportal”及其关联系统遭到黑客非法访问，约 30 万人的个人信息也将存在泄露风险，其中部分信息 包含个人编号（IT之家注：My Number，功能与国内身份证号码类似） 。 此次遭到攻击的系统包括 Mynaportal 提供的电子服务，以及“法人设立等一站式服务”。泄露信息涉及约 30 万人，包括 姓名、住址等 ；其中，1.1 万人的金融机构账户信息和 9000 人的个人编号也有遭到泄露的可能。 日本数字厅将逐一确认可能受到影响的人员，并陆续发出通知。目前尚未发现二次损害。 日本数字厅曾于 22 日宣布，发现非法访问后，已切断相关系统与外部的通信，并暂停服务。受此影响，用户暂时无法在线办理住址变更手续，也无法在线申请护照。数字厅计划争取在明年 1 月尽早恢复服务。</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>《GTA 6》制作人详谈设计理念：第五章豪华安全屋实为“枷锁”、罪恶城并非杰森露西亚归宿</title>
-      <link>https://www.ithome.com/1/047/420.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/420.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:47:49 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Rockstar North 联合工作室负责人 Rob Nelson 近日接受外媒 VGC 采访，畅谈《GTA 6》的音乐、播客、角色关系系统、多结局设计，以及《GTA 4》经典角色尼科・贝利奇（Niko Bellic）的回归等情节。 Nelson 表示，授权音乐一直是《GTA》系列的重要组成部分，只要现实人物能够自然地融入游戏世界，不会让玩家感到突兀或违和，开发团队就愿意让现实中的人物进入到游戏中。例如美国说唱歌手 Sexyy Red 便亲自以真实身份出现在《GTA 6》的一项后期任务中。 相比音乐，游戏中的播客内容可能更加值得关注。Nelson 表示，播客已经成为当代文化的重要组成部分，开发团队一直希望让玩家能够通过耳机收听播客，例如在健身或步行时继续收听相关节目，最终《GTA 6》成功实现了这一特性，玩家可以根据自己的兴趣选择是否参与其中。 采访随后谈到了游戏第四章的剧情安排。在经历重要任务“Cartel Heist”后，由于此前一次卧底行动出现问题，杰森（Jason）和露西亚（Lucia）被迫分开。此前两人已经共同经历了较长一段剧情，因此这种安排让部分玩家感到不满。VGC 表示，自己初次游玩时就希望两名主角能够尽可能保持同行，因此对开发团队再次拆分两人的决定感到失望。 对此，Nelson 回应称，开发团队确实担心玩家会产生类似反应，但这也是…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光</title>
-      <link>https://www.ithome.com/1/047/419.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/419.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:33:25 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，科技媒体 Android Authority 于 12 月 23 日发布博文，在分析安卓 18 系统后， 发现了“双机共号”功能 Fast Switch 的更多细节。 针对苹果的 iPhone Handoff 功能，谷歌也在为自家安卓系统开发“双机共号”功能，上线后预估名为 Android Fast Switch，目标让用户在两部手机之间共用同一个手机号码，并能在设备间顺畅切换。 IT之家曾于今年 9 月报道， 苹果公司推出 iPhone Handoff ，主要依赖运营商的 eSIM 支持，无需实体 SIM 卡，让两部 iPhone 共享同一个手机号。首批仅支持美国 T-Mobile 与德国电信（Verizon 和 EE 后续支持）， T-Mobile 收费为每月 5 美元 。 而本次从安卓 18 系统中挖掘的代码，进一步说明了该功能在通话、短信和移动网络方面的处理方式。 根据代码描述，如果用户在 A 手机上尝试拨号，且 B 手机正使用该号码，系统会弹出提示，告诉用户该号码目前在其他设备上激活占用。相关字符串还显示，用户只需锁定并重新解锁当前设备，就能把移动服务切回 A 手机。 代码里还出现了“激活”、“被动”和“不可用”三种订阅状态的引用。据推测，这些状态用于让系统判断哪一部手机正在使用用户的移动服务。 同时，有代码显示，处于被动状态、即服务未激…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>浙江开出首张脑机接口处方，首例植入手术在杭州成功实施</title>
-      <link>https://www.ithome.com/1/047/418.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/418.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 13:33:14 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，“杭州发布”今天（25 日）午间发文披露，西湖大学医学院附属杭州市第一人民医院为一名高位脊髓损伤患者 成功实施植入式脑机接口手术 。这是博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后 浙江省开出的首张处方 ，也是该产品在浙江的首次临床应用，标志着浙江省侵入式脑机接口已经从临床研究阶段进入临床应用阶段。 报道提到，55 岁的邱先生（化名）在一年多前从高处摔下，伤到了脊髓，经过康复治疗后仍留下四肢截瘫，功能改善进入平台期。据悉，他希望能进一步改善手脚功能。 杭州市一医院功能神经外科主任徐炎指出，重度脊髓损伤往往造成严重的运动功能障碍，常规药物与康复手段改善空间有限。 而脑机接口可采集并解码经严格评估符合条件的患者 硬脑膜外脑电信号 、识别其大脑运动意图，在大脑和外部功能代偿装置之间建立信息通路，预期辅助实现手部抓握功能的部分重建，帮助患者提升生活自理能力。 依托多设备联动搭建一体化精准手术平台，手术团队术前完成精准影像定位与个体化入路规划。 术中以机器人辅助实现电极精准定位，并通过术中 O 臂三维影像导航实时校准与融合，以微创方式完成电极精准置入。 术后影像与术前计划配准比对显示，电极植入位置与术前规划完全一致。术中测试显示系统采集的硬膜外脑电信号稳定、质量良好。患者术后生命体征平稳。 IT之家从报道中获悉，西湖大学杭州市一医院脑机接口与…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>一台设备一年只要1元！博联要让AI家电彻底普及</title>
-      <link>https://www.leikeji.com/article/81379</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81379</guid>
-      <pubDate>Fri, 25 Dec 2026 13:12:46 +0800</pubDate>
-      <description>AI家电也可以很便宜。</description>
-      <category>国内科技</category>
-      <source>雷科技</source>
-    </item>
-    <item>
-      <title>先马幻境界 3 机箱上架：斜切玻璃灯带设计、兼容 360 mm 水冷，首发价 259 元</title>
-      <link>https://www.ithome.com/1/047/414.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/414.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 12:58:25 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，先马现已在京东上架幻境界 3 机箱，该产品采用斜切玻璃灯带设计，首发价为 259 元。 京东 先马幻境界 3 机箱 259 元 直达链接 该机箱整体尺寸为 447mmx238mmx490mm，采用无立柱直角超宽全景侧透方案，前板与左侧板均配备钢化玻璃，底座部分融入机甲切割线条与银灰撞色斜切饰条，搭配格栅纹理与 ARGB 灯条设计，使电源仓前端形成斜切面造型。 该机箱支持 ATX、M-ATX 以及 ITX 规格主板，提供 7 个 PCI 扩展卡槽，并支持显卡竖装。机箱 CPU 散热器限高为 180mm，显卡限长为 415mm，ATX 电源限长为 160mm。机箱 I/O 位于机身顶部，提供 1 个 USB-A 3.0、1 个 USB-A 2.0、2 个 3.5mm 音频接口。 该机箱背部硬盘架支持安装 2 块 SSD 或 2 块 HDD（共槽位设计，二选一），底板位置另提供 1 块 SSD 或 1 块 HDD 的共用安装位，可根据装机需求灵活组合。机箱共提供 9 个风扇安装位（不标配风扇与水冷），其中顶部可安装 3 把 120mm 或 2 把 140mm 风扇（兼容 120/240/280/360mm 水冷排）、后板可安装 1 把 120mm 或 140mm 风扇、主板侧可安装 3 把 120mm 风扇，电源仓上方可安装 2 把 120mm 风扇位。…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>京东年终奖曝光！90%员工拿全薪以上，网友们坐不住了</title>
-      <link>https://www.leikeji.com/article/81385</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81385</guid>
-      <pubDate>Fri, 25 Dec 2026 12:46:31 +0800</pubDate>
-      <description>京东太懂打工人了。</description>
-      <category>国内科技</category>
-      <source>雷科技</source>
     </item>
   </channel>
 </rss>
