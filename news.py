@@ -384,10 +384,53 @@ def render_site(config) -> None:
     site_sub = site.get("subtitle", "每日科技新闻 · 自动抓取去重")
     has_feed = bool((site.get("base_url") or "").strip())
     today = now_cst().strftime("%Y-%m-%d")
+    page_size = max(1, int(site.get("page_size", 20) or 20))
 
-    def build_page(day: dict, root: str, is_index: bool) -> str:
-        items = day.get("items", [])
+    def day_page_url(day_date: str, page: int, root: str, is_index: bool = False) -> str:
+        """某天第 page 页的链接：第 1 页是日期目录，第 2 页起是 d/<date>/p<k>/。"""
+        if page <= 1:
+            return f"{root}index.html" if is_index else f"{root}d/{day_date}/"
+        return f"{root}d/{day_date}/p{page}/"
+
+    def render_pager(day_date: str, page: int, total: int, root: str, is_index: bool) -> str:
+        if total <= 1:
+            return ""
+        parts = []
+        if page > 1:
+            parts.append(f'<a class="pg-nav" href="{day_page_url(day_date, page - 1, root, is_index)}" rel="prev">上一页</a>')
+        else:
+            parts.append('<span class="pg-nav disabled">上一页</span>')
+
+        # 页码窗口：首页、末页、当前页 ±1
+        nums = sorted({1, total, page - 1, page, page + 1} & set(range(1, total + 1)))
+        last = 0
+        for n in nums:
+            if last and n - last > 1:
+                parts.append('<span class="pg-gap">…</span>')
+            if n == page:
+                parts.append(f'<span class="cur" aria-current="page">{n}</span>')
+            else:
+                parts.append(f'<a href="{day_page_url(day_date, n, root, is_index)}">{n}</a>')
+            last = n
+
+        if page < total:
+            parts.append(f'<a class="pg-nav" href="{day_page_url(day_date, page + 1, root, is_index)}" rel="next">下一页</a>')
+        else:
+            parts.append('<span class="pg-nav disabled">下一页</span>')
+
+        return (
+            '    <nav class="pager" aria-label="分页">\n      '
+            + "\n      ".join(parts)
+            + f'\n      <span class="pager-info">第 {page} / {total} 页</span>\n    </nav>'
+        )
+
+    def build_page(day: dict, root: str, is_index: bool, page: int = 1) -> str:
+        all_items = day.get("items", [])
         d = day["date"]
+        total_pages = max(1, (len(all_items) + page_size - 1) // page_size)
+        page = min(max(1, page), total_pages)
+        start = (page - 1) * page_size
+        items = all_items[start:start + page_size]
 
         if is_index and d == today:
             heading = "今日更新"
@@ -403,7 +446,9 @@ def render_site(config) -> None:
             except Exception:
                 updated = ""
 
-        sub_parts = [f"共 {len(items)} 条", f"订阅 {len(config['sources'])} 个源"]
+        sub_parts = [f"共 {len(all_items)} 条", f"订阅 {len(config['sources'])} 个源"]
+        if total_pages > 1:
+            sub_parts.append(f"第 {page} / {total_pages} 页")
         if updated:
             sub_parts.append(f"更新于 {updated}")
 
@@ -411,6 +456,7 @@ def render_site(config) -> None:
             items_html = "\n".join(render_item(it, d) for it in items)
         else:
             items_html = '      <p class="empty">今天还没有抓到新内容，稍后再来看看。</p>'
+        pager_html = render_pager(d, page, total_pages, root, is_index)
 
         feed_link = f'<a class="top-link" href="{root}feed.xml">RSS 订阅</a>' if has_feed else ""
         feed_alternate = (
@@ -418,9 +464,13 @@ def render_site(config) -> None:
             if has_feed else ""
         )
 
+        title_text = f"{heading} · {site_title}" if not is_index else f"{site_title} · {site_sub}"
+        if page > 1:
+            title_text = f"第 {page} 页 · {title_text}"
+
         out = page_tpl
         repl = {
-            "TITLE": esc(f"{heading} · {site_title}" if not is_index else f"{site_title} · {site_sub}"),
+            "TITLE": esc(title_text),
             "SITE_TITLE": esc(site_title),
             "SITE_SUBTITLE": esc(site_sub),
             "ROOT": root,
@@ -428,6 +478,7 @@ def render_site(config) -> None:
             "PAGE_SUB": esc(" · ".join(sub_parts)),
             "SIDEBAR": render_sidebar(config, day, days, root, d),
             "ITEMS": items_html,
+            "PAGER": pager_html,
             "FEED_LINK": feed_link,
             "FEED_ALTERNATE": feed_alternate,
             "TODAY_LABEL": esc(today),
@@ -441,17 +492,35 @@ def render_site(config) -> None:
         return out
 
     for day in days:
-        out_dir = DIGEST_DIR / day["date"]
+        d = day["date"]
+        total_pages = max(1, (len(day.get("items", [])) + page_size - 1) // page_size)
+
+        out_dir = DIGEST_DIR / d
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(
-            build_page(day, "../../", is_index=False), encoding="utf-8"
+            build_page(day, "../../", is_index=False, page=1), encoding="utf-8"
         )
 
+        # 第 2 页起：docs/d/<date>/p<k>/index.html
+        for page in range(2, total_pages + 1):
+            pdir = out_dir / f"p{page}"
+            pdir.mkdir(parents=True, exist_ok=True)
+            (pdir / "index.html").write_text(
+                build_page(day, "../../../", is_index=False, page=page), encoding="utf-8"
+            )
+
+        # 清理多余的旧分页目录（条目数变少时）
+        for stale in out_dir.glob("p*"):
+            if stale.is_dir() and stale.name[1:].isdigit() and int(stale.name[1:]) > total_pages:
+                for f in stale.glob("*"):
+                    f.unlink()
+                stale.rmdir()
+
     if days:
-        (DOCS / "index.html").write_text(build_page(days[0], "", is_index=True), encoding="utf-8")
+        (DOCS / "index.html").write_text(build_page(days[0], "", is_index=True, page=1), encoding="utf-8")
     else:
         empty_day = {"date": today, "items": [], "generated_at": ""}
-        (DOCS / "index.html").write_text(build_page(empty_day, "", is_index=True), encoding="utf-8")
+        (DOCS / "index.html").write_text(build_page(empty_day, "", is_index=True, page=1), encoding="utf-8")
 
     if has_feed:
         write_feed(config, days)

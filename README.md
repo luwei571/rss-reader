@@ -71,7 +71,8 @@ python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
   "site": {
     "title": "RSS 读报",              // 站名（顶栏 Reader 右侧、页面标题）
     "subtitle": "每日科技新闻 · 自动抓取去重",
-    "base_url": ""                     // 填 https://<用户名>.github.io/rss-reader 后才会生成 feed.xml
+    "base_url": "",                   // 填 https://<用户名>.github.io/rss-reader 后才会生成 feed.xml
+    "page_size": 20                   // 右侧列表每页条数（默认 20），超出自动分页
   },
   "sources": [
     { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6 }
@@ -83,6 +84,12 @@ python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
 当前内置 12 个源：少数派、爱范儿、IT之家、量子位、小众软件、Solidot、虎嗅、钛媒体、Hacker News、The Verge、Ars Technica、TechCrunch。单源抓取失败会自动跳过、不影响其他源。
 
 > 注：36氪 `https://36kr.com/feed`、机器之心 `https://www.jiqizhixin.com/rss`、极客公园 `https://www.geekpark.net/rss` 实测已不返回 RSS（被反爬页或 403 拦截），因此未列入；TechCrunch 在部分本地网络可能连接被重置，GitHub Actions 环境正常。
+
+## 分页与归档
+
+- 每天右侧列表按 `site.page_size`（默认 20 条）分页，底部有「上一页 / 页码 / 下一页」。
+- 第 1 页：首页 `/`（最新一天）与 `/d/YYYY-MM-DD/`（当天归档）；第 2 页起在 `/d/YYYY-MM-DD/p2/`、`p3/` …
+- 历史不删除：每天新增 `docs/d/YYYY-MM-DD/` 与 `docs/data/YYYY-MM-DD.json`，左侧「归档」列出所有有数据的日期（最多显示 30 天），旧文章一直在。
 
 ## 去重逻辑（news.py）
 

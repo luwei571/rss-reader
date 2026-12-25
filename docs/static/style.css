@@ -201,6 +201,36 @@ a:hover { text-decoration: underline; }
 .item-also { margin: 6px 0 0; font-size: 12px; color: var(--faint); }
 .empty { padding: 40px 22px; color: var(--faint); text-align: center; margin: 0; }
 
+/* 分页 */
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 22px 18px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 13px;
+}
+.pager a, .pager .cur, .pager .disabled {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.pager a:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
+.pager .cur { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
+.pager .disabled { color: #c4c7cc; border-color: var(--line-soft); }
+.pager .pg-gap { color: var(--faint); padding: 0 2px; }
+.pager-info { width: 100%; text-align: center; color: var(--faint); font-size: 12px; }
+
 .footer {
   max-width: 1140px;
   margin: 0 auto;
@@ -219,5 +249,6 @@ a:hover { text-decoration: underline; }
   .brand-sub { display: none; }
   .content-head { padding: 14px 16px 12px; }
   .item { padding: 14px 16px; }
+  .pager { padding: 14px 12px 16px; gap: 6px; }
   .footer { padding: 4px 16px 28px; }
 }

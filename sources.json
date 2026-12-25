@@ -2,7 +2,8 @@
   "site": {
     "title": "RSS 读报",
     "subtitle": "每日科技新闻 · 自动抓取去重",
-    "base_url": "https://luwei571.github.io/rss-reader"
+    "base_url": "https://luwei571.github.io/rss-reader",
+    "page_size": 20
   },
   "sources": [
     { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6 },
