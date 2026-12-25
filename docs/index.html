@@ -7,7 +7,7 @@
 <title>RSS 读报 · 每日科技新闻 · 自动抓取去重</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/style.css?v=15731ba526">
 </head>
 <body>
 <header class="topbar">
@@ -235,15 +235,36 @@
         <p class="item-summary">距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参…</p>
 
       </article>
-    <nav class="pager" aria-label="分页">
-      <span class="pg-nav disabled">上一页</span>
-      <span class="cur" aria-current="page">1</span>
-      <a href="d/2026-12-25/p2/">2</a>
-      <span class="pg-gap">…</span>
-      <a href="d/2026-12-25/p4/">4</a>
-      <a class="pg-nav" href="d/2026-12-25/p2/" rel="next">下一页</a>
-      <span class="pager-info">第 1 / 4 页</span>
+    <nav class="pager" aria-label="分页导航">
+      <div class="pager-pages">
+        <span class="pg-btn disabled" aria-disabled="true"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</span>
+        <span class="pager-nums"><span class="pg-num cur" aria-current="page">1</span><a class="pg-num" href="d/2026-12-25/p2/" aria-label="第 2 页">2</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="d/2026-12-25/p4/" aria-label="第 4 页">4</a></span>
+        <a class="pg-btn" href="d/2026-12-25/p2/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
+      </div>
+      <form class="pager-jump" data-total="4" data-url-first="index.html" data-url-pattern="d/2026-12-25/p{n}/">
+        <label for="pg-input">前往第</label>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="4" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 4 页</span>
+        <button type="submit">跳转</button>
+      </form>
     </nav>
+<script>
+(function () {
+  var form = document.querySelector(".pager-jump");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var total = parseInt(form.getAttribute("data-total"), 10) || 1;
+    var input = form.querySelector("input");
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) { input.focus(); return; }
+    n = Math.min(Math.max(1, n), total);
+    var target = n === 1 ? form.getAttribute("data-url-first")
+      : form.getAttribute("data-url-pattern").replace("{n}", String(n));
+    window.location.href = target;
+  });
+})();
+</script>
   </section>
 </main>
 

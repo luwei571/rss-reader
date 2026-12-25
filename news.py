@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import calendar
 import difflib
+import hashlib
 import html
 import json
 import re
@@ -373,6 +374,7 @@ def write_feed(config, days) -> None:
 def render_site(config) -> None:
     page_tpl = (TEMPLATES / "page.html").read_text(encoding="utf-8")
     style = (TEMPLATES / "style.css").read_text(encoding="utf-8")
+    style_ver = hashlib.sha256(style.encode("utf-8")).hexdigest()[:10]
 
     (DOCS / "static").mkdir(parents=True, exist_ok=True)
     (DOCS / "static" / "style.css").write_text(style, encoding="utf-8")
@@ -395,33 +397,80 @@ def render_site(config) -> None:
     def render_pager(day_date: str, page: int, total: int, root: str, is_index: bool) -> str:
         if total <= 1:
             return ""
-        parts = []
-        if page > 1:
-            parts.append(f'<a class="pg-nav" href="{day_page_url(day_date, page - 1, root, is_index)}" rel="prev">上一页</a>')
-        else:
-            parts.append('<span class="pg-nav disabled">上一页</span>')
+        first_url = day_page_url(day_date, 1, root, is_index)
+        pattern = f"{root}d/{day_date}/p{{n}}/"
 
-        # 页码窗口：首页、末页、当前页 ±1
+        if page > 1:
+            prev_html = (
+                f'<a class="pg-btn" href="{day_page_url(day_date, page - 1, root, is_index)}" '
+                f'rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>'
+            )
+        else:
+            prev_html = (
+                '<span class="pg-btn disabled" aria-disabled="true">'
+                '<span class="pg-arrow" aria-hidden="true">‹</span>上一页</span>'
+            )
+
+        # 页码窗口：首页、末页、当前页 ±1，中间用省略号
         nums = sorted({1, total, page - 1, page, page + 1} & set(range(1, total + 1)))
+        nums_html = []
         last = 0
         for n in nums:
             if last and n - last > 1:
-                parts.append('<span class="pg-gap">…</span>')
+                nums_html.append('<span class="pg-ellipsis" aria-hidden="true">…</span>')
             if n == page:
-                parts.append(f'<span class="cur" aria-current="page">{n}</span>')
+                nums_html.append(f'<span class="pg-num cur" aria-current="page">{n}</span>')
             else:
-                parts.append(f'<a href="{day_page_url(day_date, n, root, is_index)}">{n}</a>')
+                nums_html.append(
+                    f'<a class="pg-num" href="{day_page_url(day_date, n, root, is_index)}" '
+                    f'aria-label="第 {n} 页">{n}</a>'
+                )
             last = n
 
         if page < total:
-            parts.append(f'<a class="pg-nav" href="{day_page_url(day_date, page + 1, root, is_index)}" rel="next">下一页</a>')
+            next_html = (
+                f'<a class="pg-btn" href="{day_page_url(day_date, page + 1, root, is_index)}" '
+                f'rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>'
+            )
         else:
-            parts.append('<span class="pg-nav disabled">下一页</span>')
+            next_html = (
+                '<span class="pg-btn disabled" aria-disabled="true">'
+                '下一页<span class="pg-arrow" aria-hidden="true">›</span></span>'
+            )
+
+        js = """<script>
+(function () {
+  var form = document.querySelector(".pager-jump");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var total = parseInt(form.getAttribute("data-total"), 10) || 1;
+    var input = form.querySelector("input");
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) { input.focus(); return; }
+    n = Math.min(Math.max(1, n), total);
+    var target = n === 1 ? form.getAttribute("data-url-first")
+      : form.getAttribute("data-url-pattern").replace("{n}", String(n));
+    window.location.href = target;
+  });
+})();
+</script>"""
 
         return (
-            '    <nav class="pager" aria-label="分页">\n      '
-            + "\n      ".join(parts)
-            + f'\n      <span class="pager-info">第 {page} / {total} 页</span>\n    </nav>'
+            '    <nav class="pager" aria-label="分页导航">\n'
+            '      <div class="pager-pages">\n'
+            f'        {prev_html}\n'
+            f'        <span class="pager-nums">{"".join(nums_html)}</span>\n'
+            f'        {next_html}\n'
+            '      </div>\n'
+            f'      <form class="pager-jump" data-total="{total}" data-url-first="{first_url}" data-url-pattern="{pattern}">\n'
+            '        <label for="pg-input">前往第</label>\n'
+            f'        <input id="pg-input" type="number" inputmode="numeric" min="1" max="{total}" step="1" placeholder="页码" aria-label="输入页码">\n'
+            f'        <span class="pg-total">页 / 共 {total} 页</span>\n'
+            '        <button type="submit">跳转</button>\n'
+            '      </form>\n'
+            '    </nav>\n'
+            + js
         )
 
     def build_page(day: dict, root: str, is_index: bool, page: int = 1) -> str:
@@ -474,6 +523,7 @@ def render_site(config) -> None:
             "SITE_TITLE": esc(site_title),
             "SITE_SUBTITLE": esc(site_sub),
             "ROOT": root,
+            "STYLE_VER": style_ver,
             "PAGE_HEADING": esc(heading),
             "PAGE_SUB": esc(" · ".join(sub_parts)),
             "SIDEBAR": render_sidebar(config, day, days, root, d),

@@ -7,7 +7,7 @@
 <title>第 3 页 · 2026年12月25日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css">
+<link rel="stylesheet" href="../../../static/style.css?v=15731ba526">
 </head>
 <body>
 <header class="topbar">
@@ -235,15 +235,36 @@
         <p class="item-summary">95%任务在云端运行</p>
 
       </article>
-    <nav class="pager" aria-label="分页">
-      <a class="pg-nav" href="../../../d/2026-12-25/p2/" rel="prev">上一页</a>
-      <a href="../../../d/2026-12-25/">1</a>
-      <a href="../../../d/2026-12-25/p2/">2</a>
-      <span class="cur" aria-current="page">3</span>
-      <a href="../../../d/2026-12-25/p4/">4</a>
-      <a class="pg-nav" href="../../../d/2026-12-25/p4/" rel="next">下一页</a>
-      <span class="pager-info">第 3 / 4 页</span>
+    <nav class="pager" aria-label="分页导航">
+      <div class="pager-pages">
+        <a class="pg-btn" href="../../../d/2026-12-25/p2/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-25/" aria-label="第 1 页">1</a><a class="pg-num" href="../../../d/2026-12-25/p2/" aria-label="第 2 页">2</a><span class="pg-num cur" aria-current="page">3</span><a class="pg-num" href="../../../d/2026-12-25/p4/" aria-label="第 4 页">4</a></span>
+        <a class="pg-btn" href="../../../d/2026-12-25/p4/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
+      </div>
+      <form class="pager-jump" data-total="4" data-url-first="../../../d/2026-12-25/" data-url-pattern="../../../d/2026-12-25/p{n}/">
+        <label for="pg-input">前往第</label>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="4" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 4 页</span>
+        <button type="submit">跳转</button>
+      </form>
     </nav>
+<script>
+(function () {
+  var form = document.querySelector(".pager-jump");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var total = parseInt(form.getAttribute("data-total"), 10) || 1;
+    var input = form.querySelector("input");
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) { input.focus(); return; }
+    n = Math.min(Math.max(1, n), total);
+    var target = n === 1 ? form.getAttribute("data-url-first")
+      : form.getAttribute("data-url-pattern").replace("{n}", String(n));
+    window.location.href = target;
+  });
+})();
+</script>
   </section>
 </main>
 
