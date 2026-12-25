@@ -2,6 +2,15 @@
  "date": "2006-02-22",
  "items": [
   {
+   "title": "弄了个404错误页面",
+   "url": "https://zyzhang.com/%E5%BC%84%E4%BA%86%E4%B8%AA404%E9%94%99%E8%AF%AF%E9%A1%B5%E9%9D%A2/",
+   "source": "张智勇",
+   "category": "资讯",
+   "summary": "很多事情一直想做，但腾不出手来，比如404；\\n今天在落伍看到几个人在讨论404的问题，决心做出来；\\n其实事情并不是很难，在apache里面设置一下，上传了一个报错页面就搞定了；\\n现在如果输入一个http://www.buyren.net下一个不存在的地址，系统就会自动转向到buyren首页，已经测试成功。\\n",
+   "published": 1140561673,
+   "also": []
+  },
+  {
    "title": "来大成天下吧 ;)",
    "url": "https://wulujia.com/posts/blog-xfocus-1638/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-25T14:31:20+08:00"
 }

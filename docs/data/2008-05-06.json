@@ -1,0 +1,15 @@
+{
+ "date": "2008-05-06",
+ "items": [
+  {
+   "title": "使用Excel产生随机数",
+   "url": "https://zyzhang.com/%E4%BD%BF%E7%94%A8excel%E4%BA%A7%E7%94%9F%E9%9A%8F%E6%9C%BA%E6%95%B0/",
+   "source": "张智勇",
+   "category": "资讯",
+   "summary": "做抽样用得着的\\n1-10000的随机数\\n=RAND()*9999+1\\n若要产生整数，公式为\\n=INT(RAND()*9999+1)\\n当然，如果要产生1-100000的随机数，就把9999改成99999即可。\\nexcel很博大精深啊。\\n",
+   "published": 1210089007,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T14:31:20+08:00"
+}
