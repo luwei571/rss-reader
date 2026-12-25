@@ -2093,6 +2093,28 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
         )
     arch_html = "\n".join(arch) or '        <li><span class="feed-name">暂无归档</span></li>'
 
+    friend_links = []
+    for item in (config.get("site", {}).get("friend_links") or []):
+        if not isinstance(item, dict):
+            continue
+        fname = str(item.get("name") or "").strip()
+        furl = str(item.get("url") or "").strip()
+        if fname and re.match(r"^https?://", furl, re.I):
+            friend_links.append((fname, furl))
+    friend_block = ""
+    if friend_links:
+        friend_items = "\n".join(
+            f'        <li><a href="{esc(url)}" target="_blank" rel="noopener noreferrer nofollow">{esc(name)}</a></li>'
+            for name, url in friend_links
+        )
+        friend_block = f"""    <div class="side-block friend-links-block" id="friend-links">
+      <h2 class="side-title">友情链接</h2>
+      <ul class="friend-links-list">
+{friend_items}
+      </ul>
+    </div>
+"""
+
     has_feed = bool((config.get("site", {}).get("base_url") or "").strip())
     subscribe_block = ""
     if has_feed:
@@ -2127,7 +2149,7 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
       <p class="archive-more"><a href="{root}archive/">查看全部归档 →</a></p>
       <p class="archive-more"><a href="{root}digest/">每日 / 每周简报 →</a></p>
     </div>
-{subscribe_block}    <div class="side-block appearance-block">
+{friend_block}{subscribe_block}    <div class="side-block appearance-block">
       <h2 class="side-title">外观</h2>
       <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
         <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>

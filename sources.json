@@ -6,7 +6,13 @@
     "cname": "reader.sceau.de",
     "page_size": 20,
     "summary_limit": 600,
-    "archive_keep_days": 365
+    "archive_keep_days": 365,
+    "friend_links": [
+      {
+        "name": "Sceau",
+        "url": "https://sceau.de/"
+      }
+    ]
   },
   "sources": [
     {

@@ -73,6 +73,15 @@ input {
 }
 input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(26, 115, 232, .12); }
 input::placeholder { color: #bdc1c6; }
+textarea {
+  display: block; width: 100%; margin-top: 4px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff;
+  color: var(--text); font: inherit; font-size: 13.5px; line-height: 1.6; outline: none;
+  resize: vertical; min-height: 76px;
+  transition: border-color .15s, box-shadow .15s;
+}
+textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(26, 115, 232, .12); }
+textarea::placeholder { color: #bdc1c6; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin-bottom: 12px; }
 .grid2 + label { margin-top: 4px; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
@@ -430,6 +439,7 @@ input::placeholder { color: #bdc1c6; }
       <label>摘要长度（字）<input id="site-summary-limit" type="number" min="60" max="600" step="10"></label>
       <label>归档逐日保留天数（7～3650）<input id="site-archive-keep" type="number" min="7" max="3650" step="1"></label>
     </div>
+    <label>友情链接（显示在阅读页左侧栏，每行一条：名称 | https://链接，可留空）<textarea id="site-friend-links" rows="3" placeholder="Sceau | https://sceau.de/"></textarea></label>
 
     <h1>订阅源</h1>
     <p class="hint" style="margin-top:-4px">分类只是条目前的小标签（如 国内科技 / AI 前沿 / 海外科技 / 商业科技 / 软件工具）；每期条数指每次日常抓取最多取该源最新几条；取消「启用」后该源不再抓取、也不显示在阅读页侧栏（可从 OPML 导入或导出）。<b>「全量抓取」</b>会自动适配 WordPress 接口、RSS / Atom、sitemap 或归档页，把该源的历史文章按原文发布日期归档进来（只存标题与短摘要，最多 3000 篇），已抓过的会自动跳过。</p>
@@ -1660,6 +1670,9 @@ input::placeholder { color: #bdc1c6; }
     $("site-page-size").value = site.page_size || 20;
     $("site-summary-limit").value = site.summary_limit || 260;
     $("site-archive-keep").value = site.archive_keep_days || 365;
+    $("site-friend-links").value = (Array.isArray(site.friend_links) ? site.friend_links : [])
+      .filter(function (x) { return x && x.name && x.url; })
+      .map(function (x) { return x.name + " | " + x.url; }).join("\n");
     var box = $("sources");
     box.innerHTML = "";
     (cfg.sources || []).forEach(function (src) { box.appendChild(sourceRow(src)); });
@@ -1740,6 +1753,18 @@ input::placeholder { color: #bdc1c6; }
       summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260)),
       archive_keep_days: Math.min(3650, Math.max(7, parseInt($("site-archive-keep").value, 10) || 365))
     });
+    var friendLinks = [];
+    $("site-friend-links").value.split(/\r?\n/).forEach(function (line) {
+      var t = line.trim();
+      if (!t) return;
+      var idx = t.indexOf("|");
+      if (idx < 1) throw new Error("友情链接格式应为：名称 | https://链接");
+      var fname = t.slice(0, idx).trim();
+      var furl = t.slice(idx + 1).trim();
+      if (!fname || !/^https?:\/\//i.test(furl)) throw new Error("友情链接「" + t + "」格式错误：名称不能为空，链接需以 http:// 或 https:// 开头");
+      friendLinks.push({ name: fname, url: furl });
+    });
+    newSite.friend_links = friendLinks;
     if (!("base_url" in newSite)) newSite.base_url = "";
     return { site: newSite, sources: sources };
   }

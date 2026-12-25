@@ -107,7 +107,10 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
     "base_url": "https://reader.sceau.de", // 站点根地址，用于生成订阅源链接
     "page_size": 20,                 // 右侧列表每页条数（默认 20），超出自动分页
     "summary_limit": 600,            // 摘要最大字数（60～600）
-    "archive_keep_days": 365         // 逐日页保留天数（7～3650），更早日期并入年度归档页
+    "archive_keep_days": 365,        // 逐日页保留天数（7～3650），更早日期并入年度归档页
+    "friend_links": [                // 左侧栏「友情链接」，仅接受 http/https，可在后台每行一条编辑
+      { "name": "Sceau", "url": "https://sceau.de/" }
+    ]
   },
   "sources": [
     { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6, "enabled": true }
