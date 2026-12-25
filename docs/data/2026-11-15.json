@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-15",
+ "items": [
+  {
+   "title": "用 CNB + 帽子云，把静态博客跑起来",
+   "url": "https://lzh1.cn/yong-cnb-mao-zi-yunba-jing-tai-bo-ke-pao-qi-lai/",
+   "source": "林子浩的日记本",
+   "category": "资讯",
+   "summary": "国外那几个 Git 仓库 + Cloudflare + Netlify 的组合，国内访问越来越抽风，有时候页面能打开但 Webhook 死活不通，构建状态转半天没反应而且用户访问也不友好。加上Makers 商业化不再按照次数计费后，我把手上的静态站部署到了 CNB 存代码、跑构建，帽子云托管页面。 ：代码在 CNB，页面在帽子云，国内访问稳，静态站免费。 不买服务器，不配 Nginx，不自己管证书。 CNB 上建个组织，再建仓库，比如 my-blog。 纯静态（HTML/CSS/JS）直接推根目录 index.html 就行。 用 Hexo / Vite / 其他框架，正常放源码，构建完再交给帽子云。 以…",
+   "published": 1794727260,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:13:47+08:00"
+}
