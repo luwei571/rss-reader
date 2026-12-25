@@ -57,6 +57,14 @@ a:hover { text-decoration: underline; }
 .hint { margin: 8px 0 0; font-size: 12.5px; color: var(--faint); line-height: 1.7; }
 .hint code { background: #f1f3f4; border-radius: 4px; padding: 1px 5px; font-size: 12px; }
 label { display: block; font-size: 12.5px; color: var(--muted); }
+.remember-line {
+  display: flex; align-items: center; gap: 8px;
+  margin-top: 10px; font-size: 13px; color: var(--muted); cursor: pointer;
+}
+.remember-line input[type="checkbox"] {
+  display: inline-block; width: 16px; height: 16px; margin: 0; padding: 0;
+  flex: 0 0 16px; accent-color: var(--blue);
+}
 input {
   display: block; width: 100%; height: 36px; margin-top: 4px; padding: 0 10px;
   border: 1px solid var(--line); border-radius: 8px; background: #fff;
@@ -144,7 +152,7 @@ input::placeholder { color: #bdc1c6; }
 <main class="wrap">
   <section class="card">
     <h1>连接 GitHub 仓库</h1>
-    <p class="hint">这个后台没有服务器：它用你自己的 GitHub Token 调用 GitHub API，把修改直接提交到仓库里的 <code>sources.json</code>，再触发一次抓取工作流。Token 只保存在当前标签页（sessionStorage），关闭标签页即失效，只会发送给 api.github.com。</p>
+    <p class="hint">这个后台没有服务器：它用你自己的 GitHub Token 调用 GitHub API，把修改直接提交到仓库里的 <code>sources.json</code>，再触发一次抓取工作流。勾选「记住本机」后，Token 会保存在当前浏览器（localStorage），下次打开自动连接；不勾选则只保存在当前标签页，关闭即失效。Token 只会发送给 api.github.com。</p>
     <div class="grid2" style="margin-top:12px">
       <label>仓库 owner<input id="owner" placeholder="luwei571" autocomplete="off"></label>
       <label>仓库名<input id="repo" placeholder="rss-reader" autocomplete="off"></label>
@@ -152,7 +160,8 @@ input::placeholder { color: #bdc1c6; }
     <label>GitHub Token（Fine-grained PAT）
       <input id="token" type="password" placeholder="github_pat_…" autocomplete="off">
     </label>
-    <p class="hint">建议新建 Fine-grained token，只授权这个仓库：<b>Contents: Read and write</b>、<b>Actions: Read and write</b>、<b>Metadata: Read-only</b>，并设置较短的有效期（如 30～90 天）。如果只开了只读权限，可以连接和查看资源占用，但无法保存修改。</p>
+    <label class="remember-line"><input id="remember-token" type="checkbox" checked> 记住本机（下次打开免输入 Token）</label>
+    <p class="hint">建议新建 Fine-grained token，只授权这个仓库：<b>Contents: Read and write</b>、<b>Actions: Read and write</b>、<b>Metadata: Read-only</b>，并设置较短的有效期（如 30～90 天）。如果只开了只读权限，可以连接和查看资源占用，但无法保存修改。请勿在公共或他人电脑上勾选「记住本机」。</p>
     <div class="row">
       <button id="btn-connect" class="btn primary" type="button">保存并连接</button>
       <a class="btn" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">新建 Token</a>
@@ -212,23 +221,36 @@ input::placeholder { color: #bdc1c6; }
   }
 
   function loadSaved() {
+    var remember = true;
     try {
       var s = JSON.parse(localStorage.getItem(KEY) || "{}");
       if (s.owner) state.owner = s.owner;
       if (s.repo) state.repo = s.repo;
     } catch (e) {}
     try {
-      var t = sessionStorage.getItem(TOKEN_KEY);
+      remember = localStorage.getItem(KEY + "Remember") !== "0";
+      var t = localStorage.getItem(TOKEN_KEY) || sessionStorage.getItem(TOKEN_KEY) || "";
       if (t) state.token = t;
     } catch (e) {}
     $("owner").value = state.owner;
     $("repo").value = state.repo;
     $("token").value = state.token;
+    $("remember-token").checked = remember;
   }
 
   function persist() {
     localStorage.setItem(KEY, JSON.stringify({ owner: state.owner, repo: state.repo }));
-    if (state.token) sessionStorage.setItem(TOKEN_KEY, state.token);
+    var remember = $("remember-token").checked;
+    try {
+      localStorage.setItem(KEY + "Remember", remember ? "1" : "0");
+      if (remember && state.token) {
+        localStorage.setItem(TOKEN_KEY, state.token);
+        sessionStorage.removeItem(TOKEN_KEY);
+      } else if (state.token) {
+        sessionStorage.setItem(TOKEN_KEY, state.token);
+        localStorage.removeItem(TOKEN_KEY);
+      }
+    } catch (e) {}
   }
 
   // ---------- GitHub 资源占用 ----------
@@ -741,9 +763,12 @@ input::placeholder { color: #bdc1c6; }
   $("btn-connect").addEventListener("click", connect);
   $("btn-forget").addEventListener("click", function () {
     localStorage.removeItem(KEY);
+    localStorage.removeItem(TOKEN_KEY);
+    localStorage.removeItem(KEY + "Remember");
     sessionStorage.removeItem(TOKEN_KEY);
     state.token = "";
     $("token").value = "";
+    $("remember-token").checked = true;
     $("editor-card").hidden = true;
     $("usage-card").hidden = true;
     setStatus($("auth-status"), "已清除本机保存的 Token", "ok");
