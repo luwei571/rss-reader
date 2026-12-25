@@ -20,6 +20,10 @@
   var subEl = document.getElementById("page-sub");
   var presetSaveBtn = document.getElementById("preset-save");
   var presetHint = document.getElementById("preset-hint");
+  var filterToggle = document.getElementById("reader-filter-toggle");
+  var filterPanel = document.getElementById("reader-filter-panel");
+  var filterBadge = document.getElementById("reader-filter-badge");
+  var contentHead = document.getElementById("content-head");
   var presetsList = document.getElementById("saved-views-list");
   var presetsEmpty = document.getElementById("saved-views-empty");
   var dataStatus = document.getElementById("data-status");
@@ -289,8 +293,19 @@
     });
   }
 
+  var presetHintTimer = null;
   function setPresetHint(text) {
-    if (presetHint) presetHint.textContent = text || "把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口";
+    if (!presetHint) return;
+    if (presetHintTimer) { clearTimeout(presetHintTimer); presetHintTimer = null; }
+    presetHint.textContent = text || "";
+    presetHint.hidden = !text;
+    if (text) {
+      presetHintTimer = setTimeout(function () {
+        presetHint.textContent = "";
+        presetHint.hidden = true;
+        presetHintTimer = null;
+      }, 4200);
+    }
   }
 
   function renderPresets() {
@@ -721,6 +736,16 @@
       tab.classList.toggle("is-active", on);
       tab.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    var activeCount = 0;
+    if (currentFilter !== "all") activeCount++;
+    if (currentCategory) activeCount++;
+    if (kwInclude) activeCount++;
+    if (kwExclude) activeCount++;
+    if (filterToggle) filterToggle.classList.toggle("is-active", activeCount > 0);
+    if (filterBadge) {
+      filterBadge.textContent = String(activeCount);
+      filterBadge.hidden = activeCount === 0;
+    }
     highlightPresetButtons();
   }
 
@@ -1308,6 +1333,39 @@
     if (darkMedia.addEventListener) darkMedia.addEventListener("change", onDarkChange);
     else if (darkMedia.addListener) darkMedia.addListener(onDarkChange);
   }
+
+  function setFilterPanel(open) {
+    if (!filterPanel || !filterToggle) return;
+    filterPanel.hidden = !open;
+    filterToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  if (filterToggle && filterPanel) {
+    filterToggle.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setFilterPanel(filterPanel.hidden);
+    });
+    document.addEventListener("click", function (e) {
+      if (filterPanel.hidden) return;
+      if (filterToggle.contains(e.target) || filterPanel.contains(e.target)) return;
+      setFilterPanel(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !filterPanel.hidden) {
+        setFilterPanel(false);
+        filterToggle.focus();
+      }
+    });
+  }
+
+  function syncHeadStuck() {
+    if (!contentHead) return;
+    var desktop = !window.matchMedia || window.matchMedia("(min-width: 761px)").matches;
+    var rect = contentHead.getBoundingClientRect();
+    contentHead.classList.toggle("is-stuck", desktop && window.pageYOffset > 0 && rect.top <= 0.5);
+  }
+  window.addEventListener("scroll", syncHeadStuck, { passive: true });
+  window.addEventListener("resize", syncHeadStuck);
+  syncHeadStuck();
 
   applySettings();
   renderPresets();

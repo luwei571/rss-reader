@@ -9,7 +9,7 @@
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../feed.json">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=3679938742">
+<link rel="stylesheet" href="../../static/style.css?v=768edbbc01">
 <script>
 (function () {
   try {
@@ -159,39 +159,44 @@
 
   <section class="content">
     <div class="content-head" id="content-head">
-      <h1 id="page-heading">2026年4月15日 周三</h1>
-      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
-    </div>
-    <div class="reader-tools" id="reader-tools">
-      <form class="reader-search" id="reader-search" role="search">
-        <label class="sr-only" for="reader-q">搜索全站文章</label>
-        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
-        <button type="submit" class="reader-btn primary">搜索</button>
-        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
-      </form>
-      <div class="reader-filter-row">
-        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
-          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
-          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
-          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
-          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+      <div class="content-head-main">
+        <div class="content-title">
+          <h1 id="page-heading">2026年4月15日 周三</h1>
+          <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
         </div>
-        <div class="keyword-filters">
-          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
-          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        <div class="content-actions">
+          <form class="reader-search" id="reader-search" role="search">
+            <label class="sr-only" for="reader-q">搜索全站文章</label>
+            <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+            <button type="submit" class="reader-btn primary">搜索</button>
+            <button type="button" id="reader-clear" class="reader-btn reader-clear-btn" hidden>清空</button>
+          </form>
+          <button type="button" class="reader-mini-btn reader-filter-toggle" id="reader-filter-toggle" aria-expanded="false" aria-controls="reader-filter-panel">筛选<span class="filter-caret" aria-hidden="true">▾</span><span class="filter-badge" id="reader-filter-badge" hidden>0</span></button>
+          <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
         </div>
       </div>
-      <div class="reader-category-row">
-        <span class="filter-label">分类</span>
-        <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
-          <button type="button" class="category-tab is-active" data-category="" aria-pressed="true">全部</button><button type="button" class="category-tab" data-category="国内科技" aria-pressed="false">国内科技</button><button type="button" class="category-tab" data-category="AI 前沿" aria-pressed="false">AI 前沿</button><button type="button" class="category-tab" data-category="软件工具" aria-pressed="false">软件工具</button><button type="button" class="category-tab" data-category="商业科技" aria-pressed="false">商业科技</button><button type="button" class="category-tab" data-category="资讯" aria-pressed="false">资讯</button><button type="button" class="category-tab" data-category="开发者" aria-pressed="false">开发者</button>
+      <div class="reader-filter-panel" id="reader-filter-panel" hidden>
+        <div class="filter-panel-line">
+          <span class="filter-panel-label">状态</span>
+          <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+            <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+            <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+            <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+            <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+          </div>
+          <div class="keyword-filters">
+            <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+            <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+          </div>
         </div>
+        <div class="reader-category-row">
+          <span class="filter-label">分类</span>
+          <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
+            <button type="button" class="category-tab is-active" data-category="" aria-pressed="true">全部</button><button type="button" class="category-tab" data-category="国内科技" aria-pressed="false">国内科技</button><button type="button" class="category-tab" data-category="AI 前沿" aria-pressed="false">AI 前沿</button><button type="button" class="category-tab" data-category="软件工具" aria-pressed="false">软件工具</button><button type="button" class="category-tab" data-category="商业科技" aria-pressed="false">商业科技</button><button type="button" class="category-tab" data-category="资讯" aria-pressed="false">资讯</button><button type="button" class="category-tab" data-category="开发者" aria-pressed="false">开发者</button>
+          </div>
+        </div>
+        <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
       </div>
-      <div class="reader-preset-row">
-        <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
-        <span class="reader-preset-hint" id="preset-hint">把当前搜索词、包含/屏蔽词和分类存成侧栏快捷入口</span>
-      </div>
-      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
@@ -246,9 +251,11 @@
   </section>
 </main>
 
+<p class="reader-preset-hint" id="preset-hint" role="status" aria-live="polite" hidden></p>
+
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
-<script src="../../static/reader.js?v=c0aac96946" defer></script>
+<script src="../../static/reader.js?v=fbd5f03166" defer></script>
 </body>
 </html>
