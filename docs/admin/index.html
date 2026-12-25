@@ -194,7 +194,7 @@ input::placeholder { color: #bdc1c6; }
       <button id="btn-save" class="btn primary" type="button">保存并立即更新</button>
       <span id="save-status" class="status"></span>
     </div>
-    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后 GitHub Pages 自动重建，1～2 分钟后阅读页生效。<br>「全量抓取」= 先保存当前订阅源配置，再触发 Backfill Blog Archive 工作流；它会自动识别站点结构并抓取全部历史文章，通常需要 1～5 分钟，完成后 GitHub Pages 自动重建。</p>
+    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后 GitHub Pages 自动重建，1～2 分钟后阅读页生效。<br>「全量抓取」= 先保存当前订阅源配置，再触发 Backfill Blog Archive 工作流；它会自动识别站点结构并抓取全部历史文章，通常需要 1～5 分钟，完成后 GitHub Pages 自动重建。<br>如果页面里看不到「全量抓取」按钮，或保存时报 <code>sources.json does not match</code>，说明浏览器还在用旧缓存，请按 <b>Ctrl+F5</b> 强制刷新本页后再操作。</p>
   </section>
 </main>
 
@@ -288,6 +288,9 @@ input::placeholder { color: #bdc1c6; }
     }
     if (/Repository rule violations/i.test(msg || "")) {
       return "（main 分支规则拦截了本次提交，请检查仓库 Rulesets 设置）";
+    }
+    if (/does not match|but expected/i.test(msg || "")) {
+      return "（sources.json 刚被其他提交更新，自动重试仍未成功：请按 Ctrl+F5 刷新后台页面后再试）";
     }
     return "";
   }
@@ -442,7 +445,9 @@ input::placeholder { color: #bdc1c6; }
           var msg = (data && data.message) || ("HTTP " + res.status);
           if (res.status === 401) msg = "Token 无效或已过期：" + msg;
           if (res.status === 403) msg = "没有权限或触发限流：" + msg;
-          throw new Error(msg);
+          var apiErr = new Error(msg);
+          apiErr.status = res.status;
+          throw apiErr;
         }
         return data;
       });
@@ -586,18 +591,40 @@ input::placeholder { color: #bdc1c6; }
     return { site: newSite, sources: sources };
   }
 
+  function setBusy(busy) {
+    $("btn-save").disabled = !!busy;
+    $("btn-add").disabled = !!busy;
+    var btns = document.querySelectorAll("#sources .source-row button");
+    for (var i = 0; i < btns.length; i++) btns[i].disabled = !!busy;
+  }
+
+  function isShaConflict(err) {
+    return !!err && (err.status === 409 || /does not match|but expected/i.test(err.message || ""));
+  }
+
   async function commitConfig(newCfg, message) {
-    var cur = await api("GET", repoPath() + "/contents/sources.json?ref=main");
     var content = JSON.stringify(newCfg, null, 2) + "\n";
-    var resp = await api("PUT", repoPath() + "/contents/sources.json", {
-      message: message,
-      content: b64encode(content),
-      sha: cur.sha,
-      branch: "main"
-    });
-    state.config = newCfg;
-    if (resp && resp.content && resp.content.sha) state.sha = resp.content.sha;
-    return resp;
+    var lastErr = null;
+    for (var attempt = 0; attempt < 4; attempt++) {
+      var cur = await api("GET", repoPath() + "/contents/sources.json?ref=main");
+      try {
+        var resp = await api("PUT", repoPath() + "/contents/sources.json", {
+          message: message,
+          content: b64encode(content),
+          sha: cur.sha,
+          branch: "main"
+        });
+        state.config = newCfg;
+        if (resp && resp.content && resp.content.sha) state.sha = resp.content.sha;
+        return resp;
+      } catch (err) {
+        lastErr = err;
+        if (!isShaConflict(err) || attempt === 3) throw err;
+        setStatus($("save-status"), "配置刚被其他提交更新，正在自动重试（" + (attempt + 2) + "/4）…");
+        await new Promise(function (resolve) { setTimeout(resolve, 400 + attempt * 400); });
+      }
+    }
+    throw lastErr;
   }
 
   async function saveAndRun() {
@@ -611,7 +638,7 @@ input::placeholder { color: #bdc1c6; }
       return;
     }
 
-    btn.disabled = true;
+    setBusy(true);
     try {
       setStatus(el, "正在读取远端 sources.json…");
       try {
@@ -632,7 +659,7 @@ input::placeholder { color: #bdc1c6; }
     } catch (err) {
       setStatus(el, "保存失败：" + err.message, "err");
     } finally {
-      btn.disabled = false;
+      setBusy(false);
     }
   }
 
@@ -683,7 +710,7 @@ input::placeholder { color: #bdc1c6; }
     var category = inputs[2].value.trim() || "资讯";
     if (!confirm("确定全量抓取「" + name + "」的全部历史文章？\n\n会先保存当前配置，再触发 GitHub Actions 自动识别 WordPress / RSS / sitemap / 归档页；最多 3000 篇，通常需要 1～5 分钟。")) return;
 
-    btn.disabled = true;
+    setBusy(true);
     try {
       setStatus(el, "正在保存配置…");
       try {
@@ -706,7 +733,7 @@ input::placeholder { color: #bdc1c6; }
       setStatus(el, "已触发「" + name + "」全量抓取，等待 GitHub Actions 启动…", "");
       watchBackfillRun(el, sinceMs);
     } finally {
-      btn.disabled = false;
+      setBusy(false);
     }
   }
 
