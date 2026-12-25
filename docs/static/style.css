@@ -98,11 +98,26 @@ a:hover { text-decoration: underline; }
 .feed-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 8px;
+  padding: 0;
   border-radius: 6px;
   font-size: 13.5px;
   color: var(--text);
+}
+.feed-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 0;
+  color: inherit;
+}
+.feed-link:hover { background: #f5f7fa; text-decoration: none; color: var(--blue); }
+.feed-row.active .feed-link {
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+  font-weight: 600;
 }
 .feed-dot {
   width: 8px;
@@ -118,6 +133,7 @@ a:hover { text-decoration: underline; }
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
+.feed-row.active .feed-count { color: var(--blue-dark); }
 .archive-list a {
   display: flex;
   justify-content: space-between;

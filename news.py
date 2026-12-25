@@ -16,6 +16,7 @@ import hashlib
 import html
 import json
 import re
+import shutil
 import sys
 import time
 import xml.etree.ElementTree as ET
@@ -1871,9 +1872,18 @@ def fmt_date_cn(date_str: str) -> str:
     return f"{d.year}年{d.month}月{d.day}日 {WEEKDAYS[d.weekday()]}"
 
 
-def render_item(it: dict, day_date: str) -> str:
+def source_slug(name: str) -> str:
+    base = re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-")[:40]
+    digest = hashlib.sha1((name or "").encode("utf-8")).hexdigest()[:8]
+    return f"{base}-{digest}" if base else f"src-{digest}"
+
+
+def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
     dt = datetime.fromtimestamp(it["published"], CST)
-    time_str = dt.strftime("%H:%M") if dt.strftime("%Y-%m-%d") == day_date else dt.strftime("%m-%d %H:%M")
+    if full_time:
+        time_str = dt.strftime("%Y-%m-%d %H:%M")
+    else:
+        time_str = dt.strftime("%H:%M") if dt.strftime("%Y-%m-%d") == day_date else dt.strftime("%m-%d %H:%M")
     also = [s for s in it.get("also", []) if s and s != it["source"]]
     also_html = f'        <p class="item-also">其他来源：{esc("、".join(also))}</p>' if also else ""
     summary_html = f'        <p class="item-summary">{esc(it["summary"])}</p>' if it.get("summary") else ""
@@ -1889,7 +1899,7 @@ def render_item(it: dict, day_date: str) -> str:
       </article>"""
 
 
-def render_sidebar(config, day, all_days, root: str, current_date: str) -> str:
+def render_sidebar(config, day, all_days, root: str, current_date: str, active_source: str = "") -> str:
     counts = {}
     for it in day.get("items", []):
         counts[it["source"]] = counts.get(it["source"], 0) + 1
@@ -1899,10 +1909,13 @@ def render_sidebar(config, day, all_days, root: str, current_date: str) -> str:
         name = src["name"]
         c = counts.get(name, 0)
         cls = "feed-row has-items" if c else "feed-row"
+        active_cls = " active" if name == active_source else ""
+        aria_current = ' aria-current="page"' if name == active_source else ""
         rows.append(
-            f'        <li class="{cls}"><span class="feed-dot"></span>'
+            f'        <li class="{cls}{active_cls}"><a class="feed-link" href="{root}source/{source_slug(name)}/"{aria_current}>'
+            f'<span class="feed-dot"></span>'
             f'<span class="feed-name">{esc(name)}</span>'
-            f'<span class="feed-count">{c}</span></li>'
+            f'<span class="feed-count">{c}</span></a></li>'
         )
     feeds_html = "\n".join(rows)
 
@@ -2003,6 +2016,7 @@ def render_site(config) -> None:
     has_feed = bool((site.get("base_url") or "").strip())
     today = now_cst().strftime("%Y-%m-%d")
     page_size = max(1, int(site.get("page_size", 20) or 20))
+    sidebar_day = days[0] if days else {"date": today, "items": []}
 
     def day_page_url(day_date: str, page: int, root: str, is_index: bool = False) -> str:
         """某天第 page 页的链接：第 1 页是日期目录，第 2 页起是 d/<date>/p<k>/。"""
@@ -2010,15 +2024,12 @@ def render_site(config) -> None:
             return f"{root}index.html" if is_index else f"{root}d/{day_date}/"
         return f"{root}d/{day_date}/p{page}/"
 
-    def render_pager(day_date: str, page: int, total: int, root: str, is_index: bool) -> str:
+    def render_pager_html(page: int, total: int, first_url: str, pattern: str) -> str:
         if total <= 1:
             return ""
-        first_url = day_page_url(day_date, 1, root, is_index)
-        pattern = f"{root}d/{day_date}/p{{n}}/"
-
         if page > 1:
             prev_html = (
-                f'<a class="pg-btn" href="{day_page_url(day_date, page - 1, root, is_index)}" '
+                f'<a class="pg-btn" href="' + (first_url if page - 1 == 1 else pattern.replace("{n}", str(page - 1))) + '" '
                 f'rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>'
             )
         else:
@@ -2037,15 +2048,16 @@ def render_site(config) -> None:
             if n == page:
                 nums_html.append(f'<span class="pg-num cur" aria-current="page">{n}</span>')
             else:
+                href = first_url if n == 1 else pattern.replace("{n}", str(n))
                 nums_html.append(
-                    f'<a class="pg-num" href="{day_page_url(day_date, n, root, is_index)}" '
-                    f'aria-label="第 {n} 页">{n}</a>'
+                    f'<a class="pg-num" href="{href}" aria-label="第 {n} 页">{n}</a>'
                 )
             last = n
 
         if page < total:
+            next_url = pattern.replace("{n}", str(page + 1))
             next_html = (
-                f'<a class="pg-btn" href="{day_page_url(day_date, page + 1, root, is_index)}" '
+                f'<a class="pg-btn" href="{next_url}" '
                 f'rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>'
             )
         else:
@@ -2088,6 +2100,11 @@ def render_site(config) -> None:
             '    </nav>\n'
             + js
         )
+
+    def render_pager(day_date: str, page: int, total: int, root: str, is_index: bool) -> str:
+        first_url = day_page_url(day_date, 1, root, is_index)
+        pattern = f"{root}d/{day_date}/p{{n}}/"
+        return render_pager_html(page, total, first_url, pattern)
 
     def build_page(day: dict, root: str, is_index: bool, page: int = 1) -> str:
         all_items = day.get("items", [])
@@ -2226,7 +2243,7 @@ def render_site(config) -> None:
         "STYLE_VER": style_ver,
         "PAGE_HEADING": "全部归档",
         "PAGE_SUB": esc(f"共 {len(days)} 天 · {total_items} 条"),
-        "SIDEBAR": render_sidebar(config, {"date": today, "items": []}, days, "../", ""),
+        "SIDEBAR": render_sidebar(config, sidebar_day, days, "../", ""),
         "ITEMS": archive_items,
         "PAGER": "",
         "FEED_LINK": archive_feed_link,
@@ -2240,6 +2257,80 @@ def render_site(config) -> None:
     for k, v in archive_repl.items():
         archive_out = archive_out.replace("{{" + k + "}}", v)
     (archive_dir / "index.html").write_text(archive_out, encoding="utf-8")
+
+    # 每个订阅源的详情页：/source/<slug>/，支持分页与跳页
+    source_root = DOCS / "source"
+    if source_root.exists():
+        shutil.rmtree(source_root)
+    source_root.mkdir(parents=True, exist_ok=True)
+    items_by_source = {src["name"]: [] for src in config["sources"]}
+    for day in days:
+        for it in day.get("items", []):
+            nm = it.get("source")
+            if nm in items_by_source:
+                items_by_source[nm].append((day["date"], it))
+
+    for src in config["sources"]:
+        name = src["name"]
+        slug = source_slug(name)
+        src_items = sorted(
+            items_by_source.get(name, []),
+            key=lambda pair: (int(pair[1].get("published") or 0), pair[0]),
+            reverse=True,
+        )
+        total = len(src_items)
+        total_pages = max(1, (total + page_size - 1) // page_size)
+        sdir = source_root / slug
+        category = (src.get("category") or "").strip()
+        for page in range(1, total_pages + 1):
+            start = (page - 1) * page_size
+            page_items = [it for _, it in src_items[start:start + page_size]]
+            page_root = "../../" if page == 1 else "../../../"
+            if page_items:
+                src_items_html = "\n".join(render_item(it, "", full_time=True) for it in page_items)
+            else:
+                src_items_html = '      <p class="empty">这个订阅源还没有抓到内容。</p>'
+
+            sub_parts = [f"共 {total} 条"]
+            if category:
+                sub_parts.append(f"分类：{category}")
+            if total_pages > 1:
+                sub_parts.append(f"第 {page} / {total_pages} 页")
+            first_url = f"{page_root}source/{slug}/"
+            pat = f"{page_root}source/{slug}/p{{n}}/"
+            src_feed_link = f'<a class="top-link" href="{page_root}feed.xml">RSS 订阅</a>' if has_feed else ""
+            src_feed_alt = (
+                f'<link rel="alternate" type="application/rss+xml" title="{esc(site_title)}" href="{page_root}feed.xml">'
+                if has_feed else ""
+            )
+            page_title = f"{name} · {site_title}"
+            if page > 1:
+                page_title = f"第 {page} 页 · {page_title}"
+            out = page_tpl
+            repl = {
+                "TITLE": esc(page_title),
+                "SITE_TITLE": esc(site_title),
+                "SITE_SUBTITLE": esc(site_sub),
+                "ROOT": page_root,
+                "STYLE_VER": style_ver,
+                "PAGE_HEADING": esc(name),
+                "PAGE_SUB": esc(" · ".join(sub_parts)),
+                "SIDEBAR": render_sidebar(config, sidebar_day, days, page_root, "", active_source=name),
+                "ITEMS": src_items_html,
+                "PAGER": render_pager_html(page, total_pages, first_url, pat),
+                "FEED_LINK": src_feed_link,
+                "FEED_ALTERNATE": src_feed_alt,
+                "TODAY_LABEL": esc(today),
+                "FOOTER": esc(
+                    "本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，"
+                    "文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新"
+                ),
+            }
+            for k, v in repl.items():
+                out = out.replace("{{" + k + "}}", v)
+            pdir = sdir if page == 1 else sdir / f"p{page}"
+            pdir.mkdir(parents=True, exist_ok=True)
+            (pdir / "index.html").write_text(out, encoding="utf-8")
 
     if days:
         (DOCS / "index.html").write_text(build_page(days[0], "", is_index=True, page=1), encoding="utf-8")
