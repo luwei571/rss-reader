@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>页面不存在 · RSS 读报</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --bg: #f1f3f4; --panel: #fff; --line: #e4e6e9; --text: #202124;
+  --muted: #5f6368; --faint: #80868b; --blue: #1a73e8; --blue-dark: #1558b0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+}
+.card {
+  width: 100%; max-width: 460px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 12px;
+  padding: 34px 32px 30px; text-align: center;
+  box-shadow: 0 1px 2px rgba(60, 64, 67, .06);
+}
+.code {
+  margin: 0; font-size: 46px; font-weight: 700; letter-spacing: 2px;
+  color: var(--blue); line-height: 1.1;
+}
+h1 { margin: 10px 0 0; font-size: 18px; font-weight: 600; }
+p { margin: 10px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+.actions { margin-top: 22px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 36px; padding: 0 16px; border-radius: 8px;
+  border: 1px solid var(--line); background: #fff; color: var(--text);
+  font-size: 13.5px; text-decoration: none;
+  transition: border-color .15s, color .15s, background-color .15s;
+}
+.btn:hover { border-color: #c9dcfb; background: #f5f9ff; color: var(--blue); }
+.btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 500; }
+.btn.primary:hover { background: var(--blue-dark); border-color: var(--blue-dark); color: #fff; }
+.foot { margin-top: 18px; font-size: 12px; color: var(--faint); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <p class="code">404</p>
+    <h1>这个页面不存在</h1>
+    <p>链接可能已过期或输错了地址。这里每天只保留当期最新日报和按日期归档的历史页，旧条目的原文请点阅读页里的标题跳转到原媒体。</p>
+    <div class="actions">
+      <a class="btn primary" href="{{BASE}}">回首页看最新一期</a>
+      <a class="btn" href="{{BASE}}#archive">按日期找历史</a>
+    </div>
+    <p class="foot">RSS 读报 · 个人 RSS 阅读器</p>
+  </main>
+</body>
+</html>

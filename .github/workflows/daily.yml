@@ -2,7 +2,8 @@ name: Daily RSS Digest
 
 on:
   schedule:
-    - cron: '0 23 * * *'   # UTC 23:00 = 北京时间次日 07:00
+    - cron: '0 23 * * *'    # UTC 23:00 = 北京时间次日 07:00（主任务）
+    - cron: '30 2 * * *'    # UTC 02:30 = 北京时间 10:30（兜底：主任务被延迟/丢弃时补跑）
   workflow_dispatch:
 
 permissions:
@@ -28,7 +29,26 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch RSS and build pages
-        run: python news.py
+        run: |
+          python news.py || { echo "第一次抓取失败，30 秒后重试"; sleep 30; python news.py; }
+
+      - name: Verify today's digest
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          python - "$TODAY" <<'PY'
+          import json, pathlib, sys
+          today = sys.argv[1]
+          p = pathlib.Path("docs/data") / f"{today}.json"
+          if not p.exists():
+              print(f"缺少今天的日报文件: {p}")
+              sys.exit(1)
+          d = json.loads(p.read_text(encoding="utf-8"))
+          n = len(d.get("items", []))
+          print(f"今天 ({today}) 共 {n} 条")
+          if n == 0:
+              print("今天没有任何条目，视为抓取失败")
+              sys.exit(1)
+          PY
 
       - name: Commit changes
         run: |

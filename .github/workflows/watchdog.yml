@@ -1,0 +1,38 @@
+name: Digest Watchdog
+
+# 定时兜底：检查今天（北京时间）的日报是否已经成功提交到 main；
+# 如果缺失且当前没有抓取任务在跑，就触发一次 Daily RSS Digest 补跑。
+on:
+  schedule:
+    - cron: '15 1 * * *'    # UTC 01:15 = 北京时间 09:15
+    - cron: '15 4 * * *'    # UTC 04:15 = 北京时间 12:15
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check today's digest and re-run if missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          if [ -s "docs/data/${TODAY}.json" ] && grep -q '"items": \[' "docs/data/${TODAY}.json"; then
+            echo "今天 (${TODAY}) 的日报已提交，无需补跑。"
+            exit 0
+          fi
+          echo "今天 (${TODAY}) 的日报缺失，检查是否已有抓取任务在跑…"
+          RUNNING=$(gh run list --repo "$REPO" --workflow daily.yml --status in_progress --json databaseId --jq 'length' 2>/dev/null || echo 0)
+          if [ "${RUNNING:-0}" -gt 0 ]; then
+            echo "已有 ${RUNNING} 个 Daily RSS Digest 任务在运行，跳过补跑。"
+            exit 0
+          fi
+          echo "触发 Daily RSS Digest 补跑…"
+          gh workflow run daily.yml --repo "$REPO" --ref main

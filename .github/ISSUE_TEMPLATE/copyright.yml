@@ -1,0 +1,32 @@
+name: 版权 / 下架请求
+description: 如果你是文章或订阅源的权利人，希望移除某条标题/摘要或某个订阅源
+title: "[下架] "
+labels: ["版权"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本站是个人 RSS 阅读器：只展示各媒体公开 RSS 中的**标题、短摘要和原文链接**，不转载全文。
+        如你希望移除某条内容或某个订阅源，请填写下面的信息，核实后会尽快从 `sources.json` 或归档数据中删除。
+  - type: input
+    id: item
+    attributes:
+      label: 涉及的条目链接或来源名
+      placeholder: 条目原文链接，或订阅源名称（如 少数派）
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: 你的身份 / 所属机构
+      placeholder: 例如：XX 媒体版权部 / 作者本人
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 请求说明
+      placeholder: 希望删除的具体范围（单条 / 整个来源）以及联系方式
+      render: text
+    validations:
+      required: true

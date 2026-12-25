@@ -1,0 +1,38 @@
+name: 反馈 / 纠错
+description: 报告坏源、抓取失败、重复条目、显示异常或页面问题
+title: "[反馈] "
+labels: ["反馈"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！这个站是一个个人 RSS 阅读器，只展示标题、短摘要和原文链接，文章版权归原媒体所有。
+        请尽量写清来源和条目，方便定位。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      description: 选择最接近的一项
+      options:
+        - 坏源 / 抓取失败（某个源没有内容或报错）
+        - 重复条目（同一条新闻出现两次）
+        - 标题或摘要显示异常
+        - 页面样式 / 分页 / 链接问题
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: 涉及的来源或条目
+      placeholder: 例如：少数派 / IT之家，或粘贴条目链接
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 详细说明
+      placeholder: 发生了什么、在哪个页面看到、大概什么时间
+      render: text
+    validations:
+      required: true

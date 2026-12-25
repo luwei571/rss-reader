@@ -334,16 +334,14 @@ input::placeholder { color: #bdc1c6; }
     if (!sources.length) { setStatus(el, "至少要保留一个订阅源", "err"); return; }
 
     var oldSite = (state.config && state.config.site) || {};
-    var newCfg = {
-      site: {
-        title: $("site-title").value.trim() || "RSS 读报",
-        subtitle: $("site-subtitle").value.trim(),
-        base_url: oldSite.base_url || "",
-        page_size: Math.min(100, Math.max(5, parseInt($("site-page-size").value, 10) || 20)),
-        summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260))
-      },
-      sources: sources
-    };
+    var newSite = Object.assign({}, oldSite, {
+      title: $("site-title").value.trim() || "RSS 读报",
+      subtitle: $("site-subtitle").value.trim(),
+      page_size: Math.min(100, Math.max(5, parseInt($("site-page-size").value, 10) || 20)),
+      summary_limit: Math.min(600, Math.max(60, parseInt($("site-summary-limit").value, 10) || 260))
+    });
+    if (!("base_url" in newSite)) newSite.base_url = "";
+    var newCfg = { site: newSite, sources: sources };
 
     var btn = $("btn-save");
     btn.disabled = true;

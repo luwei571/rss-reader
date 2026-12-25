@@ -1,0 +1,45 @@
+name: 推荐 RSS 源
+description: 推荐一个适合加入「RSS 读报」的科技类 RSS 源
+title: "[推荐源] "
+labels: ["推荐源"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请提供可用的 RSS / Atom 地址（不是网站首页）。会在本地验证能正常解析后加入 `sources.json`。
+  - type: input
+    id: name
+    attributes:
+      label: 来源名
+      placeholder: 例如：极客公园
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: RSS 地址
+      placeholder: https://example.com/feed
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议分类
+      options:
+        - 国内科技
+        - AI 前沿
+        - 海外科技
+        - 商业科技
+        - 软件工具
+        - 开发者
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 推荐理由（可选）
+      placeholder: 内容风格、更新频率等
+      render: text
+    validations:
+      required: false

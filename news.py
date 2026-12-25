@@ -360,7 +360,7 @@ def render_sidebar(config, day, all_days, root: str, current_date: str) -> str:
 {feeds_html}
       </ul>
     </div>
-    <div class="side-block">
+    <div class="side-block" id="archive">
       <h2 class="side-title">归档</h2>
       <ul class="archive-list">
 {arch_html}
@@ -413,6 +413,24 @@ def render_site(config) -> None:
     if admin_src.exists():
         (DOCS / "admin").mkdir(parents=True, exist_ok=True)
         (DOCS / "admin" / "index.html").write_text(admin_src.read_text(encoding="utf-8"), encoding="utf-8")
+
+    site_cfg = config.get("site", {})
+
+    # 自定义域名（GitHub Pages 读取 docs/CNAME）
+    cname = (site_cfg.get("cname") or "").strip()
+    if cname:
+        (DOCS / "CNAME").write_text(cname + "\n", encoding="utf-8")
+
+    # 友好 404 页：按站点根路径生成绝对链接（自定义域名是 /，github.io 项目页是 /rss-reader/）
+    tpl404 = TEMPLATES / "404.html"
+    if tpl404.exists():
+        base_path = "/"
+        if site_cfg.get("base_url"):
+            bp = urlsplit(site_cfg["base_url"]).path.rstrip("/")
+            base_path = bp + "/" if bp else "/"
+        (DOCS / "404.html").write_text(
+            tpl404.read_text(encoding="utf-8").replace("{{BASE}}", base_path), encoding="utf-8"
+        )
 
     days = load_days()
     site = config.get("site", {})
