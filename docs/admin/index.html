@@ -305,6 +305,20 @@ input::placeholder { color: #bdc1c6; }
     </div>
   </section>
 
+  <section class="card" id="local-data-card">
+    <div class="card-head">
+      <h1>阅读数据与备份</h1>
+      <span id="data-status" class="status" aria-live="polite"></span>
+    </div>
+    <p class="hint">这里管理当前浏览器里保存的阅读数据（已读、收藏、稍后读、关注和外观设置），与阅读页共用同一份本机数据，不会上传服务器。不需要连接 GitHub 即可使用；换浏览器或清站点数据前可先导出备份。</p>
+    <div class="row">
+      <button type="button" class="btn" id="btn-export-data">导出数据</button>
+      <button type="button" class="btn" id="btn-import-data">导入数据</button>
+      <button type="button" class="btn" id="btn-bookmark-list">书签清单</button>
+      <input type="file" id="import-file" accept=".json,application/json" hidden>
+    </div>
+  </section>
+
   <section class="card" id="usage-card" hidden>
     <div class="card-head">
       <h1>GitHub 资源占用</h1>
@@ -443,6 +457,7 @@ input::placeholder { color: #bdc1c6; }
 (function () {
   var KEY = "rssReaderAdmin";
   var TOKEN_KEY = "rssReaderAdminToken";
+  var READER_STATE_KEY = "rssReaderStateV1";
   var NAME_RE = /^[A-Za-z0-9_.-]+$/;
   var state = { owner: "luwei571", repo: "rss-reader", token: "", sha: null, config: null, branch: "main", rulesSha: null, rulesStats: {} };
   function $(id) { return document.getElementById(id); }
@@ -450,6 +465,174 @@ input::placeholder { color: #bdc1c6; }
   function setStatus(el, text, kind) {
     el.textContent = text || "";
     el.className = "status" + (kind ? " " + kind : "");
+  }
+
+  // ---------- 本机阅读数据：导出 / 导入 / 书签清单 ----------
+  function readerDefaultSettings() { return { font: "md", density: "comfortable", theme: "auto" }; }
+
+  function normalizeReaderSettings(raw) {
+    var s = readerDefaultSettings();
+    if (raw && typeof raw === "object") {
+      if (raw.font === "sm" || raw.font === "md" || raw.font === "lg") s.font = raw.font;
+      if (raw.density === "comfortable" || raw.density === "compact") s.density = raw.density;
+      if (raw.theme === "auto" || raw.theme === "light" || raw.theme === "dark") s.theme = raw.theme;
+    }
+    return s;
+  }
+
+  function normalizeReaderPreset(raw) {
+    if (!raw || typeof raw !== "object") return null;
+    var name = String(raw.name || "").trim();
+    if (!name) return null;
+    return {
+      id: String(raw.id || ("p-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6))),
+      name: name,
+      query: String(raw.query || "").trim(),
+      include: String(raw.include || "").trim(),
+      exclude: String(raw.exclude || "").trim(),
+      category: String(raw.category || "").trim()
+    };
+  }
+
+  function emptyReaderState() {
+    return { read: {}, fav: {}, later: {}, meta: {}, presets: [], settings: readerDefaultSettings() };
+  }
+
+  function loadReaderState() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(READER_STATE_KEY) || "{}");
+      var st = emptyReaderState();
+      if (raw && typeof raw === "object") {
+        ["read", "fav", "later", "meta"].forEach(function (k) {
+          if (raw[k] && typeof raw[k] === "object" && !Array.isArray(raw[k])) st[k] = raw[k];
+        });
+        if (Array.isArray(raw.presets)) {
+          raw.presets.forEach(function (p) { var n = normalizeReaderPreset(p); if (n) st.presets.push(n); });
+        }
+        st.settings = normalizeReaderSettings(raw.settings);
+      }
+      return st;
+    } catch (e) {
+      return emptyReaderState();
+    }
+  }
+
+  function saveReaderState(st) {
+    try { localStorage.setItem(READER_STATE_KEY, JSON.stringify(st)); return true; } catch (e) { return false; }
+  }
+
+  function readerTodayStamp() {
+    var d = new Date();
+    function pad(n) { return String(n).padStart(2, "0"); }
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+
+  function downloadReaderText(filename, text, mime) {
+    var blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1200);
+  }
+
+  function exportReaderData() {
+    var st = loadReaderState();
+    var payload = {
+      app: "rss-reader",
+      version: 1,
+      exported_at: new Date().toISOString(),
+      read: st.read,
+      fav: st.fav,
+      later: st.later,
+      meta: st.meta,
+      presets: st.presets,
+      settings: st.settings
+    };
+    downloadReaderText("rss-reader-data-" + readerTodayStamp() + ".json", JSON.stringify(payload, null, 2), "application/json;charset=utf-8");
+    setStatus($("data-status"), "已导出：" + Object.keys(st.fav).length + " 条收藏、" + Object.keys(st.later).length + " 条稍后读、" + (st.presets || []).length + " 个关注。", "ok");
+  }
+
+  function importReaderDataText(text) {
+    var data;
+    try { data = JSON.parse(text); } catch (e) { throw new Error("不是有效的 JSON 文件"); }
+    var raw = data && data.state && typeof data.state === "object" ? data.state : data;
+    if (!raw || typeof raw !== "object") throw new Error("文件内容为空");
+    var hasAny = ["read", "fav", "later", "meta"].some(function (k) { return raw[k] && typeof raw[k] === "object"; }) ||
+      (Array.isArray(raw.presets) && raw.presets.length > 0);
+    if (!hasAny) throw new Error("没有找到阅读数据（read / fav / later / meta / presets）");
+    if (!confirm("合并导入这份数据？本机已有的收藏、稍后读和已读状态会保留，相同条目会合并。")) return false;
+    var st = loadReaderState();
+    var added = { fav: 0, later: 0, read: 0, presets: 0 };
+    ["read", "fav", "later", "meta"].forEach(function (k) {
+      if (!raw[k] || typeof raw[k] !== "object" || Array.isArray(raw[k])) return;
+      Object.keys(raw[k]).forEach(function (url) {
+        if (!(url in st[k])) {
+          st[k][url] = raw[k][url];
+          if (k === "fav" || k === "later" || k === "read") added[k]++;
+        }
+      });
+    });
+    Object.keys(st.fav).forEach(function (url) { if (st.meta[url]) return; if (raw.meta && raw.meta[url]) st.meta[url] = raw.meta[url]; });
+    if (Array.isArray(raw.presets)) {
+      raw.presets.forEach(function (p) {
+        var n = normalizeReaderPreset(p);
+        if (!n) return;
+        var dup = (st.presets || []).some(function (x) { return x.id === n.id || x.name === n.name; });
+        if (!dup) { st.presets.push(n); added.presets++; }
+      });
+    }
+    if (raw.settings) st.settings = normalizeReaderSettings(raw.settings);
+    if (!saveReaderState(st)) {
+      setStatus($("data-status"), "导入失败：浏览器本地存储空间不足", "err");
+      return false;
+    }
+    setStatus($("data-status"), "导入完成：新增收藏 " + added.fav + " 条、稍后读 " + added.later + " 条、已读 " + added.read + " 条、关注 " + added.presets + " 个。", "ok");
+    return true;
+  }
+
+  function escapeReaderHtml(value) {
+    return String(value || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function readerBookmarkListHtml(st) {
+    var stamp = Math.floor(Date.now() / 1000);
+    function attr(value) { return escapeReaderHtml(value).replace(/\n/g, " "); }
+    function folder(kind, title) {
+      var items = [];
+      Object.keys(st[kind] || {}).forEach(function (url) {
+        var it = st.meta[url];
+        if (it && it.url) items.push(it);
+      });
+      items.sort(function (a, b) { return (b.published || 0) - (a.published || 0); });
+      var rows = items.map(function (it) {
+        var added = Number(st[kind][it.url]) > 0 ? Math.floor(Number(st[kind][it.url]) / 1000) : stamp;
+        var tags = [it.source, it.category].filter(Boolean).join(",");
+        return '        <DT><A HREF="' + attr(it.url) + '" ADD_DATE="' + added + '"' +
+          (tags ? ' TAGS="' + attr(tags) + '"' : '') + '>' + escapeReaderHtml(it.title || it.url) + '</A>' +
+          (it.summary ? '\n        <DD>' + escapeReaderHtml(it.summary) : '');
+      }).join("\n");
+      return '    <DT><H3 ADD_DATE="' + stamp + '" LAST_MODIFIED="' + stamp + '">' + escapeReaderHtml(title) +
+        '（' + items.length + '）</H3>\n    <DL><p>\n' + rows + (rows ? '\n' : '') + '    </DL><p>';
+    }
+    return '<!DOCTYPE NETSCAPE-Bookmark-file-1>\n' +
+      '<!-- This is an automatically generated file. It will be read and overwritten. DO NOT EDIT! -->\n' +
+      '<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">\n' +
+      '<TITLE>RSS 读报 · 书签清单</TITLE>\n' +
+      '<H1>RSS 读报 · 书签清单</H1>\n' +
+      '<DL><p>\n' +
+      folder("fav", "收藏") + '\n' +
+      folder("later", "稍后读") + '\n' +
+      '</DL><p>\n';
+  }
+
+  function downloadReaderBookmarks() {
+    var st = loadReaderState();
+    downloadReaderText("rss-reader-bookmarks-" + readerTodayStamp() + ".html", readerBookmarkListHtml(st), "text/html;charset=utf-8");
+    setStatus($("data-status"), "已生成书签文件：收藏 " + Object.keys(st.fav).length + " 条、稍后读 " + Object.keys(st.later).length + " 条。", "ok");
   }
 
   function loadSaved() {
@@ -2083,6 +2266,32 @@ input::placeholder { color: #bdc1c6; }
     var first = row ? row.querySelector('[data-field="name"]') : null;
     if (first) first.focus();
   });
+  $("btn-export-data").addEventListener("click", exportReaderData);
+  $("btn-import-data").addEventListener("click", function () {
+    var f = $("import-file");
+    f.value = "";
+    f.click();
+  });
+  $("import-file").addEventListener("change", function () {
+    var file = $("import-file").files && $("import-file").files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        importReaderDataText(String(reader.result || ""));
+      } catch (err) {
+        setStatus($("data-status"), "导入失败：" + (err && err.message ? err.message : "文件读取失败"), "err");
+      }
+      $("import-file").value = "";
+    };
+    reader.onerror = function () {
+      setStatus($("data-status"), "导入失败：无法读取文件", "err");
+      $("import-file").value = "";
+    };
+    reader.readAsText(file);
+  });
+  $("btn-bookmark-list").addEventListener("click", downloadReaderBookmarks);
+
   $("act-daily").addEventListener("click", function () { runQuickAction(this, "daily.yml", null, "立即抓取"); });
   $("act-render").addEventListener("click", function () { runQuickAction(this, "maintenance.yml", { task: "render" }, "仅重渲染"); });
   $("act-search").addEventListener("click", function () { runQuickAction(this, "maintenance.yml", { task: "search" }, "重建搜索索引"); });

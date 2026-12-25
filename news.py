@@ -2111,17 +2111,7 @@ def render_sidebar(config, day, all_days, root: str, current_date: str, active_s
       <p class="archive-more"><a href="{root}archive/">查看全部归档 →</a></p>
       <p class="archive-more"><a href="{root}digest/">每日 / 每周简报 →</a></p>
     </div>
-{subscribe_block}    <div class="side-block data-block">
-      <h2 class="side-title">数据与备份</h2>
-      <div class="data-actions">
-        <button type="button" class="side-btn" id="btn-export-data">导出数据</button>
-        <button type="button" class="side-btn" id="btn-import-data">导入数据</button>
-        <button type="button" class="side-btn" id="btn-bookmark-list">书签清单</button>
-        <input type="file" id="import-file" accept=".json,application/json" hidden>
-      </div>
-      <p class="side-note" id="data-status" aria-live="polite">阅读状态和关注保存在本机浏览器；可导出备份或生成独立书签清单。</p>
-    </div>
-    <div class="side-block appearance-block">
+{subscribe_block}    <div class="side-block appearance-block">
       <h2 class="side-title">外观</h2>
       <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
         <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>
