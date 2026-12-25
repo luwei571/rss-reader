@@ -228,10 +228,6 @@ a:hover { text-decoration: underline; }
   border-radius: var(--radius) var(--radius) 0 0;
   transition: box-shadow .18s ease;
 }
-@media (min-width: 761px) {
-  .content-head { position: sticky; top: 0; z-index: 30; }
-  .content-head.is-stuck { border-radius: 0; box-shadow: 0 8px 20px rgba(32, 33, 36, .10); }
-}
 .content-head-main { display: flex; align-items: center; gap: 14px; min-width: 0; }
 .content-title { flex: 0 1 auto; min-width: 0; }
 .content-head h1 { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4; }
@@ -896,7 +892,6 @@ html[data-theme="dark"] .chip-reports { background: #1f3a2a; color: #9be0b0; }
 /* 深色主题下硬编码浅色背景的覆盖 */
 html[data-theme="dark"] .reader-tools { background: #1a1e24; }
 html[data-theme="dark"] .content-head { background: var(--panel); }
-html[data-theme="dark"] .content-head.is-stuck { box-shadow: 0 8px 20px rgba(0, 0, 0, .34); }
 html[data-theme="dark"] .content-actions .reader-filter-toggle { background: #243247; border-color: #4b6b9a; color: #a9c7fb; }
 html[data-theme="dark"] .content-actions .reader-filter-toggle:hover,
 html[data-theme="dark"] .content-actions .reader-filter-toggle.is-active { background: #2c3644; border-color: #4b6b9a; color: #cfe0ff; }

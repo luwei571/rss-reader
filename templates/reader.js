@@ -23,7 +23,6 @@
   var filterToggle = document.getElementById("reader-filter-toggle");
   var filterPanel = document.getElementById("reader-filter-panel");
   var filterBadge = document.getElementById("reader-filter-badge");
-  var contentHead = document.getElementById("content-head");
   var presetsList = document.getElementById("saved-views-list");
   var presetsEmpty = document.getElementById("saved-views-empty");
   var dataStatus = document.getElementById("data-status");
@@ -1356,16 +1355,6 @@
       }
     });
   }
-
-  function syncHeadStuck() {
-    if (!contentHead) return;
-    var desktop = !window.matchMedia || window.matchMedia("(min-width: 761px)").matches;
-    var rect = contentHead.getBoundingClientRect();
-    contentHead.classList.toggle("is-stuck", desktop && window.pageYOffset > 0 && rect.top <= 0.5);
-  }
-  window.addEventListener("scroll", syncHeadStuck, { passive: true });
-  window.addEventListener("resize", syncHeadStuck);
-  syncHeadStuck();
 
   applySettings();
   renderPresets();
