@@ -7,9 +7,9 @@
 <title>2006年7月15日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,97 +91,177 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年7月15日 周六</h1>
-      <p class="content-sub">共 9 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年7月15日 周六</h1>
+      <p class="content-sub" id="page-sub">共 9 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1920/" data-title="/etc/hotplug/blacklist" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="新装的 debian 服务器在启动时出现这样的错误： pciehp: acpi_pciehprm:SB.PCI0 _HPP fail=0x5 pciehp: acpi_pciehprm:SB.PCI0 OSHP fails=0x5 pciehp: acpi_pciehprm: Slot sun(1) at s:b..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1920/" target="_blank" rel="noopener noreferrer nofollow">/etc/hotplug/blacklist</a></h2>
         <p class="item-summary">新装的 debian 服务器在启动时出现这样的错误： pciehp: acpi_pciehprm:SB.PCI0 _HPP fail=0x5 pciehp: acpi_pciehprm:SB.PCI0 OSHP fails=0x5 pciehp: acpi_pciehprm: Slot sun(1) at s:b...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1926/" data-title="Office 2007的漂亮图标" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="微软Office 2007开发小组已经对新一代Office办公软件各个产品组件图标进行了全新设计。 新设计旨在给用户最直观的产品功能印象，方便用户在第一时间区别、寻找到自己需要的产品组件。Office设计小组表示，新图标通过更为直观的功能Logo以及不同颜色对各个Office组件进行区分，希望能够为最终用户提供最..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1926/" target="_blank" rel="noopener noreferrer nofollow">Office 2007的漂亮图标</a></h2>
         <p class="item-summary">微软Office 2007开发小组已经对新一代Office办公软件各个产品组件图标进行了全新设计。 新设计旨在给用户最直观的产品功能印象，方便用户在第一时间区别、寻找到自己需要的产品组件。Office设计小组表示，新图标通过更为直观的功能Logo以及不同颜色对各个Office组件进行区分，希望能够为最终用户提供最...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1922/" data-title="X影音 VS 暴风影音" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="产品X影音暴风影音****基本信息版本V 1.0V6.04.08采用机制Mplayer动态链接库MPC+各种解码器是否自带全功能解码器是是网址http://www.xsf.comhttp://www.yesure.com/storm/程序大小安装包大小4.10MB21.2MB安装完的大小5.04MB42.8MB部..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1922/" target="_blank" rel="noopener noreferrer nofollow">X影音 VS 暴风影音</a></h2>
         <p class="item-summary">产品X影音暴风影音****基本信息版本V 1.0V6.04.08采用机制Mplayer动态链接库MPC+各种解码器是否自带全功能解码器是是网址http://www.xsf.comhttp://www.yesure.com/storm/程序大小安装包大小4.10MB21.2MB安装完的大小5.04MB42.8MB部...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1927/" data-title="Microsoft Private Folder" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在Windows正版增值特价产品中看到Microsoft Private Folder 1.0，微软自己的宣传是： 1、界面友好，简单易用，采用先进的文件系统驱动技术及安全可靠的加密算法； 2、实现了与Windows文件系统的无缝集成； 3、没有与Windows 的登陆账户绑定，即使系统崩溃或重装，加密数据也可轻..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1927/" target="_blank" rel="noopener noreferrer nofollow">Microsoft Private Folder</a></h2>
         <p class="item-summary">在Windows正版增值特价产品中看到Microsoft Private Folder 1.0，微软自己的宣传是： 1、界面友好，简单易用，采用先进的文件系统驱动技术及安全可靠的加密算法； 2、实现了与Windows文件系统的无缝集成； 3、没有与Windows 的登陆账户绑定，即使系统崩溃或重装，加密数据也可轻...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1928/" data-title="部署安全产品的成本有多高？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Jordan转载了一篇文章Estimate the true cost of a new security control，看完颇有感触：无论是中立的咨询顾问还是产品厂商，在与客户交流的时候，能把这些信息给客户交代清楚，一则尽责，二来其实也可以提高印象分 :) 简单翻一下，文章大意如下： 部署一款新的安全产品，需..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1928/" target="_blank" rel="noopener noreferrer nofollow">部署安全产品的成本有多高？</a></h2>
         <p class="item-summary">Jordan转载了一篇文章Estimate the true cost of a new security control，看完颇有感触：无论是中立的咨询顾问还是产品厂商，在与客户交流的时候，能把这些信息给客户交代清楚，一则尽责，二来其实也可以提高印象分 :) 简单翻一下，文章大意如下： 部署一款新的安全产品，需...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1921/" data-title="国家干部、凶犯和天下大势" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个标题真有气势，哈。其实这只是三部小说的名字。 这些日子很喜欢看小说，上面列的三部，是这星期看完的（有些玩物丧志了，甚至还有点想为安全圈子里的一些人和事为素材，也练练笔法呢，有空再说吧……）。 《国家干部》里有一段话，是一个随波逐流的区委书记对一位刚正不阿的副市长说的：“其实啊，在这个世界上，像你这样的人是极少..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1921/" target="_blank" rel="noopener noreferrer nofollow">国家干部、凶犯和天下大势</a></h2>
         <p class="item-summary">这个标题真有气势，哈。其实这只是三部小说的名字。 这些日子很喜欢看小说，上面列的三部，是这星期看完的（有些玩物丧志了，甚至还有点想为安全圈子里的一些人和事为素材，也练练笔法呢，有空再说吧……）。 《国家干部》里有一段话，是一个随波逐流的区委书记对一位刚正不阿的副市长说的：“其实啊，在这个世界上，像你这样的人是极少...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1925/" data-title="铁卷在等级保护中如何体现？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="等级保护的核心 对信息系统分等级、按标准进行建设、管理和监督。 如何分级 a) 第一级为自主保护级 b) 第二级为指导保护级 c) 第三级为监督保护级 d) 第四级为强制保护级 e) 第五级为专控保护级 等级认定流程 企业根据信息系统具体情况等自主定级，由所在地公安分局转报等级保护办公室（等保办），如果等保办认为..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1925/" target="_blank" rel="noopener noreferrer nofollow">铁卷在等级保护中如何体现？</a></h2>
         <p class="item-summary">等级保护的核心 对信息系统分等级、按标准进行建设、管理和监督。 如何分级 a) 第一级为自主保护级 b) 第二级为指导保护级 c) 第三级为监督保护级 d) 第四级为强制保护级 e) 第五级为专控保护级 等级认定流程 企业根据信息系统具体情况等自主定级，由所在地公安分局转报等级保护办公室（等保办），如果等保办认为...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1924/" data-title="投票" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看到一个颇具所谓 web 2.0 味道的投票网站：http://vote.hellocity.cn/，觉得做得很棒，推荐一下，也试着创建了一个投票：您的单位是否发生过严重的电子文档泄密事件？欢迎投票 :) 投票的结果应该会在下图实时显示出来。 在写完这个 blog 的时候，突然想起今天看书读到的一句很有意思的话：..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1924/" target="_blank" rel="noopener noreferrer nofollow">投票</a></h2>
         <p class="item-summary">看到一个颇具所谓 web 2.0 味道的投票网站：http://vote.hellocity.cn/，觉得做得很棒，推荐一下，也试着创建了一个投票：您的单位是否发生过严重的电子文档泄密事件？欢迎投票 :) 投票的结果应该会在下图实时显示出来。 在写完这个 blog 的时候，突然想起今天看书读到的一句很有意思的话：...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1923/" data-title="铁卷的透明加解密" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="铁卷所号称的内核级的透明加解密究竟是怎么回事呢？说白了，就是应用软件（例如Word）压根不晓得什么加不加密、解不解密的事儿。 铁卷躲在核心里，悄悄地做了个二传手。当Word打开加密doc前，铁卷先将加密过的文档解密了，交给word，这时候word接收到的是一个标准的、符合doc文档格式规范的文件，自然就能解开。但..." data-published="1152892800" data-date="2006-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1923/" target="_blank" rel="noopener noreferrer nofollow">铁卷的透明加解密</a></h2>
         <p class="item-summary">铁卷所号称的内核级的透明加解密究竟是怎么回事呢？说白了，就是应用软件（例如Word）压根不晓得什么加不加密、解不解密的事儿。 铁卷躲在核心里，悄悄地做了个二传手。当Word打开加密doc前，铁卷先将加密过的文档解密了，交给word，这时候word接收到的是一个标准的、符合doc文档格式规范的文件，自然就能解开。但...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

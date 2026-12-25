@@ -7,9 +7,9 @@
 <title>2005年8月11日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年8月11日 周四</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年8月11日 周四</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/3721%E4%B8%80%E6%90%9C-%E9%AB%98%E4%BB%B7%E5%85%B3%E9%94%AE%E8%AF%8D/" data-title="3721/一搜 高价关键词" data-source="张智勇" data-category="资讯" data-summary="投放了3721搜索广告的站长可能需要（如果要作弊的话），2年才凑够100元，所以我不做3721。\n租车\u00a05-6元\n美容\u00a04-5元\n物流\u00a03元\n机票\u00a02-3元\n数据恢复\u00a05-6元\n干洗\u00a06-7元\n" data-published="1123707655" data-date="2005-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-11T05:00:55+08:00">05:00</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/3721%E4%B8%80%E6%90%9C-%E9%AB%98%E4%BB%B7%E5%85%B3%E9%94%AE%E8%AF%8D/" target="_blank" rel="noopener noreferrer nofollow">3721/一搜 高价关键词</a></h2>
         <p class="item-summary">投放了3721搜索广告的站长可能需要（如果要作弊的话），2年才凑够100元，所以我不做3721。\n租车\u00a05-6元\n美容\u00a04-5元\n物流\u00a03元\n机票\u00a02-3元\n数据恢复\u00a05-6元\n干洗\u00a06-7元\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%A4%A7%E4%BB%B6%E4%BA%8B%EF%BC%9A%E4%BB%8A%E6%97%A5%E7%BB%93%E5%A9%9A%E7%99%BB%E8%AE%B0%EF%BC%8C%E5%91%8A%E5%88%AB%E5%8D%95%E8%BA%AB%E7%94%9F%E6%B6%AF/" data-title="大件事：今日结婚登记，告别单身生涯" data-source="张智勇" data-category="资讯" data-summary="\u3000今天去民政局办了结婚证，算是从此告别自由自在的单身汉生涯了。\n办理结婚手续很简单的，只需要男女双方的身份证、户口本（或者户籍证明）即可；当然，千万别忘了还需要90元人民币，我们以为不需要很多钱，结果两个人加起来才找到70元，没办法只好找银行取，又无故多花了12元打的钱。\n" data-published="1123691211" data-date="2005-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-11T00:26:51+08:00">00:26</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%A4%A7%E4%BB%B6%E4%BA%8B%EF%BC%9A%E4%BB%8A%E6%97%A5%E7%BB%93%E5%A9%9A%E7%99%BB%E8%AE%B0%EF%BC%8C%E5%91%8A%E5%88%AB%E5%8D%95%E8%BA%AB%E7%94%9F%E6%B6%AF/" target="_blank" rel="noopener noreferrer nofollow">大件事：今日结婚登记，告别单身生涯</a></h2>
         <p class="item-summary">\u3000今天去民政局办了结婚证，算是从此告别自由自在的单身汉生涯了。\n办理结婚手续很简单的，只需要男女双方的身份证、户口本（或者户籍证明）即可；当然，千万别忘了还需要90元人民币，我们以为不需要很多钱，结果两个人加起来才找到70元，没办法只好找银行取，又无故多花了12元打的钱。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%8D%B3%E4%BE%BF%E6%98%AFac%E5%B0%BC%E5%B0%94%E6%A3%AE%E7%9A%84%E8%B0%83%E6%9F%A5%E4%B9%9F%E6%9C%89%E4%B8%8D%E7%A7%91%E5%AD%A6%E7%9A%84%E5%9C%B0%E6%96%B9/" data-title="即便是AC尼尔森的调查也有不科学的地方" data-source="张智勇" data-category="资讯" data-summary="\u3000如图，这是AC尼尔森在QQ上做的调查，一个问题是请选择你的上网速度，选项有很多，但是我不知道该选择哪一个，相信国内很多人都和我一样是ADLS上网，但是里面没有“ADSL”的选项，我琢磨着ADSL可能属于“DSL”，但是不敢确定，所以最终可能选择“DSL”、“不知道”或者干脆胡乱填一个；\n" data-published="1123690102" data-date="2005-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-11T00:08:22+08:00">00:08</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%8D%B3%E4%BE%BF%E6%98%AFac%E5%B0%BC%E5%B0%94%E6%A3%AE%E7%9A%84%E8%B0%83%E6%9F%A5%E4%B9%9F%E6%9C%89%E4%B8%8D%E7%A7%91%E5%AD%A6%E7%9A%84%E5%9C%B0%E6%96%B9/" target="_blank" rel="noopener noreferrer nofollow">即便是AC尼尔森的调查也有不科学的地方</a></h2>
         <p class="item-summary">\u3000如图，这是AC尼尔森在QQ上做的调查，一个问题是请选择你的上网速度，选项有很多，但是我不知道该选择哪一个，相信国内很多人都和我一样是ADLS上网，但是里面没有“ADSL”的选项，我琢磨着ADSL可能属于“DSL”，但是不敢确定，所以最终可能选择“DSL”、“不知道”或者干脆胡乱填一个；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

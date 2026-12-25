@@ -33,13 +33,18 @@ rss-reader/
 ├─ requirements.txt
 ├─ templates/
 │  ├─ page.html                  # 页面模板
-│  └─ style.css                  # 样式（会复制到 docs/static/）
+│  ├─ style.css                  # 样式（会复制到 docs/static/）
+│  └─ reader.js                 # 全站搜索、关键词过滤、已读/收藏/稍后读
 └─ docs/                         # 生成产物，GitHub Pages 从这里托管
    ├─ .nojekyll
    ├─ index.html                 # 最新一期
    ├─ d/YYYY-MM-DD/index.html    # 归档页
    ├─ data/YYYY-MM-DD.json       # 每日数据
+   ├─ data/source-health.json    # 每个 RSS 源的抓取健康状态（自动生成）
+   ├─ search/index.json          # 全站搜索索引清单
+   ├─ search/YYYY-YYYY.json      # 按五年分片的搜索索引（按需加载）
    ├─ static/style.css
+   ├─ static/reader.js
    └─ feed.xml                   # 仅在 sources.json 填了 base_url 后生成
 ```
 
@@ -108,6 +113,19 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 - 历史不删除：每天新增 `docs/d/YYYY-MM-DD/` 与 `docs/data/YYYY-MM-DD.json`，旧文章一直在。侧栏「归档」显示最近 30 天，点「查看全部归档」进入 `/archive/` 查看全部日期。
 - 左侧「订阅源」列表中每个源都可点击，进入 `/source/<slug>/` 查看该源的全部历史文章（按时间倒序分页，支持页码跳转）；全量回填的旧文也会汇总到对应来源页。
 
+## 站内搜索、关键词过滤与阅读状态
+
+- **全站搜索**：每页顶部都有搜索框，输入关键词后在标题、摘要、来源、分类中搜索全部历史文章（多个关键词用空格分隔，按 AND 匹配）。搜索索引由 `news.py --render-only` / 抓取脚本生成到 `docs/search/`，按五年分片，首次搜索时按需加载，纯静态、不依赖后端。
+- **关键词过滤**：搜索框下方有「包含」「屏蔽」两个输入框；不搜索时只过滤当前页，搜索时作用于搜索结果。命中的关键词会高亮显示。
+- **阅读状态**：每篇文章下方有「稍后读」「收藏」「标为已读」按钮；点击文章标题会自动标为已读。顶部筛选标签支持 全部 / 未读 / 收藏 / 稍后读；收藏与稍后读会汇总所有页面，不局限当前页。
+- **本地保存**：阅读状态存于浏览器 `localStorage`（键 `rssReaderStateV1`），不需要登录，也不会上传到服务器；换浏览器、清站点数据或隐身模式不会同步。搜索索引加载完成后，搜索和状态操作均为纯前端行为。
+
+## 来源健康
+
+- 每次 `collect` 日常抓取后，会把每个源的状态写入 `docs/data/source-health.json`：`ok`（正常）、`empty`（无条目）、`failed`（抓取异常），并记录最近尝试/成功时间、连续异常次数、解析条目数、新增条数、耗时、错误原因和最近 30 次历史。
+- 后台「来源健康」卡片读取仓库最新提交的 `docs/data/source-health.json`，异常源优先排序；上方汇总正常/失败/无条目/未检测数量、最近抓取时间、耗时与本次新增，下方每个源展示状态、连续异常次数、最近成功时间、近 14 次状态圆点和失败原因。
+- `source-health.json` 由日常抓取维护；仅执行 `--render-only` 时，如果还没有该文件，会生成一份所有源均为「未检测」的占位数据；全量抓取不会覆盖日常抓取的健康记录。
+
 ## 全量抓取（自动适配，不区分博客类型）
 
 后台每个订阅源右侧有「全量抓取」按钮：点击后先保存 `sources.json`，再触发 `Backfill Blog Archive` 工作流。
@@ -130,7 +148,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 ## 自定义
 
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
-- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流；点每个源旁边的「全量抓取」会保存配置并触发 `backfill.yml` 回填该源全部历史文章。后台还会展示 GitHub 资源占用、月度数据备份、项目状态与 README 徽章。不用时点「清除本机 Token」。
+- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。可在线增删改订阅源、改站名/每页条数/摘要长度；点「保存并立即更新」会提交 `sources.json` 并触发一次抓取工作流；点每个源旁边的「全量抓取」会保存配置并触发 `backfill.yml` 回填该源全部历史文章。后台还会展示 GitHub 资源占用、来源健康、月度数据备份、项目状态与 README 徽章。不用时点「清除本机 Token」。
 - 摘要长度：`sources.json` 里 `site.summary_limit`（默认 260 字），末尾的「查看全文 / 阅读全文 / Read more」等套话会自动去掉；抓取时还会给当天已收录条目补充更长摘要。
 - 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。

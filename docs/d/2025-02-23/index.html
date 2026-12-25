@@ -7,9 +7,9 @@
 <title>2025年2月23日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2025年2月23日 周日</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2025年2月23日 周日</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-809/" data-title="创业笔记 809：业绩目标是不是应该传递给同事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="董事会每年都有业绩目标，但是这个目标我应该传达给同事们吗？还是说，我应该定一个我更在意的目标，比如： 客户满意度 CURR 七日三活 新业务突破 会思考这个问题，起因是：" data-published="1740324968" data-date="2025-02-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-02-23T23:36:08+08:00">23:36</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-809/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 809：业绩目标是不是应该传递给同事</a></h2>
         <p class="item-summary">董事会每年都有业绩目标，但是这个目标我应该传达给同事们吗？还是说，我应该定一个我更在意的目标，比如： 客户满意度 CURR 七日三活 新业务突破 会思考这个问题，起因是：</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-808/" data-title="创业笔记 808：12 个可以每年自问的问题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Obsidian 的创始人有个每年的 40 问（https://forum.obsidian.md/t/40-questions-to-ask-yourself-every-year/8976），我本来想试试，结果——嫌太多，而且有不少不相" data-published="1740324294" data-date="2025-02-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-02-23T23:24:54+08:00">23:24</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-808/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 808：12 个可以每年自问的问题</a></h2>
         <p class="item-summary">Obsidian 的创始人有个每年的 40 问（https://forum.obsidian.md/t/40-questions-to-ask-yourself-every-year/8976），我本来想试试，结果——嫌太多，而且有不少不相</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/12q1y/" data-title="每年十二问：2024" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Obsidian 的创始人有个每年的 40 问（https://forum.obsidian.md/t/40-questions-to-ask-yourself-every-year/8976），我本来想试试，结果——嫌太多，而且有不少不相关项，放弃了。但是，每年问自己一些问题，也是个好事，所以我试着简化了一下，..." data-published="1740302912" data-date="2025-02-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-02-23T17:28:32+08:00">17:28</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/12q1y/" target="_blank" rel="noopener noreferrer nofollow">每年十二问：2024</a></h2>
         <p class="item-summary">Obsidian 的创始人有个每年的 40 问（https://forum.obsidian.md/t/40-questions-to-ask-yourself-every-year/8976），我本来想试试，结果——嫌太多，而且有不少不相关项，放弃了。但是，每年问自己一些问题，也是个好事，所以我试着简化了一下，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://mianao.info/nezha-movie-review/" data-title="几句话点评哪吒之魔童闹海" data-source="不吐不快" data-category="资讯" data-summary="昨天跟小棉袄一起看了《哪吒之魔童闹海》，确实火热。上午十点，除了一些不好的位置，其他基本都坐了人。看完说说我的一点感想吧： 哪吒和命运抗争，和世俗抗争，和仙抗争，我命由我不由天。是鼓励年轻人吧，但不用想太远，就看前几年的疫情。确实有的人抗争，更多的人是躺平。像我这样的中年人连个键盘侠都算不上了。 无量仙翁领导捉妖队降妖除魔，教化众生，实则用妖和人来炼丹，再通过丹药来维系阐教的统治。“自诩照世明灯" data-published="1740240000" data-date="2025-02-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">不吐不快</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-02-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://mianao.info/nezha-movie-review/" target="_blank" rel="noopener noreferrer nofollow">几句话点评哪吒之魔童闹海</a></h2>
         <p class="item-summary">昨天跟小棉袄一起看了《哪吒之魔童闹海》，确实火热。上午十点，除了一些不好的位置，其他基本都坐了人。看完说说我的一点感想吧： 哪吒和命运抗争，和世俗抗争，和仙抗争，我命由我不由天。是鼓励年轻人吧，但不用想太远，就看前几年的疫情。确实有的人抗争，更多的人是躺平。像我这样的中年人连个键盘侠都算不上了。 无量仙翁领导捉妖队降妖除魔，教化众生，实则用妖和人来炼丹，再通过丹药来维系阐教的统治。“自诩照世明灯</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

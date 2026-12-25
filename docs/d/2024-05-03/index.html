@@ -7,9 +7,9 @@
 <title>2024年5月3日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年5月3日 周五</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年5月3日 周五</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/zhenai-dream-foundation/" data-title="真爱梦想" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天的午餐会，听了真爱梦想潘江雪女士演讲，感染力很强。后续应该适当为公益贡献一些力量才是。 梦想教室 28 天竣工一个梦想中心，4 名员工 2022 年建设 613 间梦想中心 2007 年到 2021 年，梦想中心版本有 7 次大的迭代 已经接近 6000 个教室 梦想课程 课程是教育价值观的载体 创新思维和批..." data-published="1714742040" data-date="2024-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-03T21:14:00+08:00">21:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zhenai-dream-foundation/" target="_blank" rel="noopener noreferrer nofollow">真爱梦想</a></h2>
         <p class="item-summary">今天的午餐会，听了真爱梦想潘江雪女士演讲，感染力很强。后续应该适当为公益贡献一些力量才是。 梦想教室 28 天竣工一个梦想中心，4 名员工 2022 年建设 613 间梦想中心 2007 年到 2021 年，梦想中心版本有 7 次大的迭代 已经接近 6000 个教室 梦想课程 课程是教育价值观的载体 创新思维和批...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%BB%BB%E5%A4%A9%E5%A0%82%E4%BB%BB%E4%BA%8F%E5%88%B8%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%9D%91%EF%BC%9A7%E5%A4%A9%E5%85%8D%E8%B4%B9%E4%BD%93%E9%AA%8C%E4%BC%9A%E5%91%98%E4%B8%8D%E5%8F%AF%E5%85%91%E6%8D%A2/" data-title="任天堂 Switch 任亏券一个小坑：7天免费体验会员不可兑换" data-source="张智勇" data-category="资讯" data-summary="去年为了「塞尔达传说 王国之泪」买了任天堂的任亏券，可以免费兑换两款游戏，一款当然是王国之泪，另一款打算等着看看有没有新的游戏可以换，就一直拖着，然后今年5月4日到期，拖不下去了。\n" data-published="1714667238" data-date="2024-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-03T00:27:18+08:00">00:27</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%BB%BB%E5%A4%A9%E5%A0%82%E4%BB%BB%E4%BA%8F%E5%88%B8%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%9D%91%EF%BC%9A7%E5%A4%A9%E5%85%8D%E8%B4%B9%E4%BD%93%E9%AA%8C%E4%BC%9A%E5%91%98%E4%B8%8D%E5%8F%AF%E5%85%91%E6%8D%A2/" target="_blank" rel="noopener noreferrer nofollow">任天堂 Switch 任亏券一个小坑：7天免费体验会员不可兑换</a></h2>
         <p class="item-summary">去年为了「塞尔达传说 王国之泪」买了任天堂的任亏券，可以免费兑换两款游戏，一款当然是王国之泪，另一款打算等着看看有没有新的游戏可以换，就一直拖着，然后今年5月4日到期，拖不下去了。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%B5%A6%E5%8F%91%E7%BE%8E%E5%9B%BD%E8%BF%90%E9%80%9A%E7%99%BD%E9%87%91%E5%8D%A1%EF%BC%88ae%E7%99%BD%EF%BC%89%E6%89%A3%E4%BA%863600%E5%B9%B4%E8%B4%B9%E5%8F%8A%E8%A1%A5%E6%95%91/" data-title="浦发美国运通白金卡（AE白）被扣了3600年费及补救" data-source="张智勇" data-category="资讯" data-summary="一代神卡浦发AE白当年大温暖，打了我一个措手不及，80多万积分没来得及兑换。本来打算直接销卡的，但鸡肋权益也是权益，既然可以20万积分免年费就凑合留着吧，后来不知怎么以为是4万积分免年费，卡里还有14万就没理会。\n" data-published="1714665851" data-date="2024-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-03T00:04:11+08:00">00:04</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%B5%A6%E5%8F%91%E7%BE%8E%E5%9B%BD%E8%BF%90%E9%80%9A%E7%99%BD%E9%87%91%E5%8D%A1%EF%BC%88ae%E7%99%BD%EF%BC%89%E6%89%A3%E4%BA%863600%E5%B9%B4%E8%B4%B9%E5%8F%8A%E8%A1%A5%E6%95%91/" target="_blank" rel="noopener noreferrer nofollow">浦发美国运通白金卡（AE白）被扣了3600年费及补救</a></h2>
         <p class="item-summary">一代神卡浦发AE白当年大温暖，打了我一个措手不及，80多万积分没来得及兑换。本来打算直接销卡的，但鸡肋权益也是权益，既然可以20万积分免年费就凑合留着吧，后来不知怎么以为是4万积分免年费，卡里还有14万就没理会。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

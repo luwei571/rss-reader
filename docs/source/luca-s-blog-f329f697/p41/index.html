@@ -7,9 +7,9 @@
 <title>第 41 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 41 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 41 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-715/" data-title="创业笔记 715：Gumroad 信息整理" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Gumroad 在 2023年收入是 2700 万美元，890万美元净利润，没有全职员工，全都是 Part time jobs。这家公司的机制，很值得我们学习。 创始人 Sahil Lavingia 的主页：https://sahillav" data-published="1707826528" data-date="2024-02-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-13T20:15:28+08:00">2024-02-13 20:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-715/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 715：Gumroad 信息整理</a></h2>
         <p class="item-summary">Gumroad 在 2023年收入是 2700 万美元，890万美元净利润，没有全职员工，全都是 Part time jobs。这家公司的机制，很值得我们学习。 创始人 Sahil Lavingia 的主页：https://sahillav</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/websites-using-photos-notes-as-editor/" data-title="用 Photos 和 Notes 作为编辑工具的网站" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="粗略地看了 https://public.photos/ 和 https://montaigne.io/，应该是个独立开发者的作品，估计也没什么人使用和付费。 不过有个点蛮有意思的：直接使用 Apple 原生的 Photos 和 Notes 的功能，配合简单的网页设计，做一个小产品，这种思路，我之前没见过。" data-published="1707798540" data-date="2024-02-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-13T12:29:00+08:00">2024-02-13 12:29</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/websites-using-photos-notes-as-editor/" target="_blank" rel="noopener noreferrer nofollow">用 Photos 和 Notes 作为编辑工具的网站</a></h2>
         <p class="item-summary">粗略地看了 https://public.photos/ 和 https://montaigne.io/，应该是个独立开发者的作品，估计也没什么人使用和付费。 不过有个点蛮有意思的：直接使用 Apple 原生的 Photos 和 Notes 的功能，配合简单的网页设计，做一个小产品，这种思路，我之前没见过。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-714/" data-title="创业笔记 714：方法论的学习、解题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="之前请同事们分头梳理他在实践中使用到的方法论，我的想法是： 大家分头梳理各自团队里使用到的。 汇总、简化。 作为团队共同语言，可以发布出来，如果都认可，大家就能用同样的框架和语言沟通。 前段时间和 ppchen 聊起这事，他的观点是：" data-published="1707706890" data-date="2024-02-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-12T11:01:30+08:00">2024-02-12 11:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-714/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 714：方法论的学习、解题</a></h2>
         <p class="item-summary">之前请同事们分头梳理他在实践中使用到的方法论，我的想法是： 大家分头梳理各自团队里使用到的。 汇总、简化。 作为团队共同语言，可以发布出来，如果都认可，大家就能用同样的框架和语言沟通。 前段时间和 ppchen 聊起这事，他的观点是：</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/do-the-hard-work/" data-title="下笨功夫" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几年春节，孩子要守岁，我便熬鹰似的等。今年边等，边看 paul graham 在 2013 年写的文章 Do things that don’t scale。 2024 年，我的日程看起来已经基本填满了，得学很多新东西，面对很多新困难，也很有趣。我在这时候，看 Paul Graham 的这篇文章，内心里其实想的..." data-published="1707494487" data-date="2024-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-10T00:01:27+08:00">2024-02-10 00:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/do-the-hard-work/" target="_blank" rel="noopener noreferrer nofollow">下笨功夫</a></h2>
         <p class="item-summary">这几年春节，孩子要守岁，我便熬鹰似的等。今年边等，边看 paul graham 在 2013 年写的文章 Do things that don’t scale。 2024 年，我的日程看起来已经基本填满了，得学很多新东西，面对很多新困难，也很有趣。我在这时候，看 Paul Graham 的这篇文章，内心里其实想的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-713/" data-title="创业笔记 713：同事们希望公司保持/尝试/停止的" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="同事们提的一些建议，容我们想想，讨论讨论。 希望保持的 有爱、人性化的规章制度（如补打卡、弹性打卡、季度团建活动、鼓励运动）。 「星主对谈会」继续办下去，期待知识星球产品经理和星主可保持稳定真实的沟通。 TGIF、小红花，敏捷开发实践。 定" data-published="1707451161" data-date="2024-02-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-09T11:59:21+08:00">2024-02-09 11:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-713/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 713：同事们希望公司保持/尝试/停止的</a></h2>
         <p class="item-summary">同事们提的一些建议，容我们想想，讨论讨论。 希望保持的 有爱、人性化的规章制度（如补打卡、弹性打卡、季度团建活动、鼓励运动）。 「星主对谈会」继续办下去，期待知识星球产品经理和星主可保持稳定真实的沟通。 TGIF、小红花，敏捷开发实践。 定</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-712/" data-title="创业笔记 712：选择并非越多越好" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="大年三十了，今天到公司没什么事，就顺手写点东西。 回忆起了之前产品讨论中的一个小事：同事做了个设计，在主题发布后，蹦出个弹窗，有查看主题、关闭、一个月内再提醒三个选项。 这个设计的前因是：打卡这类操作，因为频率高，大家不希望显示在主题流，于" data-published="1707446891" data-date="2024-02-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-09T10:48:11+08:00">2024-02-09 10:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-712/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 712：选择并非越多越好</a></h2>
         <p class="item-summary">大年三十了，今天到公司没什么事，就顺手写点东西。 回忆起了之前产品讨论中的一个小事：同事做了个设计，在主题发布后，蹦出个弹窗，有查看主题、关闭、一个月内再提醒三个选项。 这个设计的前因是：打卡这类操作，因为频率高，大家不希望显示在主题流，于</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-711/" data-title="创业笔记 711：加法和减法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前段时间跟 ppchen 聊天，提到了加法和减法。 我对加法，一直是有些排斥，总觉得： 可以多想一点，少做一点，这些思考的时间并不白费。这体现在产品上，就是我不想加太多功能，不想这也做那也做。而是认为，简洁有一个额外的好处，就是让用户更容易" data-published="1707316896" data-date="2024-02-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-07T22:41:36+08:00">2024-02-07 22:41</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-711/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 711：加法和减法</a></h2>
         <p class="item-summary">前段时间跟 ppchen 聊天，提到了加法和减法。 我对加法，一直是有些排斥，总觉得： 可以多想一点，少做一点，这些思考的时间并不白费。这体现在产品上，就是我不想加太多功能，不想这也做那也做。而是认为，简洁有一个额外的好处，就是让用户更容易</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-710/" data-title="创业笔记 710：产品设计者的主人翁精神" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天和好朋友聊起他们公司这两年的产品迭代时，我有个不负责任的批评： 你们公司的产品缺乏灵魂。 摄影大师安塞尔亚当斯说过一句话：我们不只是用相机去拍照，我们带到摄影中的，是所有我们读过的书，看过的电影，听过的音乐和爱过的人。 摄影如此，产品" data-published="1707103764" data-date="2024-02-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-05T11:29:24+08:00">2024-02-05 11:29</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-710/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 710：产品设计者的主人翁精神</a></h2>
         <p class="item-summary">前几天和好朋友聊起他们公司这两年的产品迭代时，我有个不负责任的批评： 你们公司的产品缺乏灵魂。 摄影大师安塞尔亚当斯说过一句话：我们不只是用相机去拍照，我们带到摄影中的，是所有我们读过的书，看过的电影，听过的音乐和爱过的人。 摄影如此，产品</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/senior-care-products/" data-title="了解部分乐龄产品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="过些天打算去看个展览，了解一些适合老年人的产品，今天先快速看看不同的产品，找找感觉。在 https://gtplatform.hk/category/t3_3_1/Gerontechnology-Products 有不少乐龄产品（697 个），可以初步了解。 大多数乐龄产品都是我完全不懂的，翻了几个还有些意思的，..." data-published="1706940360" data-date="2024-02-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-03T14:06:00+08:00">2024-02-03 14:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/senior-care-products/" target="_blank" rel="noopener noreferrer nofollow">了解部分乐龄产品</a></h2>
         <p class="item-summary">过些天打算去看个展览，了解一些适合老年人的产品，今天先快速看看不同的产品，找找感觉。在 https://gtplatform.hk/category/t3_3_1/Gerontechnology-Products 有不少乐龄产品（697 个），可以初步了解。 大多数乐龄产品都是我完全不懂的，翻了几个还有些意思的，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ubuntu-chinese-input-method/" data-title="Ubuntu 里的中文输入法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="给一台 2015 年的 Macbook Air 装上了 Ubuntu，本来想偶尔没带电脑时可以顶一下，不过确实键盘太难用，以及有点慢，想玩 Linux，还是回头再去正经买一台电脑好了。 Ubuntu 我装的是英文版，所以装完后还需要简单设置中文输入法： System Tools - Language Suppor..." data-published="1706868840" data-date="2024-02-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-02T18:14:00+08:00">2024-02-02 18:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ubuntu-chinese-input-method/" target="_blank" rel="noopener noreferrer nofollow">Ubuntu 里的中文输入法</a></h2>
         <p class="item-summary">给一台 2015 年的 Macbook Air 装上了 Ubuntu，本来想偶尔没带电脑时可以顶一下，不过确实键盘太难用，以及有点慢，想玩 Linux，还是回头再去正经买一台电脑好了。 Ubuntu 我装的是英文版，所以装完后还需要简单设置中文输入法： System Tools - Language Suppor...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/courage-and-serenity/" data-title="勇气与平静" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个周末，神交已久的五哥和八老师来深圳，我邀请他们来公司里讲讲“破解好照片”这个主题。五哥给报名的朋友们提了个要求：找出自己特别喜欢的一张照片。他应该是想教大家如何鉴赏照片，如何拍出那样的照片。我思前想后，挑了两张。第一张是寇德卡的。他用的是 24 毫米的镜头——需要凑得特别近拍。 ​ 选这张，固然是照片有张力，..." data-published="1706800641" data-date="2024-02-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-01T23:17:21+08:00">2024-02-01 23:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/courage-and-serenity/" target="_blank" rel="noopener noreferrer nofollow">勇气与平静</a></h2>
         <p class="item-summary">这个周末，神交已久的五哥和八老师来深圳，我邀请他们来公司里讲讲“破解好照片”这个主题。五哥给报名的朋友们提了个要求：找出自己特别喜欢的一张照片。他应该是想教大家如何鉴赏照片，如何拍出那样的照片。我思前想后，挑了两张。第一张是寇德卡的。他用的是 24 毫米的镜头——需要凑得特别近拍。 ​ 选这张，固然是照片有张力，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/wechat-moments-no-typo-fix/" data-title="微信朋友圈不能改错别字" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天聊起 EasyDay（小日子）时，设计师很强烈地想要&quot;取消打卡&quot;功能——因为有时误打卡，不能撤销，她就很难受。这个功能最早是被我拒绝的，原因是：打了就打了，没必要取消。没有取消时，一天可以打多卡，反而是个&quot;作弊&quot;的小空间——适当留点这样的空间是好的。增加取消，反而增加了复杂度，用户需要动脑子想一下要不要取消。..." data-published="1706752800" data-date="2024-02-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-01T10:00:00+08:00">2024-02-01 10:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/wechat-moments-no-typo-fix/" target="_blank" rel="noopener noreferrer nofollow">微信朋友圈不能改错别字</a></h2>
         <p class="item-summary">今天聊起 EasyDay（小日子）时，设计师很强烈地想要&quot;取消打卡&quot;功能——因为有时误打卡，不能撤销，她就很难受。这个功能最早是被我拒绝的，原因是：打了就打了，没必要取消。没有取消时，一天可以打多卡，反而是个&quot;作弊&quot;的小空间——适当留点这样的空间是好的。增加取消，反而增加了复杂度，用户需要动脑子想一下要不要取消。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2024-01-reading/" data-title="2024 年 1 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="The mom test 反脆弱 杀劫 失落的世界：新兴国家发展的陷阱与教训 从头开始 罗特小说集 4:无尽的逃亡 5000 天后的世界 悲惨世界" data-published="1706630400" data-date="2024-01-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-31T00:00:00+08:00">2024-01-31 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2024-01-reading/" target="_blank" rel="noopener noreferrer nofollow">2024 年 1 月阅读</a></h2>
         <p class="item-summary">The mom test 反脆弱 杀劫 失落的世界：新兴国家发展的陷阱与教训 从头开始 罗特小说集 4:无尽的逃亡 5000 天后的世界 悲惨世界</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/debian-install-ibus-pinyin/" data-title="英文版 Debian 安装 ibus-libpinyin" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="安装拼音输入法 apt-get install ibus-libpinyin 设置中文 locales dpkg-reconfigure locales 然后到 Keyboard 里看看，应该有 Chinese 选项了。在退出重新登录后，Win + Space 应该就可以切换输入法了。" data-published="1706404140" data-date="2024-01-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-28T09:09:00+08:00">2024-01-28 09:09</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/debian-install-ibus-pinyin/" target="_blank" rel="noopener noreferrer nofollow">英文版 Debian 安装 ibus-libpinyin</a></h2>
         <p class="item-summary">安装拼音输入法 apt-get install ibus-libpinyin 设置中文 locales dpkg-reconfigure locales 然后到 Keyboard 里看看，应该有 Chinese 选项了。在退出重新登录后，Win + Space 应该就可以切换输入法了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/time-bank/" data-title="时间银行" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有个西班牙的开源时间银行项目 https://www.timeoverflow.org/，github 地址是：https://github.com/coopdevs/timeoverflow。 如果做一个时间银行的开源项目，让&quot;时间累积&quot;这件事可以成为&quot;全球通用货币&quot;，通过时间银行，来累积公益组织、开源社区和义..." data-published="1706184600" data-date="2024-01-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-25T20:10:00+08:00">2024-01-25 20:10</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/time-bank/" target="_blank" rel="noopener noreferrer nofollow">时间银行</a></h2>
         <p class="item-summary">有个西班牙的开源时间银行项目 https://www.timeoverflow.org/，github 地址是：https://github.com/coopdevs/timeoverflow。 如果做一个时间银行的开源项目，让&quot;时间累积&quot;这件事可以成为&quot;全球通用货币&quot;，通过时间银行，来累积公益组织、开源社区和义...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-709/" data-title="创业笔记 709：cal.com 的开源做法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近在看一些开源产品，cal.com 是其中一个，做些记录。 在 https://github.com/calcom/ 提供了源代码，也分发社区提供的 docker 版本：https://github.com/calcom/docker。" data-published="1706097456" data-date="2024-01-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-24T19:57:36+08:00">2024-01-24 19:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-709/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 709：cal.com 的开源做法</a></h2>
         <p class="item-summary">最近在看一些开源产品，cal.com 是其中一个，做些记录。 在 https://github.com/calcom/ 提供了源代码，也分发社区提供的 docker 版本：https://github.com/calcom/docker。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/easyday-design-details/" data-title="小日子/EasyDay 里的小心思" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="做小日子/EasyDay，我们存了给枯燥严肃的工作带来些温暖、惬意、懒洋洋和幽默的心思，因此 Slogan 也叫“忙中有乐”。 或许你已经发现了，小日子里有些细节是花了心思的，我举几个例子。 一、更方便地创建日程 新建日程时，通过上午、午餐、下午、晚餐等几个快捷定位按钮，可以很方便地定位到具体时间（这个细节是“微..." data-published="1706084038" data-date="2024-01-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-24T16:13:58+08:00">2024-01-24 16:13</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/easyday-design-details/" target="_blank" rel="noopener noreferrer nofollow">小日子/EasyDay 里的小心思</a></h2>
         <p class="item-summary">做小日子/EasyDay，我们存了给枯燥严肃的工作带来些温暖、惬意、懒洋洋和幽默的心思，因此 Slogan 也叫“忙中有乐”。 或许你已经发现了，小日子里有些细节是花了心思的，我举几个例子。 一、更方便地创建日程 新建日程时，通过上午、午餐、下午、晚餐等几个快捷定位按钮，可以很方便地定位到具体时间（这个细节是“微...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/hacker-spirit/" data-title="黑客精神" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="此前公司里提倡的价值观有客户第一、简单、负责。并且做了简要说明。最近有点想再迭代一下，考虑是： 很多同事提到的“追求卓越”，希望我们不停在一个地方，希望我们不满足于现状，希望我们看到不好的地方时会不舒服，想改进。 跟朋友聊天，他提到一点我很认可的“求真”，他认为应该极致求真——这也让我想起一句“名人名言”：“Tr..." data-published="1706011063" data-date="2024-01-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-23T19:57:43+08:00">2024-01-23 19:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/hacker-spirit/" target="_blank" rel="noopener noreferrer nofollow">黑客精神</a></h2>
         <p class="item-summary">此前公司里提倡的价值观有客户第一、简单、负责。并且做了简要说明。最近有点想再迭代一下，考虑是： 很多同事提到的“追求卓越”，希望我们不停在一个地方，希望我们不满足于现状，希望我们看到不好的地方时会不舒服，想改进。 跟朋友聊天，他提到一点我很认可的“求真”，他认为应该极致求真——这也让我想起一句“名人名言”：“Tr...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-708/" data-title="创业笔记 708：价值观迭代" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="此前公司里提倡的价值观有客户第一、简单、负责。并且做了简要说明。最近有点想再迭代一下，考虑是： 很多同事提到的“追求卓越”，希望我们不停在一个地方，希望我们不满足于现状，希望我们看到不好的地方时会不舒服，想改进。 跟朋友聊天，他提到一点我很" data-published="1705983313" data-date="2024-01-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-23T12:15:13+08:00">2024-01-23 12:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-708/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 708：价值观迭代</a></h2>
         <p class="item-summary">此前公司里提倡的价值观有客户第一、简单、负责。并且做了简要说明。最近有点想再迭代一下，考虑是： 很多同事提到的“追求卓越”，希望我们不停在一个地方，希望我们不满足于现状，希望我们看到不好的地方时会不舒服，想改进。 跟朋友聊天，他提到一点我很</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/values/" data-title="重新思考价值观" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="此前公司里提倡的价值观有客户第一、简单、负责。并且做了简要说明。最近有点想再迭代一下，考虑是： 很多同事提到的“追求卓越”，希望我们不停在一个地方，希望我们不满足于现状，希望我们看到不好的地方时会不舒服，想改进。 跟朋友聊天，他提到一点我很认可的“求真”，他认为应该极致求真——这也让我想起一句“名人名言”：“Tr..." data-published="1705979002" data-date="2024-01-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-23T11:03:22+08:00">2024-01-23 11:03</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/values/" target="_blank" rel="noopener noreferrer nofollow">重新思考价值观</a></h2>
         <p class="item-summary">此前公司里提倡的价值观有客户第一、简单、负责。并且做了简要说明。最近有点想再迭代一下，考虑是： 很多同事提到的“追求卓越”，希望我们不停在一个地方，希望我们不满足于现状，希望我们看到不好的地方时会不舒服，想改进。 跟朋友聊天，他提到一点我很认可的“求真”，他认为应该极致求真——这也让我想起一句“名人名言”：“Tr...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

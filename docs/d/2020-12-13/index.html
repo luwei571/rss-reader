@@ -7,9 +7,9 @@
 <title>2020年12月13日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2020年12月13日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2020年12月13日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-387/" data-title="创业笔记 387：2020 年目标的完成情况" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在创业笔记 No. 318 里列的 2020 计划，现在一年将尽，回顾一下，有点郁闷。 工作：公司和产品上一个台阶（日活、收入） 推进公司内部信息更加透明：部分完成，尝试推行 OKR，但是 Review 部分我没有执行好； 让同事做更多决策" data-published="1607850959" data-date="2020-12-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-12-13T17:15:59+08:00">17:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-387/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 387：2020 年目标的完成情况</a></h2>
         <p class="item-summary">在创业笔记 No. 318 里列的 2020 计划，现在一年将尽，回顾一下，有点郁闷。 工作：公司和产品上一个台阶（日活、收入） 推进公司内部信息更加透明：部分完成，尝试推行 OKR，但是 Review 部分我没有执行好； 让同事做更多决策</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-386/" data-title="创业笔记 386：关于渗透测试" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前段时间，考虑找专业团队帮忙，对知识星球业务系统做渗透测试，主要目的是尽可能发现知识星球产品中存在的服务端风险，免得我们自以为安全，实际上漏洞百出。 我们的网络安全防护主要是团队自己规划与实现的，肯定存在不少缺漏。2019、2020 每年都" data-published="1607836636" data-date="2020-12-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-12-13T13:17:16+08:00">13:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-386/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 386：关于渗透测试</a></h2>
         <p class="item-summary">前段时间，考虑找专业团队帮忙，对知识星球业务系统做渗透测试，主要目的是尽可能发现知识星球产品中存在的服务端风险，免得我们自以为安全，实际上漏洞百出。 我们的网络安全防护主要是团队自己规划与实现的，肯定存在不少缺漏。2019、2020 每年都</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

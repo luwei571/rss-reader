@@ -7,9 +7,9 @@
 <title>第 3 页 · 2004年2月10日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年2月10日 周二</h1>
-      <p class="content-sub">共 117 条 · 订阅 22 个源 · 第 3 / 6 页 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年2月10日 周二</h1>
+      <p class="content-sub" id="page-sub">共 117 条 · 订阅 22 个源 · 第 3 / 6 页 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/10%E6%9C%8829%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" data-title="10月29日购书目录" data-source="张智勇" data-category="资讯" data-summary="from\u00a0joyo.com\n《营销管理》\u3000中国人民大学出版社\u3000菲利普·科特勒\u300078\n《营销调研》\u3000中国人民大学出版社\u3000阿尔文·Ｃ·博恩斯\u3000等\u300056\n《烧.com》\u3000光明日报出版社\u3000赵旭／王学蜂／于东辉\u300025\n《新小强填字》\u3000中国友谊出版社\u3000李星\u300016\n《生存手册》\u3000华文出版社\u3000约翰·怀斯曼\u300028\n《经济观察报》半年\u300049.8\n" data-published="1076418638" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:10:38+08:00">21:10</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/10%E6%9C%8829%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" target="_blank" rel="noopener noreferrer nofollow">10月29日购书目录</a></h2>
         <p class="item-summary">from\u00a0joyo.com\n《营销管理》\u3000中国人民大学出版社\u3000菲利普·科特勒\u300078\n《营销调研》\u3000中国人民大学出版社\u3000阿尔文·Ｃ·博恩斯\u3000等\u300056\n《烧.com》\u3000光明日报出版社\u3000赵旭／王学蜂／于东辉\u300025\n《新小强填字》\u3000中国友谊出版社\u3000李星\u300016\n《生存手册》\u3000华文出版社\u3000约翰·怀斯曼\u300028\n《经济观察报》半年\u300049.8\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%A7%90%E5%A7%90%EF%BC%8C%E5%88%AB%E8%BF%99%E6%A0%B7%E2%80%94%E2%80%94%E5%9C%A83see%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%B8%80%E7%AF%87%E5%9B%9E%E5%A4%8D/" data-title="姐姐，别这样——在3SEE论坛的一篇回复" data-source="张智勇" data-category="资讯" data-summary="姐姐，不要这样好吧？这样别人会觉得你像个泼妇。\n我本来信奉的原则是“吵架不如读书”，但你都这样了我如果我还保持沉默，别人会觉得我怕你。\n好吧，就算我在3see说的都是废话，那么你在3see除了骂人还干过什么？\nhttp://www.3see.com/bbs/search.php?search_author=%CC%FA%CB%F8%BA%E1%BD%AD\n" data-published="1076418505" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:08:25+08:00">21:08</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%A7%90%E5%A7%90%EF%BC%8C%E5%88%AB%E8%BF%99%E6%A0%B7%E2%80%94%E2%80%94%E5%9C%A83see%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%B8%80%E7%AF%87%E5%9B%9E%E5%A4%8D/" target="_blank" rel="noopener noreferrer nofollow">姐姐，别这样——在3SEE论坛的一篇回复</a></h2>
         <p class="item-summary">姐姐，不要这样好吧？这样别人会觉得你像个泼妇。\n我本来信奉的原则是“吵架不如读书”，但你都这样了我如果我还保持沉默，别人会觉得我怕你。\n好吧，就算我在3see说的都是废话，那么你在3see除了骂人还干过什么？\nhttp://www.3see.com/bbs/search.php?search_author=%CC%FA%CB%F8%BA%E1%BD%AD\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E7%9A%84win2000%E5%AE%89%E5%85%A8%E8%AE%BE%E7%BD%AE/" data-title="我的WIN2000安全设置" data-source="张智勇" data-category="资讯" data-summary="\u3000我的机器（WIN2K\u00a0PRO）一直还是比较安全的，包括那次冲击波，学校里没中招的很少，但他就是没能把我怎么样。\n我写这个东西，主要是和大家交流一下经验，如果还有哪些该做的安全设施我没做，希望大家指出来。\n" data-published="1076418440" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:07:20+08:00">21:07</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E7%9A%84win2000%E5%AE%89%E5%85%A8%E8%AE%BE%E7%BD%AE/" target="_blank" rel="noopener noreferrer nofollow">我的WIN2000安全设置</a></h2>
         <p class="item-summary">\u3000我的机器（WIN2K\u00a0PRO）一直还是比较安全的，包括那次冲击波，学校里没中招的很少，但他就是没能把我怎么样。\n我写这个东西，主要是和大家交流一下经验，如果还有哪些该做的安全设施我没做，希望大家指出来。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%99%9A%E6%80%80%E8%8B%A5%E8%B0%B7%E7%9A%84%E8%A7%A3%E9%87%8A/" data-title="虚怀若谷的解释" data-source="张智勇" data-category="资讯" data-summary="\u3000看来红头发是真生我的气了，其他的朋友（包括admin）大抵也在心里怪我多管闲事，对此我心知肚明。\n先说说我为什么要指出此次评选有人作弊，我在大学读的专业是社会学，其中一门最重要的课程是社会调查方法，是专门研究调查和统计的；而且我大一就加入了在国内高校很有名气的学生组织——学生调研中心，大二的时候已经是这个组织的的重要干部之一。\n" data-published="1076418390" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:06:30+08:00">21:06</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%99%9A%E6%80%80%E8%8B%A5%E8%B0%B7%E7%9A%84%E8%A7%A3%E9%87%8A/" target="_blank" rel="noopener noreferrer nofollow">虚怀若谷的解释</a></h2>
         <p class="item-summary">\u3000看来红头发是真生我的气了，其他的朋友（包括admin）大抵也在心里怪我多管闲事，对此我心知肚明。\n先说说我为什么要指出此次评选有人作弊，我在大学读的专业是社会学，其中一门最重要的课程是社会调查方法，是专门研究调查和统计的；而且我大一就加入了在国内高校很有名气的学生组织——学生调研中心，大二的时候已经是这个组织的的重要干部之一。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%83%8C%E5%8D%95%E8%AF%8D%E7%9A%84%E5%8A%9E%E6%B3%95/" data-title="背单词的办法" data-source="张智勇" data-category="资讯" data-summary="\u3000今天在旺旺英语论坛看到一篇文章谈到背单词的办法，我觉得效果可能不错，打算尝试一下，其实办法很简单：\n就是在一个笔记本上，每一页折成三部分，在左面一栏抄生词，右面两栏写释意。这样背单词的时候，就可以盖住右边，看单词猜释意。如果要看释意猜单词，截一块纸条，盖住单词就行了。——其实市面上有这样的书卖，但按作者的意思，这个单词本要自己整理效果才会好。\u00a0" data-published="1076418314" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:05:14+08:00">21:05</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%83%8C%E5%8D%95%E8%AF%8D%E7%9A%84%E5%8A%9E%E6%B3%95/" target="_blank" rel="noopener noreferrer nofollow">背单词的办法</a></h2>
         <p class="item-summary">\u3000今天在旺旺英语论坛看到一篇文章谈到背单词的办法，我觉得效果可能不错，打算尝试一下，其实办法很简单：\n就是在一个笔记本上，每一页折成三部分，在左面一栏抄生词，右面两栏写释意。这样背单词的时候，就可以盖住右边，看单词猜释意。如果要看释意猜单词，截一块纸条，盖住单词就行了。——其实市面上有这样的书卖，但按作者的意思，这个单词本要自己整理效果才会好。\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%80%BC%E5%BE%97%E7%A5%9D%E8%B4%BA%EF%BC%8C%E5%AD%A6%E4%BA%86%E4%B8%80%E5%A4%A9%E8%8B%B1%E8%AF%AD/" data-title="值得祝贺，学了一天英语" data-source="张智勇" data-category="资讯" data-summary="\u3000呵呵，昨天晚上在沪江学习英语一直到4点钟，应该说还是有收获的，早上10点才起来，接着学习，今天差不多一整天都在学英语，照这样下去的话，CET4应该可以顺利PASS吧？但愿。\n但是有个小插曲，沪江的几个元老玩故事接龙，我也插了一脚进去，由于时间差，我的被绕过了，所以为了版面整洁，斑竹就删掉我的帖子——我当时不是很理解，就写了帖子到斑竹办公室质问。然后等我吃饭回来，发现已经无法登陆论坛了，我以为是被封IP了呢，后来证明是误会，斑竹也给了我解释——其实那时候我已经想开了。\u00a0" data-published="1076418231" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:03:51+08:00">21:03</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%80%BC%E5%BE%97%E7%A5%9D%E8%B4%BA%EF%BC%8C%E5%AD%A6%E4%BA%86%E4%B8%80%E5%A4%A9%E8%8B%B1%E8%AF%AD/" target="_blank" rel="noopener noreferrer nofollow">值得祝贺，学了一天英语</a></h2>
         <p class="item-summary">\u3000呵呵，昨天晚上在沪江学习英语一直到4点钟，应该说还是有收获的，早上10点才起来，接着学习，今天差不多一整天都在学英语，照这样下去的话，CET4应该可以顺利PASS吧？但愿。\n但是有个小插曲，沪江的几个元老玩故事接龙，我也插了一脚进去，由于时间差，我的被绕过了，所以为了版面整洁，斑竹就删掉我的帖子——我当时不是很理解，就写了帖子到斑竹办公室质问。然后等我吃饭回来，发现已经无法登陆论坛了，我以为是被封IP了呢，后来证明是误会，斑竹也给了我解释——其实那时候我已经想开了。\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/10%E6%9C%8823%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" data-title="10月23日购书目录" data-source="张智勇" data-category="资讯" data-summary="from\u00a0新校山东大学出版社服务部\n崛起的知识经理人—中国当代高科技企业家\u00a0北京邮电大学出版社\u300014.00\u30007.00\n这套书有好几本，还包括《网络先锋—中国网络产业透视》等，不过都是2000年出版的，有点过时了，所以本来想买的（指《网络先锋》）最终还是放弃了，而且这种类型的书（指《网络先锋》）我有好几本了，那些故事已经耳熟能详。\n而这本书（指《崛起的知识经理人》）我大体翻了一下，看到有“三株”和“巨人”的兴衰史，这个是我感兴趣的，所以就买了下来。\u00a0" data-published="1076418158" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:02:38+08:00">21:02</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/10%E6%9C%8823%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" target="_blank" rel="noopener noreferrer nofollow">10月23日购书目录</a></h2>
         <p class="item-summary">from\u00a0新校山东大学出版社服务部\n崛起的知识经理人—中国当代高科技企业家\u00a0北京邮电大学出版社\u300014.00\u30007.00\n这套书有好几本，还包括《网络先锋—中国网络产业透视》等，不过都是2000年出版的，有点过时了，所以本来想买的（指《网络先锋》）最终还是放弃了，而且这种类型的书（指《网络先锋》）我有好几本了，那些故事已经耳熟能详。\n而这本书（指《崛起的知识经理人》）我大体翻了一下，看到有“三株”和“巨人”的兴衰史，这个是我感兴趣的，所以就买了下来。\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%81%B6%E9%81%87%E7%85%A7%E7%9B%B8/" data-title="偶遇+照相" data-source="张智勇" data-category="资讯" data-summary="\u3000前几天说过在校友录以班级友人身份加入了其它几个班级，包括6班。昨天中午在校友录闲逛，突然发现叶也在线，就聊了几句。她现在在上海做企业形象设计，看来混得不错。今天在校友录看到了她的照片，算是填补了记忆的空白——呵呵，之前确实记不得她长什么样子了。\n今天去新校照相，要求是10点到，我因为起来的晚，而且偏偏眼镜掉到床和墙壁间的夹缝里了，捡出来后（我自己看不到，贾嘉帮捡的）已经9点40多了，贾嘉担心迟到所以不停埋怨我。等到了的时候已经10点10分了，好多人在那里等，轮到我们班的时候，我靠，12点半了。\u00a0" data-published="1076418092" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:01:32+08:00">21:01</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%81%B6%E9%81%87%E7%85%A7%E7%9B%B8/" target="_blank" rel="noopener noreferrer nofollow">偶遇+照相</a></h2>
         <p class="item-summary">\u3000前几天说过在校友录以班级友人身份加入了其它几个班级，包括6班。昨天中午在校友录闲逛，突然发现叶也在线，就聊了几句。她现在在上海做企业形象设计，看来混得不错。今天在校友录看到了她的照片，算是填补了记忆的空白——呵呵，之前确实记不得她长什么样子了。\n今天去新校照相，要求是10点到，我因为起来的晚，而且偏偏眼镜掉到床和墙壁间的夹缝里了，捡出来后（我自己看不到，贾嘉帮捡的）已经9点40多了，贾嘉担心迟到所以不停埋怨我。等到了的时候已经10点10分了，好多人在那里等，轮到我们班的时候，我靠，12点半了。\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95/" data-title="国家公务员考试" data-source="张智勇" data-category="资讯" data-summary="今天通过国家公务员考试的资格审查（NND，团中央不要我），晚上查了一些资料，总结出下面这段小材料，不知道是否有人用得着？\n行政能力倾向测试形式（共5部分，120分钟）\n" data-published="1076418051" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:00:51+08:00">21:00</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95/" target="_blank" rel="noopener noreferrer nofollow">国家公务员考试</a></h2>
         <p class="item-summary">今天通过国家公务员考试的资格审查（NND，团中央不要我），晚上查了一些资料，总结出下面这段小材料，不知道是否有人用得着？\n行政能力倾向测试形式（共5部分，120分钟）\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%B5%93%E6%B5%93%E7%9A%84%E6%80%9D%E5%BF%B5%E5%8C%96%E4%B8%8D%E5%BC%80/" data-title="浓浓的思念化不开" data-source="张智勇" data-category="资讯" data-summary="\u3000晚上突然下意识的开始在各个同学录网站闲逛，居然找到了自己初中的班级（除了我只有一个人），而且看到了李强在5460给我的留言，他说已经当兵了，并且叫我给他写信，还留了地址：\n" data-published="1076418002" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T21:00:02+08:00">21:00</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%B5%93%E6%B5%93%E7%9A%84%E6%80%9D%E5%BF%B5%E5%8C%96%E4%B8%8D%E5%BC%80/" target="_blank" rel="noopener noreferrer nofollow">浓浓的思念化不开</a></h2>
         <p class="item-summary">\u3000晚上突然下意识的开始在各个同学录网站闲逛，居然找到了自己初中的班级（除了我只有一个人），而且看到了李强在5460给我的留言，他说已经当兵了，并且叫我给他写信，还留了地址：\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E5%80%92%EF%BC%8C%E5%8F%AF%E6%80%9C%E7%9A%84%E5%B8%88%E5%BC%9F%E5%B8%88%E5%A6%B9/" data-title="我倒，可怜的师弟师妹" data-source="张智勇" data-category="资讯" data-summary="《蓬莱一中学生常规管理条例》\n五、男女交往\n１、校园内男女学生不许有拉手、勾肩搭背等亲昵行为；\n２、男女说话、打电话、写信，语言要文明，称呼要恰当，内容要健康。禁止谈情说爱，打情骂俏；\n３、严禁给同学写情书，严禁给在校异性同学写信；\n４、严禁私下幽会；\n５、严禁放学时骑自行车带异性同学；\n６、下晚自习后，男女同学不许私自在教室或校院内逗留，更不允许住校生结伴外出，夜不归宿。\u00a0" data-published="1076417944" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T20:59:04+08:00">20:59</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E5%80%92%EF%BC%8C%E5%8F%AF%E6%80%9C%E7%9A%84%E5%B8%88%E5%BC%9F%E5%B8%88%E5%A6%B9/" target="_blank" rel="noopener noreferrer nofollow">我倒，可怜的师弟师妹</a></h2>
         <p class="item-summary">《蓬莱一中学生常规管理条例》\n五、男女交往\n１、校园内男女学生不许有拉手、勾肩搭背等亲昵行为；\n２、男女说话、打电话、写信，语言要文明，称呼要恰当，内容要健康。禁止谈情说爱，打情骂俏；\n３、严禁给同学写情书，严禁给在校异性同学写信；\n４、严禁私下幽会；\n５、严禁放学时骑自行车带异性同学；\n６、下晚自习后，男女同学不许私自在教室或校院内逗留，更不允许住校生结伴外出，夜不归宿。\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/10%E6%9C%8818%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" data-title="10月18日购书目录" data-source="张智勇" data-category="资讯" data-summary="from\u00a0新校海报栏前书摊\n当代市场调研\u3000机械工业出版社\u300055.00\u300038.5\n我倒，就在买这本书的前天晚上，我在卓越买了《营销调研》和《营销管理》，包括以前在当当买的《消费者行为学》、《战略营销分析》等，都是高价买的（8.5-9折），而这里都是7折。——吐血中…\u00a0…\u00a0" data-published="1076417897" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T20:58:17+08:00">20:58</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/10%E6%9C%8818%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" target="_blank" rel="noopener noreferrer nofollow">10月18日购书目录</a></h2>
         <p class="item-summary">from\u00a0新校海报栏前书摊\n当代市场调研\u3000机械工业出版社\u300055.00\u300038.5\n我倒，就在买这本书的前天晚上，我在卓越买了《营销调研》和《营销管理》，包括以前在当当买的《消费者行为学》、《战略营销分析》等，都是高价买的（8.5-9折），而这里都是7折。——吐血中…\u00a0…\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E9%9D%A2%E8%AF%95%E5%92%8C%E8%B0%88%E5%88%A4/" data-title="面试和谈判" data-source="张智勇" data-category="资讯" data-summary="\u3000昨天晚上突然接到华硕的电话，说是我取得了“硕市生”面试资格，好像全校获得这个资格的只有30来个人。\n随后丁海刚告诉我他也取得了资格，并且说这个面试很重要的，如果通过的话很可能有机会加入华硕——那就去看看吧。\n早上7:00就起床了，我虽然平时比较懒，但真有什么大事从来也没睡过头，也不需要闹钟。\n穿上衣服（皮尔卡丹），照照镜子看发型还可以（昨天参加泉韵聚会前洗过的），就出发了——后来发现裤子拉链没拉好，寒～～～\n路上想好了怎么做个人介绍，嗯，觉得还不错，可惜后来根本也没叫我介绍，郁闷～～～\n面试地点在新校邵逸夫科技馆2楼4号会议室。我到的时候是8：25,已经有几个人坐在那里等了。过了一会儿第一批人出来了，丁海刚也在里面，聊了两句就进去了。\n一次进去5-6个人，轮到谁谁说话，我之前有两个就不说了；终于轮到我，主考官看了一下我的简历，问了一下关于我的电子商务实践问题，包括赚多少钱，卖什么，有什么心得…\u00a0…呵呵，我当时甚至告诉他我卖的是盗版光盘，可能因为这个就被CUT了吧，所以就没再问我其他问题，反而关心起我的发音，我跟他解释了我的发音不好主要是因为听力，然后还说我给自己的定位是军师，他说“这不行，你这是逃避”，还跟我说了发音的重要，甚至举了例子。我真很感谢他。聊完发音问题，我的面试也就算结束了，我想到还要陪馒头去谈判，就问“我是否可以先出去？”后来想这样可…" data-published="1076417831" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T20:57:11+08:00">20:57</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%9D%A2%E8%AF%95%E5%92%8C%E8%B0%88%E5%88%A4/" target="_blank" rel="noopener noreferrer nofollow">面试和谈判</a></h2>
         <p class="item-summary">\u3000昨天晚上突然接到华硕的电话，说是我取得了“硕市生”面试资格，好像全校获得这个资格的只有30来个人。\n随后丁海刚告诉我他也取得了资格，并且说这个面试很重要的，如果通过的话很可能有机会加入华硕——那就去看看吧。\n早上7:00就起床了，我虽然平时比较懒，但真有什么大事从来也没睡过头，也不需要闹钟。\n穿上衣服（皮尔卡丹），照照镜子看发型还可以（昨天参加泉韵聚会前洗过的），就出发了——后来发现裤子拉链没拉好，寒～～～\n路上想好了怎么做个人介绍，嗯，觉得还不错，可惜后来根本也没叫我介绍，郁闷～～～\n面试地点在新校邵逸夫科技馆2楼4号会议室。我到的时候是8：25,已经有几个人坐在那里等了。过了一会儿第一批人出来了，丁海刚也在里面，聊了两句就进去了。\n一次进去5-6个人，轮到谁谁说话，我之前有两个就不说了；终于轮到我，主考官看了一下我的简历，问了一下关于我的电子商务实践问题，包括赚多少钱，卖什么，有什么心得…\u00a0…呵呵，我当时甚至告诉他我卖的是盗版光盘，可能因为这个就被CUT了吧，所以就没再问我其他问题，反而关心起我的发音，我跟他解释了我的发音不好主要是因为听力，然后还说我给自己的定位是军师，他说“这不行，你这是逃避”，还跟我说了发音的重要，甚至举了例子。我真很感谢他。聊完发音问题，我的面试也就算结束了，我想到还要陪馒头去谈判，就问“我是否可以先出去？”后来想这样可…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E6%B5%81%E8%A1%8C%E5%90%8E%E5%8F%B0%E8%AF%AD%E8%A8%80%E8%B0%83%E6%9F%A5/" data-title="电子商务流行后台语言调查" data-source="张智勇" data-category="资讯" data-summary="关于电子商务流行的后台语言，目前\n当当、卓越、6688、igo5、雅宝、my8848使用的是asp语言\n易趣、淘宝使用的是php语言\n贝塔斯曼使用的是jsp语言\n（以上不包含B2B，其中易趣、淘宝、雅宝是C2C式拍卖网站；6688是B2C式寄卖网站——以我的标准划分，回头我会对这两种模式做一下分析）\n" data-published="1076417769" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T20:56:09+08:00">20:56</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E6%B5%81%E8%A1%8C%E5%90%8E%E5%8F%B0%E8%AF%AD%E8%A8%80%E8%B0%83%E6%9F%A5/" target="_blank" rel="noopener noreferrer nofollow">电子商务流行后台语言调查</a></h2>
         <p class="item-summary">关于电子商务流行的后台语言，目前\n当当、卓越、6688、igo5、雅宝、my8848使用的是asp语言\n易趣、淘宝使用的是php语言\n贝塔斯曼使用的是jsp语言\n（以上不包含B2B，其中易趣、淘宝、雅宝是C2C式拍卖网站；6688是B2C式寄卖网站——以我的标准划分，回头我会对这两种模式做一下分析）\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E9%82%A3%E4%B9%88%EF%BC%8C%E8%BF%99%E4%BA%9B%E5%B9%B4%E6%88%91%E9%83%BD%E5%81%9A%E4%BA%86%E4%BA%9B%E4%BB%80%E4%B9%88%EF%BC%9F%EF%BC%88%E4%B8%80%EF%BC%89/" data-title="那么，这些年我都做了些什么？（一）" data-source="张智勇" data-category="资讯" data-summary="zhanghe斑竹在《在线》杂志发了一篇稿子，名字是《这些年我都做了些什么？》，这让我想起自己已经大四快毕业了，也该对这几年的生活做一下总结了。——要是总结得好，说不定还能入了哪位来论坛微服私访的编辑的慧眼，也骗点儿稿费花。\n" data-published="1076391721" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T13:42:01+08:00">13:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%82%A3%E4%B9%88%EF%BC%8C%E8%BF%99%E4%BA%9B%E5%B9%B4%E6%88%91%E9%83%BD%E5%81%9A%E4%BA%86%E4%BA%9B%E4%BB%80%E4%B9%88%EF%BC%9F%EF%BC%88%E4%B8%80%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">那么，这些年我都做了些什么？（一）</a></h2>
         <p class="item-summary">zhanghe斑竹在《在线》杂志发了一篇稿子，名字是《这些年我都做了些什么？》，这让我想起自己已经大四快毕业了，也该对这几年的生活做一下总结了。——要是总结得好，说不定还能入了哪位来论坛微服私访的编辑的慧眼，也骗点儿稿费花。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%BD%A0%E8%AF%A5%E5%AD%A6%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80%EF%BC%9F%EF%BC%88%E6%8D%AE%E8%94%A1%E5%AD%A6%E9%95%9B%E5%85%88%E7%94%9F%E5%90%8C%E5%90%8D%E6%96%87%E7%AB%A0%E7%B2%BE/" data-title="你该学什么程序语言？（据蔡学镛先生同名文章精简）" data-source="张智勇" data-category="资讯" data-summary="虚怀若谷据蔡学镛先生《你该学什么程序语言？》精简，谨把此文献给chinaitlab论坛里的所有朋友。\n程序语言可分为5类\n1、web\u00a0page\u00a0script\u00a0languages\n就是网页代码，比如Html、javascript、Css、Asp、Php、Xml都应该属于此类（照蔡的意思，Html不应该属于languages的，可能他觉得太简单了吧，不过我觉得Html也应该算的，大家爱听谁的就听谁的好了，这个不重要）\n" data-published="1076390973" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T13:29:33+08:00">13:29</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%BD%A0%E8%AF%A5%E5%AD%A6%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80%EF%BC%9F%EF%BC%88%E6%8D%AE%E8%94%A1%E5%AD%A6%E9%95%9B%E5%85%88%E7%94%9F%E5%90%8C%E5%90%8D%E6%96%87%E7%AB%A0%E7%B2%BE/" target="_blank" rel="noopener noreferrer nofollow">你该学什么程序语言？（据蔡学镛先生同名文章精简）</a></h2>
         <p class="item-summary">虚怀若谷据蔡学镛先生《你该学什么程序语言？》精简，谨把此文献给chinaitlab论坛里的所有朋友。\n程序语言可分为5类\n1、web\u00a0page\u00a0script\u00a0languages\n就是网页代码，比如Html、javascript、Css、Asp、Php、Xml都应该属于此类（照蔡的意思，Html不应该属于languages的，可能他觉得太简单了吧，不过我觉得Html也应该算的，大家爱听谁的就听谁的好了，这个不重要）\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B9%B0%E4%BA%86%E4%B8%80%E5%89%AF%E6%97%A0%E7%BA%BF%E8%80%B3%E6%9C%BA/" data-title="买了一副无线耳机" data-source="张智勇" data-category="资讯" data-summary="\u3000由于停电，在宿舍呆不下去，遂决定去科技市场买一盒空白刻录盘回来，因为硬盘快没空间了。\n先去buynow看了一下，卖耗材的只有寥寥几家，也没有我喜欢的盘片，最后还是去了二期二楼我经常去的那家，但是他们已经不卖怡敏信了，说是赚不到钱。我看到有一种“emark”的盘不错，把价格从2元讲到1.8就买了一盒。\n下楼后突然想如果买副无线耳机，那就可以在床上躺着或者在阳台上练听力了，感觉应该不错吧。想到就做，于是转身去新科技市场，在JJ上次买键盘那里，试了三套以后，买下了最贵的那套，价格从98讲到80——我估计还是被宰了。\n回来测试了一下，效果还好，在徐东田门厅里可以接收到，但进了他们宿舍内就没信号了——本来想炫耀一番的。\u00a0" data-published="1076390936" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T13:28:56+08:00">13:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B9%B0%E4%BA%86%E4%B8%80%E5%89%AF%E6%97%A0%E7%BA%BF%E8%80%B3%E6%9C%BA/" target="_blank" rel="noopener noreferrer nofollow">买了一副无线耳机</a></h2>
         <p class="item-summary">\u3000由于停电，在宿舍呆不下去，遂决定去科技市场买一盒空白刻录盘回来，因为硬盘快没空间了。\n先去buynow看了一下，卖耗材的只有寥寥几家，也没有我喜欢的盘片，最后还是去了二期二楼我经常去的那家，但是他们已经不卖怡敏信了，说是赚不到钱。我看到有一种“emark”的盘不错，把价格从2元讲到1.8就买了一盒。\n下楼后突然想如果买副无线耳机，那就可以在床上躺着或者在阳台上练听力了，感觉应该不错吧。想到就做，于是转身去新科技市场，在JJ上次买键盘那里，试了三套以后，买下了最贵的那套，价格从98讲到80——我估计还是被宰了。\n回来测试了一下，效果还好，在徐东田门厅里可以接收到，但进了他们宿舍内就没信号了——本来想炫耀一番的。\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/10%E6%9C%8814%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" data-title="10月14日购书目录" data-source="张智勇" data-category="资讯" data-summary="from\u00a0dangdang.com\n市场调研实务\u3000上海财经大学出版社\u300019元\nWeb\u00a0Color\u00a0Design:设计师谈网页配色(全彩)\u3000电子工业出版社\u300032.3元\nVisualBasic数据库系统设计与开发\u3000清华大学出版社\u300028元\n绊倒大象的蚂蚁:通过低成本的推广使销售剧增\u3000京华出版社\u300028元\n吹口哨的黄牛:以薪酬留住人才\u3000京华出版社\u300028元\n招兵买马：现代企业招聘实务\u3000中国标准出版社\u300016元\n高效能人士的七个习惯\u3000中国青年出版社\u300019元\n我为歌狂终结本\u3000上海辞书出版社\u300015元\n" data-published="1076390886" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T13:28:06+08:00">13:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/10%E6%9C%8814%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" target="_blank" rel="noopener noreferrer nofollow">10月14日购书目录</a></h2>
         <p class="item-summary">from\u00a0dangdang.com\n市场调研实务\u3000上海财经大学出版社\u300019元\nWeb\u00a0Color\u00a0Design:设计师谈网页配色(全彩)\u3000电子工业出版社\u300032.3元\nVisualBasic数据库系统设计与开发\u3000清华大学出版社\u300028元\n绊倒大象的蚂蚁:通过低成本的推广使销售剧增\u3000京华出版社\u300028元\n吹口哨的黄牛:以薪酬留住人才\u3000京华出版社\u300028元\n招兵买马：现代企业招聘实务\u3000中国标准出版社\u300016元\n高效能人士的七个习惯\u3000中国青年出版社\u300019元\n我为歌狂终结本\u3000上海辞书出版社\u300015元\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E6%94%B6%E8%97%8F%E5%A4%B9%E9%87%8C%E7%9A%84%E5%87%A0%E4%B8%AA%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E7%9B%B8%E5%85%B3%E7%AB%99%E7%82%B9/" data-title="我收藏夹里的几个电子商务相关站点" data-source="张智勇" data-category="资讯" data-summary="IT写作社区电子商务论坛\nhttp://ec.donews.com\n这里聚集的都是一些已经开始了电子商务实践的“牛”。斑竹里有两个赫赫有名的人物——老榕（8848（靠，还欠我5块钱呢）—IGO5—6688），陈年（JOYO）——不过这俩大腕通常神龙见首不见尾。尤其陈年我在这个论坛一年多愣没看见他一次。\n" data-published="1076390839" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T13:27:19+08:00">13:27</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E6%94%B6%E8%97%8F%E5%A4%B9%E9%87%8C%E7%9A%84%E5%87%A0%E4%B8%AA%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E7%9B%B8%E5%85%B3%E7%AB%99%E7%82%B9/" target="_blank" rel="noopener noreferrer nofollow">我收藏夹里的几个电子商务相关站点</a></h2>
         <p class="item-summary">IT写作社区电子商务论坛\nhttp://ec.donews.com\n这里聚集的都是一些已经开始了电子商务实践的“牛”。斑竹里有两个赫赫有名的人物——老榕（8848（靠，还欠我5块钱呢）—IGO5—6688），陈年（JOYO）——不过这俩大腕通常神龙见首不见尾。尤其陈年我在这个论坛一年多愣没看见他一次。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%80%83%E5%AE%8C%E4%B8%89%E7%BA%A7%E5%B9%B2%E4%BB%80%E4%B9%88%EF%BC%9F/" data-title="考完三级干什么？" data-source="张智勇" data-category="资讯" data-summary="三级听起来吓人（一共才四级呢），不过咱们学过三级的其实都知道三级咋回事，三级能当饭吃吗？不能！\n三级只是基础，只是万里长征第一步。\n如果止步于三级，我估计你不久就会后悔，不久就会发现三级其实根本就没什么用处，只能拿来骗骗外行——而现在哪有那么多外行给你骗？\n所以现在很多持“三级无用论”的人，我估计他们大概是要止步于三级的，这样三级当然无用。\n" data-published="1076390760" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T13:26:00+08:00">13:26</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%80%83%E5%AE%8C%E4%B8%89%E7%BA%A7%E5%B9%B2%E4%BB%80%E4%B9%88%EF%BC%9F/" target="_blank" rel="noopener noreferrer nofollow">考完三级干什么？</a></h2>
         <p class="item-summary">三级听起来吓人（一共才四级呢），不过咱们学过三级的其实都知道三级咋回事，三级能当饭吃吗？不能！\n三级只是基础，只是万里长征第一步。\n如果止步于三级，我估计你不久就会后悔，不久就会发现三级其实根本就没什么用处，只能拿来骗骗外行——而现在哪有那么多外行给你骗？\n所以现在很多持“三级无用论”的人，我估计他们大概是要止步于三级的，这样三级当然无用。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

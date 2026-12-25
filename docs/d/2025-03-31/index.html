@@ -7,9 +7,9 @@
 <title>2025年3月31日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2025年3月31日 周一</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2025年3月31日 周一</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/checkin-and-donate/" data-title="一起打卡一起捐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上周找 Fenng 跟二爷吃饭，想请他们帮忙推荐“敲敲打卡“。大辉二爷以他们亲身体验的付费打卡建议：钱有可能让打卡人认真对待，长期坚持。 后来聊到公益，二爷提到：是不是可以结合公益，用户付费参与打卡，完成后直接以小组名义捐款给公益组织，“敲敲打卡“可以一比一配捐。 但是，用户付费，还得折腾研发，干脆先试试打卡一起..." data-published="1743414573" data-date="2025-03-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-03-31T17:49:33+08:00">17:49</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/checkin-and-donate/" target="_blank" rel="noopener noreferrer nofollow">一起打卡一起捐</a></h2>
         <p class="item-summary">上周找 Fenng 跟二爷吃饭，想请他们帮忙推荐“敲敲打卡“。大辉二爷以他们亲身体验的付费打卡建议：钱有可能让打卡人认真对待，长期坚持。 后来聊到公益，二爷提到：是不是可以结合公益，用户付费参与打卡，完成后直接以小组名义捐款给公益组织，“敲敲打卡“可以一比一配捐。 但是，用户付费，还得折腾研发，干脆先试试打卡一起...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2025-03-reading/" data-title="2025 年 3 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Appointment with death 我看见的世界 银河帝国 1：基地 银河帝国 2：基地与帝国 银河帝国 3：第二基地 银河帝国 4：基地前奏 The Nvidia Way 银河帝国 5：迈向基地 不被大风吹倒 银河帝国 6：基地边缘 看过且有些收获的 pdf： AutoAgent - A Fully ..." data-published="1743350400" data-date="2025-03-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-03-31T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2025-03-reading/" target="_blank" rel="noopener noreferrer nofollow">2025 年 3 月阅读</a></h2>
         <p class="item-summary">Appointment with death 我看见的世界 银河帝国 1：基地 银河帝国 2：基地与帝国 银河帝国 3：第二基地 银河帝国 4：基地前奏 The Nvidia Way 银河帝国 5：迈向基地 不被大风吹倒 银河帝国 6：基地边缘 看过且有些收获的 pdf： AutoAgent - A Fully ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

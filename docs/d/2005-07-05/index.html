@@ -7,9 +7,9 @@
 <title>2005年7月5日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年7月5日 周二</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年7月5日 周二</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E6%9C%89%E6%95%88%E7%9A%84%E6%8E%A8%E5%B9%BF%E5%8A%9E%E6%B3%95/" data-title="有效的推广办法" data-source="张智勇" data-category="资讯" data-summary="1、在购物网站的论坛宣传，例如卓越、当当、99书城；\n2、在C2C网站出售礼品卡，成交后告知论坛地址；\n3、与快递公司合作。\n" data-published="1120525772" data-date="2005-07-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-05T09:09:32+08:00">09:09</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%9C%89%E6%95%88%E7%9A%84%E6%8E%A8%E5%B9%BF%E5%8A%9E%E6%B3%95/" target="_blank" rel="noopener noreferrer nofollow">有效的推广办法</a></h2>
         <p class="item-summary">1、在购物网站的论坛宣传，例如卓越、当当、99书城；\n2、在C2C网站出售礼品卡，成交后告知论坛地址；\n3、与快递公司合作。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%8B%B1%E9%9B%84%E6%89%80%E8%A7%81%E7%95%A5%E5%90%8C/" data-title="英雄所见略同" data-source="张智勇" data-category="资讯" data-summary="\u3000[url=http://www.vingel.com/2005/07/blog-post_04.html]这边一个朋友说当当应该收购“豆瓣”\u00a0[/url]；我也在前几天和当当的市场总监张睿帆说过当当应该开通类似于“豆瓣”的服务。\n" data-published="1120525178" data-date="2005-07-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-05T08:59:38+08:00">08:59</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%8B%B1%E9%9B%84%E6%89%80%E8%A7%81%E7%95%A5%E5%90%8C/" target="_blank" rel="noopener noreferrer nofollow">英雄所见略同</a></h2>
         <p class="item-summary">\u3000[url=http://www.vingel.com/2005/07/blog-post_04.html]这边一个朋友说当当应该收购“豆瓣”\u00a0[/url]；我也在前几天和当当的市场总监张睿帆说过当当应该开通类似于“豆瓣”的服务。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/blogmap%EF%BC%9Agooglemap%E4%B8%80%E4%B8%AA%E5%BE%88%E6%8B%BD%E7%9A%84%E5%BA%94%E7%94%A8/" data-title="BlogMap：GoogleMap一个很拽的应用" data-source="张智勇" data-category="资讯" data-summary="\u3000http://www.flashanywhere.net/map.cfm\n好几天前就知道这个了，本来没打算说他的，今天又上去转了一圈，发现有一个Blogger离我家只隔一条街；从地理位置上看，好像是“蓬达网吧”或者“蓬莱信息港”的；从Blog内容看，这个朋友是个DotNet技术高手。\n" data-published="1120523149" data-date="2005-07-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-05T08:25:49+08:00">08:25</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/blogmap%EF%BC%9Agooglemap%E4%B8%80%E4%B8%AA%E5%BE%88%E6%8B%BD%E7%9A%84%E5%BA%94%E7%94%A8/" target="_blank" rel="noopener noreferrer nofollow">BlogMap：GoogleMap一个很拽的应用</a></h2>
         <p class="item-summary">\u3000http://www.flashanywhere.net/map.cfm\n好几天前就知道这个了，本来没打算说他的，今天又上去转了一圈，发现有一个Blogger离我家只隔一条街；从地理位置上看，好像是“蓬达网吧”或者“蓬莱信息港”的；从Blog内容看，这个朋友是个DotNet技术高手。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1023/" data-title="蓄势待发“一起来”" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="早在半年多前，楚江就有了做一起来的想法了，只是一直在招兵买马潜心开发，就在这两天i170测试版上线，我也就试了试，随手用freemind做了下记录。 其中有几点想展开的包括： 1、既然要开发客户端，就可以充分考虑到普通网民的备份需求以及一些高级用户的PDA应用。 2、BSP现在并不好做，本身群雄割据，blog用户..." data-published="1120492800" data-date="2005-07-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-05T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1023/" target="_blank" rel="noopener noreferrer nofollow">蓄势待发“一起来”</a></h2>
         <p class="item-summary">早在半年多前，楚江就有了做一起来的想法了，只是一直在招兵买马潜心开发，就在这两天i170测试版上线，我也就试了试，随手用freemind做了下记录。 其中有几点想展开的包括： 1、既然要开发客户端，就可以充分考虑到普通网民的备份需求以及一些高级用户的PDA应用。 2、BSP现在并不好做，本身群雄割据，blog用户...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

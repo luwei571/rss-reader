@@ -7,9 +7,9 @@
 <title>2026年11月10日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年11月10日 周二</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:17</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年11月10日 周二</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:17</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/2" data-title="墨迹博客(InkBlog) v1.26.6.09 bulid20260609" data-source="华立博客" data-category="资讯" data-summary="自主开发了“墨迹博客（InkBlog）”，并分享相关使用信息。文章介绍系统演示地址、项目架构，详细说明安装部署流程，涵盖环境要求、源码版与生产版操作步骤、宝塔配置示例，以及系统升级方法与常见问题解决方式。同时发布多个版本，最新版v1.26.6.09优化评论模块，历史版本新增朋友圈、多内容模块等功能，均提供源码版及部分生产版下载地址。" data-published="1794298099" data-date="2026-11-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-10T16:08:19+08:00">16:08</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/2" target="_blank" rel="noopener noreferrer nofollow">墨迹博客(InkBlog) v1.26.6.09 bulid20260609</a></h2>
         <p class="item-summary">自主开发了“墨迹博客（InkBlog）”，并分享相关使用信息。文章介绍系统演示地址、项目架构，详细说明安装部署流程，涵盖环境要求、源码版与生产版操作步骤、宝塔配置示例，以及系统升级方法与常见问题解决方式。同时发布多个版本，最新版v1.26.6.09优化评论模块，历史版本新增朋友圈、多内容模块等功能，均提供源码版及部分生产版下载地址。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/chai-dian-yi-wei-zhe-ge-bo-ke-yao-wan-dan-liao/" data-title="差点以为这个博客要完蛋了" data-source="林子浩的日记本" data-category="资讯" data-summary="昨天晚上修改了一下友情链接结果第一次同步失败了第二次成功了但是部署完没有效果，反复试了很多次都是这样部署的时候还是停留在上一次修改。 实在没办法只能把桌面软件关闭了重新打开然后同步到cnb在申请部署内容成功同步到了网站并部署成功了。" data-published="1794284220" data-date="2026-11-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-10T12:17:00+08:00">12:17</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/chai-dian-yi-wei-zhe-ge-bo-ke-yao-wan-dan-liao/" target="_blank" rel="noopener noreferrer nofollow">差点以为这个博客要完蛋了</a></h2>
         <p class="item-summary">昨天晚上修改了一下友情链接结果第一次同步失败了第二次成功了但是部署完没有效果，反复试了很多次都是这样部署的时候还是停留在上一次修改。 实在没办法只能把桌面软件关闭了重新打开然后同步到cnb在申请部署内容成功同步到了网站并部署成功了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

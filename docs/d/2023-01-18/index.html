@@ -7,9 +7,9 @@
 <title>2023年1月18日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2023年1月18日 周三</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2023年1月18日 周三</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-599/" data-title="创业笔记 599：目的究竟是什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上午和同事讨论需求，同事提了一个小功能：“提醒星主，可以复制链接，去网页版数据后台，打开积分排行榜”（如附图）。我的直觉是，应该把这个功能做到 App 里，一个开关打开就行，否则实现路径是：知识星球 -&gt; 微信 -&gt; 微信桌面版 -&gt; 浏览" data-published="1674049422" data-date="2023-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-01-18T21:43:42+08:00">21:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-599/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 599：目的究竟是什么</a></h2>
         <p class="item-summary">上午和同事讨论需求，同事提了一个小功能：“提醒星主，可以复制链接，去网页版数据后台，打开积分排行榜”（如附图）。我的直觉是，应该把这个功能做到 App 里，一个开关打开就行，否则实现路径是：知识星球 -&gt; 微信 -&gt; 微信桌面版 -&gt; 浏览</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-598/" data-title="创业笔记 598：实名俱乐部" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天跟亦仁开了个视频会，会上亦仁提到了，在生财有术里，有个“资源对接”的标签，用户在这个标签下提供自己的信息、资源，需要资源的人可以相互交流。并且还提到了小程序里，有些资源对接类的小产品。提供自己的信息，加入后，可以得到感兴趣的人的信息。" data-published="1674027011" data-date="2023-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-01-18T15:30:11+08:00">15:30</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-598/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 598：实名俱乐部</a></h2>
         <p class="item-summary">昨天跟亦仁开了个视频会，会上亦仁提到了，在生财有术里，有个“资源对接”的标签，用户在这个标签下提供自己的信息、资源，需要资源的人可以相互交流。并且还提到了小程序里，有些资源对接类的小产品。提供自己的信息，加入后，可以得到感兴趣的人的信息。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

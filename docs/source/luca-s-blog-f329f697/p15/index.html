@@ -7,9 +7,9 @@
 <title>第 15 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 15 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 15 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/laws-of-software-engineering/" data-title="软件工程定律网站采集" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="软件工程定律网站的完整采集：康威定律、过早优化、海勒姆定律等经典概念，中英对照，附一句话说明。适合当参考手册查。" data-published="1777773600" data-date="2026-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-03T10:00:00+08:00">2026-05-03 10:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/laws-of-software-engineering/" target="_blank" rel="noopener noreferrer nofollow">软件工程定律网站采集</a></h2>
         <p class="item-summary">软件工程定律网站的完整采集：康威定律、过早优化、海勒姆定律等经典概念，中英对照，附一句话说明。适合当参考手册查。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/bux-browser-use-box/" data-title="browser-use 团队又出了一个东西，叫 bux" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="browser-use 团队最近又放了一个新项目：bux，全名 Browser Use Box。 它解决的问题很具体：现在所有 AI 助手都绑在你设备上，合上电脑就死。bux 把 Claude Code 加一个真实 Chromium 浏览器，再加一个 Telegram 机器人，打包成一条安装脚本，扔到任何一台 5..." data-published="1777602672" data-date="2026-05-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-01T10:31:12+08:00">2026-05-01 10:31</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/bux-browser-use-box/" target="_blank" rel="noopener noreferrer nofollow">browser-use 团队又出了一个东西，叫 bux</a></h2>
         <p class="item-summary">browser-use 团队最近又放了一个新项目：bux，全名 Browser Use Box。 它解决的问题很具体：现在所有 AI 助手都绑在你设备上，合上电脑就死。bux 把 Claude Code 加一个真实 Chromium 浏览器，再加一个 Telegram 机器人，打包成一条安装脚本，扔到任何一台 5...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/gitnexus-impression/" data-title="GitNexus 这类工具，大概率不需要" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看了一下 GitNexus，一个把代码仓库索引成知识图谱、再通过 MCP 喂给 Claude Code / Cursor / Codex 的工具。 它解决的是一个具体的人的具体问题：写大型项目的工程师，让 AI 帮忙改代码时，经常遇到 AI 改了 A 函数、没注意到 B、C、D 也调用它。一次小改动，跑起来三处崩..." data-published="1777590775" data-date="2026-05-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-01T07:12:55+08:00">2026-05-01 07:12</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/gitnexus-impression/" target="_blank" rel="noopener noreferrer nofollow">GitNexus 这类工具，大概率不需要</a></h2>
         <p class="item-summary">看了一下 GitNexus，一个把代码仓库索引成知识图谱、再通过 MCP 喂给 Claude Code / Cursor / Codex 的工具。 它解决的是一个具体的人的具体问题：写大型项目的工程师，让 AI 帮忙改代码时，经常遇到 AI 改了 A 函数、没注意到 B、C、D 也调用它。一次小改动，跑起来三处崩...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/tritree-three-choice-writing/" data-title="Tritree：把写作变成 3 选 1 的工具" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="刷到一个小工具，叫 Tritree。 打开它不是给你一个空白框让你写提示词，而是 AI 一次给三个方向不同的稿子，你点一个，它接着长出下一轮三个。没选的折叠成树枝留在画布上，想回去看随时回得去。本地跑，SQLite 存数据，没登录没订阅。 作者用它写了一条微博，三轮，每轮点一下，就出来了。" data-published="1777454280" data-date="2026-04-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-29T17:18:00+08:00">2026-04-29 17:18</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/tritree-three-choice-writing/" target="_blank" rel="noopener noreferrer nofollow">Tritree：把写作变成 3 选 1 的工具</a></h2>
         <p class="item-summary">刷到一个小工具，叫 Tritree。 打开它不是给你一个空白框让你写提示词，而是 AI 一次给三个方向不同的稿子，你点一个，它接着长出下一轮三个。没选的折叠成树枝留在画布上，想回去看随时回得去。本地跑，SQLite 存数据，没登录没订阅。 作者用它写了一条微博，三轮，每轮点一下，就出来了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/a-meal-is-more-than-a-meal/" data-title="一餐不只是一餐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="对有些人，一餐就是一餐。吃饱，买单，走人。 对另一些人，一餐是一些别的东西。是那天点过的菜，喝过的酒，吹过的牛。是谁迟到了二十分钟，谁开车来不能喝酒，谁讲了段子全桌笑到呛着。是出门发现下雨没人带伞，几个人挤一辆车回家。 EatVenture 是冲这个做的。 打开主流点评 app，看到的都是陌生人打的星、陌生人写的..." data-published="1777342128" data-date="2026-04-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-28T10:08:48+08:00">2026-04-28 10:08</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/a-meal-is-more-than-a-meal/" target="_blank" rel="noopener noreferrer nofollow">一餐不只是一餐</a></h2>
         <p class="item-summary">对有些人，一餐就是一餐。吃饱，买单，走人。 对另一些人，一餐是一些别的东西。是那天点过的菜，喝过的酒，吹过的牛。是谁迟到了二十分钟，谁开车来不能喝酒，谁讲了段子全桌笑到呛着。是出门发现下雨没人带伞，几个人挤一辆车回家。 EatVenture 是冲这个做的。 打开主流点评 app，看到的都是陌生人打的星、陌生人写的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/short-nap-is-fine/" data-title="每天午睡 30 分钟以内，不用调整" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看到一篇梅斯医学的公众号文章《经常午睡，中风风险涨24%？》，标题挺吓人——“经常午睡中风风险高 24%&quot;、“每周 1-2 次、每次 30 分钟最健康”。我是有午睡习惯的人，每天 30 分钟以内，看完想确认一下：这个习惯到底要不要调整。 文章里的数据怎么来的 文章拼了三个研究： GeroScience，列日大学：..." data-published="1777268096" data-date="2026-04-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-27T13:34:56+08:00">2026-04-27 13:34</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/short-nap-is-fine/" target="_blank" rel="noopener noreferrer nofollow">每天午睡 30 分钟以内，不用调整</a></h2>
         <p class="item-summary">看到一篇梅斯医学的公众号文章《经常午睡，中风风险涨24%？》，标题挺吓人——“经常午睡中风风险高 24%&quot;、“每周 1-2 次、每次 30 分钟最健康”。我是有午睡习惯的人，每天 30 分钟以内，看完想确认一下：这个习惯到底要不要调整。 文章里的数据怎么来的 文章拼了三个研究： GeroScience，列日大学：...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/bitwarden-cli-supply-chain-attack/" data-title="Bitwarden CLI npm 包被投毒，AI 编码工具凭证成新目标" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="The Hacker News 报道了一起 npm 供应链攻击：Bitwarden CLI 的 npm 包（@bitwarden/cli）2026.4.0 版本被植入恶意代码，藏在包内的 bw1.js 文件里。 感染窗口从 4 月 22 日 ET 时间下午 5:57 到 7:30，约 1.5 小时，估计 334 ..." data-published="1777263042" data-date="2026-04-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-27T12:10:42+08:00">2026-04-27 12:10</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/bitwarden-cli-supply-chain-attack/" target="_blank" rel="noopener noreferrer nofollow">Bitwarden CLI npm 包被投毒，AI 编码工具凭证成新目标</a></h2>
         <p class="item-summary">The Hacker News 报道了一起 npm 供应链攻击：Bitwarden CLI 的 npm 包（@bitwarden/cli）2026.4.0 版本被植入恶意代码，藏在包内的 bw1.js 文件里。 感染窗口从 4 月 22 日 ET 时间下午 5:57 到 7:30，约 1.5 小时，估计 334 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20260427-yc-ai-native-company-from-scratch/" data-title="YC：怎么从零打造一家 AI 原生公司" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="YC 合伙人 Diana 2026 年 2 月演讲的中文整理：AI 原生公司应该怎么跑，团队该有什么角色，开环和闭环的区别，哪些做法能让公司立刻更快。" data-published="1777246920" data-date="2026-04-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-27T07:42:00+08:00">2026-04-27 07:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260427-yc-ai-native-company-from-scratch/" target="_blank" rel="noopener noreferrer nofollow">YC：怎么从零打造一家 AI 原生公司</a></h2>
         <p class="item-summary">YC 合伙人 Diana 2026 年 2 月演讲的中文整理：AI 原生公司应该怎么跑，团队该有什么角色，开环和闭环的区别，哪些做法能让公司立刻更快。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-934/" data-title="934-腾讯 ima 上线付费功能.md" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="腾讯 IMA 上线付费知识库，自媒体发文说”知识星球危”。朋友转给我问怎么看。 一、付费这活，长期看 IMA 团队未必愿意碰。钱一进来，一边是内容方收钱，一边是付费用户花钱，交付质量、退款争议、工商投诉、违规擦边，全都要有人处理。免费时平台" data-published="1776985942" data-date="2026-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-24T07:12:22+08:00">2026-04-24 07:12</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-934/" target="_blank" rel="noopener noreferrer nofollow">934-腾讯 ima 上线付费功能.md</a></h2>
         <p class="item-summary">腾讯 IMA 上线付费知识库，自媒体发文说”知识星球危”。朋友转给我问怎么看。 一、付费这活，长期看 IMA 团队未必愿意碰。钱一进来，一边是内容方收钱，一边是付费用户花钱，交付质量、退款争议、工商投诉、违规擦边，全都要有人处理。免费时平台</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/macos-cron-launchd/" data-title="macOS 的 cron 和 launchd" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="macOS 上 cron 任务突然报 Operation not permitted，查下去是 TCC 隐私权限和 PATH 两个问题。顺便把 cron 和 launchd 的差别过一遍。" data-published="1776985732" data-date="2026-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-24T07:08:52+08:00">2026-04-24 07:08</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/macos-cron-launchd/" target="_blank" rel="noopener noreferrer nofollow">macOS 的 cron 和 launchd</a></h2>
         <p class="item-summary">macOS 上 cron 任务突然报 Operation not permitted，查下去是 TCC 隐私权限和 PATH 两个问题。顺便把 cron 和 launchd 的差别过一遍。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/qiaoqiao-little-flower/" data-title="产品设计：敲敲里的小花" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在腾讯公益的 API 支持下，敲敲打卡里上线了“小花”功能，你愉快地养成习惯，由企业捐赠一定的金额给对应的公益组织。 基本流程是： 用户加入或者创建习惯，按设定打卡记录自己的习惯（比如读书、早起、锻炼等）。 达成目标，系统会根据习惯难度——比如一个习惯要每周 7 次做到的，就难一点，每周一次就算达成的，就当做容易..." data-published="1776905250" data-date="2026-04-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-23T08:47:30+08:00">2026-04-23 08:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/qiaoqiao-little-flower/" target="_blank" rel="noopener noreferrer nofollow">产品设计：敲敲里的小花</a></h2>
         <p class="item-summary">在腾讯公益的 API 支持下，敲敲打卡里上线了“小花”功能，你愉快地养成习惯，由企业捐赠一定的金额给对应的公益组织。 基本流程是： 用户加入或者创建习惯，按设定打卡记录自己的习惯（比如读书、早起、锻炼等）。 达成目标，系统会根据习惯难度——比如一个习惯要每周 7 次做到的，就难一点，每周一次就算达成的，就当做容易...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-933/" data-title="创业笔记 933：站低一点" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天看到同事拟的一段文案里有： 恭喜~你的星球已获得 XXXX 内测资格 我跟同事说：我不喜欢获得内测资格这样的说法，好像是什么恩赐一样。就邀请内测就好，我们自己站得低一点。 晚上闲了，多说几句建议：" data-published="1776863042" data-date="2026-04-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-22T21:04:02+08:00">2026-04-22 21:04</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-933/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 933：站低一点</a></h2>
         <p class="item-summary">今天看到同事拟的一段文案里有： 恭喜~你的星球已获得 XXXX 内测资格 我跟同事说：我不喜欢获得内测资格这样的说法，好像是什么恩赐一样。就邀请内测就好，我们自己站得低一点。 晚上闲了，多说几句建议：</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20260422-herdr-ai-agent-workspace/" data-title="herdr 是干什么的" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="herdr 是一个给 AI coding agent 用的终端工作区管理器。 它自己也有 workspace、tab、pane，能分屏、切换、恢复 session。只看这一层，它很像 tmux。 它和 tmux 的区别，在另一层。 tmux 管的是终端会话。herdr 除了管会话，还会识别 pane 里跑的是不是..." data-published="1776812115" data-date="2026-04-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-22T06:55:15+08:00">2026-04-22 06:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260422-herdr-ai-agent-workspace/" target="_blank" rel="noopener noreferrer nofollow">herdr 是干什么的</a></h2>
         <p class="item-summary">herdr 是一个给 AI coding agent 用的终端工作区管理器。 它自己也有 workspace、tab、pane，能分屏、切换、恢复 session。只看这一层，它很像 tmux。 它和 tmux 的区别，在另一层。 tmux 管的是终端会话。herdr 除了管会话，还会识别 pane 里跑的是不是...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/slidev-markdown-to-video/" data-title="用 Slidev 做视频的方案" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="方军发了一段文字： 内容用 markdown；画面用 slidev 制作，可以加兼容 vue 的网页效果；音频写在 slidev 的 speaker note 里，然后转成音频；slidev 自动播放，由音频往前推动，形成视频的感觉；录制视频用 obs（在 slidev 里写了 addon，一键驱动）。 我没完全..." data-published="1776726695" data-date="2026-04-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-21T07:11:35+08:00">2026-04-21 07:11</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/slidev-markdown-to-video/" target="_blank" rel="noopener noreferrer nofollow">用 Slidev 做视频的方案</a></h2>
         <p class="item-summary">方军发了一段文字： 内容用 markdown；画面用 slidev 制作，可以加兼容 vue 的网页效果；音频写在 slidev 的 speaker note 里，然后转成音频；slidev 自动播放，由音频往前推动，形成视频的感觉；录制视频用 obs（在 slidev 里写了 addon，一键驱动）。 我没完全...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/multi-agent-history-parser/" data-title="让每个 AI 助手的对话都进我的记忆系统" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我维护着一个叫 context 的个人上下文系统：一份中心 markdown，分发到 Claude Code、Codex CLI、Gemini CLI、OpenClaw 的配置路径里，保证同一个&quot;我&quot;在各个工具之间一致。 这个系统每天自动扫当天的对话，把我说过的偏好、决策、踩坑提炼到 OBSERVATIONS.m..." data-published="1776725813" data-date="2026-04-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-21T06:56:53+08:00">2026-04-21 06:56</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/multi-agent-history-parser/" target="_blank" rel="noopener noreferrer nofollow">让每个 AI 助手的对话都进我的记忆系统</a></h2>
         <p class="item-summary">我维护着一个叫 context 的个人上下文系统：一份中心 markdown，分发到 Claude Code、Codex CLI、Gemini CLI、OpenClaw 的配置路径里，保证同一个&quot;我&quot;在各个工具之间一致。 这个系统每天自动扫当天的对话，把我说过的偏好、决策、踩坑提炼到 OBSERVATIONS.m...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/agency-agents-repo/" data-title="一个覆盖中文互联网的 AI Agent 人格库" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="GitHub 上有个项目叫 agency-agents（https://github.com/msitarzewski/agency-agents），184 个 AI agent 人格档案，分二十多个部门：工程、设计、营销、销售、财务、产品、项目管理、测试、支持、空间计算。每个档案是一个 markdown，写清楚..." data-published="1776655967" data-date="2026-04-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-20T11:32:47+08:00">2026-04-20 11:32</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/agency-agents-repo/" target="_blank" rel="noopener noreferrer nofollow">一个覆盖中文互联网的 AI Agent 人格库</a></h2>
         <p class="item-summary">GitHub 上有个项目叫 agency-agents（https://github.com/msitarzewski/agency-agents），184 个 AI agent 人格档案，分二十多个部门：工程、设计、营销、销售、财务、产品、项目管理、测试、支持、空间计算。每个档案是一个 markdown，写清楚...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/cli-subscription-as-api/" data-title="把 CLI 订阅变成 API" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="CLIProxyAPI 是一个 Go 写的本地代理服务器。它把 Gemini CLI、OpenAI Codex、Claude Code 这些需要 OAuth 登录的 CLI 工具，包装成 OpenAI / Gemini / Claude / Codex 兼容的 API 端点。 装上之后，Raycast、IDE 插..." data-published="1776651742" data-date="2026-04-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-20T10:22:22+08:00">2026-04-20 10:22</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cli-subscription-as-api/" target="_blank" rel="noopener noreferrer nofollow">把 CLI 订阅变成 API</a></h2>
         <p class="item-summary">CLIProxyAPI 是一个 Go 写的本地代理服务器。它把 Gemini CLI、OpenAI Codex、Claude Code 这些需要 OAuth 登录的 CLI 工具，包装成 OpenAI / Gemini / Claude / Codex 兼容的 API 端点。 装上之后，Raycast、IDE 插...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/oom-kills-networkmanager/" data-title="OOM 杀死 NetworkManager 事件记录" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2026 年 4 月 19 日凌晨 00:06，luca-xm（RedmiBook Air 13，16GB 内存，4GB swap）上的 NetworkManager 意外退出，网络断开。 时间线 4 月 18 日全天，NetworkManager 日志显示 WiFi 连接在 CONNECTED_SITE 和 C..." data-published="1776646026" data-date="2026-04-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-20T08:47:06+08:00">2026-04-20 08:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/oom-kills-networkmanager/" target="_blank" rel="noopener noreferrer nofollow">OOM 杀死 NetworkManager 事件记录</a></h2>
         <p class="item-summary">2026 年 4 月 19 日凌晨 00:06，luca-xm（RedmiBook Air 13，16GB 内存，4GB swap）上的 NetworkManager 意外退出，网络断开。 时间线 4 月 18 日全天，NetworkManager 日志显示 WiFi 连接在 CONNECTED_SITE 和 C...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/four-skills-for-short-video/" data-title="给做短视频产品的同事：先看这四个 Skill" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="同事 liurong 想做短视频产品，让我给点建议。我的建议是先把下面四个 Claude Code Skill 过一遍。两个帮你做产品，两个做视频本身。 做产品的两个 superpowers — obra/superpowers 一套软件开发方法论。装上之后 Claude Code 不会直接写代码，会先和你对齐需..." data-published="1776606719" data-date="2026-04-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-19T21:51:59+08:00">2026-04-19 21:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/four-skills-for-short-video/" target="_blank" rel="noopener noreferrer nofollow">给做短视频产品的同事：先看这四个 Skill</a></h2>
         <p class="item-summary">同事 liurong 想做短视频产品，让我给点建议。我的建议是先把下面四个 Claude Code Skill 过一遍。两个帮你做产品，两个做视频本身。 做产品的两个 superpowers — obra/superpowers 一套软件开发方法论。装上之后 Claude Code 不会直接写代码，会先和你对齐需...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/claude-code-history-viewer/" data-title="用 Claude Code History Viewer 翻自己的 AI 对话记录" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="同事问我平时怎么和 AI 沟通的，想看我的会话。于是推荐我用这个小工具——Claude Code History Viewer，把 Claude Code 本地 ~/.claude/projects/ 里的 JSONL 会话记录翻出来看。 左边项目和会话列表，右边完整对话，Thoughts、工具调用、Token ..." data-published="1776606022" data-date="2026-04-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-19T21:40:22+08:00">2026-04-19 21:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/claude-code-history-viewer/" target="_blank" rel="noopener noreferrer nofollow">用 Claude Code History Viewer 翻自己的 AI 对话记录</a></h2>
         <p class="item-summary">同事问我平时怎么和 AI 沟通的，想看我的会话。于是推荐我用这个小工具——Claude Code History Viewer，把 Claude Code 本地 ~/.claude/projects/ 里的 JSONL 会话记录翻出来看。 左边项目和会话列表，右边完整对话，Thoughts、工具调用、Token ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

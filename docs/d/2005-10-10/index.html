@@ -7,9 +7,9 @@
 <title>2005年10月10日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年10月10日 周一</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年10月10日 周一</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E7%BD%91%E7%BB%9C%E5%8D%9A%E8%A7%88%E4%BC%9A/" data-title="网络博览会" data-source="张智勇" data-category="资讯" data-summary="\u3000国庆假期去了颐和园和故宫，老实说没啥意思，倒是网络博览会让我惊喜了一把，门票是20元，不过拿回来了一堆礼品，盛大最大方，送了一把很不错的雨伞，还有一本书，一张DVD（里面是盛大旗下所有游戏的客户端），如果不算上瑞士军刀在那里丢了，确实赚了。\n" data-published="1128937639" data-date="2005-10-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-10-10T17:47:19+08:00">17:47</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%BD%91%E7%BB%9C%E5%8D%9A%E8%A7%88%E4%BC%9A/" target="_blank" rel="noopener noreferrer nofollow">网络博览会</a></h2>
         <p class="item-summary">\u3000国庆假期去了颐和园和故宫，老实说没啥意思，倒是网络博览会让我惊喜了一把，门票是20元，不过拿回来了一堆礼品，盛大最大方，送了一把很不错的雨伞，还有一本书，一张DVD（里面是盛大旗下所有游戏的客户端），如果不算上瑞士军刀在那里丢了，确实赚了。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%85%AB%E4%BD%B0%E6%8B%9C%E4%B8%8D%E6%98%AF%E5%85%AB%E4%BD%B0%E4%BC%B4%EF%BC%81/" data-title="八佰拜不是八佰伴！" data-source="张智勇" data-category="资讯" data-summary="\u300010月10日那一期《电脑报》，在“IT商界”有篇文章《电子商务在打“冒牌”价格战？》\n文章写的还有点意思，欲擒故纵、不动声色的赞了一下我们家当当网，指出了当当与卓越（价格高）、淘宝（价格低但无保障）相比的优势，进一步加深了当当在群众心目中的“低价”形象——当然当当确实低价。\n" data-published="1128897789" data-date="2005-10-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-10-10T06:43:09+08:00">06:43</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%85%AB%E4%BD%B0%E6%8B%9C%E4%B8%8D%E6%98%AF%E5%85%AB%E4%BD%B0%E4%BC%B4%EF%BC%81/" target="_blank" rel="noopener noreferrer nofollow">八佰拜不是八佰伴！</a></h2>
         <p class="item-summary">\u300010月10日那一期《电脑报》，在“IT商界”有篇文章《电子商务在打“冒牌”价格战？》\n文章写的还有点意思，欲擒故纵、不动声色的赞了一下我们家当当网，指出了当当与卓越（价格高）、淘宝（价格低但无保障）相比的优势，进一步加深了当当在群众心目中的“低价”形象——当然当当确实低价。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/2004%E5%B9%B410%E6%9C%881%E6%97%A5-%E7%8E%8B%E5%BA%9C%E4%BA%95%E4%B8%9C%E6%96%B9%E6%96%B0%E4%B8%96%E7%95%8C%E6%B1%BD%E8%BD%A6%E5%B1%95%E7%A4%BA%E5%8E%85/" data-title="2004年10月1日 王府井东方新世界汽车展示厅" data-source="张智勇" data-category="资讯" data-summary="\n" data-published="1128893313" data-date="2005-10-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-10-10T05:28:33+08:00">05:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/2004%E5%B9%B410%E6%9C%881%E6%97%A5-%E7%8E%8B%E5%BA%9C%E4%BA%95%E4%B8%9C%E6%96%B9%E6%96%B0%E4%B8%96%E7%95%8C%E6%B1%BD%E8%BD%A6%E5%B1%95%E7%A4%BA%E5%8E%85/" target="_blank" rel="noopener noreferrer nofollow">2004年10月1日 王府井东方新世界汽车展示厅</a></h2>
         <p class="item-summary">\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1376/" data-title="无线网络真的近了" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="以前没有感觉，这回在合肥出差，在酒店、客户的办公环境等地方，随随便便都有三几个未设安全机制的AP，连WEP加密都不用，真方便 :)" data-published="1128873600" data-date="2005-10-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-10-10T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1376/" target="_blank" rel="noopener noreferrer nofollow">无线网络真的近了</a></h2>
         <p class="item-summary">以前没有感觉，这回在合肥出差，在酒店、客户的办公环境等地方，随随便便都有三几个未设安全机制的AP，连WEP加密都不用，真方便 :)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

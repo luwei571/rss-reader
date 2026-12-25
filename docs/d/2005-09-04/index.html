@@ -7,9 +7,9 @@
 <title>2005年9月4日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年9月4日 周日</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年9月4日 周日</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1259/" data-title="XCON 2005 听众关注的话题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在 XCON 2005 最后一天，大家请参会者填了张调查表，有奖调查，奖品是 skyper 带来的十本 phrack 63。从调查表的数据分析来看，还是有些收获的。下图是听众最感兴趣的几个议题。" data-published="1125763200" data-date="2005-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-09-04T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1259/" target="_blank" rel="noopener noreferrer nofollow">XCON 2005 听众关注的话题</a></h2>
         <p class="item-summary">在 XCON 2005 最后一天，大家请参会者填了张调查表，有奖调查，奖品是 skyper 带来的十本 phrack 63。从调查表的数据分析来看，还是有些收获的。下图是听众最感兴趣的几个议题。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/i170-1827/" data-title="成人用品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2-12，厦门，中山路。 和小鼻涕的同学在拥挤的人群中左右腾挪，艰难地前进–没想到春节出来游玩的人还有这么多! 头顶突然一痛，被一个东西砸了一下，有些发蒙，小鼻涕的同学帮我伸手托住了那玩意。晕忽忽间见眼前红光一片…… 是个大红灯箱掉了，正好落我头上:( 定睛一看，上面赫然写着“成人用品，往内五十米”。 哎，厦门该..." data-published="1125763200" data-date="2005-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-09-04T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/i170-1827/" target="_blank" rel="noopener noreferrer nofollow">成人用品</a></h2>
         <p class="item-summary">2-12，厦门，中山路。 和小鼻涕的同学在拥挤的人群中左右腾挪，艰难地前进–没想到春节出来游玩的人还有这么多! 头顶突然一痛，被一个东西砸了一下，有些发蒙，小鼻涕的同学帮我伸手托住了那玩意。晕忽忽间见眼前红光一片…… 是个大红灯箱掉了，正好落我头上:( 定睛一看，上面赫然写着“成人用品，往内五十米”。 哎，厦门该...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1256/" data-title="抗日战争中的老百姓" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="下载了《去大后方》这部 14 集，记录了抗战时期平凡民众迁徙、抗争历史的纪实片，一直没时间看。昨天看到 hielulu 说，抗战胜利 60 周年的纪念日就是 9 月 3 日，便放下手边的事，看了三集。觉得很不错，跟朋友们推荐。 这幅照片，想必很多人看过，作者战地摄影记者王小亭的人头，在鬼子的“帐本”上值十万元。因..." data-published="1125763200" data-date="2005-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-09-04T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1256/" target="_blank" rel="noopener noreferrer nofollow">抗日战争中的老百姓</a></h2>
         <p class="item-summary">下载了《去大后方》这部 14 集，记录了抗战时期平凡民众迁徙、抗争历史的纪实片，一直没时间看。昨天看到 hielulu 说，抗战胜利 60 周年的纪念日就是 9 月 3 日，便放下手边的事，看了三集。觉得很不错，跟朋友们推荐。 这幅照片，想必很多人看过，作者战地摄影记者王小亭的人头，在鬼子的“帐本”上值十万元。因...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/i170-1823/" data-title="梦工厂……" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="以前跟小鼻涕、glacier和wollf闲聊的时候提到过一个极具商业价值的“伟大发明”，制造梦境。刚才和继生瞎扯时，又提到了，两人说得挺来劲，干脆blog之 :) 到时候会不会有一则新闻：据统计，97%的婚外情由造梦公司一手造成…… 嗯……天亮了，醒醒吧，该干活了……" data-published="1125763200" data-date="2005-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-09-04T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/i170-1823/" target="_blank" rel="noopener noreferrer nofollow">梦工厂……</a></h2>
         <p class="item-summary">以前跟小鼻涕、glacier和wollf闲聊的时候提到过一个极具商业价值的“伟大发明”，制造梦境。刚才和继生瞎扯时，又提到了，两人说得挺来劲，干脆blog之 :) 到时候会不会有一则新闻：据统计，97%的婚外情由造梦公司一手造成…… 嗯……天亮了，醒醒吧，该干活了……</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/i170-1763/" data-title="可爱的gmail" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="google的创意体现在很多看似不起眼的细节上，比如google网站的图案，比如orkut的邀请方式，比如gmail的标签。 今天在上gmail的时候，速度很慢，估计是超时了吧，结果居然蹦了这么个可爱的脸蛋，一笑 :) 引用通告地址 (0)：http://www.i170.com/article/1763/tra..." data-published="1125763200" data-date="2005-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-09-04T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/i170-1763/" target="_blank" rel="noopener noreferrer nofollow">可爱的gmail</a></h2>
         <p class="item-summary">google的创意体现在很多看似不起眼的细节上，比如google网站的图案，比如orkut的邀请方式，比如gmail的标签。 今天在上gmail的时候，速度很慢，估计是超时了吧，结果居然蹦了这么个可爱的脸蛋，一笑 :) 引用通告地址 (0)：http://www.i170.com/article/1763/tra...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>阮一峰 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,70 +91,132 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>阮一峰</h1>
-      <p class="content-sub">共 6 条 · 分类：资讯</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">阮一峰</h1>
+      <p class="content-sub" id="page-sub">共 6 条 · 分类：资讯</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html" data-title="科技爱好者周刊（第 425 期）：数学末日" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为&quot;墙墙猫公园&quot;，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做&quot; 数学末日 &quot;的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46道 ！ 你能相信吗，2026年一年人类未解的数学难题少了近50%。 这些都是历史上最难的数学题，否则不会留到现在。如果能够解决它们，那么其他题目就更不在话下了。 原因自然就是 AI。在图中，咖啡色方块代表是 AI 证明的，蓝色方块是 AI + 人共同证明的，咖啡色 + 蓝色方块代表有多篇证明论文，既有 AI 提交的，又有 AI + 人共同署名提交的。黑色方块代表是人类证明的，剩下的浅色方块代表还未解决。 仔细看，图里只有一个黑色方块！ 46道已经解决的数学难题，只有一道是人类证明的，剩下的45道都是依靠 AI 证明的。 排名前10的数学难题，更是已经解决了7道。 第一和第二的黎曼猜想，指数时间假设（Exponential-Time H…" data-published="1798158106" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T08:21:46+08:00">2026-12-25 08:21</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 425 期）：数学末日</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为&quot;墙墙猫公园&quot;，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做&quot; 数学末日 &quot;的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚， 46道 ！ 你能相信吗，2026年一年人类未解的数学难题少了近50%。 这些都是历史上最难的数学题，否则不会留到现在。如果能够解决它们，那么其他题目就更不在话下了。 原因自然就是 AI。在图中，咖啡色方块代表是 AI 证明的，蓝色方块是 AI + 人共同证明的，咖啡色 + 蓝色方块代表有多篇证明论文，既有 AI 提交的，又有 AI + 人共同署名提交的。黑色方块代表是人类证明的，剩下的浅色方块代表还未解决。 仔细看，图里只有一个黑色方块！ 46道已经解决的数学难题，只有一道是人类证明的，剩下的45道都是依靠 AI 证明的。 排名前10的数学难题，更是已经解决了7道。 第一和第二的黎曼猜想，指数时间假设（Exponential-Time H…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html" data-title="科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是&quot;精彩的、绝妙的&quot;。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）AI 取代了查阅功能。 这是更重要的原因。现在，你要了解某个领域的优秀项目，还有必要查看 Awesome 仓库吗，直接问 AI 就行了，它会向你更通俗透彻地解答。 这个周刊其实也是一种 Awesome…" data-published="1797552738" data-date="2026-12-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-18T08:12:18+08:00">2026-12-18 08:12</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是&quot;精彩的、绝妙的&quot;。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）AI 取代了查阅功能。 这是更重要的原因。现在，你要了解某个领域的优秀项目，还有必要查看 Awesome 仓库吗，直接问 AI 就行了，它会向你更通俗透彻地解答。 这个周刊其实也是一种 Awesome…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html" data-title="科技爱好者周刊（第 423 期）：密码学发生了什么事" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。 目前，唯一公开的、确定的文件是 NSA 发布的一份公告，明确要求互联网行业立即加快向后量子密码过渡。 这份公告的言下之意就是，当前主流的加密算法已经不安全了。发布当天，比特币为首的加密货币，就出现了大跌，毕竟它们建立在加密算法之上，一旦算法被破解，所有价值都会归零。 关于这件事，我看了不少文章，觉得还是美国数学家约翰·D·库克博士的 分析 比较靠谱，从中可以了解一些具体情况。 下面，根据他的文章，我用自己的语言梳理一下整个事件。 1、 目前，主流的密钥算法有两种：椭圆曲线加密和 RSA 加密。 本次事件，仅仅是发现椭圆曲线加密的一个漏洞，不涉及 RSA 加密。 2、 这个漏洞将…" data-published="1796946900" data-date="2026-12-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-11T07:55:00+08:00">2026-12-11 07:55</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 423 期）：密码学发生了什么事</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。 目前，唯一公开的、确定的文件是 NSA 发布的一份公告，明确要求互联网行业立即加快向后量子密码过渡。 这份公告的言下之意就是，当前主流的加密算法已经不安全了。发布当天，比特币为首的加密货币，就出现了大跌，毕竟它们建立在加密算法之上，一旦算法被破解，所有价值都会归零。 关于这件事，我看了不少文章，觉得还是美国数学家约翰·D·库克博士的 分析 比较靠谱，从中可以了解一些具体情况。 下面，根据他的文章，我用自己的语言梳理一下整个事件。 1、 目前，主流的密钥算法有两种：椭圆曲线加密和 RSA 加密。 本次事件，仅仅是发现椭圆曲线加密的一个漏洞，不涉及 RSA 加密。 2、 这个漏洞将…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html" data-title="科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。 他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做&quot;安全护栏&quot;，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。 他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。 他说，这些是他的个人看法。但是，他又说公司同事经常在讨论这些话题，大家的观点很接近。 下面是我摘录的专访要点。 1、 全面超越人类智能的 AI，将在2027年底前后诞生。 它在几乎所有领域，都与顶尖专家一样好甚至更好。 2、 未来不会主…" data-published="1796342885" data-date="2026-12-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-04T08:08:05+08:00">2026-12-04 08:08</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方便查看。 网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。 他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做&quot;安全护栏&quot;，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。 他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。 他说，这些是他的个人看法。但是，他又说公司同事经常在讨论这些话题，大家的观点很接近。 下面是我摘录的专访要点。 1、 全面超越人类智能的 AI，将在2027年底前后诞生。 它在几乎所有领域，都与顶尖专家一样好甚至更好。 2、 未来不会主…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html" data-title="科技爱好者周刊（第 421 期）：AI 的疯狂造富" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 本周，小鹏公司展示它的人形机器人。（ via ） AI 的疯狂造富 上周，模型公司 Anthropic 公司上市，创造出巨额财富。 这是一家历史很短的公司。它成立于2021年，当时规模很小，正式的大量对外招聘是2023年开始的。 大家知道吗，这么短的成立时间，又有这么高的估值，意味着什么？ 说得庸俗一点，就是加入这家公司，很快就能发大财。 根据 @AndrewBenson 的统计，截止今年9月底，它有约5300名员工，这些员工可以分到股票。 如果它的市值达到1.4万亿美元（目前是1.17万美元），这些员工的股票获利中位数是这样的。 2023年招聘的290人：1.51亿美元 2024年招聘的640人：7900万美元 2025年招聘的1360人：2600万美元 2026年招聘的3000人：500万美元 这很惊人，只要你在这家公司入职两年，就能拿到几千万美元。哪怕你今年年初才入职，几个月后就能拿到几百万美元。 这次上市一次性造就了600个亿万富翁，比洛杉矶全市现有的亿万富翁人数都多，而这些新的亿万富翁大部分只有二三十岁。 这些员工的财富都来自期权。加入越早，拿到的期权价格越低，份数越多。2024…" data-published="1795738230" data-date="2026-11-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-27T08:10:30+08:00">2026-11-27 08:10</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 本周，小鹏公司展示它的人形机器人。（ via ） AI 的疯狂造富 上周，模型公司 Anthropic 公司上市，创造出巨额财富。 这是一家历史很短的公司。它成立于2021年，当时规模很小，正式的大量对外招聘是2023年开始的。 大家知道吗，这么短的成立时间，又有这么高的估值，意味着什么？ 说得庸俗一点，就是加入这家公司，很快就能发大财。 根据 @AndrewBenson 的统计，截止今年9月底，它有约5300名员工，这些员工可以分到股票。 如果它的市值达到1.4万亿美元（目前是1.17万美元），这些员工的股票获利中位数是这样的。 2023年招聘的290人：1.51亿美元 2024年招聘的640人：7900万美元 2025年招聘的1360人：2600万美元 2026年招聘的3000人：500万美元 这很惊人，只要你在这家公司入职两年，就能拿到几千万美元。哪怕你今年年初才入职，几个月后就能拿到几百万美元。 这次上市一次性造就了600个亿万富翁，比洛杉矶全市现有的亿万富翁人数都多，而这些新的亿万富翁大部分只有二三十岁。 这些员工的财富都来自期权。加入越早，拿到的期权价格越低，份数越多。2024…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html" data-title="科技爱好者周刊（第 420 期）：最分心的一年" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 新建成的上海道教学院，由清华大学建筑设计研究院设计。（ via ） 最分心的一年 法国开发者 亚历杭德罗·奥 （Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。 他做了很多视频，向初学者科普 AI 知识，都放在他的 Youtube 频道 。 他的内容以实操为主，也会涉及一些原理，容易看懂。我很推荐，我的很多 AI 知识就来自这里。 本周，他发布了一篇 年度回顾 ，总结自己在 Hugging Face 的这一年。 引起我共鸣的下面这段话。 他说，2026年是他最分心的一年。&quot;今年几乎不可能专注于一件事。 同时进行多个项目，比以往任何时候都更容易 。大多数时候，我手下有四到十个 Agent 同时推进三四个不同的项目。&quot; 大家有没有同感？ AI 让你可以同时做几件事，越来越难专注于某一件事。 &quot;我每天消耗数百万 Token，尽力做好不同的项目。即使如此，仍然有一些项目被我搁置了。&quot; 他感到，这样是不对的。任何一个项目如果要做到优秀，都需要投入大量时间和心力打磨。分心的直接后果，就是看上去虽然成果不少，但因为时间要分给不同的项目，结果就是每个项目都浅尝辄止，…" data-published="1795133250" data-date="2026-11-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-20T08:07:30+08:00">2026-11-20 08:07</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 420 期）：最分心的一年</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 新建成的上海道教学院，由清华大学建筑设计研究院设计。（ via ） 最分心的一年 法国开发者 亚历杭德罗·奥 （Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。 他做了很多视频，向初学者科普 AI 知识，都放在他的 Youtube 频道 。 他的内容以实操为主，也会涉及一些原理，容易看懂。我很推荐，我的很多 AI 知识就来自这里。 本周，他发布了一篇 年度回顾 ，总结自己在 Hugging Face 的这一年。 引起我共鸣的下面这段话。 他说，2026年是他最分心的一年。&quot;今年几乎不可能专注于一件事。 同时进行多个项目，比以往任何时候都更容易 。大多数时候，我手下有四到十个 Agent 同时推进三四个不同的项目。&quot; 大家有没有同感？ AI 让你可以同时做几件事，越来越难专注于某一件事。 &quot;我每天消耗数百万 Token，尽力做好不同的项目。即使如此，仍然有一些项目被我搁置了。&quot; 他感到，这样是不对的。任何一个项目如果要做到优秀，都需要投入大量时间和心力打磨。分心的直接后果，就是看上去虽然成果不少，但因为时间要分给不同的项目，结果就是每个项目都浅尝辄止，…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

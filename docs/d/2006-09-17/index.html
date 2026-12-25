@@ -7,9 +7,9 @@
 <title>2006年9月17日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年9月17日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年9月17日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2084/" data-title="Gmail、Google Calendar、GTD和一次性口令" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有些时间不用笔记本电脑了，却也没觉得与互联网紧密相关的工作生活受到多大影响，究其主要原因，是把大量日常应用迁移到web上了，我现在的做法是： 1、所有的邮件，包括公司邮件和XFOCUS邮箱，全部转发到Gmail； 2、Outlook的时程功能，采用自己搭建的Tracks GTD工具； 3、客户名单管理，采用开源的..." data-published="1158422400" data-date="2006-09-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-17T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2084/" target="_blank" rel="noopener noreferrer nofollow">Gmail、Google Calendar、GTD和一次性口令</a></h2>
         <p class="item-summary">有些时间不用笔记本电脑了，却也没觉得与互联网紧密相关的工作生活受到多大影响，究其主要原因，是把大量日常应用迁移到web上了，我现在的做法是： 1、所有的邮件，包括公司邮件和XFOCUS邮箱，全部转发到Gmail； 2、Outlook的时程功能，采用自己搭建的Tracks GTD工具； 3、客户名单管理，采用开源的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2083/" data-title="Catherine Zeta-Jones" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="晚上看了部电影《The.Legend.Of.Zorro》，佐罗传奇，女主角是漂亮的凯瑟琳-泽塔-琼斯，几年前看过的《偷天陷井》中，就觉得她演得相当好，举手投足一颦一笑也很是迷人。用X影音边看边按s键截了几张图，大家一块儿欣赏 :) 最后这张是网上找的，感觉她的面部表情之所以能活起来，略微上翘的嘴角是个“神来之笔”。" data-published="1158422400" data-date="2006-09-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-17T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2083/" target="_blank" rel="noopener noreferrer nofollow">Catherine Zeta-Jones</a></h2>
         <p class="item-summary">晚上看了部电影《The.Legend.Of.Zorro》，佐罗传奇，女主角是漂亮的凯瑟琳-泽塔-琼斯，几年前看过的《偷天陷井》中，就觉得她演得相当好，举手投足一颦一笑也很是迷人。用X影音边看边按s键截了几张图，大家一块儿欣赏 :) 最后这张是网上找的，感觉她的面部表情之所以能活起来，略微上翘的嘴角是个“神来之笔”。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2085/" data-title="我看名片网" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="现在网上炒作的方法千奇百怪，从到处宣扬自己拿了几千万美金的风投、号称自己被黑了一直到写文章骂自己，都是web 2.0时代的宣传技巧，因此在我看到这篇《名片网曝光老板隐私》的时候，直觉就是“该不是丫在做秀吧？” 曾经有朋友在大半年前提出做过类似的网站，并且注册了域名，着实请人做了段时间的开发，后来因为种种原因中断了..." data-published="1158422400" data-date="2006-09-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-17T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2085/" target="_blank" rel="noopener noreferrer nofollow">我看名片网</a></h2>
         <p class="item-summary">现在网上炒作的方法千奇百怪，从到处宣扬自己拿了几千万美金的风投、号称自己被黑了一直到写文章骂自己，都是web 2.0时代的宣传技巧，因此在我看到这篇《名片网曝光老板隐私》的时候，直觉就是“该不是丫在做秀吧？” 曾经有朋友在大半年前提出做过类似的网站，并且注册了域名，着实请人做了段时间的开发，后来因为种种原因中断了...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

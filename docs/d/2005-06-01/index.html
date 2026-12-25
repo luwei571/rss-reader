@@ -7,9 +7,9 @@
 <title>2005年6月1日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年6月1日 周三</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年6月1日 周三</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/buyren%E5%92%8C%E8%B1%86%E7%93%A3/" data-title="BuyRen和豆瓣" data-source="张智勇" data-category="资讯" data-summary="\u3000昨天去看了一下豆瓣，最近作为经典案例的SN（社会网络）应用，感觉和BuyRen的运营理念类似，只是实现方式不同。\n豆瓣在做的实际上就是BuyRen的商品评论，并且通过商品评论推荐会员购买一些书籍、电影等，当会员通过他们的链接在卓越、当当等网站购书的时候，豆瓣就能拿到一些佣金。\n" data-published="1117587096" data-date="2005-06-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-01T08:51:36+08:00">08:51</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/buyren%E5%92%8C%E8%B1%86%E7%93%A3/" target="_blank" rel="noopener noreferrer nofollow">BuyRen和豆瓣</a></h2>
         <p class="item-summary">\u3000昨天去看了一下豆瓣，最近作为经典案例的SN（社会网络）应用，感觉和BuyRen的运营理念类似，只是实现方式不同。\n豆瓣在做的实际上就是BuyRen的商品评论，并且通过商品评论推荐会员购买一些书籍、电影等，当会员通过他们的链接在卓越、当当等网站购书的时候，豆瓣就能拿到一些佣金。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/cwve/" data-title="采用 CWVE 方法进行安全风险评估" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="网络安全风险评估已经从几年前阳春白雪的状态，演化为当前企业/组织信息与网络安全建设前期通常会考虑进行的一项工作。但评估的方法、效果比起以往，是否有所提升？ 就我所见，当前安全市场上主流的评估厂商提供的服务，大多存在以下几方面问题： 妄谈管理（用户选中安全公司，是因为他们懂安全，而不是因为他们懂管理）； 盲目量化（..." data-published="1117555200" data-date="2005-06-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cwve/" target="_blank" rel="noopener noreferrer nofollow">采用 CWVE 方法进行安全风险评估</a></h2>
         <p class="item-summary">网络安全风险评估已经从几年前阳春白雪的状态，演化为当前企业/组织信息与网络安全建设前期通常会考虑进行的一项工作。但评估的方法、效果比起以往，是否有所提升？ 就我所见，当前安全市场上主流的评估厂商提供的服务，大多存在以下几方面问题： 妄谈管理（用户选中安全公司，是因为他们懂安全，而不是因为他们懂管理）； 盲目量化（...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

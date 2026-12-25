@@ -7,9 +7,9 @@
 <title>2007年12月30日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年12月30日 周日</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年12月30日 周日</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E6%89%93%E6%B2%B9%E8%AF%97%E4%B8%80%E9%A6%96-%E8%B4%BA%E5%85%83%E6%97%A6/" data-title="打油诗一首 贺元旦" data-source="张智勇" data-category="资讯" data-summary="今年元旦时，\n你我钱包瘦，\n为了省点钱，\n相约在易购。\n明年元旦时，\n功成名也就，\n衣锦好还乡，\n再来秀一秀。\n呵呵，祝朋友们来年功成名就，不过富了也别忘本，还是得节俭，还是得多支持易购，明年争取开通车子、房子的返点。\u00a0[s:12]\n" data-published="1199023649" data-date="2007-12-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-12-30T22:07:29+08:00">22:07</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%89%93%E6%B2%B9%E8%AF%97%E4%B8%80%E9%A6%96-%E8%B4%BA%E5%85%83%E6%97%A6/" target="_blank" rel="noopener noreferrer nofollow">打油诗一首 贺元旦</a></h2>
         <p class="item-summary">今年元旦时，\n你我钱包瘦，\n为了省点钱，\n相约在易购。\n明年元旦时，\n功成名也就，\n衣锦好还乡，\n再来秀一秀。\n呵呵，祝朋友们来年功成名就，不过富了也别忘本，还是得节俭，还是得多支持易购，明年争取开通车子、房子的返点。\u00a0[s:12]\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

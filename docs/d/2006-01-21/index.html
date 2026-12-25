@@ -7,9 +7,9 @@
 <title>2006年1月21日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年1月21日 周六</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年1月21日 周六</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E7%9F%A5%E9%81%93%E6%B2%88%E9%98%B3%E6%98%AFcnnic%E7%9A%84%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BB%96%E8%BF%99%E4%B9%88%E6%8B%BD%EF%BC%81/" data-title="知道沈阳是CNNIC的，不知道他这么拽！" data-source="张智勇" data-category="资讯" data-summary="如题。\n沈阳的博客地址是http://w.org.cn\n 如题。 沈阳的博客地址是http://w.org.cn" data-published="1137806431" data-date="2006-01-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-01-21T09:20:31+08:00">09:20</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%9F%A5%E9%81%93%E6%B2%88%E9%98%B3%E6%98%AFcnnic%E7%9A%84%EF%BC%8C%E4%B8%8D%E7%9F%A5%E9%81%93%E4%BB%96%E8%BF%99%E4%B9%88%E6%8B%BD%EF%BC%81/" target="_blank" rel="noopener noreferrer nofollow">知道沈阳是CNNIC的，不知道他这么拽！</a></h2>
         <p class="item-summary">如题。\n沈阳的博客地址是http://w.org.cn\n 如题。 沈阳的博客地址是http://w.org.cn</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%8D%9A%E5%AE%A2%E8%90%A5%E9%94%80%E4%B9%8B%E4%B8%AA%E6%80%A7%E5%8C%96%E6%8E%A8%E8%8D%90/" data-title="博客营销之个性化推荐" data-source="张智勇" data-category="资讯" data-summary="\u3000在自己的Blog上放一广告条，点一下3-5分钱，我不觉得这叫博客营销，当然谁要硬说是，我也没兴趣跟他争吵；\n前些日子跟大头做了一个简单的博客营销效果测试，大头在他的Blog上推荐了一本书（http://edad.com.cn/datou/2005/12/2.htm），我在我的Blog上推荐了一个沙发床（http://www.zyzhang.com/article.asp?id=1061）；\n" data-published="1137778610" data-date="2006-01-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-01-21T01:36:50+08:00">01:36</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%8D%9A%E5%AE%A2%E8%90%A5%E9%94%80%E4%B9%8B%E4%B8%AA%E6%80%A7%E5%8C%96%E6%8E%A8%E8%8D%90/" target="_blank" rel="noopener noreferrer nofollow">博客营销之个性化推荐</a></h2>
         <p class="item-summary">\u3000在自己的Blog上放一广告条，点一下3-5分钱，我不觉得这叫博客营销，当然谁要硬说是，我也没兴趣跟他争吵；\n前些日子跟大头做了一个简单的博客营销效果测试，大头在他的Blog上推荐了一本书（http://edad.com.cn/datou/2005/12/2.htm），我在我的Blog上推荐了一个沙发床（http://www.zyzhang.com/article.asp?id=1061）；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%97%B6%E4%BB%A3%E4%BA%92%E8%81%94%E7%9A%84%E4%BA%BA%E4%B8%8D%E5%BE%97%E5%A5%BD%E6%AD%BB/" data-title="时代互联的人不得好死" data-source="张智勇" data-category="资讯" data-summary="如题！\n如果世界上只有两个IDC，一个是edong，一个是时代互联，我会选择edong！\n" data-published="1137778328" data-date="2006-01-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-01-21T01:32:08+08:00">01:32</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%97%B6%E4%BB%A3%E4%BA%92%E8%81%94%E7%9A%84%E4%BA%BA%E4%B8%8D%E5%BE%97%E5%A5%BD%E6%AD%BB/" target="_blank" rel="noopener noreferrer nofollow">时代互联的人不得好死</a></h2>
         <p class="item-summary">如题！\n如果世界上只有两个IDC，一个是edong，一个是时代互联，我会选择edong！\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1554/" data-title="gmail 的传说和我的 gmail 的错误" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天听说，gmail、hotmail和yahoo mail都存在能让人偷窥的问题，这种事，用 tk 恶毒的心灵揣测，还是宁信其有的好。虽然我相信自己不会在“骇客”们的攻击目标范围，但在 gmail 邮箱里保存些备份资料的事，看来是做不得了…… 晚上给 wulujia at gmail dot com 的邮箱洗胃..." data-published="1137772800" data-date="2006-01-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-01-21T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1554/" target="_blank" rel="noopener noreferrer nofollow">gmail 的传说和我的 gmail 的错误</a></h2>
         <p class="item-summary">前几天听说，gmail、hotmail和yahoo mail都存在能让人偷窥的问题，这种事，用 tk 恶毒的心灵揣测，还是宁信其有的好。虽然我相信自己不会在“骇客”们的攻击目标范围，但在 gmail 邮箱里保存些备份资料的事，看来是做不得了…… 晚上给 wulujia at gmail dot com 的邮箱洗胃...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1551/" data-title="没有blog的日子还挺难受" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一个多月了，又回来了，值得纪念。 多谢sbilly、s总和包子 ;) 一个多月了，又回来了，值得纪念。 多谢sbilly、s总和包子 ;)" data-published="1137772800" data-date="2006-01-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-01-21T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1551/" target="_blank" rel="noopener noreferrer nofollow">没有blog的日子还挺难受</a></h2>
         <p class="item-summary">一个多月了，又回来了，值得纪念。 多谢sbilly、s总和包子 ;) 一个多月了，又回来了，值得纪念。 多谢sbilly、s总和包子 ;)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

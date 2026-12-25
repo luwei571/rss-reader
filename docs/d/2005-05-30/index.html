@@ -7,9 +7,9 @@
 <title>2005年5月30日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年5月30日 周一</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年5月30日 周一</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E6%9C%80%E8%BF%91%E6%AF%94%E8%BE%83%E7%83%AD%E7%9A%84%E4%B8%80%E4%BA%9B%E5%BA%94%E7%94%A8/" data-title="最近比较热的一些应用" data-source="张智勇" data-category="资讯" data-summary="\u3000加入了王翌王老大开的群，里面N多牛人，虽然顶级的大牛轻易不露头，不过和一般的大牛聊聊还是很有收获的。\n其中第一个收获自然是结识了这些牛人，现在越来越感觉到圈子的重要性了。\n" data-published="1117445744" data-date="2005-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-05-30T17:35:44+08:00">17:35</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%9C%80%E8%BF%91%E6%AF%94%E8%BE%83%E7%83%AD%E7%9A%84%E4%B8%80%E4%BA%9B%E5%BA%94%E7%94%A8/" target="_blank" rel="noopener noreferrer nofollow">最近比较热的一些应用</a></h2>
         <p class="item-summary">\u3000加入了王翌王老大开的群，里面N多牛人，虽然顶级的大牛轻易不露头，不过和一般的大牛聊聊还是很有收获的。\n其中第一个收获自然是结识了这些牛人，现在越来越感觉到圈子的重要性了。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E9%9D%A0%EF%BC%8C%E7%82%92%E4%BD%9C%E9%83%BD%E7%82%92%E5%88%B0%E8%BF%99%E4%BB%BD%E4%B8%8A%E4%BA%86/" data-title="靠，炒作都炒到这份上了" data-source="张智勇" data-category="资讯" data-summary="\u3000前两天就看到前面那条新闻了（见引用新闻），记得是在blogchina上面，当时就在心里暗骂了一句“这编辑，一点敬业精神都没有！”因为对中国电子商务稍微有点了解的人都知道，这压根就是几年前的新闻！\n" data-published="1117444195" data-date="2005-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-05-30T17:09:55+08:00">17:09</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%9D%A0%EF%BC%8C%E7%82%92%E4%BD%9C%E9%83%BD%E7%82%92%E5%88%B0%E8%BF%99%E4%BB%BD%E4%B8%8A%E4%BA%86/" target="_blank" rel="noopener noreferrer nofollow">靠，炒作都炒到这份上了</a></h2>
         <p class="item-summary">\u3000前两天就看到前面那条新闻了（见引用新闻），记得是在blogchina上面，当时就在心里暗骂了一句“这编辑，一点敬业精神都没有！”因为对中国电子商务稍微有点了解的人都知道，这压根就是几年前的新闻！\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

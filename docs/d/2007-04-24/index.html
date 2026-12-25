@@ -7,9 +7,9 @@
 <title>2007年4月24日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年4月24日 周二</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年4月24日 周二</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%88%AC%E5%9C%A8%E5%93%AA%E9%87%8C%E4%B9%B0%E6%95%B0%E7%A0%81%E4%BA%A7%E5%93%81%EF%BC%88%E6%89%8B%E6%9C%BA%E3%80%81mp3%E3%80%81%E7%94%B5%E8%84%91%E7%AD%89%EF%BC%89/" data-title="大家一般在哪里买数码产品（手机、MP3、电脑等）" data-source="张智勇" data-category="资讯" data-summary="这个是在buyren做的调查，buyren的特点是：\n1、相当大一部分用户都有网上购物行为，了解和熟悉网上购物；\n2、比较起C2C来，用户可能更关心B2C；\n" data-published="1177345215" data-date="2007-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-04-24T00:20:15+08:00">00:20</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%88%AC%E5%9C%A8%E5%93%AA%E9%87%8C%E4%B9%B0%E6%95%B0%E7%A0%81%E4%BA%A7%E5%93%81%EF%BC%88%E6%89%8B%E6%9C%BA%E3%80%81mp3%E3%80%81%E7%94%B5%E8%84%91%E7%AD%89%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">大家一般在哪里买数码产品（手机、MP3、电脑等）</a></h2>
         <p class="item-summary">这个是在buyren做的调查，buyren的特点是：\n1、相当大一部分用户都有网上购物行为，了解和熟悉网上购物；\n2、比较起C2C来，用户可能更关心B2C；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2590/" data-title="safari下的大成天下主页" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="周末两天，玩物丧志，用苹果折磨了自己两天。 周六与T43博斗，努力要将MAC OSX Tiger 10.4.8装到笔记本上，挣扎到周日凌晨四点时，终于将显卡、千兆网卡和无线网卡都驱动起来了，可惜的是，无线网卡采用的第三方驱动，无法支持WEP和WPA加密，稍犹豫了一下，就义无反顾地ghost回熟悉的WinXP了。 ..." data-published="1177344000" data-date="2007-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-04-24T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2590/" target="_blank" rel="noopener noreferrer nofollow">safari下的大成天下主页</a></h2>
         <p class="item-summary">周末两天，玩物丧志，用苹果折磨了自己两天。 周六与T43博斗，努力要将MAC OSX Tiger 10.4.8装到笔记本上，挣扎到周日凌晨四点时，终于将显卡、千兆网卡和无线网卡都驱动起来了，可惜的是，无线网卡采用的第三方驱动，无法支持WEP和WPA加密，稍犹豫了一下，就义无反顾地ghost回熟悉的WinXP了。 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2591/" data-title="超级巡警之维金病毒专杀" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="维金病毒（Worm.wiking，又名威金），是2006至2007年度影响最大的恶性病毒之一。由于其变种多、难于根治，目前多数杀毒软件只能抓一个，杀一个，没有行之有效的解决方案。 超级巡警之维金病毒专杀实现检测和清除、修复感染维金病毒的文件，对维金的未知变种具备侦测和处理能力，可以处理目前所有的维金病毒家族和相关..." data-published="1177344000" data-date="2007-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-04-24T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2591/" target="_blank" rel="noopener noreferrer nofollow">超级巡警之维金病毒专杀</a></h2>
         <p class="item-summary">维金病毒（Worm.wiking，又名威金），是2006至2007年度影响最大的恶性病毒之一。由于其变种多、难于根治，目前多数杀毒软件只能抓一个，杀一个，没有行之有效的解决方案。 超级巡警之维金病毒专杀实现检测和清除、修复感染维金病毒的文件，对维金的未知变种具备侦测和处理能力，可以处理目前所有的维金病毒家族和相关...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2589/" data-title="比你的对手更赚钱" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天冒着脚痛之苦，到山姆走了一圈，继续对摆在柜台上任人把玩的24寸iMAC口水乱流，在xundi师父的诱惑下，决定今晚装一个tiger尝尝鲜。 每到一个地方，只要有书，我都可能驻足，山姆的几排书架上虽然种类有限，但多数还是好书，顺手拿了本派力营销的《比你的对手更赚钱–摆脱低价竞争的高利 润销售法则》。目前俺们这个..." data-published="1177344000" data-date="2007-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-04-24T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2589/" target="_blank" rel="noopener noreferrer nofollow">比你的对手更赚钱</a></h2>
         <p class="item-summary">今天冒着脚痛之苦，到山姆走了一圈，继续对摆在柜台上任人把玩的24寸iMAC口水乱流，在xundi师父的诱惑下，决定今晚装一个tiger尝尝鲜。 每到一个地方，只要有书，我都可能驻足，山姆的几排书架上虽然种类有限，但多数还是好书，顺手拿了本派力营销的《比你的对手更赚钱–摆脱低价竞争的高利 润销售法则》。目前俺们这个...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2588/" data-title="墨迹" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天在广州火车站，顺手买了本最近在豆瓣上看似超级流行的《墨迹》（曾子墨的自传）。 在广州返深的火车上，一口气看完了，有些感慨：曾子墨这个漂亮的女人，很有天分，因此能顺利地高中毕业就考660分的托福、能上摩根斯坦利，又顺利地进凤凰。 但是，她风光背后的付出，或许是许多人会忽视的，其它不说，仅是在摩根斯坦里工作时经常..." data-published="1177344000" data-date="2007-04-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-04-24T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2588/" target="_blank" rel="noopener noreferrer nofollow">墨迹</a></h2>
         <p class="item-summary">昨天在广州火车站，顺手买了本最近在豆瓣上看似超级流行的《墨迹》（曾子墨的自传）。 在广州返深的火车上，一口气看完了，有些感慨：曾子墨这个漂亮的女人，很有天分，因此能顺利地高中毕业就考660分的托福、能上摩根斯坦利，又顺利地进凤凰。 但是，她风光背后的付出，或许是许多人会忽视的，其它不说，仅是在摩根斯坦里工作时经常...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

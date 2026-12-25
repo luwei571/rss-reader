@@ -7,9 +7,9 @@
 <title>2024年9月1日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年9月1日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年9月1日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/pair-airpods-with-debian-linux/" data-title="pair Airpods with Debian Linux" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="If you can’t pair Airpods 2 with Debian 12, try this: install some software: pulseaudio, bluez run in terminal: bluetoothctl scan on find your Airpods Mac Ad..." data-published="1725182400" data-date="2024-09-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-09-01T17:20:00+08:00">17:20</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/pair-airpods-with-debian-linux/" target="_blank" rel="noopener noreferrer nofollow">pair Airpods with Debian Linux</a></h2>
         <p class="item-summary">If you can’t pair Airpods 2 with Debian 12, try this: install some software: pulseaudio, bluez run in terminal: bluetoothctl scan on find your Airpods Mac Ad...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-761/" data-title="创业笔记 761：最重要的事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一 换个视角 前几天，发了笔记 759 后，有同事给我私信提醒。 从他的视角看，同事们的的话，其实跟我想的不一定一样，比如： 晚点我们讨论一下：并不是不做决策，也不是会拖拉。而是稍后上班，面对面提出方案，可能处理起来更快。 这样的终稿是否可" data-published="1725176625" data-date="2024-09-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-09-01T15:43:45+08:00">15:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-761/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 761：最重要的事</a></h2>
         <p class="item-summary">一 换个视角 前几天，发了笔记 759 后，有同事给我私信提醒。 从他的视角看，同事们的的话，其实跟我想的不一定一样，比如： 晚点我们讨论一下：并不是不做决策，也不是会拖拉。而是稍后上班，面对面提出方案，可能处理起来更快。 这样的终稿是否可</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-760/" data-title="创业笔记 760：记录两件事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="不知道是不是最近工作上的事情多，最近我有好几次插手同事们的工作，并且流露出了些烦躁，记录一下。 事件一：问题的界定与解决 我在群里，看到一位星主，就她遇到的问题反复抱怨——在我记忆中，抱怨了足有两个月（最后 review，是两个半月）。星主" data-published="1725174754" data-date="2024-09-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-09-01T15:12:34+08:00">15:12</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-760/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 760：记录两件事</a></h2>
         <p class="item-summary">不知道是不是最近工作上的事情多，最近我有好几次插手同事们的工作，并且流露出了些烦躁，记录一下。 事件一：问题的界定与解决 我在群里，看到一位星主，就她遇到的问题反复抱怨——在我记忆中，抱怨了足有两个月（最后 review，是两个半月）。星主</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

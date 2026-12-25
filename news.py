@@ -37,6 +37,7 @@ DATA_DIR = DOCS / "data"
 DIGEST_DIR = DOCS / "d"
 SEEN_FILE = ROOT / "seen.json"
 SOURCES_FILE = ROOT / "sources.json"
+HEALTH_FILE = DATA_DIR / "source-health.json"
 
 CST = timezone(timedelta(hours=8))
 WEEKDAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
@@ -873,6 +874,42 @@ def feed_candidates(parser: PageExtractor | None, page_url: str, include_common:
     return out[:16]
 
 
+def _health_entry(prev, src: dict, status: str, error: str, entries_count: int,
+                  new_items: int, duration_ms: int, now_iso: str, run_date: str) -> dict:
+    prev = prev if isinstance(prev, dict) else {}
+    history = [
+        h for h in (prev.get("history") or [])
+        if isinstance(h, dict) and h.get("date") != run_date
+    ]
+    history.append({
+        "date": run_date,
+        "status": status,
+        "new": int(new_items or 0),
+        "entries": int(entries_count or 0),
+        "ms": int(duration_ms or 0),
+    })
+    if status == "ok":
+        consecutive = 0
+        last_success = now_iso
+    else:
+        consecutive = int(prev.get("consecutive_failures") or 0) + 1
+        last_success = prev.get("last_success_at") or ""
+    return {
+        "name": src.get("name", ""),
+        "url": src.get("url", ""),
+        "category": src.get("category") or "资讯",
+        "status": status,
+        "error": (error or "")[:300],
+        "last_attempt_at": now_iso,
+        "last_success_at": last_success,
+        "duration_ms": int(duration_ms or 0),
+        "entries": int(entries_count or 0),
+        "new_items": int(new_items or 0),
+        "consecutive_failures": consecutive,
+        "history": history[-30:],
+    }
+
+
 def collect(config, seen, now_ts: float, run_date: str) -> None:
     recent_titles = [
         t["t"] for t in seen.get("titles", [])
@@ -887,87 +924,113 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
     day = load_json(day_path, {"date": run_date, "items": []})
     items = day.get("items", [])
 
+    # 来源健康：记录每个源本次抓取的状态、耗时、新增条数与连续失败次数
+    previous_health = load_json(HEALTH_FILE, {})
+    previous_sources = previous_health.get("sources") if isinstance(previous_health, dict) else {}
+    if not isinstance(previous_sources, dict):
+        previous_sources = {}
+    health_sources = {}
+    health_statuses = []
+    health_new_total = 0
+    run_t0 = time.perf_counter()
+    run_started_iso = now_cst().isoformat(timespec="seconds")
+
     for src in config["sources"]:
         name = src["name"]
         url = src["url"]
         category = src.get("category", "资讯")
         limit = int(src.get("limit", 6))
+        t0 = time.perf_counter()
+        entries = []
+        kept = 0
+        status = "failed"
+        error = ""
 
         try:
             feed = fetch_feed_auto(url)
+            entries = feed.entries or []
+            if not entries:
+                status = "empty"
+                error = "没有解析到条目"
+                print(f"[warn] {name} 没有解析到条目")
+            else:
+                status = "ok"
+                for entry in entries:
+                    link = (entry.get("link") or "").strip()
+                    if link and not is_safe_url(link):
+                        print(f"[warn] {name} 跳过非 http(s) 链接: {link[:80]}")
+                        continue
+                    if link:
+                        fresh_summaries[norm_url(link)] = clean_summary(entry, summary_limit)
+
+                # 只取每个源当前最新的 limit 条：源顺序默认按发布时间倒序。
+                # 这样同一天重复运行是幂等的——不会把更早的旧文回填进来，
+                # 但当天新发布的文章会进入最新 N 条并被追加。
+                for entry in entries[:limit]:
+                    title = (entry.get("title") or "").strip()
+                    link = (entry.get("link") or "").strip()
+                    if not title or not link:
+                        continue
+                    if not is_safe_url(link):
+                        continue
+
+                    pub = entry_published(entry, now_ts)
+                    if pub < now_ts - MAX_AGE_HOURS * 3600:
+                        continue
+                    if pub > now_ts + 86400:
+                        pub = now_ts
+
+                    nu = norm_url(link)
+                    if nu in seen_urls:
+                        continue
+
+                    nt = norm_title(title)
+
+                    # 跨天查重：标题相似就当作已经读过的同一件事
+                    if any(titles_similar(nt, rt) for rt in recent_titles):
+                        seen_urls[nu] = now_ts
+                        continue
+
+                    # 当天聚合：相近标题合并到一条，记录其他来源
+                    matched = next(
+                        (it for it in items if titles_similar(nt, norm_title(it["title"]))),
+                        None,
+                    )
+                    if matched is not None:
+                        if name != matched["source"] and name not in matched.get("also", []):
+                            matched.setdefault("also", []).append(name)
+                        seen_urls[nu] = now_ts
+                        kept += 1
+                        continue
+
+                    items.append({
+                        "title": title,
+                        "url": link,
+                        "source": name,
+                        "category": category,
+                        "summary": clean_summary(entry, summary_limit),
+                        "published": int(pub),
+                        "also": [],
+                    })
+                    recent_titles.append(nt)
+                    saved_titles.append({"t": nt, "ts": now_ts})
+                    seen_urls[nu] = now_ts
+                    kept += 1
+
+                print(f"[ok] {name}: 新增 {kept} 条")
         except Exception as exc:
+            status = "failed"
+            error = str(exc) or "抓取失败"
             print(f"[warn] {name} 抓取失败: {exc}")
-            continue
 
-        entries = feed.entries or []
-        if not entries:
-            print(f"[warn] {name} 没有解析到条目")
-            continue
-
-        for entry in entries:
-            link = (entry.get("link") or "").strip()
-            if link and not is_safe_url(link):
-                print(f"[warn] {name} 跳过非 http(s) 链接: {link[:80]}")
-                continue
-            if link:
-                fresh_summaries[norm_url(link)] = clean_summary(entry, summary_limit)
-
-        # 只取每个源当前最新的 limit 条：源顺序默认按发布时间倒序。
-        # 这样同一天重复运行是幂等的——不会把更早的旧文回填进来，
-        # 但当天新发布的文章会进入最新 N 条并被追加。
-        kept = 0
-        for entry in entries[:limit]:
-            title = (entry.get("title") or "").strip()
-            link = (entry.get("link") or "").strip()
-            if not title or not link:
-                continue
-            if not is_safe_url(link):
-                continue
-
-            pub = entry_published(entry, now_ts)
-            if pub < now_ts - MAX_AGE_HOURS * 3600:
-                continue
-            if pub > now_ts + 86400:
-                pub = now_ts
-
-            nu = norm_url(link)
-            if nu in seen_urls:
-                continue
-
-            nt = norm_title(title)
-
-            # 跨天查重：标题相似就当作已经读过的同一件事
-            if any(titles_similar(nt, rt) for rt in recent_titles):
-                seen_urls[nu] = now_ts
-                continue
-
-            # 当天聚合：相近标题合并到一条，记录其他来源
-            matched = next(
-                (it for it in items if titles_similar(nt, norm_title(it["title"]))),
-                None,
-            )
-            if matched is not None:
-                if name != matched["source"] and name not in matched.get("also", []):
-                    matched.setdefault("also", []).append(name)
-                seen_urls[nu] = now_ts
-                kept += 1
-                continue
-
-            items.append({
-                "title": title,
-                "url": link,
-                "source": name,
-                "category": category,
-                "summary": clean_summary(entry, summary_limit),
-                "published": int(pub),
-                "also": [],
-            })
-            recent_titles.append(nt)
-            saved_titles.append({"t": nt, "ts": now_ts})
-            seen_urls[nu] = now_ts
-            kept += 1
-
-        print(f"[ok] {name}: 新增 {kept} 条")
+        duration_ms = int((time.perf_counter() - t0) * 1000)
+        health_sources[name] = _health_entry(
+            previous_sources.get(name), src, status, error,
+            len(entries) if status == "ok" else 0, kept, duration_ms,
+            now_cst().isoformat(timespec="seconds"), run_date,
+        )
+        health_statuses.append(status)
+        health_new_total += kept
 
     # 当天已收录的条目：如果这次抓到的摘要更长（比如调大了 summary_limit），就顺手更新
     refreshed = 0
@@ -983,6 +1046,23 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
     day["items"] = items
     day["generated_at"] = now_cst().isoformat(timespec="seconds")
     save_json(day_path, day)
+
+    finished_iso = now_cst().isoformat(timespec="seconds")
+    save_json(HEALTH_FILE, {
+        "generated_at": finished_iso,
+        "last_run": {
+            "date": run_date,
+            "started_at": run_started_iso,
+            "finished_at": finished_iso,
+            "duration_ms": int((time.perf_counter() - run_t0) * 1000),
+            "total": len(config["sources"]),
+            "ok": health_statuses.count("ok"),
+            "empty": health_statuses.count("empty"),
+            "failed": health_statuses.count("failed"),
+            "new_items": health_new_total,
+        },
+        "sources": health_sources,
+    })
 
 
 # --------------------------------------------------------------------------
@@ -1887,15 +1967,23 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
     also = [s for s in it.get("also", []) if s and s != it["source"]]
     also_html = f'        <p class="item-also">其他来源：{esc("、".join(also))}</p>' if also else ""
     summary_html = f'        <p class="item-summary">{esc(it["summary"])}</p>' if it.get("summary") else ""
-    cat_html = f'<span class="chip chip-cat">{esc(it.get("category", ""))}</span>' if it.get("category") else ""
-    return f"""      <article class="item">
+    cat = it.get("category", "")
+    cat_html = f'<span class="chip chip-cat">{esc(cat)}</span>' if cat else ""
+    item_date = day_date or dt.strftime("%Y-%m-%d")
+    return f"""      <article class="item" data-url="{esc(it["url"])}" data-title="{esc(it["title"])}" data-source="{esc(it["source"])}" data-category="{esc(cat)}" data-summary="{esc(it.get("summary", ""))}" data-published="{int(it.get("published") or 0)}" data-date="{esc(item_date)}" data-also="{esc("、".join(also))}">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">{esc(it["source"])}</span>{cat_html}
           <time class="item-time" datetime="{esc(dt.isoformat())}">{esc(time_str)}</time>
         </div>
         <h2 class="item-title"><a href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer nofollow">{esc(it["title"])}</a></h2>
 {summary_html}
 {also_html}
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>"""
 
 
@@ -1976,13 +2064,123 @@ def write_feed(config, days) -> None:
     (DOCS / "feed.xml").write_text(xml, encoding="utf-8")
 
 
+def ensure_source_health(config) -> None:
+    """没有跑过抓取时也保证后台能读到一份来源健康数据（标记为 untested）。"""
+    health = load_json(HEALTH_FILE, {})
+    if not isinstance(health, dict):
+        health = {}
+    old_sources = health.get("sources") if isinstance(health.get("sources"), dict) else {}
+    new_sources = {}
+    changed = not HEALTH_FILE.exists()
+    now_iso = now_cst().isoformat(timespec="seconds")
+    for src in config.get("sources", []):
+        name = src.get("name", "")
+        url = src.get("url", "")
+        category = src.get("category") or "资讯"
+        entry = old_sources.get(name)
+        if not isinstance(entry, dict):
+            entry = {
+                "name": name,
+                "url": url,
+                "category": category,
+                "status": "untested",
+                "error": "",
+                "last_attempt_at": "",
+                "last_success_at": "",
+                "duration_ms": 0,
+                "entries": 0,
+                "new_items": 0,
+                "consecutive_failures": 0,
+                "history": [],
+            }
+            changed = True
+        elif entry.get("url") != url or (entry.get("category") or "资讯") != category:
+            entry = dict(entry)
+            entry["url"] = url
+            entry["category"] = category
+            changed = True
+        new_sources[name] = entry
+    if list(old_sources.keys()) != list(new_sources.keys()):
+        changed = True
+    if changed:
+        health["generated_at"] = health.get("generated_at") or now_iso
+        health["sources"] = new_sources
+        save_json(HEALTH_FILE, health)
+
+
+def build_search_index(days: list) -> str:
+    """生成按五年分片的纯静态搜索索引，返回版本号（写到 docs/search/）。"""
+    search_root = DOCS / "search"
+    if search_root.exists():
+        shutil.rmtree(search_root)
+    search_root.mkdir(parents=True, exist_ok=True)
+
+    parts: dict[str, list] = {}
+    total = 0
+    for day in days:
+        d = day.get("date", "")
+        if not d:
+            continue
+        try:
+            year = int(d[:4])
+            start = (year // 5) * 5
+            bucket = f"{start}-{start + 4}"
+        except ValueError:
+            bucket = d[:4] or "unknown"
+        for it in day.get("items", []):
+            url = it.get("url") or ""
+            if not url:
+                continue
+            also = [s for s in it.get("also", []) if s and s != it.get("source")]
+            parts.setdefault(bucket, []).append({
+                "u": url,
+                "t": it.get("title") or "",
+                "s": it.get("summary") or "",
+                "src": it.get("source") or "",
+                "c": it.get("category") or "",
+                "d": d,
+                "ts": int(it.get("published") or 0),
+                "a": also,
+            })
+            total += 1
+
+    manifest_parts = []
+    for bucket in sorted(parts.keys(), reverse=True):
+        rows = parts[bucket]
+        rows.sort(key=lambda x: (x["ts"], x["d"]), reverse=True)
+        filename = f"{bucket}.json"
+        (search_root / filename).write_text(
+            json.dumps(rows, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
+        manifest_parts.append({"id": bucket, "file": filename, "count": len(rows)})
+
+    version = hashlib.sha256(
+        json.dumps(manifest_parts, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    ).hexdigest()[:10]
+    manifest = {
+        "generated_at": now_cst().isoformat(timespec="seconds"),
+        "total": total,
+        "version": version,
+        "parts": manifest_parts,
+    }
+    (search_root / "index.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    return version
+
+
 def render_site(config) -> None:
     page_tpl = (TEMPLATES / "page.html").read_text(encoding="utf-8")
     style = (TEMPLATES / "style.css").read_text(encoding="utf-8")
     style_ver = hashlib.sha256(style.encode("utf-8")).hexdigest()[:10]
+    reader_js = (TEMPLATES / "reader.js").read_text(encoding="utf-8")
+    app_ver = hashlib.sha256(reader_js.encode("utf-8")).hexdigest()[:10]
 
     (DOCS / "static").mkdir(parents=True, exist_ok=True)
     (DOCS / "static" / "style.css").write_text(style, encoding="utf-8")
+    (DOCS / "static" / "reader.js").write_text(reader_js, encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
     # 简单的订阅源管理后台（纯静态页，不链接在公开页面里，noindex）
@@ -2010,6 +2208,8 @@ def render_site(config) -> None:
         )
 
     days = load_days()
+    ensure_source_health(config)
+    search_ver = build_search_index(days)
     site = config.get("site", {})
     site_title = site.get("title", "RSS 读报")
     site_sub = site.get("subtitle", "每日科技新闻 · 自动抓取去重")
@@ -2157,6 +2357,8 @@ def render_site(config) -> None:
             "SITE_SUBTITLE": esc(site_sub),
             "ROOT": root,
             "STYLE_VER": style_ver,
+            "APP_VER": app_ver,
+            "SEARCH_VER": search_ver,
             "PAGE_HEADING": esc(heading),
             "PAGE_SUB": esc(" · ".join(sub_parts)),
             "SIDEBAR": render_sidebar(config, day, days, root, d),
@@ -2241,6 +2443,8 @@ def render_site(config) -> None:
         "SITE_SUBTITLE": esc(site_sub),
         "ROOT": "../",
         "STYLE_VER": style_ver,
+        "APP_VER": app_ver,
+        "SEARCH_VER": search_ver,
         "PAGE_HEADING": "全部归档",
         "PAGE_SUB": esc(f"共 {len(days)} 天 · {total_items} 条"),
         "SIDEBAR": render_sidebar(config, sidebar_day, days, "../", ""),
@@ -2313,6 +2517,8 @@ def render_site(config) -> None:
                 "SITE_SUBTITLE": esc(site_sub),
                 "ROOT": page_root,
                 "STYLE_VER": style_ver,
+                "APP_VER": app_ver,
+                "SEARCH_VER": search_ver,
                 "PAGE_HEADING": esc(name),
                 "PAGE_SUB": esc(" · ".join(sub_parts)),
                 "SIDEBAR": render_sidebar(config, sidebar_day, days, page_root, "", active_source=name),

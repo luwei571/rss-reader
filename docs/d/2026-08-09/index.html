@@ -7,9 +7,9 @@
 <title>2026年8月9日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,106 +91,192 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年8月9日 周日</h1>
-      <p class="content-sub">共 10 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年8月9日 周日</h1>
+      <p class="content-sub" id="page-sub">共 10 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-product-evolution-ai/" data-title="AI 抹平信息差之后，知识星球怎么改产品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="AI 让信息不值钱了。星球上靠「我知道你不知道」收费的模式会塌，靠「你信我这个人」的模式会更强。产品怎么改，还是往人靠、往社区靠、往工具靠这三个方向。 往人靠，核心是让创作者更真。现在打开一个星球，只看到一堆帖子和一个头像。这个人靠不靠谱、什么风格、能跟多久，没有答案。可以在主页上展示他在这里几年了、回答过多少问..." data-published="1786266357" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T17:05:57+08:00">17:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-product-evolution-ai/" target="_blank" rel="noopener noreferrer nofollow">AI 抹平信息差之后，知识星球怎么改产品</a></h2>
         <p class="item-summary">AI 让信息不值钱了。星球上靠「我知道你不知道」收费的模式会塌，靠「你信我这个人」的模式会更强。产品怎么改，还是往人靠、往社区靠、往工具靠这三个方向。 往人靠，核心是让创作者更真。现在打开一个星球，只看到一堆帖子和一个头像。这个人靠不靠谱、什么风格、能跟多久，没有答案。可以在主页上展示他在这里几年了、回答过多少问...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-good-community/" data-title="AI 时代，知识星球还提供什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天脑子里冒出一句话：「人类的美好社区」。 越想越觉得它对。AI 写文章、做视频、画图，成本在快速降低。内容会越来越不值钱，真人、关系和社区反而越来越贵。知识星球做了十年，一直希望用户因信息和资源而来，最后因人和社区留下。 但「美好社区」到底是什么意思？试着往下想。 知识星球上的「美好」，我更愿意理解成信任。创..." data-published="1786265289" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T16:48:09+08:00">16:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-good-community/" target="_blank" rel="noopener noreferrer nofollow">AI 时代，知识星球还提供什么</a></h2>
         <p class="item-summary">前些天脑子里冒出一句话：「人类的美好社区」。 越想越觉得它对。AI 写文章、做视频、画图，成本在快速降低。内容会越来越不值钱，真人、关系和社区反而越来越贵。知识星球做了十年，一直希望用户因信息和资源而来，最后因人和社区留下。 但「美好社区」到底是什么意思？试着往下想。 知识星球上的「美好」，我更愿意理解成信任。创...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/minimalist-joy-not-less/" data-title="极简主义：把注意力留给真正愉悦的事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看到 minimalist 这个词，我开始想极简主义到底在追求什么。围绕极简主义的很多做法都在追求「少」：少买东西、少留几件衣服、少装几个 App，把家里清理得空空荡荡。 但多出来的东西不会安静待着。物品要整理，信息要判断，App 要查看，各种事情都需要回应。它们不断提出细小的要求，抢占注意力，也把时间切成碎片。..." data-published="1786256771" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T14:26:11+08:00">14:26</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/minimalist-joy-not-less/" target="_blank" rel="noopener noreferrer nofollow">极简主义：把注意力留给真正愉悦的事</a></h2>
         <p class="item-summary">看到 minimalist 这个词，我开始想极简主义到底在追求什么。围绕极简主义的很多做法都在追求「少」：少买东西、少留几件衣服、少装几个 App，把家里清理得空空荡荡。 但多出来的东西不会安静待着。物品要整理，信息要判断，App 要查看，各种事情都需要回应。它们不断提出细小的要求，抢占注意力，也把时间切成碎片。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/cyber-reports-reading-aids/" data-title="四份网络安全报告的中文阅读辅助" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="四份和网络安全相关的英文研究报告，各自有各自的切口，放在一起读更有意思： 《Before Vegas》（Eugenio Benincasa, ETH Zürich CSS, 2025）追踪了 1990 年代末八个中国红客组织的约 200 名核心成员——他们怎么从论坛少年变成网络安全产业创始人，以及部分人怎么进入 ..." data-published="1786250380" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:40+08:00">12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cyber-reports-reading-aids/" target="_blank" rel="noopener noreferrer nofollow">四份网络安全报告的中文阅读辅助</a></h2>
         <p class="item-summary">四份和网络安全相关的英文研究报告，各自有各自的切口，放在一起读更有意思： 《Before Vegas》（Eugenio Benincasa, ETH Zürich CSS, 2025）追踪了 1990 年代末八个中国红客组织的约 200 名核心成员——他们怎么从论坛少年变成网络安全产业创始人，以及部分人怎么进入 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/temasek-review-2026-reading-aid/" data-title="淡马锡 2026 年报速读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="淡马锡的年度报告《Temasek Review 2026》，财年截至 2026 年 3 月 31 日。几个重点： 净投资组合 S$518b，一年回报 10.5%（新元口径）。 今年做了三个结构性变化：估值口径全面转向市值计价、组织一拆三（新加坡 / 全球直投 / 伙伴基金分开管）、第五任主席张志贤上任。 组合结构..." data-published="1786250377" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:37+08:00">12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/temasek-review-2026-reading-aid/" target="_blank" rel="noopener noreferrer nofollow">淡马锡 2026 年报速读</a></h2>
         <p class="item-summary">淡马锡的年度报告《Temasek Review 2026》，财年截至 2026 年 3 月 31 日。几个重点： 净投资组合 S$518b，一年回报 10.5%（新元口径）。 今年做了三个结构性变化：估值口径全面转向市值计价、组织一拆三（新加坡 / 全球直投 / 伙伴基金分开管）、第五任主席张志贤上任。 组合结构...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/science-new-golden-age-reading-aid/" data-title="《Science: A New Golden Age》" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这是 2026 年 7 月白宫科技政策办公室（OSTP）主任 Michael Kratsios 提交给特朗普的报告，对标 Vannevar Bush 1945 年的《Science: The Endless Frontier》——那份报告塑造了此后 80 年美国科研体制。 报告的核心判断：科研体制是 1945 年..." data-published="1786250374" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:34+08:00">12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/science-new-golden-age-reading-aid/" target="_blank" rel="noopener noreferrer nofollow">《Science: A New Golden Age》</a></h2>
         <p class="item-summary">这是 2026 年 7 月白宫科技政策办公室（OSTP）主任 Michael Kratsios 提交给特朗普的报告，对标 Vannevar Bush 1945 年的《Science: The Endless Frontier》——那份报告塑造了此后 80 年美国科研体制。 报告的核心判断：科研体制是 1945 年...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/three-books-on-less/" data-title="三本关于「少」的书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="三本讲怎么减少东西的书，方向完全不同： 《The Longing for Less》（Kyle Chayka）不是教你扔东西的，是追问「minimalism」这个词怎么从 1960 年代纽约的前卫艺术变成 Instagram 上一千三百万条标签的。 《Digital Minimalism》（Cal Newport..." data-published="1786250371" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:31+08:00">12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/three-books-on-less/" target="_blank" rel="noopener noreferrer nofollow">三本关于「少」的书</a></h2>
         <p class="item-summary">三本讲怎么减少东西的书，方向完全不同： 《The Longing for Less》（Kyle Chayka）不是教你扔东西的，是追问「minimalism」这个词怎么从 1960 年代纽约的前卫艺术变成 Instagram 上一千三百万条标签的。 《Digital Minimalism》（Cal Newport...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zhouyi-reading-guide/" data-title="《周易》经传十五讲学习指南" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="廖名春的《〈周易〉经传十五讲》是北大「名家通识讲座书系」里评价很高的一本。他的方法是出土文献（帛书、楚简）和传世文献互证，把很多传统解释往回推了一层。 我让 AI 做了一份学习指南，包含：十五讲逐讲要点、八卦速查表（含作者对卦名的考源）、六十四卦一览（逐卦一句话概括）、卦序规律（「二二相耦，非覆即变」）。 打开指南" data-published="1786250367" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:27+08:00">12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zhouyi-reading-guide/" target="_blank" rel="noopener noreferrer nofollow">《周易》经传十五讲学习指南</a></h2>
         <p class="item-summary">廖名春的《〈周易〉经传十五讲》是北大「名家通识讲座书系」里评价很高的一本。他的方法是出土文献（帛书、楚简）和传世文献互证，把很多传统解释往回推了一层。 我让 AI 做了一份学习指南，包含：十五讲逐讲要点、八卦速查表（含作者对卦名的考源）、六十四卦一览（逐卦一句话概括）、卦序规律（「二二相耦，非覆即变」）。 打开指南</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/the-power-broker-reading-aid/" data-title="《The Power Broker》速查" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Robert Caro 的《The Power Broker》得了普利策奖，写的是 Robert Moses——一个没当过民选官员的人，靠掌控纽约的桥梁、隧道、公园管理局，用 44 年时间物理上重塑了这座城市。 这本书 1200 页，英文。我用 AI 做了一份中文速查页，包含：Moses 的权力增长图表、五十章逐..." data-published="1786250364" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:24+08:00">12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/the-power-broker-reading-aid/" target="_blank" rel="noopener noreferrer nofollow">《The Power Broker》速查</a></h2>
         <p class="item-summary">Robert Caro 的《The Power Broker》得了普利策奖，写的是 Robert Moses——一个没当过民选官员的人，靠掌控纽约的桥梁、隧道、公园管理局，用 44 年时间物理上重塑了这座城市。 这本书 1200 页，英文。我用 AI 做了一份中文速查页，包含：Moses 的权力增长图表、五十章逐...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/open-source-ai-listening-assistants/" data-title="Hedy 不开源，有哪些开源 AI 听课助手？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="想要一个在 Mac 上边听课边转写、还能实时提示的 AI 助手。Hedy 好用但闭源，这里对比三个开源项目：Raven、Anarlog、Meetily，信息截至 2026 年 8 月。" data-published="1786238665" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T09:24:25+08:00">09:24</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/open-source-ai-listening-assistants/" target="_blank" rel="noopener noreferrer nofollow">Hedy 不开源，有哪些开源 AI 听课助手？</a></h2>
         <p class="item-summary">想要一个在 Mac 上边听课边转写、还能实时提示的 AI 助手。Hedy 好用但闭源，这里对比三个开源项目：Raven、Anarlog、Meetily，信息截至 2026 年 8 月。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

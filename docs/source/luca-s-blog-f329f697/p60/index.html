@@ -7,9 +7,9 @@
 <title>第 60 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 60 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 60 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/endless-climbing/" data-title="无尽攀登" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="放假回了家乡，时间就似乎不是自己的了。刚刚想起，这周的公众号没写，从草稿箱里扒拉出了这张图片，简单写几个字。 我看到影片的简介，有点感动，身为创业者，敬佩具有百折不挠精神的奋斗者，抽了个空，到电影院观影。影片开场，只有我一个人，我有些感慨，掏出手机，拍下了这张照片：空空的座位，和面前的无尽攀登。 当时脑子里闪过的..." data-published="1643557152" data-date="2022-01-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-30T23:39:12+08:00">2022-01-30 23:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/endless-climbing/" target="_blank" rel="noopener noreferrer nofollow">无尽攀登</a></h2>
         <p class="item-summary">放假回了家乡，时间就似乎不是自己的了。刚刚想起，这周的公众号没写，从草稿箱里扒拉出了这张图片，简单写几个字。 我看到影片的简介，有点感动，身为创业者，敬佩具有百折不挠精神的奋斗者，抽了个空，到电影院观影。影片开场，只有我一个人，我有些感慨，掏出手机，拍下了这张照片：空空的座位，和面前的无尽攀登。 当时脑子里闪过的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-499/" data-title="创业笔记 499：微信视频号直播" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="微信的视频号直播此前已经有了限定范围的直播能力，直播者可以上传一个 excel 文件（观众名单模板），按要求填写允许收看直播用户的微信号即可。 如果视频号直播能够提供开放接口，最简单粗暴的方式是——这个 excel 文件可以支持填写企业 I" data-published="1643115297" data-date="2022-01-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-25T20:54:57+08:00">2022-01-25 20:54</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-499/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 499：微信视频号直播</a></h2>
         <p class="item-summary">微信的视频号直播此前已经有了限定范围的直播能力，直播者可以上传一个 excel 文件（观众名单模板），按要求填写允许收看直播用户的微信号即可。 如果视频号直播能够提供开放接口，最简单粗暴的方式是——这个 excel 文件可以支持填写企业 I</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-498/" data-title="创业笔记 498：Spam" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天，知识星球里出现了一些奇怪的“攻击”——纯粹以消耗我们的资源为目的。比如，创建一个星球，然后大量（数以万计）上传文件。 这种情况，对我们的带宽、存储、内容审核都会带来不必要的消耗。 因为临近春节，来不及仔细规划，我考虑的快速处置方式是" data-published="1643112100" data-date="2022-01-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-25T20:01:40+08:00">2022-01-25 20:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-498/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 498：Spam</a></h2>
         <p class="item-summary">前些天，知识星球里出现了一些奇怪的“攻击”——纯粹以消耗我们的资源为目的。比如，创建一个星球，然后大量（数以万计）上传文件。 这种情况，对我们的带宽、存储、内容审核都会带来不必要的消耗。 因为临近春节，来不及仔细规划，我考虑的快速处置方式是</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/opening-new-doors/" data-title="打开一扇新的大门" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我最近意识到，有些东西，一旦掌握，就仿佛打开了一扇新的大门。 举例来说，几年前开始学摄影。老师建议我试试拍胶片，并且尝试自己冲洗，甚至放大。刚开始，理所当然，我连装胶卷都不会。掌握后，非常愉快。 数码相机，来来回回就那么些，设计也基本接近。胶片相机却多得多，而且各种设计千奇百怪。而且 135 之后还有中画幅大画幅..." data-published="1642985236" data-date="2022-01-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-24T08:47:16+08:00">2022-01-24 08:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/opening-new-doors/" target="_blank" rel="noopener noreferrer nofollow">打开一扇新的大门</a></h2>
         <p class="item-summary">我最近意识到，有些东西，一旦掌握，就仿佛打开了一扇新的大门。 举例来说，几年前开始学摄影。老师建议我试试拍胶片，并且尝试自己冲洗，甚至放大。刚开始，理所当然，我连装胶卷都不会。掌握后，非常愉快。 数码相机，来来回回就那么些，设计也基本接近。胶片相机却多得多，而且各种设计千奇百怪。而且 135 之后还有中画幅大画幅...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq/" data-title="与创作者、学习者在一起的七年" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2015 年，知识星球的第一个版本上线，至今已七年。这些年，我们只做知识社区这一件事，现在，大多数星球里的创作者信任我们，他们给知识星球的评价是“可靠”——我们尽可能提升自己的技术能力、风控能力、服务能力，让知识星球的性能稳定、内容健康。也尽我们所能，跟创作者和他们的用户在一起，一起学习、一起讨论、一起思考大伙儿..." data-published="1642688362" data-date="2022-01-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-20T22:19:22+08:00">2022-01-20 22:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq/" target="_blank" rel="noopener noreferrer nofollow">与创作者、学习者在一起的七年</a></h2>
         <p class="item-summary">2015 年，知识星球的第一个版本上线，至今已七年。这些年，我们只做知识社区这一件事，现在，大多数星球里的创作者信任我们，他们给知识星球的评价是“可靠”——我们尽可能提升自己的技术能力、风控能力、服务能力，让知识星球的性能稳定、内容健康。也尽我们所能，跟创作者和他们的用户在一起，一起学习、一起讨论、一起思考大伙儿...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/cold-shower-wake-up/" data-title="来洗个冷水澡清醒清醒吧" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2022 年定目标时，恰好在读 ，书中 Naval 提到： 我是大约四五个月前开始洗冷水澡的。最初几次，过程有点滑稽，我不能很快放松，全程畏畏缩缩。而现在，我可以打开花洒，直接走进去。 别给自己犹豫的时间。我知道我必须走进去，即便脑海中的声音告诉我会很冷。我从中学到了很重要的一课：我们的大部分痛苦都来自逃避。洗冷..." data-published="1642340590" data-date="2022-01-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-16T21:43:10+08:00">2022-01-16 21:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cold-shower-wake-up/" target="_blank" rel="noopener noreferrer nofollow">来洗个冷水澡清醒清醒吧</a></h2>
         <p class="item-summary">2022 年定目标时，恰好在读 ，书中 Naval 提到： 我是大约四五个月前开始洗冷水澡的。最初几次，过程有点滑稽，我不能很快放松，全程畏畏缩缩。而现在，我可以打开花洒，直接走进去。 别给自己犹豫的时间。我知道我必须走进去，即便脑海中的声音告诉我会很冷。我从中学到了很重要的一课：我们的大部分痛苦都来自逃避。洗冷...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-497/" data-title="创业笔记 497：希望是最后一次思考体外收费相关的事儿" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="怎样算是体外收费？ 我们在用户协议里写了： 为保障知识星球用户的交易安全，维护星主与成员各方的合法权益，星主理解并同意，星主应严格遵从知识星球的商务安排，仅通过知识星球事先许可的第三方合作机构在知识星球内开展付费服务，且星主应严格按照承诺的" data-published="1642122915" data-date="2022-01-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-14T09:15:15+08:00">2022-01-14 09:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-497/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 497：希望是最后一次思考体外收费相关的事儿</a></h2>
         <p class="item-summary">怎样算是体外收费？ 我们在用户协议里写了： 为保障知识星球用户的交易安全，维护星主与成员各方的合法权益，星主理解并同意，星主应严格遵从知识星球的商务安排，仅通过知识星球事先许可的第三方合作机构在知识星球内开展付费服务，且星主应严格按照承诺的</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-points-leaderboard/" data-title="知识星球里的积分排行榜" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我不知道有多少知识星球的星主用过“积分排行榜”功能，就是下图这个： 可以为不同的成员行为设置积分，主要目的就是促进成员活跃。当初 Shotgun 提出要做这个功能的时候，我是反对的。原因是，嫌复杂，我曾经在 Discuz! 论坛里看过类似的积分设置——这样复杂的设置，大多数内容创作者应该都不会使用这个功能。 事实..." data-published="1642085507" data-date="2022-01-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-13T22:51:47+08:00">2022-01-13 22:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-points-leaderboard/" target="_blank" rel="noopener noreferrer nofollow">知识星球里的积分排行榜</a></h2>
         <p class="item-summary">我不知道有多少知识星球的星主用过“积分排行榜”功能，就是下图这个： 可以为不同的成员行为设置积分，主要目的就是促进成员活跃。当初 Shotgun 提出要做这个功能的时候，我是反对的。原因是，嫌复杂，我曾经在 Discuz! 论坛里看过类似的积分设置——这样复杂的设置，大多数内容创作者应该都不会使用这个功能。 事实...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-496/" data-title="创业笔记 496：知乎的一些缺点" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="翻看晚点发的知乎文章：https://mp.weixin.qq.com/s/bDREDpSOlOdJqx-YX22LLQ，觉得里面提到的一些问题，值得思考。文章前半段只是在叙事，后半截有些思考与观点。这个笔记就做点摘抄吧。 知乎的老用户，愿" data-published="1642075076" data-date="2022-01-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-13T19:57:56+08:00">2022-01-13 19:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-496/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 496：知乎的一些缺点</a></h2>
         <p class="item-summary">翻看晚点发的知乎文章：https://mp.weixin.qq.com/s/bDREDpSOlOdJqx-YX22LLQ，觉得里面提到的一些问题，值得思考。文章前半段只是在叙事，后半截有些思考与观点。这个笔记就做点摘抄吧。 知乎的老用户，愿</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-495/" data-title="创业笔记 495：豆瓣" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上午看到一则新闻，标题很强烈，叫：豆瓣被罚20次后，再给“雷锋”打“政治谎言”标签：非死不可！ 了解了情况，是在豆瓣里，有部分正能量的影片，被打赏了非常负能量的标签（例如：谎言），且对外展示了。 我猜测，最大的可能性是产品机制上存在漏洞，导" data-published="1642046742" data-date="2022-01-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-13T12:05:42+08:00">2022-01-13 12:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-495/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 495：豆瓣</a></h2>
         <p class="item-summary">上午看到一则新闻，标题很强烈，叫：豆瓣被罚20次后，再给“雷锋”打“政治谎言”标签：非死不可！ 了解了情况，是在豆瓣里，有部分正能量的影片，被打赏了非常负能量的标签（例如：谎言），且对外展示了。 我猜测，最大的可能性是产品机制上存在漏洞，导</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-494/" data-title="创业笔记 494：泳道" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我常去的泳池，有 4 条泳道。中间两条更宽敞，边上两条，本身拦得特别狭窄，而且一面是墙，游起来不太施展得开——尤其是人多交错时。因此到得早的人，往往会抢占中间泳道。 我选了边上看起来最差的泳道。 因为，来游泳的人往往不止 4 个，当 4 条" data-published="1641902411" data-date="2022-01-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-11T20:00:11+08:00">2022-01-11 20:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-494/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 494：泳道</a></h2>
         <p class="item-summary">我常去的泳池，有 4 条泳道。中间两条更宽敞，边上两条，本身拦得特别狭窄，而且一面是墙，游起来不太施展得开——尤其是人多交错时。因此到得早的人，往往会抢占中间泳道。 我选了边上看起来最差的泳道。 因为，来游泳的人往往不止 4 个，当 4 条</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-493/" data-title="创业笔记 493：生财有术的几个需求" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天亦仁来深圳（疫情期间，仍然坚持过来，结果回去的时候，等核酸结果，生生多耗了一夜），一起吃饭时，提出了几个需求： 需求一：降低用户获取有效内容的成本 经过持续的约稿、社群用户内容分享的热情高涨，几年积累下来，星球内产生的精华内容非常多。" data-published="1641902396" data-date="2022-01-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-11T19:59:56+08:00">2022-01-11 19:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-493/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 493：生财有术的几个需求</a></h2>
         <p class="item-summary">昨天亦仁来深圳（疫情期间，仍然坚持过来，结果回去的时候，等核酸结果，生生多耗了一夜），一起吃饭时，提出了几个需求： 需求一：降低用户获取有效内容的成本 经过持续的约稿、社群用户内容分享的热情高涨，几年积累下来，星球内产生的精华内容非常多。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-492/" data-title="创业笔记 492：关于 patreon" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="从链接：https://backlinko.com/patreon-users 可以看到 Patreon 的创作者和订阅者数据（最近更新时间是 2022-01-06）。 记录一些信息： 拥有 600w 个月活的付费用户（称为 patrons" data-published="1641861280" data-date="2022-01-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-11T08:34:40+08:00">2022-01-11 08:34</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-492/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 492：关于 patreon</a></h2>
         <p class="item-summary">从链接：https://backlinko.com/patreon-users 可以看到 Patreon 的创作者和订阅者数据（最近更新时间是 2022-01-06）。 记录一些信息： 拥有 600w 个月活的付费用户（称为 patrons</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/spending-habits/" data-title="随便花、买大件和别人花" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天粗略翻看了《The Barefoot Investor for FAMILIES》——书中描述了一些简单的方法，可以让孩子适度接触钱，有恰当的金钱观念。 因为是粗略翻看，所以我并没有细看作者提供的方法，只是扫过一眼，觉得颇有道理，自己又琢磨了一番后，上周将俩小朋友叫来，跟他们说了我的改良版玩法： 爸爸想给你..." data-published="1641826942" data-date="2022-01-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-10T23:02:22+08:00">2022-01-10 23:02</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/spending-habits/" target="_blank" rel="noopener noreferrer nofollow">随便花、买大件和别人花</a></h2>
         <p class="item-summary">前些天粗略翻看了《The Barefoot Investor for FAMILIES》——书中描述了一些简单的方法，可以让孩子适度接触钱，有恰当的金钱观念。 因为是粗略翻看，所以我并没有细看作者提供的方法，只是扫过一眼，觉得颇有道理，自己又琢磨了一番后，上周将俩小朋友叫来，跟他们说了我的改良版玩法： 爸爸想给你...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/plan-for-2022/" data-title="对 2022 的初步计划" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="轻松愉快地过了个元旦假期，除了陪家人、看书、看剧、锻炼之外，还用闲暇时间粗略规划了一下 2022 想做的事情。事情有点多，因此，这也就是个初稿，说不定得砍一些。 为什么要立 Flag？ 因为，想做一件事，说出来后，大家都知道了，如果没做到，会被嘲笑。希望不被嘲笑得太狠，就更会尽力（比如，今年的个人 Flag 里，..." data-published="1641217207" data-date="2022-01-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-03T21:40:07+08:00">2022-01-03 21:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/plan-for-2022/" target="_blank" rel="noopener noreferrer nofollow">对 2022 的初步计划</a></h2>
         <p class="item-summary">轻松愉快地过了个元旦假期，除了陪家人、看书、看剧、锻炼之外，还用闲暇时间粗略规划了一下 2022 想做的事情。事情有点多，因此，这也就是个初稿，说不定得砍一些。 为什么要立 Flag？ 因为，想做一件事，说出来后，大家都知道了，如果没做到，会被嘲笑。希望不被嘲笑得太狠，就更会尽力（比如，今年的个人 Flag 里，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-491/" data-title="创业笔记 491：2022 计划" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="趁着元旦假期，简单想了想今年想做的事（好像有点多，估计最终得砍一些）。 工作 努力让公司更加健康，商业模式，业务、产品和组织都更加能够抵御风险。 专心提升产品的竞争力，努力做到至少在某一个方面无可替代。 更少的事情需要我决策。 推动产品同事" data-published="1641203055" data-date="2022-01-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-03T17:44:15+08:00">2022-01-03 17:44</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-491/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 491：2022 计划</a></h2>
         <p class="item-summary">趁着元旦假期，简单想了想今年想做的事（好像有点多，估计最终得砍一些）。 工作 努力让公司更加健康，商业模式，业务、产品和组织都更加能够抵御风险。 专心提升产品的竞争力，努力做到至少在某一个方面无可替代。 更少的事情需要我决策。 推动产品同事</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-490/" data-title="创业笔记 490：2021 年读过值得推荐的二十本书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="工作相关： 《体验引擎：游戏设计全景探秘》 《详谈：左晖》 《详谈：杨浩涌》 《不拘一格：网飞的自由与责任工作法》 《这就是 OKR》 《微信背后的产品观》 《重来 3：跳出疯狂的忙碌》 《Scrum 精髓：敏捷转型指南》 《品牌翻转》" data-published="1640975326" data-date="2022-01-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-01T02:28:46+08:00">2022-01-01 02:28</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-490/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 490：2021 年读过值得推荐的二十本书</a></h2>
         <p class="item-summary">工作相关： 《体验引擎：游戏设计全景探秘》 《详谈：左晖》 《详谈：杨浩涌》 《不拘一格：网飞的自由与责任工作法》 《这就是 OKR》 《微信背后的产品观》 《重来 3：跳出疯狂的忙碌》 《Scrum 精髓：敏捷转型指南》 《品牌翻转》</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/my-2021/" data-title="我的 2021" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="整个 2021 年，我的电脑桌面都是下面这张图片。 一如往常，这么些事，有些完成了，有些甚至没开始。 先说公司。 “公司的组织建设完整、健康”，这个目标是基于此前 Tony 曾经建议不要浪费培养人的“带宽”，因此希望尽量让团队中该有的角色都完备。今年有十几位新同事入职，我们从三十人的小公司，变成四十几人的小公司了..." data-published="1640959978" data-date="2021-12-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-12-31T22:12:58+08:00">2021-12-31 22:12</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/my-2021/" target="_blank" rel="noopener noreferrer nofollow">我的 2021</a></h2>
         <p class="item-summary">整个 2021 年，我的电脑桌面都是下面这张图片。 一如往常，这么些事，有些完成了，有些甚至没开始。 先说公司。 “公司的组织建设完整、健康”，这个目标是基于此前 Tony 曾经建议不要浪费培养人的“带宽”，因此希望尽量让团队中该有的角色都完备。今年有十几位新同事入职，我们从三十人的小公司，变成四十几人的小公司了...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2021-12-reading/" data-title="2021 年 12 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="长安的荔枝 12.01 莫泊桑短篇小说精选 12.05 圆环物语 12.06 反骗案中案 12.12 详谈：张勇 12.13 病人家属，请来一下 12.14 用户故事地图 12.15 我在一线做用户增长：存量时代的用户运营之道 12.16 克莱因壶 12.17 创业维艰：如何完成比难更难的事 12.21 气候经济..." data-published="1640880000" data-date="2021-12-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-12-31T00:00:00+08:00">2021-12-31 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2021-12-reading/" target="_blank" rel="noopener noreferrer nofollow">2021 年 12 月阅读</a></h2>
         <p class="item-summary">长安的荔枝 12.01 莫泊桑短篇小说精选 12.05 圆环物语 12.06 反骗案中案 12.12 详谈：张勇 12.13 病人家属，请来一下 12.14 用户故事地图 12.15 我在一线做用户增长：存量时代的用户运营之道 12.16 克莱因壶 12.17 创业维艰：如何完成比难更难的事 12.21 气候经济...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-489/" data-title="创业笔记 489：薇娅补税事件" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前段时间，薇娅补税的事件，在互联网圈子里引起了不小的震动。不少人对此颇有微词，认为这是共同富裕指导思想下，出现的不太好的趋势。 上周六跟朋友爬山，期间有位做直播 MCN 的朋友提到了另一个视角的观点：一鲸落，万物生。薇娅公司的调整让淘宝释放" data-published="1640747598" data-date="2021-12-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-12-29T11:13:18+08:00">2021-12-29 11:13</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-489/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 489：薇娅补税事件</a></h2>
         <p class="item-summary">前段时间，薇娅补税的事件，在互联网圈子里引起了不小的震动。不少人对此颇有微词，认为这是共同富裕指导思想下，出现的不太好的趋势。 上周六跟朋友爬山，期间有位做直播 MCN 的朋友提到了另一个视角的观点：一鲸落，万物生。薇娅公司的调整让淘宝释放</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

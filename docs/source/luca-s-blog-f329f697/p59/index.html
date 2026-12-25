@@ -7,9 +7,9 @@
 <title>第 59 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 59 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 59 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/misinformation-immunity-guide/" data-title="简易假消息免疫指南" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我的父辈、朋友乃至我自己，经常在互联网阅读、相信、转发假消息——这些消息通常经过精心设计，一不小心就会上当。 从三年前的新冠疫情，到这些天的俄乌战争，但凡大事发生，总是假消息漫天飞舞，人们的情绪，被刺激得饱满极了。 恰好前几天看到一篇文章，提了个极简的假消息免疫方法，可以推荐给大家。 方法很简单，当你看到互联网上..." data-published="1646877069" data-date="2022-03-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-03-10T09:51:09+08:00">2022-03-10 09:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/misinformation-immunity-guide/" target="_blank" rel="noopener noreferrer nofollow">简易假消息免疫指南</a></h2>
         <p class="item-summary">我的父辈、朋友乃至我自己，经常在互联网阅读、相信、转发假消息——这些消息通常经过精心设计，一不小心就会上当。 从三年前的新冠疫情，到这些天的俄乌战争，但凡大事发生，总是假消息漫天飞舞，人们的情绪，被刺激得饱满极了。 恰好前几天看到一篇文章，提了个极简的假消息免疫方法，可以推荐给大家。 方法很简单，当你看到互联网上...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/first-things-first-todo/" data-title="要事第一 &amp; 我的待办规划" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上个月重翻了《高效能人士的七个习惯》里的习惯三“要事第一”——起因是，我翻开这本书末尾的附录“第四代时间管理：办公室的一天”，里面有个小练习： 假设你是一家大型制药企业的市场营销主管，即将在办公室里开始平常的一天。当你查看这一天的活动安排时，估计出了每项活动所花费的时间。这个没有排定优先顺序的列表包括以下内容：、..." data-published="1646578573" data-date="2022-03-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-03-06T22:56:13+08:00">2022-03-06 22:56</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/first-things-first-todo/" target="_blank" rel="noopener noreferrer nofollow">要事第一 &amp; 我的待办规划</a></h2>
         <p class="item-summary">上个月重翻了《高效能人士的七个习惯》里的习惯三“要事第一”——起因是，我翻开这本书末尾的附录“第四代时间管理：办公室的一天”，里面有个小练习： 假设你是一家大型制药企业的市场营销主管，即将在办公室里开始平常的一天。当你查看这一天的活动安排时，估计出了每项活动所花费的时间。这个没有排定优先顺序的列表包括以下内容：、...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-510/" data-title="创业笔记 510" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="创业笔记 510：用户名里的敏感词 用户名，其实是个安全问题的重灾区，但却被很多产品忽略了。我近期听到的信息，有企业因为产品/游戏中的用户名不当，分别被罚了 50 和 20 万。而我前些天顺手在一位好朋友的产品里测试时，也发现他们仅仅做了最" data-published="1646313224" data-date="2022-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-03-03T21:13:44+08:00">2022-03-03 21:13</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-510/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 510</a></h2>
         <p class="item-summary">创业笔记 510：用户名里的敏感词 用户名，其实是个安全问题的重灾区，但却被很多产品忽略了。我近期听到的信息，有企业因为产品/游戏中的用户名不当，分别被罚了 50 和 20 万。而我前些天顺手在一位好朋友的产品里测试时，也发现他们仅仅做了最</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2022-02-reading/" data-title="2022 年 2 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="费曼讲物理：入门 02.01 白色记事簿 02.01 人间告白 02.01 幸福之路（罗素） 02.02 了不起的盖兹比 02.03 应许之地（雷马克） 02.06 牛津通识课：第一次世界大战 02.07 张艺谋的作业 02.10 边城 02.11 一人企业：一个人也能赚钱的商业新模式 02.12 毛姆六十自述 ..." data-published="1645977600" data-date="2022-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-28T00:00:00+08:00">2022-02-28 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2022-02-reading/" target="_blank" rel="noopener noreferrer nofollow">2022 年 2 月阅读</a></h2>
         <p class="item-summary">费曼讲物理：入门 02.01 白色记事簿 02.01 人间告白 02.01 幸福之路（罗素） 02.02 了不起的盖兹比 02.03 应许之地（雷马克） 02.06 牛津通识课：第一次世界大战 02.07 张艺谋的作业 02.10 边城 02.11 一人企业：一个人也能赚钱的商业新模式 02.12 毛姆六十自述 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/nsfocus-memories/" data-title="绿盟往事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="小四好像提前进入温情脉脉追忆往事的老年期，陆续约了不少绿盟老人拿旧时光开涮，也找了我，趁着刚开春还不忙，我记几笔，可以和其他人的记忆印证一下是否有错乱（小四说随便吐槽随便造，所以，准确性可能在其次，还原氛围或许更重要些），反正我记住的，往往也是一些细碎的片段，想到哪写到哪，写完拉倒。 这篇内容首发在小四公众号上，..." data-published="1645954936" data-date="2022-02-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-27T17:42:16+08:00">2022-02-27 17:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/nsfocus-memories/" target="_blank" rel="noopener noreferrer nofollow">绿盟往事</a></h2>
         <p class="item-summary">小四好像提前进入温情脉脉追忆往事的老年期，陆续约了不少绿盟老人拿旧时光开涮，也找了我，趁着刚开春还不忙，我记几笔，可以和其他人的记忆印证一下是否有错乱（小四说随便吐槽随便造，所以，准确性可能在其次，还原氛围或许更重要些），反正我记住的，往往也是一些细碎的片段，想到哪写到哪，写完拉倒。 这篇内容首发在小四公众号上，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/seventeen-years/" data-title="十七年" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天，发了一条朋友圈，内容是： 很难想象，我们做的这家小公司，已经十七岁了。和大多数平凡人，走平凡路一样，我们的创业普普通通，没有聚光灯，没有蜂拥而至的媒体，没有追着我们的投资人。 或许因为普通，前些天公司成立的纪念日，我都彻底忘了（公司的注册日期是 2005-01-28，前十年一直做安全、电脑端的软件开发，2..." data-published="1645368872" data-date="2022-02-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-20T22:54:32+08:00">2022-02-20 22:54</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/seventeen-years/" target="_blank" rel="noopener noreferrer nofollow">十七年</a></h2>
         <p class="item-summary">前些天，发了一条朋友圈，内容是： 很难想象，我们做的这家小公司，已经十七岁了。和大多数平凡人，走平凡路一样，我们的创业普普通通，没有聚光灯，没有蜂拥而至的媒体，没有追着我们的投资人。 或许因为普通，前些天公司成立的纪念日，我都彻底忘了（公司的注册日期是 2005-01-28，前十年一直做安全、电脑端的软件开发，2...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-509/" data-title="创业笔记 509：CRM 还是 Excel" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="笔记 508 里提到了星主 CRM，Shotgun 和思南都提出了，是否直接用 Excel 来做这样的管理就行？ 我最初的想法是不太够，主要原因有以下几点： 有强烈的保密、隐私保护需求，比如不适合一整张表格被所有人拥有。 希望这是客户服务同" data-published="1645059643" data-date="2022-02-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-17T09:00:43+08:00">2022-02-17 09:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-509/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 509：CRM 还是 Excel</a></h2>
         <p class="item-summary">笔记 508 里提到了星主 CRM，Shotgun 和思南都提出了，是否直接用 Excel 来做这样的管理就行？ 我最初的想法是不太够，主要原因有以下几点： 有强烈的保密、隐私保护需求，比如不适合一整张表格被所有人拥有。 希望这是客户服务同</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/speak-plainly/" data-title="说人话" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="按理说，说人话应该不难。可惜在现实中，我见了不少反例。 上学时，我一度喜欢优美的辞藻——这可能来自学校教育，我家孩子现在写作文，也会追求“好词好句”——这很像现在自媒体提到的“金句”。但我在写所谓好词好句时，笔力不够，往往画虎成犬，那种文字，精美、空洞。 后来读海明威，觉得更适合自己的性格，转头爱上了简单、干净、..." data-published="1644814142" data-date="2022-02-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-14T12:49:02+08:00">2022-02-14 12:49</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/speak-plainly/" target="_blank" rel="noopener noreferrer nofollow">说人话</a></h2>
         <p class="item-summary">按理说，说人话应该不难。可惜在现实中，我见了不少反例。 上学时，我一度喜欢优美的辞藻——这可能来自学校教育，我家孩子现在写作文，也会追求“好词好句”——这很像现在自媒体提到的“金句”。但我在写所谓好词好句时，笔力不够，往往画虎成犬，那种文字，精美、空洞。 后来读海明威，觉得更适合自己的性格，转头爱上了简单、干净、...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/one-person-business/" data-title="一人企业" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这篇短文算是《一人企业：一个人也能赚钱的商业新模式》的读后感，客观说，这本书一般，十分制能给七分就不错了。之所以推荐，是因为里面有些观点，就像《重来 3》一样，挺值得现阶段的我们思考的。 我印象中，早在 2008 年，我和 Shotgun、Glacier、Benjurry、Killer 就讨论过“公司的目标是做大..." data-published="1644680837" data-date="2022-02-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-12T23:47:17+08:00">2022-02-12 23:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/one-person-business/" target="_blank" rel="noopener noreferrer nofollow">一人企业</a></h2>
         <p class="item-summary">这篇短文算是《一人企业：一个人也能赚钱的商业新模式》的读后感，客观说，这本书一般，十分制能给七分就不错了。之所以推荐，是因为里面有些观点，就像《重来 3》一样，挺值得现阶段的我们思考的。 我印象中，早在 2008 年，我和 Shotgun、Glacier、Benjurry、Killer 就讨论过“公司的目标是做大...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-508/" data-title="创业笔记 508：星主 CRM" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="说来惭愧，知识星球到现在都没有一个像样的，针对星主的 CRM 系统。或许应该做一个给运营同学使用的系统，能够：" data-published="1644562206" data-date="2022-02-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-11T14:50:06+08:00">2022-02-11 14:50</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-508/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 508：星主 CRM</a></h2>
         <p class="item-summary">说来惭愧，知识星球到现在都没有一个像样的，针对星主的 CRM 系统。或许应该做一个给运营同学使用的系统，能够：</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-507/" data-title="创业笔记 507：春节期间遇到的客服咨询问题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="春节期间，大家在云智服上轮值客服，我值了两个上午。在大年初二时，有位用户来索取发票，希望能查询、开出在知识星球支付过的所有费用发票，但是无法提供微信支付订单信息。我一边服务，内心一边感叹客服不太容易——需要有很好的耐心。 但是，因为我心里其" data-published="1644562182" data-date="2022-02-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-11T14:49:42+08:00">2022-02-11 14:49</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-507/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 507：春节期间遇到的客服咨询问题</a></h2>
         <p class="item-summary">春节期间，大家在云智服上轮值客服，我值了两个上午。在大年初二时，有位用户来索取发票，希望能查询、开出在知识星球支付过的所有费用发票，但是无法提供微信支付订单信息。我一边服务，内心一边感叹客服不太容易——需要有很好的耐心。 但是，因为我心里其</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-506/" data-title="创业笔记 506：极客时间的超级会员是不是好设计" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天在朋友圈看到，极客时间发布了“超级会员”，此前，最普通的购买方式是购买单课。类似会员的模式至少有： 年卡（其实和会员已经很接近了）。 大厂案例年卡。 每日一课年卡。 299 元选 6 门课。 以及还有 B 端的销售，企业采买，员工观看。" data-published="1644534538" data-date="2022-02-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-11T07:08:58+08:00">2022-02-11 07:08</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-506/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 506：极客时间的超级会员是不是好设计</a></h2>
         <p class="item-summary">昨天在朋友圈看到，极客时间发布了“超级会员”，此前，最普通的购买方式是购买单课。类似会员的模式至少有： 年卡（其实和会员已经很接近了）。 大厂案例年卡。 每日一课年卡。 299 元选 6 门课。 以及还有 B 端的销售，企业采买，员工观看。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-505/" data-title="创业笔记 505：为什么会分享" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="https://www.ixiqin.com/2022/01/31/opportunity/ 白宦成 提到： 我在「生财有术」的星球呆了差不多三年了，在里面看到了不少有意思的赚钱的方法和机会。不过，过去的很多时间里，我其实都无法理解，为什么" data-published="1644457058" data-date="2022-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-10T09:37:38+08:00">2022-02-10 09:37</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-505/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 505：为什么会分享</a></h2>
         <p class="item-summary">https://www.ixiqin.com/2022/01/31/opportunity/ 白宦成 提到： 我在「生财有术」的星球呆了差不多三年了，在里面看到了不少有意思的赚钱的方法和机会。不过，过去的很多时间里，我其实都无法理解，为什么</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-504/" data-title="创业笔记 504：即刻上看到的一则内容" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="https://web.okjike.com/originalPost/61e68912104ed20010a1db5a AfterHanabi 写的： 今天收获了一个洞察候选人真实想法的问题： “如果不存在我们这个机会，你最想去的可能会是" data-published="1644418127" data-date="2022-02-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-09T22:48:47+08:00">2022-02-09 22:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-504/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 504：即刻上看到的一则内容</a></h2>
         <p class="item-summary">https://web.okjike.com/originalPost/61e68912104ed20010a1db5a AfterHanabi 写的： 今天收获了一个洞察候选人真实想法的问题： “如果不存在我们这个机会，你最想去的可能会是</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/weread-hardware-eink-review/" data-title="微信读书新硬件体验及电子墨水设备推荐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="春节前，拿到了微信读书尚未正式对外发售的新版阅读器，春节带着它走了几个城市，看了几本书，有了些基本感受。之前老池写过《微信又出新硬件了》，他写过的，我就不写了。 先说结论：好设备，值得入手。 新微信读书开箱后，我的第一感觉是：跟 iPad mini 的手感非常接近。 比 iPad 略短，略宽几毫米。 底部只有一个..." data-published="1644157517" data-date="2022-02-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-06T22:25:17+08:00">2022-02-06 22:25</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/weread-hardware-eink-review/" target="_blank" rel="noopener noreferrer nofollow">微信读书新硬件体验及电子墨水设备推荐</a></h2>
         <p class="item-summary">春节前，拿到了微信读书尚未正式对外发售的新版阅读器，春节带着它走了几个城市，看了几本书，有了些基本感受。之前老池写过《微信又出新硬件了》，他写过的，我就不写了。 先说结论：好设备，值得入手。 新微信读书开箱后，我的第一感觉是：跟 iPad mini 的手感非常接近。 比 iPad 略短，略宽几毫米。 底部只有一个...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-503/" data-title="创业笔记 503：微信的超级按钮" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个春节，用着微信，我感叹：微信的运营和产品的结合，真的挺神，服气。 我也看到大辉在朋友圈说：我就说龙哥有按钮吧。大辉的意思是：别看这些公司一家家的都准备在春节发大招抢用户，而微信有个“超级按钮”——这当然是开玩笑的说法。 我理解，大辉说的" data-published="1643728119" data-date="2022-02-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-01T23:08:39+08:00">2022-02-01 23:08</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-503/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 503：微信的超级按钮</a></h2>
         <p class="item-summary">这个春节，用着微信，我感叹：微信的运营和产品的结合，真的挺神，服气。 我也看到大辉在朋友圈说：我就说龙哥有按钮吧。大辉的意思是：别看这些公司一家家的都准备在春节发大招抢用户，而微信有个“超级按钮”——这当然是开玩笑的说法。 我理解，大辉说的</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-502/" data-title="创业笔记 502：2021 年产品的一些迭代" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="产品同事总结了 2021 年做的一些较为重要的功能，其中有些事情从年初到年底，贯穿始终，有些则是上线后就没有做什么调整，到年底了，回顾一下，或许对 2022 年更好地做减法会有些帮助。 新版星主数据后台 成员积分榜 标签权限与菜单 发表功能" data-published="1643606218" data-date="2022-01-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-31T13:16:58+08:00">2022-01-31 13:16</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-502/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 502：2021 年产品的一些迭代</a></h2>
         <p class="item-summary">产品同事总结了 2021 年做的一些较为重要的功能，其中有些事情从年初到年底，贯穿始终，有些则是上线后就没有做什么调整，到年底了，回顾一下，或许对 2022 年更好地做减法会有些帮助。 新版星主数据后台 成员积分榜 标签权限与菜单 发表功能</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-501/" data-title="创业笔记 501：提醒大家注意商标" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="春节前，我们遇到了一件让人有些膈应的事儿，来龙去脉如下： 我们平时一直在持续对盗版的商家、用户、网站进行打击。近期提交给阿里巴巴的盗版反馈，突然有几个案例，对方进行反诉，一看反诉材料，愣了——盗版者抢注了正版的商标，并以此商标来试图证明，自" data-published="1643605588" data-date="2022-01-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-31T13:06:28+08:00">2022-01-31 13:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-501/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 501：提醒大家注意商标</a></h2>
         <p class="item-summary">春节前，我们遇到了一件让人有些膈应的事儿，来龙去脉如下： 我们平时一直在持续对盗版的商家、用户、网站进行打击。近期提交给阿里巴巴的盗版反馈，突然有几个案例，对方进行反诉，一看反诉材料，愣了——盗版者抢注了正版的商标，并以此商标来试图证明，自</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-500/" data-title="创业笔记 500：2022 的 OKR" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="先回顾一下 2021 年的 OKR： O1：保障企业/产品全年安全稳定运行，不出现影响业务的 GR 风险 KR1：通过优化后台风控能力，加强自身的风险发现、处置能力，降低风险 KR2：通过与深圳本地的监管部门进一步汇报沟通，建立信任 KR3" data-published="1643604556" data-date="2022-01-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-31T12:49:16+08:00">2022-01-31 12:49</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-500/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 500：2022 的 OKR</a></h2>
         <p class="item-summary">先回顾一下 2021 年的 OKR： O1：保障企业/产品全年安全稳定运行，不出现影响业务的 GR 风险 KR1：通过优化后台风控能力，加强自身的风险发现、处置能力，降低风险 KR2：通过与深圳本地的监管部门进一步汇报沟通，建立信任 KR3</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2022-01-reading/" data-title="2022 年 1 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="The Almanack of Naval Ravikant 01.03 十分钟冥想 01.05 筚路维艰 01.09 呼吸 01.10 男孩、鼹鼠、狐狸和马 01.13 山本耀司：我投下一枚炸弹 01.14 沉没的永和轮 01.14 西线无战事 01.15 消失的人 01.16 写作这回事：创作生涯回忆录 01..." data-published="1643558400" data-date="2022-01-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-31T00:00:00+08:00">2022-01-31 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2022-01-reading/" target="_blank" rel="noopener noreferrer nofollow">2022 年 1 月阅读</a></h2>
         <p class="item-summary">The Almanack of Naval Ravikant 01.03 十分钟冥想 01.05 筚路维艰 01.09 呼吸 01.10 男孩、鼹鼠、狐狸和马 01.13 山本耀司：我投下一枚炸弹 01.14 沉没的永和轮 01.14 西线无战事 01.15 消失的人 01.16 写作这回事：创作生涯回忆录 01...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

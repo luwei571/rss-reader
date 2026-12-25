@@ -7,9 +7,9 @@
 <title>2026年5月3日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年5月3日 周日</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年5月3日 周日</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/amp-warning-subdomain-takeover/" data-title="一个 AMP 报警，挖出一个子域名接管" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="从 Search Console 一封 AMP 报警邮件查起：源码里根本没有 amphtml，最后挖出一个被接管的子域名。排查过程和修法。" data-published="1777815661" data-date="2026-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-03T21:41:01+08:00">21:41</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/amp-warning-subdomain-takeover/" target="_blank" rel="noopener noreferrer nofollow">一个 AMP 报警，挖出一个子域名接管</a></h2>
         <p class="item-summary">从 Search Console 一封 AMP 报警邮件查起：源码里根本没有 amphtml，最后挖出一个被接管的子域名。排查过程和修法。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ai-native-companies-and-countries/" data-title="AI-native 的公司与国家" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="注：本文来自 https://sgai.md，新加坡看起来希望做成 AI Native 的国家。我觉得新加坡的治理非常值得学习，所以做了这个 sgai.md 网站，会长期更新迭代。希望能对创业者有帮助。 本文把生而 AI-native 的公司和新加坡作为 AI-native 国家这两类试验放在一起对照。前者是 Y..." data-published="1777781614" data-date="2026-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-03T12:13:34+08:00">12:13</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-native-companies-and-countries/" target="_blank" rel="noopener noreferrer nofollow">AI-native 的公司与国家</a></h2>
         <p class="item-summary">注：本文来自 https://sgai.md，新加坡看起来希望做成 AI Native 的国家。我觉得新加坡的治理非常值得学习，所以做了这个 sgai.md 网站，会长期更新迭代。希望能对创业者有帮助。 本文把生而 AI-native 的公司和新加坡作为 AI-native 国家这两类试验放在一起对照。前者是 Y...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/pm-frameworks-100/" data-title="产品设计框架网站采集" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="100 个产品设计框架的完整列表，中英文名称加一句话说明：设计思维、用户旅程地图、JTBD、Kano 模型等，按站点收录顺序整理。" data-published="1777777200" data-date="2026-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-03T11:00:00+08:00">11:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/pm-frameworks-100/" target="_blank" rel="noopener noreferrer nofollow">产品设计框架网站采集</a></h2>
         <p class="item-summary">100 个产品设计框架的完整列表，中英文名称加一句话说明：设计思维、用户旅程地图、JTBD、Kano 模型等，按站点收录顺序整理。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/laws-of-software-engineering/" data-title="软件工程定律网站采集" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="软件工程定律网站的完整采集：康威定律、过早优化、海勒姆定律等经典概念，中英对照，附一句话说明。适合当参考手册查。" data-published="1777773600" data-date="2026-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-03T10:00:00+08:00">10:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/laws-of-software-engineering/" target="_blank" rel="noopener noreferrer nofollow">软件工程定律网站采集</a></h2>
         <p class="item-summary">软件工程定律网站的完整采集：康威定律、过早优化、海勒姆定律等经典概念，中英对照，附一句话说明。适合当参考手册查。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

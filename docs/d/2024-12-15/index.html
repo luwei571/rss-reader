@@ -7,9 +7,9 @@
 <title>2024年12月15日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年12月15日 周日</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年12月15日 周日</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%8F%99%E5%88%A9%E4%BA%9A%EF%BC%9A1%E4%B8%AA54%E5%B9%B4%E7%9A%84%E6%94%BF%E6%9D%83%E6%98%AF%E6%80%8E%E6%A0%B71%E5%91%A8%E5%86%85%E8%BD%B0%E7%84%B6%E5%80%92%E5%A1%8C%E7%9A%84/" data-title="叙利亚：1个54年的政权是怎样1周内轰然倒塌的" data-source="张智勇" data-category="资讯" data-summary="因为有俄乌冲突（2022年2月24日），加沙冲突（2023年10月7日开始）的前车之鉴，以及12月3日尹锡悦突然戒严的闹剧抢戏，我觉得大多数可能和我一样，对叙利亚爆发内战的消息完全不在意，让子弹飞一会再说。\n" data-published="1734248520" data-date="2024-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-12-15T15:42:00+08:00">15:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%8F%99%E5%88%A9%E4%BA%9A%EF%BC%9A1%E4%B8%AA54%E5%B9%B4%E7%9A%84%E6%94%BF%E6%9D%83%E6%98%AF%E6%80%8E%E6%A0%B71%E5%91%A8%E5%86%85%E8%BD%B0%E7%84%B6%E5%80%92%E5%A1%8C%E7%9A%84/" target="_blank" rel="noopener noreferrer nofollow">叙利亚：1个54年的政权是怎样1周内轰然倒塌的</a></h2>
         <p class="item-summary">因为有俄乌冲突（2022年2月24日），加沙冲突（2023年10月7日开始）的前车之鉴，以及12月3日尹锡悦突然戒严的闹剧抢戏，我觉得大多数可能和我一样，对叙利亚爆发内战的消息完全不在意，让子弹飞一会再说。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

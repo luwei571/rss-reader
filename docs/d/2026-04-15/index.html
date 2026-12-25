@@ -7,9 +7,9 @@
 <title>2026年4月15日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年4月15日 周三</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年4月15日 周三</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/world-after-coding-is-solved/" data-title="编程已被“解决”之后的世界" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Lenny 采访 Claude Code 创建者 Boris Cherny 的要点：他 2025 年 11 月起 100% 代码由 Claude Code 生成，瓶颈从写代码转到 code review，再转到决定做什么。" data-published="1776265404" data-date="2026-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-15T23:03:24+08:00">23:03</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/world-after-coding-is-solved/" target="_blank" rel="noopener noreferrer nofollow">编程已被“解决”之后的世界</a></h2>
         <p class="item-summary">Lenny 采访 Claude Code 创建者 Boris Cherny 的要点：他 2025 年 11 月起 100% 代码由 Claude Code 生成，瓶颈从写代码转到 code review，再转到决定做什么。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-929/" data-title="创业笔记 929：Claude 的增长" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="还是转 Lenny 的邮件列表——时不时这么转一下，看起来他的订阅不能退——要不然不厚道了，文章是： https://r.slax.com/s/dBX213420d 这个访谈的原文在 YouTube 上也有，可以参考： https://ww" data-published="1776264798" data-date="2026-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-15T22:53:18+08:00">22:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-929/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 929：Claude 的增长</a></h2>
         <p class="item-summary">还是转 Lenny 的邮件列表——时不时这么转一下，看起来他的订阅不能退——要不然不厚道了，文章是： https://r.slax.com/s/dBX213420d 这个访谈的原文在 YouTube 上也有，可以参考： https://ww</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/pixar-cco-creative-method/" data-title="皮克斯首席创意官的创作方法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上午在地铁上看 Letters to a Young Creator，读到里面的一篇，觉得很实用，分享给大家。 亲爱的年轻创作者： 我花了三十年，才真正意识到自己是如何拍电影的——而且这个过程一直在变。但有一件事始终不变，我深信不疑：创作本身就是一种发现。我试图从某个地方——也许是内心深处，也许是更远的某处——把..." data-published="1776224604" data-date="2026-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-15T11:43:24+08:00">11:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/pixar-cco-creative-method/" target="_blank" rel="noopener noreferrer nofollow">皮克斯首席创意官的创作方法</a></h2>
         <p class="item-summary">上午在地铁上看 Letters to a Young Creator，读到里面的一篇，觉得很实用，分享给大家。 亲爱的年轻创作者： 我花了三十年，才真正意识到自己是如何拍电影的——而且这个过程一直在变。但有一件事始终不变，我深信不疑：创作本身就是一种发现。我试图从某个地方——也许是内心深处，也许是更远的某处——把...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

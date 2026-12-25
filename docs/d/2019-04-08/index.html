@@ -7,9 +7,9 @@
 <title>2019年4月8日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2019年4月8日 周一</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2019年4月8日 周一</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8Addepartment-%E5%BC%80%E5%BA%97%E6%9C%AF%E5%BC%80%E9%97%B4%E6%9C%89%E4%BA%BA%E6%B0%94%E7%9A%84%E4%BC%A0%E9%80%92%E6%83%B3%E6%B3%95%E7%9A%84%E4%BA%8C%E6%89%8B%E5%95%86%E5%BA%97%E3%80%8B/" data-title="《D&amp;DEPARTMENT 开店术开间有人气的传递想法的二手商店》讲了什么" data-source="张智勇" data-category="资讯" data-summary="周末看了一本小书，名字比较长叫《D&amp;DEPARTMENT 开店术开间有人气的传递想法的二手商店》。\n介绍的是日本的二手商店D&amp;DEPARTMENT，2000年开始由设计师长冈贤明创立，目标是在日本的47个府县各开一家，目前应该是开了14家，后来查信息，在黄山开了一家，有机会去看看。\n这个二手店的基本特点如下：\n1、贩售“长效设计”的商品，意思是商品不是追逐流行，还是可以长久使用。店内部分是来自于总店的二手商品，部分是当地商品。二手商品的来源是\n2、特意选交通不便利的地方，目的是只让确实有需求的客户前来。\n3、店内设置咖啡区。\n4、举办活动，但不知道是什么类型的活动。\n5、发行自己的杂志，主要是介绍个地风土人情。\n" data-published="1554657409" data-date="2019-04-08" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-04-08T01:16:49+08:00">01:16</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8Addepartment-%E5%BC%80%E5%BA%97%E6%9C%AF%E5%BC%80%E9%97%B4%E6%9C%89%E4%BA%BA%E6%B0%94%E7%9A%84%E4%BC%A0%E9%80%92%E6%83%B3%E6%B3%95%E7%9A%84%E4%BA%8C%E6%89%8B%E5%95%86%E5%BA%97%E3%80%8B/" target="_blank" rel="noopener noreferrer nofollow">《D&amp;DEPARTMENT 开店术开间有人气的传递想法的二手商店》讲了什么</a></h2>
         <p class="item-summary">周末看了一本小书，名字比较长叫《D&amp;DEPARTMENT 开店术开间有人气的传递想法的二手商店》。\n介绍的是日本的二手商店D&amp;DEPARTMENT，2000年开始由设计师长冈贤明创立，目标是在日本的47个府县各开一家，目前应该是开了14家，后来查信息，在黄山开了一家，有机会去看看。\n这个二手店的基本特点如下：\n1、贩售“长效设计”的商品，意思是商品不是追逐流行，还是可以长久使用。店内部分是来自于总店的二手商品，部分是当地商品。二手商品的来源是\n2、特意选交通不便利的地方，目的是只让确实有需求的客户前来。\n3、店内设置咖啡区。\n4、举办活动，但不知道是什么类型的活动。\n5、发行自己的杂志，主要是介绍个地风土人情。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

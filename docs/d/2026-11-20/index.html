@@ -7,9 +7,9 @@
 <title>2026年11月20日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年11月20日 周五</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:16</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年11月20日 周五</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:16</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html" data-title="科技爱好者周刊（第 420 期）：最分心的一年" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 新建成的上海道教学院，由清华大学建筑设计研究院设计。（ via ） 最分心的一年 法国开发者 亚历杭德罗·奥 （Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。 他做了很多视频，向初学者科普 AI 知识，都放在他的 Youtube 频道 。 他的内容以实操为主，也会涉及一些原理，容易看懂。我很推荐，我的很多 AI 知识就来自这里。 本周，他发布了一篇 年度回顾 ，总结自己在 Hugging Face 的这一年。 引起我共鸣的下面这段话。 他说，2026年是他最分心的一年。&quot;今年几乎不可能专注于一件事。 同时进行多个项目，比以往任何时候都更容易 。大多数时候，我手下有四到十个 Agent 同时推进三四个不同的项目。&quot; 大家有没有同感？ AI 让你可以同时做几件事，越来越难专注于某一件事。 &quot;我每天消耗数百万 Token，尽力做好不同的项目。即使如此，仍然有一些项目被我搁置了。&quot; 他感到，这样是不对的。任何一个项目如果要做到优秀，都需要投入大量时间和心力打磨。分心的直接后果，就是看上去虽然成果不少，但因为时间要分给不同的项目，结果就是每个项目都浅尝辄止，…" data-published="1795133250" data-date="2026-11-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-20T08:07:30+08:00">08:07</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 420 期）：最分心的一年</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 新建成的上海道教学院，由清华大学建筑设计研究院设计。（ via ） 最分心的一年 法国开发者 亚历杭德罗·奥 （Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。 他做了很多视频，向初学者科普 AI 知识，都放在他的 Youtube 频道 。 他的内容以实操为主，也会涉及一些原理，容易看懂。我很推荐，我的很多 AI 知识就来自这里。 本周，他发布了一篇 年度回顾 ，总结自己在 Hugging Face 的这一年。 引起我共鸣的下面这段话。 他说，2026年是他最分心的一年。&quot;今年几乎不可能专注于一件事。 同时进行多个项目，比以往任何时候都更容易 。大多数时候，我手下有四到十个 Agent 同时推进三四个不同的项目。&quot; 大家有没有同感？ AI 让你可以同时做几件事，越来越难专注于某一件事。 &quot;我每天消耗数百万 Token，尽力做好不同的项目。即使如此，仍然有一些项目被我搁置了。&quot; 他感到，这样是不对的。任何一个项目如果要做到优秀，都需要投入大量时间和心力打磨。分心的直接后果，就是看上去虽然成果不少，但因为时间要分给不同的项目，结果就是每个项目都浅尝辄止，…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/part-time-doctoral-study/" data-title="非全日制博士项目与导师指南" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="比较中国大陆、新加坡与香港博士项目，区分非全日制、全日制与待确认路径，并列出院系、导师成就、代表论文、招生证据与申请限制。" data-published="1795104000" data-date="2026-11-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/part-time-doctoral-study/" target="_blank" rel="noopener noreferrer nofollow">非全日制博士项目与导师指南</a></h2>
         <p class="item-summary">比较中国大陆、新加坡与香港博士项目，区分非全日制、全日制与待确认路径，并列出院系、导师成就、代表论文、招生证据与申请限制。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/small-company-asset-vuln-plan-2026-11/" data-title="小公司资产库与漏洞跟踪方案" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="给 10 到 50 人公司的轻量方案：用一个私有 Git 仓库记录软硬件和云资产，每天自动比对 CVE、KEV、EPSS 和恶意包公告，并列出遗留风险。" data-published="1795104000" data-date="2026-11-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/small-company-asset-vuln-plan-2026-11/" target="_blank" rel="noopener noreferrer nofollow">小公司资产库与漏洞跟踪方案</a></h2>
         <p class="item-summary">给 10 到 50 人公司的轻量方案：用一个私有 Git 仓库记录软硬件和云资产，每天自动比对 CVE、KEV、EPSS 和恶意包公告，并列出遗留风险。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

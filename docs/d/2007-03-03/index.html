@@ -7,9 +7,9 @@
 <title>2007年3月3日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年3月3日 周六</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年3月3日 周六</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%AF%B9%E8%B1%86%E7%93%A3%E7%9A%84%E5%96%9C%E7%88%B1%E8%AE%A9keso%E6%98%BE%E5%BE%97%E6%97%A0%E7%9F%A5/" data-title="对豆瓣的喜爱让Keso显得无知" data-source="张智勇" data-category="资讯" data-summary="1、最初是我在老邢组织的一次B2C聚会上说当当要做“社区”的，而且以豆瓣为例，说大概要有哪些功能，不知怎么被传为当当要做“豆瓣”？后来我看过一篇文章，国庆也说当当要做“豆瓣”，其实都是为了表达方便，但是很明显，当当不会完全照搬一个“豆瓣”。\n" data-published="1172875090" data-date="2007-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-03T06:38:10+08:00">06:38</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%AF%B9%E8%B1%86%E7%93%A3%E7%9A%84%E5%96%9C%E7%88%B1%E8%AE%A9keso%E6%98%BE%E5%BE%97%E6%97%A0%E7%9F%A5/" target="_blank" rel="noopener noreferrer nofollow">对豆瓣的喜爱让Keso显得无知</a></h2>
         <p class="item-summary">1、最初是我在老邢组织的一次B2C聚会上说当当要做“社区”的，而且以豆瓣为例，说大概要有哪些功能，不知怎么被传为当当要做“豆瓣”？后来我看过一篇文章，国庆也说当当要做“豆瓣”，其实都是为了表达方便，但是很明显，当当不会完全照搬一个“豆瓣”。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2493/" data-title="鄙视一下Google中国工作人员的工作态度" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我一直认为，工作做得不好，有两种原因： 一是能力不行。当然，实际上我认为世界上没有能力不行的人，通过努力，都可以达到基本要求。但…… 二是态度不行，这种人，除非能让他改变他的对工作的判断，否则，我是一定不会让他们在我们的团队中工作的。 但，Google明显就有着不少态度不行的人，比如我今天收到的Google论坛的..." data-published="1172851200" data-date="2007-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-03T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2493/" target="_blank" rel="noopener noreferrer nofollow">鄙视一下Google中国工作人员的工作态度</a></h2>
         <p class="item-summary">我一直认为，工作做得不好，有两种原因： 一是能力不行。当然，实际上我认为世界上没有能力不行的人，通过努力，都可以达到基本要求。但…… 二是态度不行，这种人，除非能让他改变他的对工作的判断，否则，我是一定不会让他们在我们的团队中工作的。 但，Google明显就有着不少态度不行的人，比如我今天收到的Google论坛的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2492/" data-title="体力活" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一直觉得自己是个IT工人，从98年初入这个行业到现在，无论学习还是工作，都处在高度紧张的状态。昨天看到一个朋友的MSN签名是：“下君者用己之能，中君者用人之力，上君者用人之智。”搜索了一下，这话出自韩非原创，想想挺有意思。 目前我和黄师父还只是“下君”，我自己跑在前线，黄师父则是还写着代码。 最近这些天，工作强度..." data-published="1172851200" data-date="2007-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-03T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2492/" target="_blank" rel="noopener noreferrer nofollow">体力活</a></h2>
         <p class="item-summary">一直觉得自己是个IT工人，从98年初入这个行业到现在，无论学习还是工作，都处在高度紧张的状态。昨天看到一个朋友的MSN签名是：“下君者用己之能，中君者用人之力，上君者用人之智。”搜索了一下，这话出自韩非原创，想想挺有意思。 目前我和黄师父还只是“下君”，我自己跑在前线，黄师父则是还写着代码。 最近这些天，工作强度...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2491/" data-title="闲扯两句" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="平时的早餐往往很简单，春节回家，妈妈每天上午煮我爱吃的面线糊，不管睡到多晚，起床后都有一碗热腾腾的面线糊吃，挺过瘾。初四上老婆家，丈母娘做 的早餐是自家磨的花生汤，配上个馒头鸡蛋。初七回到深圳，小鼻涕连着两天早起给做了稀饭。自家的早餐，跟平时吃面包啥的，感觉是不太一样 今天刚公司开工，我就被去年底的一个项目追着开..." data-published="1172851200" data-date="2007-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-03T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2491/" target="_blank" rel="noopener noreferrer nofollow">闲扯两句</a></h2>
         <p class="item-summary">平时的早餐往往很简单，春节回家，妈妈每天上午煮我爱吃的面线糊，不管睡到多晚，起床后都有一碗热腾腾的面线糊吃，挺过瘾。初四上老婆家，丈母娘做 的早餐是自家磨的花生汤，配上个馒头鸡蛋。初七回到深圳，小鼻涕连着两天早起给做了稀饭。自家的早餐，跟平时吃面包啥的，感觉是不太一样 今天刚公司开工，我就被去年底的一个项目追着开...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

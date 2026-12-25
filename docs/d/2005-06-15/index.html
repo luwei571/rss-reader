@@ -7,9 +7,9 @@
 <title>2005年6月15日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年6月15日 周三</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年6月15日 周三</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%88%AB%E4%BA%BA%E7%9A%84%E5%A4%A7%E5%AD%A6%E5%92%8C%E6%88%91%E7%9A%84%E5%A4%A7%E5%AD%A6/" data-title="别人的大学和我的大学" data-source="张智勇" data-category="资讯" data-summary="\u3000下午收到了当当发来的《理工大往事外传》，之前在网上已经看过大半（要不是后面的搜索不到，像这样的消遣书我根本就不会去买），剩下的部分3个小时就看完了。\n" data-published="1118790690" data-date="2005-06-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-15T07:11:30+08:00">07:11</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%88%AB%E4%BA%BA%E7%9A%84%E5%A4%A7%E5%AD%A6%E5%92%8C%E6%88%91%E7%9A%84%E5%A4%A7%E5%AD%A6/" target="_blank" rel="noopener noreferrer nofollow">别人的大学和我的大学</a></h2>
         <p class="item-summary">\u3000下午收到了当当发来的《理工大往事外传》，之前在网上已经看过大半（要不是后面的搜索不到，像这样的消遣书我根本就不会去买），剩下的部分3个小时就看完了。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/2005%E5%B9%B46%E6%9C%8814%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" data-title="2005年6月14日购书目录" data-source="张智勇" data-category="资讯" data-summary="from\u00a0dangdang.com\n其中红楼望月是老婆要的\n from dangdang.com 其中红楼望月是老婆要的" data-published="1118772955" data-date="2005-06-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-15T02:15:55+08:00">02:15</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/2005%E5%B9%B46%E6%9C%8814%E6%97%A5%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BD%95/" target="_blank" rel="noopener noreferrer nofollow">2005年6月14日购书目录</a></h2>
         <p class="item-summary">from\u00a0dangdang.com\n其中红楼望月是老婆要的\n from dangdang.com 其中红楼望月是老婆要的</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

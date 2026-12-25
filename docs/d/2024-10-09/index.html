@@ -7,9 +7,9 @@
 <title>2024年10月9日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年10月9日 周三</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年10月9日 周三</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E8%BF%99%E6%B3%A2%E5%88%B0%E4%BB%8A%E5%A4%A9%E7%9A%84%E5%B0%8F%E5%A4%8D%E7%9B%98/" data-title="这波到今天的小复盘" data-source="张智勇" data-category="资讯" data-summary="不事后诸葛亮，有两点确实没意料到 第一，刚开始涨的时候，没有想到涨那么多，所以最低美团130、拼多多最低125，丢了一些仓位。\n第二，到高点的时候，没有想到跌那么快（其实是觉得会跌，但是港股国庆的大涨导致了「事实胜于感觉」的错觉），导致两个结果，一是错过高点，例如美团最高卖到了199.8，下一笔挂单218就差1港币没有达到；二是A股开盘想让傻子们接盘，涨停价买了几万股沪深300ETF，想着赚点咖啡钱结果被暴击，当然这个本来就知道是赌博、结果是可以预料、可以承受、可以忽略不计的。\n" data-published="1728482714" data-date="2024-10-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-10-09T22:05:14+08:00">22:05</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%BF%99%E6%B3%A2%E5%88%B0%E4%BB%8A%E5%A4%A9%E7%9A%84%E5%B0%8F%E5%A4%8D%E7%9B%98/" target="_blank" rel="noopener noreferrer nofollow">这波到今天的小复盘</a></h2>
         <p class="item-summary">不事后诸葛亮，有两点确实没意料到 第一，刚开始涨的时候，没有想到涨那么多，所以最低美团130、拼多多最低125，丢了一些仓位。\n第二，到高点的时候，没有想到跌那么快（其实是觉得会跌，但是港股国庆的大涨导致了「事实胜于感觉」的错觉），导致两个结果，一是错过高点，例如美团最高卖到了199.8，下一笔挂单218就差1港币没有达到；二是A股开盘想让傻子们接盘，涨停价买了几万股沪深300ETF，想着赚点咖啡钱结果被暴击，当然这个本来就知道是赌博、结果是可以预料、可以承受、可以忽略不计的。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%EF%BC%9A%E6%B1%87%E4%B8%B0%E6%96%B0%E5%8A%A0%E5%9D%A1%E8%BD%AC%E8%B4%A6%E6%AC%A7%E5%85%83%E5%88%B0%E7%9B%88%E9%80%8F%E8%AF%81%E5%88%B8/" data-title="最佳实践：汇丰新加坡转账欧元到盈透证券" data-source="张智勇" data-category="资讯" data-summary="之前因为个人需求，在盈透换了一笔欧元，并转账到了汇丰新加坡；\n后来这笔钱没用上，留着欧元也没啥用，主要是欧元在盈透有3%+的利息（美元4%+，当然现在降息了），而实测在汇丰新加坡就是干躺着没有利息，所以决定再转回盈透，最终再换回美元。\n" data-published="1728477652" data-date="2024-10-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-10-09T20:40:52+08:00">20:40</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5%EF%BC%9A%E6%B1%87%E4%B8%B0%E6%96%B0%E5%8A%A0%E5%9D%A1%E8%BD%AC%E8%B4%A6%E6%AC%A7%E5%85%83%E5%88%B0%E7%9B%88%E9%80%8F%E8%AF%81%E5%88%B8/" target="_blank" rel="noopener noreferrer nofollow">最佳实践：汇丰新加坡转账欧元到盈透证券</a></h2>
         <p class="item-summary">之前因为个人需求，在盈透换了一笔欧元，并转账到了汇丰新加坡；\n后来这笔钱没用上，留着欧元也没啥用，主要是欧元在盈透有3%+的利息（美元4%+，当然现在降息了），而实测在汇丰新加坡就是干躺着没有利息，所以决定再转回盈透，最终再换回美元。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://mianao.info/open-source-rss-reader-follow/" data-title="开源RSS阅读器新秀-Follow" data-source="不吐不快" data-category="资讯" data-summary="Follow 最近火得一塌糊涂，邀请码是一码难求啊。我好不容易才搞到了一个邀请码，正好看下 Follow 有什么不一样。 官方网站：https://follow.is 开源地址：https://github.com/RSSNext/follow 简介我从 Google Reader 开始用 RSS，但最终 Google 还是关闭了他。于是： 用TinyTinyRSS打造自己的ReaderRSS订阅" data-published="1728403200" data-date="2024-10-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">不吐不快</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-10-09T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://mianao.info/open-source-rss-reader-follow/" target="_blank" rel="noopener noreferrer nofollow">开源RSS阅读器新秀-Follow</a></h2>
         <p class="item-summary">Follow 最近火得一塌糊涂，邀请码是一码难求啊。我好不容易才搞到了一个邀请码，正好看下 Follow 有什么不一样。 官方网站：https://follow.is 开源地址：https://github.com/RSSNext/follow 简介我从 Google Reader 开始用 RSS，但最终 Google 还是关闭了他。于是： 用TinyTinyRSS打造自己的ReaderRSS订阅</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

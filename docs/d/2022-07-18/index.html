@@ -7,9 +7,9 @@
 <title>2022年7月18日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2022年7月18日 周一</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2022年7月18日 周一</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-545/" data-title="创业笔记 545：葛朗台" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2021 年，同事积极地张罗了知识星球的数据总结。当时我建议，是不是可以根据付费情况，给用户们不同的称号，比如付费多的，可以是“巴菲特”。但付费少或者没付费的，应该叫什么呢？ 我脑子里第一个浮现出来的人物是“葛朗台”（其实巴菲特才更适合——" data-published="1658154962" data-date="2022-07-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-07-18T22:36:02+08:00">22:36</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-545/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 545：葛朗台</a></h2>
         <p class="item-summary">2021 年，同事积极地张罗了知识星球的数据总结。当时我建议，是不是可以根据付费情况，给用户们不同的称号，比如付费多的，可以是“巴菲特”。但付费少或者没付费的，应该叫什么呢？ 我脑子里第一个浮现出来的人物是“葛朗台”（其实巴菲特才更适合——</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/how-to-simplify-products/" data-title="怎样让产品更简单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="张小龙提到过砍需求： 对于新点子，99% 的情况下否定是对的。 以前我们做的大部分功能都是可以砍掉的。所以我们回顾一下，可能一年里面，只需要工作一半的时间，对产品也没什么损害。 也提到过简化的价值： 极简方能不被超越。我们把这个功能已经做到了极简化，这种极简化的体验是很难被超越的。后来一些竞争对手确实也做了「摇一..." data-published="1658108341" data-date="2022-07-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-07-18T09:39:01+08:00">09:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/how-to-simplify-products/" target="_blank" rel="noopener noreferrer nofollow">怎样让产品更简单</a></h2>
         <p class="item-summary">张小龙提到过砍需求： 对于新点子，99% 的情况下否定是对的。 以前我们做的大部分功能都是可以砍掉的。所以我们回顾一下，可能一年里面，只需要工作一半的时间，对产品也没什么损害。 也提到过简化的价值： 极简方能不被超越。我们把这个功能已经做到了极简化，这种极简化的体验是很难被超越的。后来一些竞争对手确实也做了「摇一...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

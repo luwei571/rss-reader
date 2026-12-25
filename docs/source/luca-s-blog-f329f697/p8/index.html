@@ -7,9 +7,9 @@
 <title>第 8 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 8 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 8 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/research/bain-ai-software-org-redesign-2026/" data-title="改了一半的组织：贝恩谈 AI 与软件公司（编译）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="贝恩 2026 技术报告：金字塔结构从 66% 降到 29%，团队缩到 3 至 5 人，但 70% 的公司仍集中决策，瓶颈留在审批和交接。" data-published="1790611200" data-date="2026-09-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-29T00:00:00+08:00">2026-09-29 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/bain-ai-software-org-redesign-2026/" target="_blank" rel="noopener noreferrer nofollow">改了一半的组织：贝恩谈 AI 与软件公司（编译）</a></h2>
         <p class="item-summary">贝恩 2026 技术报告：金字塔结构从 66% 降到 29%，团队缩到 3 至 5 人，但 70% 的公司仍集中决策，瓶颈留在审批和交接。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/ai-video-intro-40min/" data-title="AI 视频入门：40 分钟教学计划" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="教只用过聊天机器人的朋友用 AI 做视频：工具、流程、技巧、演示和案例。 · Lesson plan · 2026 年 9 月 28 日 教一位只用过 ChatGPT、豆包这类聊天机器人、零剪辑经验的朋友。40 分钟后，她能用手机或电脑自己做出一条 15 到 30 秒、带音乐的小视频。 信息核对日期 2026-09-28免费额度和版本号变得很快，上课前一天再看一眼" data-published="1790524800" data-date="2026-09-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-28T00:00:00+08:00">2026-09-28 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/ai-video-intro-40min/" target="_blank" rel="noopener noreferrer nofollow">AI 视频入门：40 分钟教学计划</a></h2>
         <p class="item-summary">教只用过聊天机器人的朋友用 AI 做视频：工具、流程、技巧、演示和案例。 · Lesson plan · 2026 年 9 月 28 日 教一位只用过 ChatGPT、豆包这类聊天机器人、零剪辑经验的朋友。40 分钟后，她能用手机或电脑自己做出一条 15 到 30 秒、带音乐的小视频。 信息核对日期 2026-09-28免费额度和版本号变得很快，上课前一天再看一眼</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/the-cove/" data-title="《海豚湾》与太地町海豚追猎：各方观点、科学证据和影响" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="纪录片《海豚湾》（The Cove, 2009）是否公正，渔民和日本政府怎么看，科学证据说明什么，影片上映后发生了什么。" data-published="1790352000" data-date="2026-09-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-26T00:00:00+08:00">2026-09-26 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/the-cove/" target="_blank" rel="noopener noreferrer nofollow">《海豚湾》与太地町海豚追猎：各方观点、科学证据和影响</a></h2>
         <p class="item-summary">纪录片《海豚湾》（The Cove, 2009）是否公正，渔民和日本政府怎么看，科学证据说明什么，影片上映后发生了什么。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/sat-knowledge-research/" data-title="塞特知识股份有限公司｜公司研究" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="塞特知识（知識衛星）的公司研究：创始人与股权、课程收费与讲师分润、用户市场、上市状态、2025 年营收披露及竞争风险，附 46 个来源。" data-published="1790179200" data-date="2026-09-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-24T00:00:00+08:00">2026-09-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/sat-knowledge-research/" target="_blank" rel="noopener noreferrer nofollow">塞特知识股份有限公司｜公司研究</a></h2>
         <p class="item-summary">塞特知识（知識衛星）的公司研究：创始人与股权、课程收费与讲师分润、用户市场、上市状态、2025 年营收披露及竞争风险，附 46 个来源。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/punjab-disappearances-satluj/" data-title="旁遮普失踪案与《Satluj》封禁" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="梳理旁遮普冲突死亡、强迫失踪、秘密火化、Jaswant Singh Khalra 案、《Satluj》的制作与封禁、导演和演员承受的压力，以及印度资讯自由的制度背景。" data-published="1790179200" data-date="2026-09-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-24T00:00:00+08:00">2026-09-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/punjab-disappearances-satluj/" target="_blank" rel="noopener noreferrer nofollow">旁遮普失踪案与《Satluj》封禁</a></h2>
         <p class="item-summary">梳理旁遮普冲突死亡、强迫失踪、秘密火化、Jaswant Singh Khalra 案、《Satluj》的制作与封禁、导演和演员承受的压力，以及印度资讯自由的制度背景。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/what-five-hours-can-do/" data-title="五个小时能干什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="多数成年人每天手机的屏幕时间超过五小时。 每天十分钟，三十天，三百分钟，也是五小时。 这样的碎片时间能干什么？ 我这里有个亲身体验，可以给你做参考。这是我每天十分钟学画画——0 基础、没老师，纯瞎涂瞎画。 8 月 19 日，一时兴起，在纸上试了试 8 月 20 日，考虑可以每天花五分钟练习 8 月 22 日，试着..." data-published="1790046299" data-date="2026-09-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-22T11:04:59+08:00">2026-09-22 11:04</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/what-five-hours-can-do/" target="_blank" rel="noopener noreferrer nofollow">五个小时能干什么</a></h2>
         <p class="item-summary">多数成年人每天手机的屏幕时间超过五小时。 每天十分钟，三十天，三百分钟，也是五小时。 这样的碎片时间能干什么？ 我这里有个亲身体验，可以给你做参考。这是我每天十分钟学画画——0 基础、没老师，纯瞎涂瞎画。 8 月 19 日，一时兴起，在纸上试了试 8 月 20 日，考虑可以每天花五分钟练习 8 月 22 日，试着...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/jev-zsxq/" data-title="Jev 在知识星球的应用" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="从星主待办、历史内容推荐到成员匹配，讨论 System One 判断模型的业务价值与验证方法。" data-published="1790006400" data-date="2026-09-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-22T00:00:00+08:00">2026-09-22 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/jev-zsxq/" target="_blank" rel="noopener noreferrer nofollow">Jev 在知识星球的应用</a></h2>
         <p class="item-summary">从星主待办、历史内容推荐到成员匹配，讨论 System One 判断模型的业务价值与验证方法。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/tencent-teamai-cli/" data-title="Tencent TeamAI CLI 调研" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="截至 2026 年 9 月 21 日的 Tencent TeamAI CLI 调研：定位、三层能力、Git 协作流程、安装方法、Agent 支持、版本状态、安全边界与适用场景。" data-published="1789920000" data-date="2026-09-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-21T00:00:00+08:00">2026-09-21 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/tencent-teamai-cli/" target="_blank" rel="noopener noreferrer nofollow">Tencent TeamAI CLI 调研</a></h2>
         <p class="item-summary">截至 2026 年 9 月 21 日的 Tencent TeamAI CLI 调研：定位、三层能力、Git 协作流程、安装方法、Agent 支持、版本状态、安全边界与适用场景。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-968/" data-title="创业笔记 968：怎么提升判断力" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天和枪叔聊起“判断力”，都说有了 AI，审美和判断力很重要，今天只说判断力，这个“力”应该怎么提升？ 其实，之前的“Bet Table”很大程度上就是为了提升判断力，并且对这些判断做记录。不过效果好像没那么好，仔细想想，可能流于形式了，" data-published="1789874998" data-date="2026-09-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-20T11:29:58+08:00">2026-09-20 11:29</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-968/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 968：怎么提升判断力</a></h2>
         <p class="item-summary">前些天和枪叔聊起“判断力”，都说有了 AI，审美和判断力很重要，今天只说判断力，这个“力”应该怎么提升？ 其实，之前的“Bet Table”很大程度上就是为了提升判断力，并且对这些判断做记录。不过效果好像没那么好，仔细想想，可能流于形式了，</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/turing-test/" data-title="图灵测试：背景、方法、意义和现状" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="背景 1950 年，图灵在《Mind》杂志发表《计算机器与智能》。他开头就说，“机器能思考吗”这个问题太模糊，没法回答，于是换了一个可以动手做的实验，叫“模仿游戏”。那一年，全世界能跑的电子计算机只有几台。 方法 一个人当裁判，用文字和两个看不见的对象聊天，一个是人，一个是机器。裁判想问什么都行。聊完，裁判猜哪个..." data-published="1789865478" data-date="2026-09-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-20T08:51:18+08:00">2026-09-20 08:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/turing-test/" target="_blank" rel="noopener noreferrer nofollow">图灵测试：背景、方法、意义和现状</a></h2>
         <p class="item-summary">背景 1950 年，图灵在《Mind》杂志发表《计算机器与智能》。他开头就说，“机器能思考吗”这个问题太模糊，没法回答，于是换了一个可以动手做的实验，叫“模仿游戏”。那一年，全世界能跑的电子计算机只有几台。 方法 一个人当裁判，用文字和两个看不见的对象聊天，一个是人，一个是机器。裁判想问什么都行。聊完，裁判猜哪个...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/shared-elevator-policy-quanzhou-2026/" data-title="共享电梯与发改环资〔2025〕1745 号：国家、福建、泉州的推进状态" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1745 号文把老旧小区加装电梯纳入超长期特别国债支持范围。这页核对国家、福建、泉州的政策进度，也说明申请、出资、平层入户和建设时间。" data-published="1789833600" data-date="2026-09-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-20T00:00:00+08:00">2026-09-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/shared-elevator-policy-quanzhou-2026/" target="_blank" rel="noopener noreferrer nofollow">共享电梯与发改环资〔2025〕1745 号：国家、福建、泉州的推进状态</a></h2>
         <p class="item-summary">1745 号文把老旧小区加装电梯纳入超长期特别国债支持范围。这页核对国家、福建、泉州的政策进度，也说明申请、出资、平层入户和建设时间。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/improving-judgment/" data-title="提升判断力：个人、模板、组织" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="判断力靠反馈练。决定做出后几个月甚至几年才出结果，到时候人只记得结果好坏，不记得当时的推理。没有记录就没有反馈，判断力不会长。 做法只有两步：做决定时记下来，定期和 AI 一起回看。下面分个人、模板、组织三部分。 一、个人 第一步，做决定时写下来。一个文本文件，一年一份。每条记四行：选了什么、为什么、预期什么时候..." data-published="1789811869" data-date="2026-09-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-19T17:57:49+08:00">2026-09-19 17:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/improving-judgment/" target="_blank" rel="noopener noreferrer nofollow">提升判断力：个人、模板、组织</a></h2>
         <p class="item-summary">判断力靠反馈练。决定做出后几个月甚至几年才出结果，到时候人只记得结果好坏，不记得当时的推理。没有记录就没有反馈，判断力不会长。 做法只有两步：做决定时记下来，定期和 AI 一起回看。下面分个人、模板、组织三部分。 一、个人 第一步，做决定时写下来。一个文本文件，一年一份。每条记四行：选了什么、为什么、预期什么时候...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20260919-pirate-game/" data-title="海盗博弈：怎么从下一轮倒推分金币" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="海盗博弈的题面很简单：5 个海盗要分 100 枚金币，按资历从高到低轮流提方案。提案通过，按方案分钱；被否决，提案者被扔下海，由下一位提案。 它的难处不在算术，在于每个人都知道其他人会怎么算。 这里采用一个常见版本：提案须得到不少于半数的赞成票；提案者也能投票。每个海盗的偏好依次是活下来、金币更多、看到别人被扔下..." data-published="1789783099" data-date="2026-09-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-19T09:58:19+08:00">2026-09-19 09:58</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260919-pirate-game/" target="_blank" rel="noopener noreferrer nofollow">海盗博弈：怎么从下一轮倒推分金币</a></h2>
         <p class="item-summary">海盗博弈的题面很简单：5 个海盗要分 100 枚金币，按资历从高到低轮流提方案。提案通过，按方案分钱；被否决，提案者被扔下海，由下一位提案。 它的难处不在算术，在于每个人都知道其他人会怎么算。 这里采用一个常见版本：提案须得到不少于半数的赞成票；提案者也能投票。每个海盗的偏好依次是活下来、金币更多、看到别人被扔下...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/shenzhen-housing-outlook/" data-title="深圳房价走势与南山详析" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="深圳全市宏观背景、人口、房价交易、住房供应与两年情景，附南山近年价格、片区及小区详析。" data-published="1789488000" data-date="2026-09-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-16T00:00:00+08:00">2026-09-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/shenzhen-housing-outlook/" target="_blank" rel="noopener noreferrer nofollow">深圳房价走势与南山详析</a></h2>
         <p class="item-summary">深圳全市宏观背景、人口、房价交易、住房供应与两年情景，附南山近年价格、片区及小区详析。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20260915-mise-for-ordinary-users/" data-title="Omarchy 用户常用的 mise 命令" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="mise 来自法语 “mise en place”，意思是把东西准备妥当。厨师开工前备好食材，mise 则在进入项目时备好正确版本的 Node.js、Python、Go 等工具，以及环境变量和任务。 它解决的问题很直接：不同项目需要不同版本；换电脑后，开发环境很难重新配齐；nvm、pyenv、rbenv 各管一摊..." data-published="1789438503" data-date="2026-09-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-15T10:15:03+08:00">2026-09-15 10:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260915-mise-for-ordinary-users/" target="_blank" rel="noopener noreferrer nofollow">Omarchy 用户常用的 mise 命令</a></h2>
         <p class="item-summary">mise 来自法语 “mise en place”，意思是把东西准备妥当。厨师开工前备好食材，mise 则在进入项目时备好正确版本的 Node.js、Python、Go 等工具，以及环境变量和任务。 它解决的问题很直接：不同项目需要不同版本；换电脑后，开发环境很难重新配齐；nvm、pyenv、rbenv 各管一摊...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/tobi-lutke-ai-judgment-2026-09/" data-title="托比·吕特克：多数公司把 AI 用错了" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Shopify 内部 AI 同事 River、多模型决策委员会、机器不能承担责任、品味与判断为何更值钱。访谈中文问答整理。" data-published="1789401600" data-date="2026-09-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-15T00:00:00+08:00">2026-09-15 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/tobi-lutke-ai-judgment-2026-09/" target="_blank" rel="noopener noreferrer nofollow">托比·吕特克：多数公司把 AI 用错了</a></h2>
         <p class="item-summary">Shopify 内部 AI 同事 River、多模型决策委员会、机器不能承担责任、品味与判断为何更值钱。访谈中文问答整理。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20260914-artifactory/" data-title="Artifactory 是什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Artifactory 是 JFrog 做的软件包仓库，可以把它理解成开发团队的软件仓库。Python 包、npm 包、Docker 镜像、编译好的程序，都可以放进去，供其他项目或服务器下载。 Git 保存源代码和修改记录。Artifactory 保存开发时用到的软件包，以及代码打包后的成品。 拿一个 Pytho..." data-published="1789398571" data-date="2026-09-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-14T23:09:31+08:00">2026-09-14 23:09</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260914-artifactory/" target="_blank" rel="noopener noreferrer nofollow">Artifactory 是什么</a></h2>
         <p class="item-summary">Artifactory 是 JFrog 做的软件包仓库，可以把它理解成开发团队的软件仓库。Python 包、npm 包、Docker 镜像、编译好的程序，都可以放进去，供其他项目或服务器下载。 Git 保存源代码和修改记录。Artifactory 保存开发时用到的软件包，以及代码打包后的成品。 拿一个 Pytho...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/metr-nonprofit-funding-team/" data-title="METR：经费、团队与非营利研究机构是什么意思" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="METR（Model Evaluation &amp; Threat Research，读作 meter）是一家评估前沿 AI 模型能力与灾难性风险的美国非营利研究机构。本页回答三件事：它说的 “nonprofit research institute” 在法律上是什么意思、钱从哪来、谁在做。 取样截至 2026-09-..." data-published="1789373189" data-date="2026-09-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-14T16:06:29+08:00">2026-09-14 16:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/metr-nonprofit-funding-team/" target="_blank" rel="noopener noreferrer nofollow">METR：经费、团队与非营利研究机构是什么意思</a></h2>
         <p class="item-summary">METR（Model Evaluation &amp; Threat Research，读作 meter）是一家评估前沿 AI 模型能力与灾难性风险的美国非营利研究机构。本页回答三件事：它说的 “nonprofit research institute” 在法律上是什么意思、钱从哪来、谁在做。 取样截至 2026-09-...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/amodei-altman-ai-risk/" data-title="Dario Amodei 与 Sam Altman 的 AI 风险观点" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="来源 达里奥·阿莫代公开信与访谈: https://wulujia.com/research/dario-amodei-pace-the-frontier-2026-09/ Fortune × 萨姆·奥特曼访谈: https://wulujia.com/research/sam-altman-fortune-ti..." data-published="1789369303" data-date="2026-09-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-14T15:01:43+08:00">2026-09-14 15:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/amodei-altman-ai-risk/" target="_blank" rel="noopener noreferrer nofollow">Dario Amodei 与 Sam Altman 的 AI 风险观点</a></h2>
         <p class="item-summary">来源 达里奥·阿莫代公开信与访谈: https://wulujia.com/research/dario-amodei-pace-the-frontier-2026-09/ Fortune × 萨姆·奥特曼访谈: https://wulujia.com/research/sam-altman-fortune-ti...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/aerospace-tiling-macos/" data-title="用 AeroSpace 给 Mac 加上 Omarchy 式的平铺和快捷键" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在 Omarchy 上习惯了 Super+Return 开终端，新窗口自动排在当前窗口旁边。回到 Mac 上想要同样的东西，发现缺两块：macOS 不会自动平铺新窗口，Alacritty 也没有分屏。 AeroSpace 一个工具补上两块。它是 i3 风格的平铺窗口管理器，不用关 SIP，自带全局快捷键，所以 y..." data-published="1789257318" data-date="2026-09-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-13T07:55:18+08:00">2026-09-13 07:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/aerospace-tiling-macos/" target="_blank" rel="noopener noreferrer nofollow">用 AeroSpace 给 Mac 加上 Omarchy 式的平铺和快捷键</a></h2>
         <p class="item-summary">在 Omarchy 上习惯了 Super+Return 开终端，新窗口自动排在当前窗口旁边。回到 Mac 上想要同样的东西，发现缺两块：macOS 不会自动平铺新窗口，Alacritty 也没有分屏。 AeroSpace 一个工具补上两块。它是 i3 风格的平铺窗口管理器，不用关 SIP，自带全局快捷键，所以 y...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

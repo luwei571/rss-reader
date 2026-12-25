@@ -7,9 +7,9 @@
 <title>第 3 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 3 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 3 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261219-115158/" data-title="2026年片单汇总疑未上班" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前天汇总看过的书，今天汇总看过的片，我感觉，2026 我是不是没上班呀 2026 年看过的片 https://r.slax.com/b/76eecb79-6a92-4112-bfc5-5172ffaeea03" data-published="1797652318" data-date="2026-12-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-19T11:51:58+08:00">2026-12-19 11:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261219-115158/" target="_blank" rel="noopener noreferrer nofollow">2026年片单汇总疑未上班</a></h2>
         <p class="item-summary">前天汇总看过的书，今天汇总看过的片，我感觉，2026 我是不是没上班呀 2026 年看过的片 https://r.slax.com/b/76eecb79-6a92-4112-bfc5-5172ffaeea03</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261219-114004/" data-title="体验链接分享新方式" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我想试试这种方式——https://r.slax.com/b/754e56b3-3280-4c7e-88ab-92401f56aa6e" data-published="1797651604" data-date="2026-12-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-19T11:40:04+08:00">2026-12-19 11:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261219-114004/" target="_blank" rel="noopener noreferrer nofollow">体验链接分享新方式</a></h2>
         <p class="item-summary">我想试试这种方式——https://r.slax.com/b/754e56b3-3280-4c7e-88ab-92401f56aa6e</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/security-ai-directions-2026-12/" data-title="安全与 AI 导入：可行方向调研" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="安全与 AI 导入的七个候选方向，每个方向的证据、未知数和验证方法，以及六类约 60 家相关公司的调研。" data-published="1797609600" data-date="2026-12-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-19T00:00:00+08:00">2026-12-19 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/security-ai-directions-2026-12/" target="_blank" rel="noopener noreferrer nofollow">安全与 AI 导入：可行方向调研</a></h2>
         <p class="item-summary">安全与 AI 导入的七个候选方向，每个方向的证据、未知数和验证方法，以及六类约 60 家相关公司的调研。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261217-175724/" data-title="汇总2026年看过的书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="汇总一下 2026 看过的书，明天汇总电影 2026 年看过的书 https://r.slax.com/b/03b702e6-5dda-4706-b2b6-caf2a9059af9" data-published="1797501444" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T17:57:24+08:00">2026-12-17 17:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261217-175724/" target="_blank" rel="noopener noreferrer nofollow">汇总2026年看过的书</a></h2>
         <p class="item-summary">汇总一下 2026 看过的书，明天汇总电影 2026 年看过的书 https://r.slax.com/b/03b702e6-5dda-4706-b2b6-caf2a9059af9</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/checklists/not-to-do/" data-title="不为清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="不盲从 ：保持独立思考，不管是谁说的，都动脑子想想。 不自大 ：尽量搞清楚自己的能力圈，不冒进，不自以为是。 不急于求成 ：慢一点就慢一点，没什么的，也不用担心错过机会，会错过一般就是自己不懂，不用自怨自艾。 不跟品行不好的人合作 ：避开太复杂不好协作的人，尽量让合作简单一些，大家都简单，效率能高很多。 不作恶 ：比如侵犯用户隐私，比如攻击对手。没必要。 不赌 ：用很多投资人的话说，是不加杠杆。甚至可以延伸一下，不借钱。对我这样的个人或者小公司来说，这一条可以理解为，不要太冒险，不一把全押上去甚至透支了。 不造假 ：无论是财务上造假，或者数据上造假，或者是自己骗自己。 原文： 《不为清单》 ，2025 年 7 月" data-published="1797477392" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T11:16:32+08:00">2026-12-17 11:16</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/checklists/not-to-do/" target="_blank" rel="noopener noreferrer nofollow">不为清单</a></h2>
         <p class="item-summary">不盲从 ：保持独立思考，不管是谁说的，都动脑子想想。 不自大 ：尽量搞清楚自己的能力圈，不冒进，不自以为是。 不急于求成 ：慢一点就慢一点，没什么的，也不用担心错过机会，会错过一般就是自己不懂，不用自怨自艾。 不跟品行不好的人合作 ：避开太复杂不好协作的人，尽量让合作简单一些，大家都简单，效率能高很多。 不作恶 ：比如侵犯用户隐私，比如攻击对手。没必要。 不赌 ：用很多投资人的话说，是不加杠杆。甚至可以延伸一下，不借钱。对我这样的个人或者小公司来说，这一条可以理解为，不要太冒险，不一把全押上去甚至透支了。 不造假 ：无论是财务上造假，或者数据上造假，或者是自己骗自己。 原文： 《不为清单》 ，2025 年 7 月</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/checklists/major-decisions/" data-title="重大事项决策清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="适用：代价高、难回头的单向门决定 前置：与 《不为清单》 不冲突 一、定问题 01. 问题 ：写清问题与目标，核实是真问题还是个人好恶，并与相关人确认一致 02. 胃口 ：写明最多愿意花多少钱、时间与精力 03. 标准 ：看方案之前，先写下 3–5 条评价标准 二、找方案 04. 调研 ：查一手事实，请教懂行的人，看同行与跨行业做法 05. 方案 ：至少列 3 个真正不同的方案，“什么都不做”单列作对照 06. 比较 ：按标准对比利弊与成本（富兰克林抵消法 / SWOT / 打分），选出首选；能先小步试，就先试 三、红队挑错（请没参与方案的人来问） 07. 动机 ：提方案的人有没有私利，是不是已经爱上了这个方案 08. 异议 ：有没有不同意见，是否被充分讨论，还是被压下了 09. 错觉 ：有没有被相似的成功案例、名气光环或已经投入的成本带偏 10. 数据 ：关键数字从哪来；如果一年后重做这个决定，会希望有什么数据，现在能不能补上 11. 预期 ：有没有过度乐观，低估了难度和对手反应；有没有过度保守，因为怕亏而错过好机会 四、留后路 12. 预案 ：假设已经失败，列 3 个死因，各写触发…" data-published="1797477392" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T11:16:32+08:00">2026-12-17 11:16</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/checklists/major-decisions/" target="_blank" rel="noopener noreferrer nofollow">重大事项决策清单</a></h2>
         <p class="item-summary">适用：代价高、难回头的单向门决定 前置：与 《不为清单》 不冲突 一、定问题 01. 问题 ：写清问题与目标，核实是真问题还是个人好恶，并与相关人确认一致 02. 胃口 ：写明最多愿意花多少钱、时间与精力 03. 标准 ：看方案之前，先写下 3–5 条评价标准 二、找方案 04. 调研 ：查一手事实，请教懂行的人，看同行与跨行业做法 05. 方案 ：至少列 3 个真正不同的方案，“什么都不做”单列作对照 06. 比较 ：按标准对比利弊与成本（富兰克林抵消法 / SWOT / 打分），选出首选；能先小步试，就先试 三、红队挑错（请没参与方案的人来问） 07. 动机 ：提方案的人有没有私利，是不是已经爱上了这个方案 08. 异议 ：有没有不同意见，是否被充分讨论，还是被压下了 09. 错觉 ：有没有被相似的成功案例、名气光环或已经投入的成本带偏 10. 数据 ：关键数字从哪来；如果一年后重做这个决定，会希望有什么数据，现在能不能补上 11. 预期 ：有没有过度乐观，低估了难度和对手反应；有没有过度保守，因为怕亏而错过好机会 四、留后路 12. 预案 ：假设已经失败，列 3 个死因，各写触发…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261217-104527/" data-title="红皇后效应拼命跑才能原地" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="红皇后效应指的是：对手也在进步，所以你必须不断进步，才能保住原来的位置。名字来自刘易斯·卡罗尔的《爱丽丝镜中奇遇》。红皇后对爱丽丝说：“你必须拼命跑，才能留在原地。” 生物学来源是1973 年，生物学家利·范·瓦伦提出这个概念。他研究化石记录后发现，物种存在的时间越长，并不会越安全。它们的灭绝风险大致不变。原因是捕食者、猎物和寄生虫也在同步进化。" data-published="1797475527" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T10:45:27+08:00">2026-12-17 10:45</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261217-104527/" target="_blank" rel="noopener noreferrer nofollow">红皇后效应拼命跑才能原地</a></h2>
         <p class="item-summary">红皇后效应指的是：对手也在进步，所以你必须不断进步，才能保住原来的位置。名字来自刘易斯·卡罗尔的《爱丽丝镜中奇遇》。红皇后对爱丽丝说：“你必须拼命跑，才能留在原地。” 生物学来源是1973 年，生物学家利·范·瓦伦提出这个概念。他研究化石记录后发现，物种存在的时间越长，并不会越安全。它们的灭绝风险大致不变。原因是捕食者、猎物和寄生虫也在同步进化。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/mystery-writing-guide/" data-title="推理小说写作：从入门到精通" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="推理小说由什么组成、有哪些流派和诡计套路，以及新手从第一篇短篇开始的十个练习步骤，附示例案件、线索表和书单。" data-published="1797436800" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T00:00:00+08:00">2026-12-17 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/mystery-writing-guide/" target="_blank" rel="noopener noreferrer nofollow">推理小说写作：从入门到精通</a></h2>
         <p class="item-summary">推理小说由什么组成、有哪些流派和诡计套路，以及新手从第一篇短篇开始的十个练习步骤，附示例案件、线索表和书单。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/claude-code-best-practices/" data-title="Claude Code 最佳实践" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="官方文档全译：确定性与非确定性指令、上下文精简、自我校验、权限与沙盒、默认配置调优及无人值守实践。" data-published="1797436800" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T00:00:00+08:00">2026-12-17 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/claude-code-best-practices/" target="_blank" rel="noopener noreferrer nofollow">Claude Code 最佳实践</a></h2>
         <p class="item-summary">官方文档全译：确定性与非确定性指令、上下文精简、自我校验、权限与沙盒、默认配置调优及无人值守实践。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/how-claude-code-team-ships-2026/" data-title="Claude Code 团队怎么交付产品（编译）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="设计负责人 Meaghan Choi 访谈：3 至 5 人小组、用可运行的代码做质量决定、内部日活达标才对外发布。" data-published="1797436800" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T00:00:00+08:00">2026-12-17 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/how-claude-code-team-ships-2026/" target="_blank" rel="noopener noreferrer nofollow">Claude Code 团队怎么交付产品（编译）</a></h2>
         <p class="item-summary">设计负责人 Meaghan Choi 访谈：3 至 5 人小组、用可运行的代码做质量决定、内部日活达标才对外发布。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/ai-native-sdlc-playbook-2026/" data-title="AI 原生软件开发流程手册（编译）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="六阶段软件开发流程：intent.md、spec.md、plan.md 怎么衔接，hook 怎么做审批，agent 能走到哪一步。" data-published="1797436800" data-date="2026-12-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-17T00:00:00+08:00">2026-12-17 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/ai-native-sdlc-playbook-2026/" target="_blank" rel="noopener noreferrer nofollow">AI 原生软件开发流程手册（编译）</a></h2>
         <p class="item-summary">六阶段软件开发流程：intent.md、spec.md、plan.md 怎么衔接，hook 怎么做审批，agent 能走到哪一步。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261216-232259/" data-title="重读tk旧文恰合当下推荐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天又翻到 tk 这篇文章 https://r.slax.com/b/db7206ff-642d-4615-a6ec-e191dfa0bff1 ，读了一遍，觉得很适合当下，推荐。" data-published="1797434579" data-date="2026-12-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-16T23:22:59+08:00">2026-12-16 23:22</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261216-232259/" target="_blank" rel="noopener noreferrer nofollow">重读tk旧文恰合当下推荐</a></h2>
         <p class="item-summary">今天又翻到 tk 这篇文章 https://r.slax.com/b/db7206ff-642d-4615-a6ec-e191dfa0bff1 ，读了一遍，觉得很适合当下，推荐。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/nintendo-deep-research-2026/" data-title="任天堂深度调研：激进实验史、Timing 机制、Don&#x27;t List 与一手资料清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="结合截至 2026 财年的公开财报、股东大会问答、官方访谈与史料考据，拆解任天堂的早期激进实验、Timing 管理机制、Don&#x27;t List 不做清单与一手研究资料清单。" data-published="1797350400" data-date="2026-12-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-16T00:00:00+08:00">2026-12-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/nintendo-deep-research-2026/" target="_blank" rel="noopener noreferrer nofollow">任天堂深度调研：激进实验史、Timing 机制、Don&#x27;t List 与一手资料清单</a></h2>
         <p class="item-summary">结合截至 2026 财年的公开财报、股东大会问答、官方访谈与史料考据，拆解任天堂的早期激进实验、Timing 管理机制、Don&#x27;t List 不做清单与一手研究资料清单。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/rethinking-claude-code-best-practices/" data-title="重新思考 Claude Code 最佳实践" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="长时运行编程会话的引导精简、自动审批与拒绝规则、沙盒与云端隔离、强制校验与多会话编排实践中文全译。" data-published="1797350400" data-date="2026-12-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-16T00:00:00+08:00">2026-12-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/rethinking-claude-code-best-practices/" target="_blank" rel="noopener noreferrer nofollow">重新思考 Claude Code 最佳实践</a></h2>
         <p class="item-summary">长时运行编程会话的引导精简、自动审批与拒绝规则、沙盒与云端隔离、强制校验与多会话编排实践中文全译。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/mini-linux-tablet/" data-title="超小型 Linux 平板调研：LCD 与墨水屏" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="小尺寸、不带键盘的 Linux 平板：LCD 和墨水屏两条路线的现成产品、在研项目、驱动状态、华南供应链和起步建议。" data-published="1797350400" data-date="2026-12-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-16T00:00:00+08:00">2026-12-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/mini-linux-tablet/" target="_blank" rel="noopener noreferrer nofollow">超小型 Linux 平板调研：LCD 与墨水屏</a></h2>
         <p class="item-summary">小尺寸、不带键盘的 Linux 平板：LCD 和墨水屏两条路线的现成产品、在研项目、驱动状态、华南供应链和起步建议。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/mika-android-agent/" data-title="Mika：住在 Android 手机里的 AI 代办" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="开源 Android 智能体 Mika 是什么、怎么安装、适合哪些场景、社区里的真实用法、成本和风险。" data-published="1797350400" data-date="2026-12-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-16T00:00:00+08:00">2026-12-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/mika-android-agent/" target="_blank" rel="noopener noreferrer nofollow">Mika：住在 Android 手机里的 AI 代办</a></h2>
         <p class="item-summary">开源 Android 智能体 Mika 是什么、怎么安装、适合哪些场景、社区里的真实用法、成本和风险。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261215-084254/" data-title="基础模型厂商也入场做Skydive" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="张小珺采访齐俊元的那个 podcast 还没听完，skydive 出来了，看起来，他们在训练的模型，基础模型厂商也并不放过呀" data-published="1797295374" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T08:42:54+08:00">2026-12-15 08:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261215-084254/" target="_blank" rel="noopener noreferrer nofollow">基础模型厂商也入场做Skydive</a></h2>
         <p class="item-summary">张小珺采访齐俊元的那个 podcast 还没听完，skydive 出来了，看起来，他们在训练的模型，基础模型厂商也并不放过呀</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261215-080143/" data-title="无键盘超薄电脑的未来设想" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有了 Skydive 这样的能力，应该多出一些长成平板这样的超轻超薄的电脑了吧？笔记本电脑不需要硬配上键盘和鼠标了。" data-published="1797292903" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T08:01:43+08:00">2026-12-15 08:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261215-080143/" target="_blank" rel="noopener noreferrer nofollow">无键盘超薄电脑的未来设想</a></h2>
         <p class="item-summary">有了 Skydive 这样的能力，应该多出一些长成平板这样的超轻超薄的电脑了吧？笔记本电脑不需要硬配上键盘和鼠标了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261215-074235/" data-title="电脑操作个人代理重大突破" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="进一步被震惊到了，这下 computer use、personal agent 都有巨大突破了：https://www.youtube.com/watch?v=suIHOhNhgao" data-published="1797291755" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T07:42:35+08:00">2026-12-15 07:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261215-074235/" target="_blank" rel="noopener noreferrer nofollow">电脑操作个人代理重大突破</a></h2>
         <p class="item-summary">进一步被震惊到了，这下 computer use、personal agent 都有巨大突破了：https://www.youtube.com/watch?v=suIHOhNhgao</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/duolingo-ai-strategy-2023-2026/" data-title="Duolingo AI 战略效果调研（2023—2026）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="基于 2023 至 2026 年第三季度财报、高管访谈、产品实验与社区反馈，分析 Duolingo 的 AI 战略成效、Max 停售与 2026 年增长转向。" data-published="1797264000" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T00:00:00+08:00">2026-12-15 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/duolingo-ai-strategy-2023-2026/" target="_blank" rel="noopener noreferrer nofollow">Duolingo AI 战略效果调研（2023—2026）</a></h2>
         <p class="item-summary">基于 2023 至 2026 年第三季度财报、高管访谈、产品实验与社区反馈，分析 Duolingo 的 AI 战略成效、Max 停售与 2026 年增长转向。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2022年5月31日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2022年5月31日 周二</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2022年5月31日 周二</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-532/" data-title="创业笔记 532：艰难时刻" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天，拉了几位同事面聊，讲了一些近期的大环境、我们的境况。今天组织了语言，发到公司同事们的星球里了。删减了几句话，发到创业笔记里，做个记录——希望国家安好，老百姓安居乐业，企业才有更多机会成长。 近期，市场上流传着各种裁员、降薪信息。大如" data-published="1653971408" data-date="2022-05-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-05-31T12:30:08+08:00">12:30</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-532/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 532：艰难时刻</a></h2>
         <p class="item-summary">前些天，拉了几位同事面聊，讲了一些近期的大环境、我们的境况。今天组织了语言，发到公司同事们的星球里了。删减了几句话，发到创业笔记里，做个记录——希望国家安好，老百姓安居乐业，企业才有更多机会成长。 近期，市场上流传着各种裁员、降薪信息。大如</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2022-05-reading/" data-title="2022 年 5 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="成为作家 05.01 焦虑的人 05.0100 二手时间 05.02 如何把产品打造成有生命力的品牌 05.02 风雨独立路 05.11 经济腾飞路 05.20 生吞 05.23 优势：组织健康胜于一切 05.26 问题即答案 05.30 详谈：吴骏 05.30 纳瓦尔宝典 05.31 传奇摄影大师格雷戈尔·海斯..." data-published="1653926400" data-date="2022-05-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-05-31T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2022-05-reading/" target="_blank" rel="noopener noreferrer nofollow">2022 年 5 月阅读</a></h2>
         <p class="item-summary">成为作家 05.01 焦虑的人 05.0100 二手时间 05.02 如何把产品打造成有生命力的品牌 05.02 风雨独立路 05.11 经济腾飞路 05.20 生吞 05.23 优势：组织健康胜于一切 05.26 问题即答案 05.30 详谈：吴骏 05.30 纳瓦尔宝典 05.31 传奇摄影大师格雷戈尔·海斯...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

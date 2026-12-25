@@ -7,9 +7,9 @@
 <title>2006年8月10日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年8月10日 周四</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年8月10日 周四</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/shop%E7%BB%93%E5%B0%BE%E7%9A%84%E7%B1%B3/" data-title="shop结尾的米" data-source="张智勇" data-category="资讯" data-summary="4ushop.org\u00a0Deleted\u00a062shop.net\u00a0Deleted\u00a0coshop.org\u00a0Deleted\u00a0d1shop.org\u00a0Deleted\u00a0esshop.net\u00a0Deleted\u00a0feshop.net\u00a0Deleted\u00a0fnshop.net\u00a0Deleted\u00a0gfshop.org\u00a0Deleted\u00a0gtshop.net\u00a0Deleted\u00a0igshop.net\u00a0Deleted\u00a0jjshop.org\u00a0Deleted\u00a0kishop.net\u00a0Deleted\u00a0kshop.org\u00a0Deleted\u00a0kvshop.org\u00a0Deleted\u00a0lashop.org\u00a0Deleted\u00a0ldshop.org\u00a0Deleted\u00a0rtshop.net\u00a0Deleted\u00a0unshop.net\u00a0Deleted\u00a0xxshop.org\u00a0Deleted\u00a0y2shop.net\u00a0Deleted\n" data-published="1155170325" data-date="2006-08-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-10T08:38:45+08:00">08:38</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/shop%E7%BB%93%E5%B0%BE%E7%9A%84%E7%B1%B3/" target="_blank" rel="noopener noreferrer nofollow">shop结尾的米</a></h2>
         <p class="item-summary">4ushop.org\u00a0Deleted\u00a062shop.net\u00a0Deleted\u00a0coshop.org\u00a0Deleted\u00a0d1shop.org\u00a0Deleted\u00a0esshop.net\u00a0Deleted\u00a0feshop.net\u00a0Deleted\u00a0fnshop.net\u00a0Deleted\u00a0gfshop.org\u00a0Deleted\u00a0gtshop.net\u00a0Deleted\u00a0igshop.net\u00a0Deleted\u00a0jjshop.org\u00a0Deleted\u00a0kishop.net\u00a0Deleted\u00a0kshop.org\u00a0Deleted\u00a0kvshop.org\u00a0Deleted\u00a0lashop.org\u00a0Deleted\u00a0ldshop.org\u00a0Deleted\u00a0rtshop.net\u00a0Deleted\u00a0unshop.net\u00a0Deleted\u00a0xxshop.org\u00a0Deleted\u00a0y2shop.net\u00a0Deleted\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1995/" data-title="评论：我的销售心得（续2）－如何把握一个项目" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="原文：『原创』我的销售心得（续2）－如何把握一个项目 虎哥这6点26条，我还特地在时间管理软件上记了一笔，要背下来，结果都过期两天了，也没成功 😳 干脆祭出Freemind，边抄边背，有个图，记忆起来容易多了。" data-published="1155139200" data-date="2006-08-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-10T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1995/" target="_blank" rel="noopener noreferrer nofollow">评论：我的销售心得（续2）－如何把握一个项目</a></h2>
         <p class="item-summary">原文：『原创』我的销售心得（续2）－如何把握一个项目 虎哥这6点26条，我还特地在时间管理软件上记了一笔，要背下来，结果都过期两天了，也没成功 😳 干脆祭出Freemind，边抄边背，有个图，记忆起来容易多了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1994/" data-title="网络与信息安全维基百科" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="XFOCUS开始了网络与信息安全维基百科这样一个项目，wiki是一种很好的多人创作机制，我在论坛里和朋友交流时写了我的想法：可以把这个东西弄成一个持续更新的知识库。这样，假设哪天，你想查某个产品或者某个软件，某个公司的情况，一搜就能比较系统地找到。 欢迎大家来创作 :) 网络与信息安全维基百科项目由网络安全焦点发..." data-published="1155139200" data-date="2006-08-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-10T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1994/" target="_blank" rel="noopener noreferrer nofollow">网络与信息安全维基百科</a></h2>
         <p class="item-summary">XFOCUS开始了网络与信息安全维基百科这样一个项目，wiki是一种很好的多人创作机制，我在论坛里和朋友交流时写了我的想法：可以把这个东西弄成一个持续更新的知识库。这样，假设哪天，你想查某个产品或者某个软件，某个公司的情况，一搜就能比较系统地找到。 欢迎大家来创作 :) 网络与信息安全维基百科项目由网络安全焦点发...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

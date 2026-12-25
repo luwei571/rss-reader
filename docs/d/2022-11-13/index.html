@@ -7,9 +7,9 @@
 <title>2022年11月13日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2022年11月13日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2022年11月13日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-578/" data-title="创业笔记 578：笔记" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天，我拿了个功能上“牌桌”（参见笔记 570），是： 考虑星空问答新增笔记功能。希望解决星空问答需要问题 + 答案配合，需要两个账户发一篇内容，邀约和使用成本高的问题。通过增加“笔记”（想法？）功能，可以直接发布文章，发布成本更低，以此" data-published="1668311528" data-date="2022-11-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-11-13T11:52:08+08:00">11:52</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-578/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 578：笔记</a></h2>
         <p class="item-summary">前些天，我拿了个功能上“牌桌”（参见笔记 570），是： 考虑星空问答新增笔记功能。希望解决星空问答需要问题 + 答案配合，需要两个账户发一篇内容，邀约和使用成本高的问题。通过增加“笔记”（想法？）功能，可以直接发布文章，发布成本更低，以此</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/grit-like-chewing-glass/" data-title="嚼玻璃渣的劲头" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天认识了一位新朋友，聊了几个小时，很有收获。期间他提到，他在任职过的几家公司里，都能带着一小撮人，花五年时间，扎扎实实地把通识教育里的不同学科学一遍——比如线性代数、社会心理学、逻辑、物理、博弈论、经济学……他们的做法是：组织一个小社群，每个人分配一个章节，学习、备课。每周固定时间，相互讲解、讨论。持续下来的..." data-published="1668309832" data-date="2022-11-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-11-13T11:23:52+08:00">11:23</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/grit-like-chewing-glass/" target="_blank" rel="noopener noreferrer nofollow">嚼玻璃渣的劲头</a></h2>
         <p class="item-summary">前些天认识了一位新朋友，聊了几个小时，很有收获。期间他提到，他在任职过的几家公司里，都能带着一小撮人，花五年时间，扎扎实实地把通识教育里的不同学科学一遍——比如线性代数、社会心理学、逻辑、物理、博弈论、经济学……他们的做法是：组织一个小社群，每个人分配一个章节，学习、备课。每周固定时间，相互讲解、讨论。持续下来的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-577/" data-title="创业笔记 577：知识星球海外版能有什么不一样" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="海外的创作者经济也颇是盛行，目前看到了几种不同的产品： Substack：邮件列表 + 网站。近期也有了 App。 Onlyfans：类似 Twitter 的网站，内容以付费、色情为主，鼓励 1 on 1 对话。 Ghost：付费 CMS" data-published="1668307808" data-date="2022-11-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-11-13T10:50:08+08:00">10:50</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-577/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 577：知识星球海外版能有什么不一样</a></h2>
         <p class="item-summary">海外的创作者经济也颇是盛行，目前看到了几种不同的产品： Substack：邮件列表 + 网站。近期也有了 App。 Onlyfans：类似 Twitter 的网站，内容以付费、色情为主，鼓励 1 on 1 对话。 Ghost：付费 CMS</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

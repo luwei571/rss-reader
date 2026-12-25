@@ -7,9 +7,9 @@
 <title>2026年7月15日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年7月15日 周三</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年7月15日 周三</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/5" data-title="Xray shadowsocks 安装笔记" data-source="华立博客" data-category="资讯" data-summary="本文记录了 Xray shadowsocks 的完整安装配置流程，涵盖一键安装脚本的使用、config.json 配置文件的编辑方法，详细讲解了 inbounds 入站、outbounds 出站及 shadowsocks 专属加密算法、密钥等参数设置。同时给出 systemctl 服务管理、防火墙端口放行等运维命令，并对顶层字段、各层配置项的作用与常用值进行说明，为搭建代理服务提供清晰实用的参考。" data-published="1784118758" data-date="2026-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-07-15T20:32:38+08:00">20:32</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/5" target="_blank" rel="noopener noreferrer nofollow">Xray shadowsocks 安装笔记</a></h2>
         <p class="item-summary">本文记录了 Xray shadowsocks 的完整安装配置流程，涵盖一键安装脚本的使用、config.json 配置文件的编辑方法，详细讲解了 inbounds 入站、outbounds 出站及 shadowsocks 专属加密算法、密钥等参数设置。同时给出 systemctl 服务管理、防火墙端口放行等运维命令，并对顶层字段、各层配置项的作用与常用值进行说明，为搭建代理服务提供清晰实用的参考。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/15" data-title="免费撸英伟达的 API key" data-source="华立博客" data-category="资讯" data-summary="本文介绍了免费获取英伟达API Key的方法。作者用两个手机注册了两个账号，在build.nvidia.com申请免费额度，可调用Minimax M2.7、GLM 5.1、GLM 4.7等主流大模型。这些模型参数量庞大，以往需本地高配硬件才能运行，如今通过云端免费调用，大幅降低了使用门槛。主要限制为每分钟40次请求。文中还提供了详细的JSON配置文件示例，指导用户快速完成API接入，适合想低成本体验大模型的开发者。" data-published="1784118459" data-date="2026-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-07-15T20:27:39+08:00">20:27</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/15" target="_blank" rel="noopener noreferrer nofollow">免费撸英伟达的 API key</a></h2>
         <p class="item-summary">本文介绍了免费获取英伟达API Key的方法。作者用两个手机注册了两个账号，在build.nvidia.com申请免费额度，可调用Minimax M2.7、GLM 5.1、GLM 4.7等主流大模型。这些模型参数量庞大，以往需本地高配硬件才能运行，如今通过云端免费调用，大幅降低了使用门槛。主要限制为每分钟40次请求。文中还提供了详细的JSON配置文件示例，指导用户快速完成API接入，适合想低成本体验大模型的开发者。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/caffeinate-keep-mac-awake/" data-title="让 Mac 保持清醒：caffeinate" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="macOS 自带一个命令，caffeinate，给机器灌咖啡，不让它睡。跑长任务、下载大文件的时候用，不用去系统设置里改电源选项。 caffeinate 运行后 Mac 不睡眠。Ctrl+C 退出，恢复正常。 常用参数 屏幕常亮： caffeinate -d 默认只防系统睡眠，屏幕照样熄。加 -d，屏幕也一起保持..." data-published="1784084040" data-date="2026-07-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-07-15T10:54:00+08:00">10:54</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/caffeinate-keep-mac-awake/" target="_blank" rel="noopener noreferrer nofollow">让 Mac 保持清醒：caffeinate</a></h2>
         <p class="item-summary">macOS 自带一个命令，caffeinate，给机器灌咖啡，不让它睡。跑长任务、下载大文件的时候用，不用去系统设置里改电源选项。 caffeinate 运行后 Mac 不睡眠。Ctrl+C 退出，恢复正常。 常用参数 屏幕常亮： caffeinate -d 默认只防系统睡眠，屏幕照样熄。加 -d，屏幕也一起保持...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

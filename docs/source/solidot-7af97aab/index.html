@@ -7,9 +7,9 @@
 <title>Solidot · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Solidot</h1>
-      <p class="content-sub">共 5 条 · 分类：国内科技</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Solidot</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 分类：国内科技</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86251" data-title="Anthropic 新模型拒绝回答数学问题" data-source="Solidot" data-category="国内科技" data-summary="Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6 拒绝回答一半的问题，如果 MathArena 能代表研究人员通常向 Claude 提出的问题类型，那么对于大多数数学家而言，Opus 5.6 毫无用处。Anthropic 通过官方博客表示如此严格的安全措施是有意为之。波兰数学家 Bartosz Naskręcki 认为 OpenAI 的 GPT-6.3 Astra 模型目前更适合数学家，“也许 OpenAI 有更好的方法监控模型。”" data-published="1798129355" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T00:22:35+08:00">2026-12-25 00:22</time>
         </div>
         <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86251" target="_blank" rel="noopener noreferrer nofollow">Anthropic 新模型拒绝回答数学问题</a></h2>
         <p class="item-summary">Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6 拒绝回答一半的问题，如果 MathArena 能代表研究人员通常向 Claude 提出的问题类型，那么对于大多数数学家而言，Opus 5.6 毫无用处。Anthropic 通过官方博客表示如此严格的安全措施是有意为之。波兰数学家 Bartosz Naskręcki 认为 OpenAI 的 GPT-6.3 Astra 模型目前更适合数学家，“也许 OpenAI 有更好的方法监控模型。”</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86250" data-title="荷兰禁售 Meta 智能眼镜" data-source="Solidot" data-category="国内科技" data-summary="荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。" data-published="1798127395" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-24T23:49:55+08:00">2026-12-24 23:49</time>
         </div>
         <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86250" target="_blank" rel="noopener noreferrer nofollow">荷兰禁售 Meta 智能眼镜</a></h2>
         <p class="item-summary">荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86249" data-title="超强厄尔尼诺将于 2027 年 1 月前后达到峰值" data-source="Solidot" data-category="国内科技" data-summary="世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛、印度次大陆、东亚、热带南美洲以及海洋大陆尤为显著；澳大利亚、北美东北部同样大概率气温高于常年。" data-published="1798126962" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-24T23:42:42+08:00">2026-12-24 23:42</time>
         </div>
         <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86249" target="_blank" rel="noopener noreferrer nofollow">超强厄尔尼诺将于 2027 年 1 月前后达到峰值</a></h2>
         <p class="item-summary">世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛、印度次大陆、东亚、热带南美洲以及海洋大陆尤为显著；澳大利亚、北美东北部同样大概率气温高于常年。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86248" data-title="时区如何影响漏洞响应速度" data-source="Solidot" data-category="国内科技" data-summary="在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免周五、周六披露漏洞。这两个日期会扩大不同时区用户之间的响应时间差距。优先选择周一至周四披露漏洞。这些日期在不同地区之间的响应时间差异相对较小。微软选择在周二释出例行安全更新是有道理的，能显著减少部分时区之间的响应差异。" data-published="1798126253" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-24T23:30:53+08:00">2026-12-24 23:30</time>
         </div>
         <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86248" target="_blank" rel="noopener noreferrer nofollow">时区如何影响漏洞响应速度</a></h2>
         <p class="item-summary">在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免周五、周六披露漏洞。这两个日期会扩大不同时区用户之间的响应时间差距。优先选择周一至周四披露漏洞。这些日期在不同地区之间的响应时间差异相对较小。微软选择在周二释出例行安全更新是有道理的，能显著减少部分时区之间的响应差异。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86247" data-title="数百篇论文包含随机生成的数据" data-source="Solidot" data-category="国内科技" data-summary="冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，那么生成的随机数会难以猜测出来。但如果你将种子设为 42 之类的简单数字，那么“罪”显而易见。两名科学侦探 Dan Elton 和 Derik Kauffman 展开搜索，旨在发现犯有此类“罪”的论文，他们发现了数百篇声称展现现实世界真实实验数据的论文，但相关数据似乎是通过简单种子如 42、0 或 123 随机生成的。其中一篇论文来自诺奖得主 David Baker 的实验室。此事迫使 Baker 的实验室整个周末都在加班，利用真实数据重新进行相关分析。" data-published="1798109313" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-24T18:48:33+08:00">2026-12-24 18:48</time>
         </div>
         <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86247" target="_blank" rel="noopener noreferrer nofollow">数百篇论文包含随机生成的数据</a></h2>
         <p class="item-summary">冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，那么生成的随机数会难以猜测出来。但如果你将种子设为 42 之类的简单数字，那么“罪”显而易见。两名科学侦探 Dan Elton 和 Derik Kauffman 展开搜索，旨在发现犯有此类“罪”的论文，他们发现了数百篇声称展现现实世界真实实验数据的论文，但相关数据似乎是通过简单种子如 42、0 或 123 随机生成的。其中一篇论文来自诺奖得主 David Baker 的实验室。此事迫使 Baker 的实验室整个周末都在加班，利用真实数据重新进行相关分析。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

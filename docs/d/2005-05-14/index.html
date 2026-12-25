@@ -7,9 +7,9 @@
 <title>2005年5月14日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年5月14日 周六</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年5月14日 周六</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/bsp%E5%92%8Cbloger%E7%9A%84%E5%95%86%E4%B8%9A%E5%8C%96%EF%BC%9F/" data-title="BSP和Bloger的商业化？" data-source="张智勇" data-category="资讯" data-summary="\u3000最近关于BLOG商业化的讨论挺多的，其中一个话题是BSP（即blog托管商）赚钱还是Bloger（即blog的作者）赚钱？\n从现在的情况看，一些Bloger已经开始尝试赚钱了，比如许多Blog上都放着Google\u00a0Adsence，不过仔细想想，大概也就这样了，很少看见其他的商业化应用。\n" data-published="1116026670" data-date="2005-05-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-05-14T07:24:30+08:00">07:24</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/bsp%E5%92%8Cbloger%E7%9A%84%E5%95%86%E4%B8%9A%E5%8C%96%EF%BC%9F/" target="_blank" rel="noopener noreferrer nofollow">BSP和Bloger的商业化？</a></h2>
         <p class="item-summary">\u3000最近关于BLOG商业化的讨论挺多的，其中一个话题是BSP（即blog托管商）赚钱还是Bloger（即blog的作者）赚钱？\n从现在的情况看，一些Bloger已经开始尝试赚钱了，比如许多Blog上都放着Google\u00a0Adsence，不过仔细想想，大概也就这样了，很少看见其他的商业化应用。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-926/" data-title="freemind 出了0.80 RC3" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="没事上 Freemind 的主站看了看，发现又出了新的测试版本了，喜欢尝鲜的兄弟不妨试试。简单看了看，有些新东西，比起0.71稳定版来，多出的功能有： 多语言支持 支持插入注释（原先有过，但不稳定，在RC2中去掉了，Watercloud喜欢这个功能） 日程管理，定时提醒功能 支持 Jabber 远程共享与协作 支..." data-published="1116000000" data-date="2005-05-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-05-14T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-926/" target="_blank" rel="noopener noreferrer nofollow">freemind 出了0.80 RC3</a></h2>
         <p class="item-summary">没事上 Freemind 的主站看了看，发现又出了新的测试版本了，喜欢尝鲜的兄弟不妨试试。简单看了看，有些新东西，比起0.71稳定版来，多出的功能有： 多语言支持 支持插入注释（原先有过，但不稳定，在RC2中去掉了，Watercloud喜欢这个功能） 日程管理，定时提醒功能 支持 Jabber 远程共享与协作 支...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-931/" data-title="危机公关" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="本案例是从真实事件中延伸想开，案例的蓝本可以参见 XFOCUS 论坛。 XX科技是一家专业从事信息安全的企业，为了提升知名度，该公司建立了网站以及在线论坛，该公司员工开始在国内知名的信息安全论坛对网站进行宣传。 但由于该网站本身安全性并不完善，刚开始宣传，便有好事者称该网站在几秒钟内能够被找到严重安全漏洞，更有甚..." data-published="1116000000" data-date="2005-05-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-05-14T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-931/" target="_blank" rel="noopener noreferrer nofollow">危机公关</a></h2>
         <p class="item-summary">本案例是从真实事件中延伸想开，案例的蓝本可以参见 XFOCUS 论坛。 XX科技是一家专业从事信息安全的企业，为了提升知名度，该公司建立了网站以及在线论坛，该公司员工开始在国内知名的信息安全论坛对网站进行宣传。 但由于该网站本身安全性并不完善，刚开始宣传，便有好事者称该网站在几秒钟内能够被找到严重安全漏洞，更有甚...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

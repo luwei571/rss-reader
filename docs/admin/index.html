@@ -160,6 +160,43 @@ input::placeholder { color: #bdc1c6; }
 .wf-pill.err { background: #fce8e6; color: var(--red); }
 .wf-pill.warn { background: #fef7e0; color: #b06000; }
 .workflow-row a { margin-left: auto; }
+.health-list { display: grid; gap: 8px; margin-top: 12px; }
+.health-row {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px;
+  background: #fbfcfe; min-width: 0;
+}
+.health-row.is-failed { border-color: #f3c2bd; background: #fffafa; }
+.health-row.is-empty { border-color: #f3dfb5; background: #fffdf7; }
+.health-row.is-untested { border-color: var(--line-soft); background: #fafbfc; }
+.health-main { min-width: 0; flex: 1; }
+.health-name {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px;
+  font-size: 13.5px; font-weight: 600; color: var(--text);
+}
+.health-src-name { overflow-wrap: anywhere; }
+.health-cat {
+  font-size: 11.5px; font-weight: 400; color: var(--muted);
+  background: #f1f3f4; padding: 1px 6px; border-radius: 4px;
+}
+.health-pill {
+  display: inline-flex; align-items: center; height: 20px; padding: 0 7px;
+  border-radius: 99px; font-size: 11.5px; font-weight: 500;
+  background: #eef1f4; color: var(--muted); white-space: nowrap;
+}
+.health-pill.ok { background: #e6f4ea; color: var(--green); }
+.health-pill.failed { background: #fce8e6; color: var(--red); }
+.health-pill.empty { background: #fef7e0; color: #b06000; }
+.health-pill.untested { background: #eef1f4; color: var(--faint); }
+.health-meta { margin-top: 5px; font-size: 12px; color: var(--faint); line-height: 1.7; overflow-wrap: anywhere; }
+.health-meta b { color: var(--muted); font-weight: 500; }
+.health-error { margin-top: 5px; font-size: 12px; color: var(--red); line-height: 1.65; overflow-wrap: anywhere; }
+.health-history { display: inline-flex; flex-wrap: wrap; gap: 3px; margin-left: 4px; vertical-align: middle; }
+.health-dot { width: 7px; height: 7px; border-radius: 50%; background: #dadce0; display: inline-block; }
+.health-dot.ok { background: #34a853; }
+.health-dot.empty { background: #e8a33d; }
+.health-dot.failed { background: var(--red); }
+.health-empty { padding: 18px 4px; color: var(--faint); font-size: 13px; }
 @media (max-width: 720px) {
   .wrap { padding: 12px; }
   .card { padding: 16px; }
@@ -217,6 +254,19 @@ input::placeholder { color: #bdc1c6; }
     </div>
     <div id="usage-grid" class="usage-grid"></div>
     <p class="hint">公开仓库的 Actions 运行分钟数免费；缓存每仓库上限 10 GB；Actions 产物（Artifacts）免费账户 500 MB、默认 90 天过期。数据来自 GitHub REST API 实时查询，部分指标取决于 Token 权限（如 Pages、Traffic 需额外读取权限）。</p>
+  </section>
+
+  <section class="card" id="health-card" hidden>
+    <div class="card-head">
+      <h1>来源健康</h1>
+      <div class="row" style="margin-top:0">
+        <span id="health-status" class="status"></span>
+        <button id="btn-health-refresh" class="btn small" type="button">刷新</button>
+      </div>
+    </div>
+    <p class="hint">每次日常抓取会写入 <code>docs/data/source-health.json</code>：记录每个源最近一次的状态、最近成功时间、连续失败次数、解析条目数、新增条数与耗时。异常源优先排在上面；数据读取自仓库最新提交，未运行过抓取的源显示「未检测」。</p>
+    <div id="health-summary" class="usage-grid"></div>
+    <div id="health-list" class="health-list"></div>
   </section>
 
   <section class="card" id="backup-card" hidden>
@@ -282,7 +332,7 @@ input::placeholder { color: #bdc1c6; }
   var KEY = "rssReaderAdmin";
   var TOKEN_KEY = "rssReaderAdminToken";
   var NAME_RE = /^[A-Za-z0-9_.-]+$/;
-  var state = { owner: "luwei571", repo: "rss-reader", token: "", sha: null, config: null };
+  var state = { owner: "luwei571", repo: "rss-reader", token: "", sha: null, config: null, branch: "main" };
   function $(id) { return document.getElementById(id); }
 
   function setStatus(el, text, kind) {
@@ -533,6 +583,199 @@ input::placeholder { color: #bdc1c6; }
     var t = Date.parse(iso || "");
     if (isNaN(t)) return "";
     return new Date(t).toLocaleString("zh-CN", { hour12: false });
+  }
+
+  // ---------- 来源健康 ----------
+  function fmtDuration(ms) {
+    if (ms === null || ms === undefined || isNaN(ms)) return "—";
+    var v = Number(ms);
+    if (v < 1000) return Math.round(v) + " ms";
+    if (v < 60000) return (v / 1000).toFixed(v < 10000 ? 1 : 0) + " s";
+    return Math.floor(v / 60000) + " 分 " + Math.round((v % 60000) / 1000) + " 秒";
+  }
+
+  function healthStatusMeta(status) {
+    if (status === "ok") return { label: "正常", tone: "ok", rank: 3 };
+    if (status === "empty") return { label: "无条目", tone: "empty", rank: 1 };
+    if (status === "failed") return { label: "失败", tone: "failed", rank: 0 };
+    return { label: "未检测", tone: "untested", rank: 2 };
+  }
+
+  function renderHealth(data) {
+    var summary = $("health-summary");
+    var list = $("health-list");
+    summary.innerHTML = "";
+    list.innerHTML = "";
+    var sources = (data && data.sources && typeof data.sources === "object") ? data.sources : {};
+    var nameMap = {};
+    if (state.config && Array.isArray(state.config.sources)) {
+      state.config.sources.forEach(function (s) { if (s && s.name) nameMap[s.name] = s; });
+    }
+    var rows = Object.keys(sources).map(function (key) {
+      var item = Object.assign({}, sources[key] || {});
+      item._key = key;
+      return item;
+    });
+    if (!rows.length) {
+      var empty = document.createElement("div");
+      empty.className = "health-empty";
+      empty.textContent = "还没有来源健康数据。下一次 Daily RSS Digest 抓取完成后会自动出现。";
+      list.appendChild(empty);
+      return;
+    }
+    var counts = { ok: 0, empty: 0, failed: 0, untested: 0 };
+    rows.forEach(function (r) {
+      var st = healthStatusMeta(r.status).tone;
+      counts[st] = (counts[st] || 0) + 1;
+    });
+    rows.sort(function (a, b) {
+      var ra = healthStatusMeta(a.status).rank;
+      var rb = healthStatusMeta(b.status).rank;
+      if (ra !== rb) return ra - rb;
+      var fa = Number(a.consecutive_failures || 0);
+      var fb = Number(b.consecutive_failures || 0);
+      if (fa !== fb) return fb - fa;
+      return String(a.name || a._key).localeCompare(String(b.name || b._key), "zh-CN");
+    });
+    var last = (data && data.last_run) || {};
+    var total = rows.length;
+    var okCount = counts.ok;
+    summary.appendChild(usageTile(
+      "来源状态",
+      okCount + " / " + total + " 正常",
+      (counts.failed ? "失败 " + counts.failed + " 个" : "无失败") +
+        (counts.empty ? " · 无条目 " + counts.empty + " 个" : "") +
+        (counts.untested ? " · 未检测 " + counts.untested + " 个" : ""),
+      {
+        tone: counts.failed ? "err" : (counts.empty ? "warn" : "ok"),
+        bar: total ? okCount / total : 0,
+        barTone: counts.failed ? "err" : (counts.empty ? "warn" : "")
+      }
+    ));
+    summary.appendChild(usageTile(
+      "最近抓取",
+      last.date || "—",
+      last.finished_at ? "完成于 " + fmtDateTime(last.finished_at) + " · 耗时 " + fmtDuration(last.duration_ms) : "尚未产生运行记录",
+      {}
+    ));
+    summary.appendChild(usageTile(
+      "本次新增",
+      last.new_items !== undefined && last.new_items !== null ? String(last.new_items) + " 条" : "—",
+      "成功 " + (last.ok !== undefined ? last.ok : "—") + " · 失败 " + (last.failed !== undefined ? last.failed : "—") + " · 共 " + (last.total !== undefined ? last.total : total) + " 个源",
+      {}
+    ));
+    summary.appendChild(usageTile(
+      "连续失败提醒",
+      counts.failed ? counts.failed + " 个源" : "0 个源",
+      counts.failed ? "请查看下方失败原因" : (counts.empty ? "有来源抓取为空，建议检查源地址" : "所有来源最近一次抓取正常"),
+      { tone: counts.failed ? "err" : (counts.empty ? "warn" : "ok") }
+    ));
+
+    rows.forEach(function (item) {
+      var meta = healthStatusMeta(item.status);
+      var candidate = nameMap[item.name] || nameMap[item._key] || {};
+      var row = document.createElement("div");
+      row.className = "health-row is-" + meta.tone;
+
+      var main = document.createElement("div");
+      main.className = "health-main";
+      var head = document.createElement("div");
+      head.className = "health-name";
+      var pill = document.createElement("span");
+      pill.className = "health-pill " + meta.tone;
+      pill.textContent = meta.label;
+      head.appendChild(pill);
+      var name = document.createElement("span");
+      name.className = "health-src-name";
+      name.textContent = item.name || item._key || "未命名来源";
+      head.appendChild(name);
+      var category = item.category || candidate.category || "";
+      if (category) {
+        var cat = document.createElement("span");
+        cat.className = "health-cat";
+        cat.textContent = category;
+        head.appendChild(cat);
+      }
+      var fails = Number(item.consecutive_failures || 0);
+      if (fails > 0) {
+        var failTag = document.createElement("span");
+        failTag.className = "health-pill " + (item.status === "failed" ? "failed" : "empty");
+        failTag.textContent = "连续 " + fails + " 次异常";
+        head.appendChild(failTag);
+      }
+      main.appendChild(head);
+
+      var meta1 = document.createElement("div");
+      meta1.className = "health-meta";
+      var attempt = item.last_attempt_at ? fmtDateTime(item.last_attempt_at) : "尚未尝试";
+      var success = item.last_success_at ? fmtDateTime(item.last_success_at) : "尚未成功";
+      meta1.appendChild(document.createTextNode("最近尝试：" + attempt + " · 最近成功：" + success));
+      main.appendChild(meta1);
+
+      var meta2 = document.createElement("div");
+      meta2.className = "health-meta";
+      meta2.appendChild(document.createTextNode(
+        "解析 " + (item.entries !== undefined ? item.entries : "—") + " 条 · 新增 " +
+        (item.new_items !== undefined ? item.new_items : "—") + " 条 · 耗时 " +
+        fmtDuration(item.duration_ms)
+      ));
+      var hist = Array.isArray(item.history) ? item.history.slice(-14) : [];
+      if (hist.length) {
+        meta2.appendChild(document.createTextNode(" · 近期："));
+        var dots = document.createElement("span");
+        dots.className = "health-history";
+        hist.forEach(function (h) {
+          var d = document.createElement("span");
+          var hm = healthStatusMeta(h && h.status);
+          d.className = "health-dot " + hm.tone;
+          d.title = (h && h.date ? h.date + "：" : "") + hm.label +
+            (h && h.new !== undefined ? "，新增 " + h.new + " 条" : "");
+          dots.appendChild(d);
+        });
+        meta2.appendChild(dots);
+      }
+      main.appendChild(meta2);
+
+      if (item.error && (item.status === "failed" || item.status === "empty")) {
+        var err = document.createElement("div");
+        err.className = "health-error";
+        err.textContent = "原因：" + item.error;
+        main.appendChild(err);
+      }
+      row.appendChild(main);
+      list.appendChild(row);
+    });
+  }
+
+  async function loadHealth() {
+    var status = $("health-status");
+    var summary = $("health-summary");
+    var list = $("health-list");
+    var btn = $("btn-health-refresh");
+    if (!state.token || !state.owner || !state.repo) return;
+    btn.disabled = true;
+    setStatus(status, "正在读取来源健康…");
+    try {
+      var file = await api("GET", repoPath() + "/contents/docs/data/source-health.json?ref=" + encodeURIComponent(state.branch || "main"));
+      var data = JSON.parse(b64decode(file.content));
+      renderHealth(data);
+      var generated = data && data.generated_at ? fmtDateTime(data.generated_at) : "";
+      setStatus(status, generated ? "更新于 " + generated : "已读取", "ok");
+    } catch (err) {
+      summary.innerHTML = "";
+      list.innerHTML = "";
+      if (err && err.status === 404) {
+        var empty = document.createElement("div");
+        empty.className = "health-empty";
+        empty.textContent = "仓库里还没有 docs/data/source-health.json。跑一次 Daily RSS Digest 后会自动生成。";
+        list.appendChild(empty);
+        setStatus(status, "尚未生成来源健康数据", "");
+      } else {
+        setStatus(status, "读取来源健康失败：" + err.message + permHint(err.message), "err");
+      }
+    } finally {
+      btn.disabled = false;
+    }
   }
 
   function renderBackups(releases) {
@@ -924,12 +1167,15 @@ input::placeholder { color: #bdc1c6; }
       var file = await api("GET", repoPath() + "/contents/sources.json?ref=" + encodeURIComponent(repo.default_branch));
       var cfg = JSON.parse(b64decode(file.content));
       state.sha = file.sha;
+      state.branch = repo.default_branch || "main";
       renderEditor(cfg);
       setStatus(el, "已连接 " + me.login + " · " + repo.full_name + "（" + repo.default_branch + "）", "ok");
       $("usage-card").hidden = false;
+      $("health-card").hidden = false;
       $("backup-card").hidden = false;
       $("badge-card").hidden = false;
       loadUsage();
+      loadHealth();
       loadBackups();
       loadBadges();
     } catch (err) {
@@ -1125,6 +1371,7 @@ input::placeholder { color: #bdc1c6; }
     $("remember-token").checked = true;
     $("editor-card").hidden = true;
     $("usage-card").hidden = true;
+    $("health-card").hidden = true;
     $("backup-card").hidden = true;
     $("badge-card").hidden = true;
     setStatus($("auth-status"), "已清除本机保存的 Token", "ok");
@@ -1137,6 +1384,7 @@ input::placeholder { color: #bdc1c6; }
   });
   $("btn-save").addEventListener("click", saveAndRun);
   $("btn-usage").addEventListener("click", loadUsage);
+  $("btn-health-refresh").addEventListener("click", loadHealth);
   $("btn-backup-refresh").addEventListener("click", loadBackups);
   $("btn-backup-now").addEventListener("click", triggerMonthlyBackup);
   $("btn-badge-refresh").addEventListener("click", loadBadges);

@@ -7,9 +7,9 @@
 <title>2005年8月7日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年8月7日 周日</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年8月7日 周日</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E8%BF%98%E6%98%AF%E5%BE%88%E5%96%9C%E6%AC%A2%E7%99%BE%E5%BA%A6%E7%9A%84/" data-title="我还是很喜欢百度的" data-source="张智勇" data-category="资讯" data-summary="\u3000百度终于上市了，祝贺一下。\n很多人（包括我喜欢的几个Blogger）对百度抱有敌视态度，认为百度全靠MP3才有今天，至少我不这么认为。说实在话，就MP3搜索来说，我认为一搜比百度强多了，一搜的搜到的歌曲绝大多数可以正常下载，百度就差远了，所以我现在搜MP3的首选站是一搜。\n" data-published="1123428049" data-date="2005-08-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-07T23:20:49+08:00">23:20</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E8%BF%98%E6%98%AF%E5%BE%88%E5%96%9C%E6%AC%A2%E7%99%BE%E5%BA%A6%E7%9A%84/" target="_blank" rel="noopener noreferrer nofollow">我还是很喜欢百度的</a></h2>
         <p class="item-summary">\u3000百度终于上市了，祝贺一下。\n很多人（包括我喜欢的几个Blogger）对百度抱有敌视态度，认为百度全靠MP3才有今天，至少我不这么认为。说实在话，就MP3搜索来说，我认为一搜比百度强多了，一搜的搜到的歌曲绝大多数可以正常下载，百度就差远了，所以我现在搜MP3的首选站是一搜。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/web-2-0%E7%9A%84%E6%A0%B8%E5%BF%83%E6%98%AF%E7%94%A8%E6%88%B7%E5%8F%82%E4%B8%8E/" data-title="web 2.0的核心是用户参与" data-source="张智勇" data-category="资讯" data-summary="\u3000说得不好听一点，就是利用用户为自己打工；Blog、网摘、\n编辑不在也没关系，但也需要编辑，修正，垃圾信息泛滥。\n" data-published="1123369786" data-date="2005-08-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-07T07:09:46+08:00">07:09</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/web-2-0%E7%9A%84%E6%A0%B8%E5%BF%83%E6%98%AF%E7%94%A8%E6%88%B7%E5%8F%82%E4%B8%8E/" target="_blank" rel="noopener noreferrer nofollow">web 2.0的核心是用户参与</a></h2>
         <p class="item-summary">\u3000说得不好听一点，就是利用用户为自己打工；Blog、网摘、\n编辑不在也没关系，但也需要编辑，修正，垃圾信息泛滥。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B%E6%83%85/" data-title="接下来要做的事情" data-source="张智勇" data-category="资讯" data-summary="周日回去看奶奶，干妈；\n周一请紫荆山办事处的同事吃饭；\n周二请代洪亮吃饭；\n整理一些光盘带走（尤其是一些系统盘），其他一些学习光盘，例如英语的、管理的，一直都没看过，估计去北京也不能看；\n" data-published="1123369287" data-date="2005-08-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-07T07:01:27+08:00">07:01</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B%E6%83%85/" target="_blank" rel="noopener noreferrer nofollow">接下来要做的事情</a></h2>
         <p class="item-summary">周日回去看奶奶，干妈；\n周一请紫荆山办事处的同事吃饭；\n周二请代洪亮吃饭；\n整理一些光盘带走（尤其是一些系统盘），其他一些学习光盘，例如英语的、管理的，一直都没看过，估计去北京也不能看；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E9%80%83%E7%A6%BB/" data-title="逃离" data-source="张智勇" data-category="资讯" data-summary="\u3000如果没有意外，下周五左右去北京。\n接下来几天，要按照家人的安排，走亲访友，随他们折腾吧，反正也没几天了；真不知道老人家脑子都有些什么东西？还说要锅碗瓢盆都给送到北京去，看着折腾吧。\n" data-published="1123360029" data-date="2005-08-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-07T04:27:09+08:00">04:27</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%80%83%E7%A6%BB/" target="_blank" rel="noopener noreferrer nofollow">逃离</a></h2>
         <p class="item-summary">\u3000如果没有意外，下周五左右去北京。\n接下来几天，要按照家人的安排，走亲访友，随他们折腾吧，反正也没几天了；真不知道老人家脑子都有些什么东西？还说要锅碗瓢盆都给送到北京去，看着折腾吧。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1180/" data-title="财聚人散，财散人聚" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="平时我几乎不看电视，昨天电视里某个台放着蒙牛老大牛根生的专访，小鼻涕让我一起看，片中老牛说了一句：“财聚人散，财散人聚。”想起了高阳的《胡雪岩》，王跃文《龙票》中的祁子俊。 祁子俊本是巨富家中纨绔子弟，靠千万两银子养成了不拿钱当一回事的气魄；而胡雪岩却是布衣出身，敢在自己还是个钱庄小学徒手头拮据的时候，慷慨为王有..." data-published="1123344000" data-date="2005-08-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-07T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1180/" target="_blank" rel="noopener noreferrer nofollow">财聚人散，财散人聚</a></h2>
         <p class="item-summary">平时我几乎不看电视，昨天电视里某个台放着蒙牛老大牛根生的专访，小鼻涕让我一起看，片中老牛说了一句：“财聚人散，财散人聚。”想起了高阳的《胡雪岩》，王跃文《龙票》中的祁子俊。 祁子俊本是巨富家中纨绔子弟，靠千万两银子养成了不拿钱当一回事的气魄；而胡雪岩却是布衣出身，敢在自己还是个钱庄小学徒手头拮据的时候，慷慨为王有...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

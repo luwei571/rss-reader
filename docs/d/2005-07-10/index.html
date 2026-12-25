@@ -7,9 +7,9 @@
 <title>2005年7月10日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年7月10日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年7月10日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E9%BB%91%E9%A9%AC%E5%B8%AE%E5%B9%BF%E5%91%8A%E6%95%88%E6%9E%9C%E7%BB%9F%E8%AE%A1/" data-title="黑马帮广告效果统计" data-source="张智勇" data-category="资讯" data-summary="7月11日\n广告语“你买东西我买单，网上购物更省钱”，“免费送各大购物网站优惠券、礼品卡；在卓越、当当等几十个合作网站购物还有现金返利！\u00a0”\n显示240555\u00a0总点击354\u00a0有效点击146\n每点击费用0.15元\n" data-published="1121006894" data-date="2005-07-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-10T22:48:14+08:00">22:48</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%BB%91%E9%A9%AC%E5%B8%AE%E5%B9%BF%E5%91%8A%E6%95%88%E6%9E%9C%E7%BB%9F%E8%AE%A1/" target="_blank" rel="noopener noreferrer nofollow">黑马帮广告效果统计</a></h2>
         <p class="item-summary">7月11日\n广告语“你买东西我买单，网上购物更省钱”，“免费送各大购物网站优惠券、礼品卡；在卓越、当当等几十个合作网站购物还有现金返利！\u00a0”\n显示240555\u00a0总点击354\u00a0有效点击146\n每点击费用0.15元\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1052/" data-title="黑金道" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="花了三个多小时快读了小说《黑金道》，通篇讲的是通过黑白结合的斗争，仇杀、贿赂、色情、欺诈，让我觉得有意思的是： 1、其实是很简单没有悬念的一个故事（当然行文还能让人看下去），但书商的包装很夸张，什么“这是一本男人看的书，这是一本女人送给男人的最好礼物”、“一个贫穷落魄的蛊惑仔如何成长为一代巨商”、“Chinese..." data-published="1120924800" data-date="2005-07-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-10T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1052/" target="_blank" rel="noopener noreferrer nofollow">黑金道</a></h2>
         <p class="item-summary">花了三个多小时快读了小说《黑金道》，通篇讲的是通过黑白结合的斗争，仇杀、贿赂、色情、欺诈，让我觉得有意思的是： 1、其实是很简单没有悬念的一个故事（当然行文还能让人看下去），但书商的包装很夸张，什么“这是一本男人看的书，这是一本女人送给男人的最好礼物”、“一个贫穷落魄的蛊惑仔如何成长为一代巨商”、“Chinese...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1057/" data-title="龙票" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="书中主人公清末晋商祁子俊处事冷静大胆并善出奇，崛起于家门蒙难父兄惨死之际，游刃于官商兵匪之间，半是欲望趋使，半是身不由已。以一介布衣商人，走私鸦片、开假钱庄、同时为清军及太平军提供枪械、铸假币，并且扳倒过王爷重臣……可最终仍是人死家抄，政治经济学，政治毕竟搁在经济前边啊。 看王跃文和李跃森合著的《龙票》时，隐约地..." data-published="1120924800" data-date="2005-07-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-10T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1057/" target="_blank" rel="noopener noreferrer nofollow">龙票</a></h2>
         <p class="item-summary">书中主人公清末晋商祁子俊处事冷静大胆并善出奇，崛起于家门蒙难父兄惨死之际，游刃于官商兵匪之间，半是欲望趋使，半是身不由已。以一介布衣商人，走私鸦片、开假钱庄、同时为清军及太平军提供枪械、铸假币，并且扳倒过王爷重臣……可最终仍是人死家抄，政治经济学，政治毕竟搁在经济前边啊。 看王跃文和李跃森合著的《龙票》时，隐约地...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

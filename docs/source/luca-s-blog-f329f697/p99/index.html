@@ -7,9 +7,9 @@
 <title>第 99 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 99 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 99 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2535/" data-title="武汉：东湖大雾" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="3月25日，武汉东湖，雾很大，五米之外的东西，就基本看不清了。 3月25日，武汉东湖，雾很大，五米之外的东西，就基本看不清了。" data-published="1175097600" data-date="2007-03-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-29T00:00:00+08:00">2007-03-29 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2535/" target="_blank" rel="noopener noreferrer nofollow">武汉：东湖大雾</a></h2>
         <p class="item-summary">3月25日，武汉东湖，雾很大，五米之外的东西，就基本看不清了。 3月25日，武汉东湖，雾很大，五米之外的东西，就基本看不清了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2536/" data-title="武汉：樱花烂漫" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这回很巧，正赶上樱花盛开的季节，驱车路过东湖樱园时，扫了一眼，是挺美。昨天又到武汉大学里去走了走。" data-published="1175097600" data-date="2007-03-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-29T00:00:00+08:00">2007-03-29 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2536/" target="_blank" rel="noopener noreferrer nofollow">武汉：樱花烂漫</a></h2>
         <p class="item-summary">这回很巧，正赶上樱花盛开的季节，驱车路过东湖樱园时，扫了一眼，是挺美。昨天又到武汉大学里去走了走。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2530/" data-title="用google个性化主页当时间管理工具" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="很长时间以来，一直在各种时间管理、Todolist、GTD的软件之间徘徊，前阶段非常欣赏的一款软件是Outlook 2007，它非常灵活地将电子邮件、日程表、任务列表、便笺结合在一起，几乎不提高任何学习成本的情况下，大大提高了我的工作效率，但是，由于两个原因，我最终还是放弃它了： 1、Office 2007套件实..." data-published="1174924800" data-date="2007-03-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-27T00:00:00+08:00">2007-03-27 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2530/" target="_blank" rel="noopener noreferrer nofollow">用google个性化主页当时间管理工具</a></h2>
         <p class="item-summary">很长时间以来，一直在各种时间管理、Todolist、GTD的软件之间徘徊，前阶段非常欣赏的一款软件是Outlook 2007，它非常灵活地将电子邮件、日程表、任务列表、便笺结合在一起，几乎不提高任何学习成本的情况下，大大提高了我的工作效率，但是，由于两个原因，我最终还是放弃它了： 1、Office 2007套件实...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2526/" data-title="UUZONE失败分析（转载）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="UUZONE是我之前颇为关注的一家站点，现在它消失了。 这篇文章看上去是里面的一位技术人员的分析，虽然是管中窥豹，但却也值得创业中的朋友们思考，包括I170的朋友们（当然，wolf的方向好向一直很清晰😁） 。 原文见：http://www.uistudio.cn/blog/post/301.html 2007年春..." data-published="1174665600" data-date="2007-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-24T00:00:00+08:00">2007-03-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2526/" target="_blank" rel="noopener noreferrer nofollow">UUZONE失败分析（转载）</a></h2>
         <p class="item-summary">UUZONE是我之前颇为关注的一家站点，现在它消失了。 这篇文章看上去是里面的一位技术人员的分析，虽然是管中窥豹，但却也值得创业中的朋友们思考，包括I170的朋友们（当然，wolf的方向好向一直很清晰😁） 。 原文见：http://www.uistudio.cn/blog/post/301.html 2007年春...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2528/" data-title="X影音使用的一些小技巧" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1、切换播放内核 X影音是国内第一款真正双核的媒体播放器，能够允许用户自由选择采用MPC外挂解码器或是MPlayer来播放多媒体文件，这两种方式各有其优点，MPlayer强在占用资源小，速度快，而MPC强在只要有合适的外挂解码器，可能会获得更好的播放效果。 在选项卡中选择播放内核，就能够灵活定义哪类影片要优先用M..." data-published="1174665600" data-date="2007-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-24T00:00:00+08:00">2007-03-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2528/" target="_blank" rel="noopener noreferrer nofollow">X影音使用的一些小技巧</a></h2>
         <p class="item-summary">1、切换播放内核 X影音是国内第一款真正双核的媒体播放器，能够允许用户自由选择采用MPC外挂解码器或是MPlayer来播放多媒体文件，这两种方式各有其优点，MPlayer强在占用资源小，速度快，而MPC强在只要有合适的外挂解码器，可能会获得更好的播放效果。 在选项卡中选择播放内核，就能够灵活定义哪类影片要优先用M...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2524/" data-title="上海：HP的纸杯" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天中午，到HP去了一趟，看到他们的纸杯。 昨天中午，到HP去了一趟，看到他们的纸杯。" data-published="1174665600" data-date="2007-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-24T00:00:00+08:00">2007-03-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2524/" target="_blank" rel="noopener noreferrer nofollow">上海：HP的纸杯</a></h2>
         <p class="item-summary">昨天中午，到HP去了一趟，看到他们的纸杯。 昨天中午，到HP去了一趟，看到他们的纸杯。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2523/" data-title="上海：出门靠朋友" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="都说在家靠父母，出门靠朋友，果然不差。 今天到上海，有点事儿，打了几个电话之后，POOP解了俺一个燃眉之急，XY帮了我一个大忙，谢谢啦 🌷 有一帮好兄弟，真好。" data-published="1174665600" data-date="2007-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-24T00:00:00+08:00">2007-03-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2523/" target="_blank" rel="noopener noreferrer nofollow">上海：出门靠朋友</a></h2>
         <p class="item-summary">都说在家靠父母，出门靠朋友，果然不差。 今天到上海，有点事儿，打了几个电话之后，POOP解了俺一个燃眉之急，XY帮了我一个大忙，谢谢啦 🌷 有一帮好兄弟，真好。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2527/" data-title="用X影音，什么片都能看 :)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="用X影音，什么片都能看。这句广告词不错吧 😁 一、X影音2.2.3下载 http://ast.wulujia.com/xplayer/xplayer_setup.exe http://wap.chinaz.com/x/xplayer/xplayer_setup.exe http://www.xsf.com/fil..." data-published="1174665600" data-date="2007-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-24T00:00:00+08:00">2007-03-24 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2527/" target="_blank" rel="noopener noreferrer nofollow">用X影音，什么片都能看 :)</a></h2>
         <p class="item-summary">用X影音，什么片都能看。这句广告词不错吧 😁 一、X影音2.2.3下载 http://ast.wulujia.com/xplayer/xplayer_setup.exe http://wap.chinaz.com/x/xplayer/xplayer_setup.exe http://www.xsf.com/fil...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2518/" data-title="瞧QQ这安全做的……" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这回，对QQ的安全，可是不敢恭维到了极点：最近因为工作时间，经常出差。QQ号称有个贴心的功能，为了防止被人盗号，一旦QQ在异地登陆，就需要输入验证码…… 可是问题是：这验证码从此就没完没了……我回深圳快一周了，每次QQ登陆，都还跳出这烦心的对话框。 那天跟chair发了狠话，说要是隔天还得这么登陆，就一个月不用这..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">2007-03-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2518/" target="_blank" rel="noopener noreferrer nofollow">瞧QQ这安全做的……</a></h2>
         <p class="item-summary">这回，对QQ的安全，可是不敢恭维到了极点：最近因为工作时间，经常出差。QQ号称有个贴心的功能，为了防止被人盗号，一旦QQ在异地登陆，就需要输入验证码…… 可是问题是：这验证码从此就没完没了……我回深圳快一周了，每次QQ登陆，都还跳出这烦心的对话框。 那天跟chair发了狠话，说要是隔天还得这么登陆，就一个月不用这...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2520/" data-title="祝mrcool生日快乐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这小子才22岁，真是一个让人羡慕，尽可以随意折腾的年纪。 他到大成天下还不到一年，主要工作是销售，可是实际上售前、售后、服务都做，甚至X浏览器现在都是他在维护，扎扎实实地减轻了我极大的工作量。 这个生日本来该是和朋友们一起喝点小酒，疯一把的，不过，他下午和kuya一起，被发配到广州了，而且，晚上说不定得通宵达旦地..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">2007-03-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2520/" target="_blank" rel="noopener noreferrer nofollow">祝mrcool生日快乐</a></h2>
         <p class="item-summary">这小子才22岁，真是一个让人羡慕，尽可以随意折腾的年纪。 他到大成天下还不到一年，主要工作是销售，可是实际上售前、售后、服务都做，甚至X浏览器现在都是他在维护，扎扎实实地减轻了我极大的工作量。 这个生日本来该是和朋友们一起喝点小酒，疯一把的，不过，他下午和kuya一起，被发配到广州了，而且，晚上说不定得通宵达旦地...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2519/" data-title="用watchdog保证服务器程序运行稳定" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1、重新编译内核，加入watchdog Device Drivers -&gt; Character Devices -&gt; Watchdog Cards -&gt; [*] Watchdog Timer Support [ ] Disable watchdog shutdown on close --- Watchdog D..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">2007-03-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2519/" target="_blank" rel="noopener noreferrer nofollow">用watchdog保证服务器程序运行稳定</a></h2>
         <p class="item-summary">1、重新编译内核，加入watchdog Device Drivers -&gt; Character Devices -&gt; Watchdog Cards -&gt; [*] Watchdog Timer Support [ ] Disable watchdog shutdown on close --- Watchdog D...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2517/" data-title="昨晚的那些鸡翅那场酒" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="三天前，小鼻涕 曾经给我烤了回鸡翅，再拿star和xiaoxing两口子送我的那套酒杯，温点儿小酒，吃得俺浑身上下那叫一个舒坦。所以，催着她再给我做回鸡翅，恰好 昨天中午出门，见到一种八年的绍兴花雕，酒虫上来，马上给glacier打了个电话，约他晚上来对饮（star送的这套杯，最适合的，其实应该是两人无 事，闲坐..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">2007-03-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2517/" target="_blank" rel="noopener noreferrer nofollow">昨晚的那些鸡翅那场酒</a></h2>
         <p class="item-summary">三天前，小鼻涕 曾经给我烤了回鸡翅，再拿star和xiaoxing两口子送我的那套酒杯，温点儿小酒，吃得俺浑身上下那叫一个舒坦。所以，催着她再给我做回鸡翅，恰好 昨天中午出门，见到一种八年的绍兴花雕，酒虫上来，马上给glacier打了个电话，约他晚上来对饮（star送的这套杯，最适合的，其实应该是两人无 事，闲坐...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2514/" data-title="神秘礼物 :)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些时候，mrcool神秘兮兮地说要送公司一件礼物，我还寻思着，这小子不知在想啥怪主意呢，今儿答案出来了，就是这T恤（俺用手机拍的，不知咋整，给拍反了，呵，将就着看吧）。 多谢mrcool 😁 回头去东北的时候，给哈尔滨的兄弟们捎上 :)" data-published="1174233600" data-date="2007-03-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-19T00:00:00+08:00">2007-03-19 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2514/" target="_blank" rel="noopener noreferrer nofollow">神秘礼物 :)</a></h2>
         <p class="item-summary">前些时候，mrcool神秘兮兮地说要送公司一件礼物，我还寻思着，这小子不知在想啥怪主意呢，今儿答案出来了，就是这T恤（俺用手机拍的，不知咋整，给拍反了，呵，将就着看吧）。 多谢mrcool 😁 回头去东北的时候，给哈尔滨的兄弟们捎上 :)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2513/" data-title="规划中的公司新主页" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="查看全文" data-published="1174147200" data-date="2007-03-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-18T00:00:00+08:00">2007-03-18 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2513/" target="_blank" rel="noopener noreferrer nofollow">规划中的公司新主页</a></h2>
         <p class="item-summary">查看全文</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2510/" data-title="大成天下" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="公司刚换了个地方，这个招牌昨天才挂上的，前台的桌子都还没买呢，呵呵，当然，最让coolc牵挂的小前台，也还没招着 :)" data-published="1174060800" data-date="2007-03-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-17T00:00:00+08:00">2007-03-17 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2510/" target="_blank" rel="noopener noreferrer nofollow">大成天下</a></h2>
         <p class="item-summary">公司刚换了个地方，这个招牌昨天才挂上的，前台的桌子都还没买呢，呵呵，当然，最让coolc牵挂的小前台，也还没招着 :)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2508/" data-title="爸爸翻出来的篆刻稿" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="春节时回家，爸爸翻出这张发黄的印稿时，就勾起我的一些回忆……谢谢老爸有心。 爸爸妈妈从小给我比较宽松的环境，还是让我多学了不少东西。 不过，还是往后再慢慢回忆吧，我还是干活先 :)" data-published="1173974400" data-date="2007-03-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-16T00:00:00+08:00">2007-03-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2508/" target="_blank" rel="noopener noreferrer nofollow">爸爸翻出来的篆刻稿</a></h2>
         <p class="item-summary">春节时回家，爸爸翻出这张发黄的印稿时，就勾起我的一些回忆……谢谢老爸有心。 爸爸妈妈从小给我比较宽松的环境，还是让我多学了不少东西。 不过，还是往后再慢慢回忆吧，我还是干活先 :)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2509/" data-title="产品该怎么卖？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="凯文大叔今天下班前说了句很值得玩味的话：“产品是要人家掏钱……解决方案是给人家带来价值。” 听了这句话，有点豁然开朗的感觉，铁卷和超级巡警是非常好的产品，但怎样让产品真正体现出它的价值？还需要扎扎实实地： 1、了解用户的需求； 2、在用户需求基础上，为他们量身订做解决方案； 3、不仅仅呈现解决方案，并且告诉用户，..." data-published="1173974400" data-date="2007-03-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-16T00:00:00+08:00">2007-03-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2509/" target="_blank" rel="noopener noreferrer nofollow">产品该怎么卖？</a></h2>
         <p class="item-summary">凯文大叔今天下班前说了句很值得玩味的话：“产品是要人家掏钱……解决方案是给人家带来价值。” 听了这句话，有点豁然开朗的感觉，铁卷和超级巡警是非常好的产品，但怎样让产品真正体现出它的价值？还需要扎扎实实地： 1、了解用户的需求； 2、在用户需求基础上，为他们量身订做解决方案； 3、不仅仅呈现解决方案，并且告诉用户，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2507/" data-title="舍得舍得" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有舍才有得。 这些日子压力比较大，又在咀嚼这几句话，适当学会放掉一些东西，或许能有更大的产出。 今儿没空，过些天得闲，再好好分析分析吧。" data-published="1173974400" data-date="2007-03-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-16T00:00:00+08:00">2007-03-16 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2507/" target="_blank" rel="noopener noreferrer nofollow">舍得舍得</a></h2>
         <p class="item-summary">有舍才有得。 这些日子压力比较大，又在咀嚼这几句话，适当学会放掉一些东西，或许能有更大的产出。 今儿没空，过些天得闲，再好好分析分析吧。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2494/" data-title="向阳屯" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天长春大雪 （最近我好象有雪缘，上回去哈尔滨，赶上第一场大雪，年前上长春，又赶上一场大雪，差点逼我在南京歇一宿），中午出门时，一脚下去，雪能没了我的旅游鞋面 儿，估计这雪要下到晚上，估计明天不用上班了……但赶上今儿是元宵，本来寻思着晚上mrcool来的时候，一块去吃点好的，结果一场雪逼着他把票给改签 了，于是跟..." data-published="1172937600" data-date="2007-03-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-04T00:00:00+08:00">2007-03-04 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2494/" target="_blank" rel="noopener noreferrer nofollow">向阳屯</a></h2>
         <p class="item-summary">今天长春大雪 （最近我好象有雪缘，上回去哈尔滨，赶上第一场大雪，年前上长春，又赶上一场大雪，差点逼我在南京歇一宿），中午出门时，一脚下去，雪能没了我的旅游鞋面 儿，估计这雪要下到晚上，估计明天不用上班了……但赶上今儿是元宵，本来寻思着晚上mrcool来的时候，一块去吃点好的，结果一场雪逼着他把票给改签 了，于是跟...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2493/" data-title="鄙视一下Google中国工作人员的工作态度" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我一直认为，工作做得不好，有两种原因： 一是能力不行。当然，实际上我认为世界上没有能力不行的人，通过努力，都可以达到基本要求。但…… 二是态度不行，这种人，除非能让他改变他的对工作的判断，否则，我是一定不会让他们在我们的团队中工作的。 但，Google明显就有着不少态度不行的人，比如我今天收到的Google论坛的..." data-published="1172851200" data-date="2007-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-03T00:00:00+08:00">2007-03-03 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2493/" target="_blank" rel="noopener noreferrer nofollow">鄙视一下Google中国工作人员的工作态度</a></h2>
         <p class="item-summary">我一直认为，工作做得不好，有两种原因： 一是能力不行。当然，实际上我认为世界上没有能力不行的人，通过努力，都可以达到基本要求。但…… 二是态度不行，这种人，除非能让他改变他的对工作的判断，否则，我是一定不会让他们在我们的团队中工作的。 但，Google明显就有着不少态度不行的人，比如我今天收到的Google论坛的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

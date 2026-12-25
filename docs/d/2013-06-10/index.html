@@ -7,9 +7,9 @@
 <title>2013年6月10日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2013年6月10日 周一</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 13:17</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2013年6月10日 周一</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 13:17</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/19" data-title="Wnpmc v0.3.0 bulid 20130610 最新版下载" data-source="华立博客" data-category="资讯" data-summary="本文发布Wnpmc v0.3.0最新版本，介绍一款Windows下绿色免安装的集成开发环境，集成NGINX、PHP、MYSQL、ZEND及Memcached等组件，解压至D盘根目录即可运行。文中详细说明了通过菜单命令操作、绑定域名配置方法及注意事项，并列出各组件具体版本信息，同时提供夸克与百度网盘下载链接，附常见启动问题的解决方法及历史版本下载地址，方便开发者快速部署使用。" data-published="1370830980" data-date="2013-06-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2013-06-10T10:23:00+08:00">10:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/19" target="_blank" rel="noopener noreferrer nofollow">Wnpmc v0.3.0 bulid 20130610 最新版下载</a></h2>
         <p class="item-summary">本文发布Wnpmc v0.3.0最新版本，介绍一款Windows下绿色免安装的集成开发环境，集成NGINX、PHP、MYSQL、ZEND及Memcached等组件，解压至D盘根目录即可运行。文中详细说明了通过菜单命令操作、绑定域名配置方法及注意事项，并列出各组件具体版本信息，同时提供夸克与百度网盘下载链接，附常见启动问题的解决方法及历史版本下载地址，方便开发者快速部署使用。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2026年12月21日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,70 +91,132 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年12月21日 周一</h1>
-      <p class="content-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年12月21日 周一</h1>
+      <p class="content-sub" id="page-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/" data-title="有些时间，本来就是用来浪费的" data-source="愆伏" data-category="资讯" data-summary="书桌前的空白速写本与跃跃欲试的小机器人" data-published="1797862440" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T22:14:00+08:00">22:14</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/some-time-is-meant-to-be-wasted/" target="_blank" rel="noopener noreferrer nofollow">有些时间，本来就是用来浪费的</a></h2>
         <p class="item-summary">书桌前的空白速写本与跃跃欲试的小机器人</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/" data-title="一个不喜欢管理的人，开始研究管理" data-source="愆伏" data-category="资讯" data-summary="从杂乱交错的线头到有序运转的结构" data-published="1797861803" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T22:03:23+08:00">22:03</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/reluctant-manager-starts-studying-management/" target="_blank" rel="noopener noreferrer nofollow">一个不喜欢管理的人，开始研究管理</a></h2>
         <p class="item-summary">从杂乱交错的线头到有序运转的结构</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/" data-title="晚上去市里吃饭了" data-source="林子浩的日记本" data-category="资讯" data-summary="今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。" data-published="1797861224" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T21:53:44+08:00">21:53</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/" target="_blank" rel="noopener noreferrer nofollow">晚上去市里吃饭了</a></h2>
         <p class="item-summary">今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261221-095740/" data-title="再读人月神话的别样收获" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在 2026 年底再读《人月神话》，好像别有一番收获。" data-published="1797818260" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T09:57:40+08:00">09:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261221-095740/" target="_blank" rel="noopener noreferrer nofollow">再读人月神话的别样收获</a></h2>
         <p class="item-summary">在 2026 年底再读《人月神话》，好像别有一番收获。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261221-095538/" data-title="腾讯ima流量见顶产品形态老化" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="腾讯的 ima 的流量是不是差不多也见顶了？这种产品形态是不是也瞬间就“老了”？" data-published="1797818138" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T09:55:38+08:00">09:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261221-095538/" target="_blank" rel="noopener noreferrer nofollow">腾讯ima流量见顶产品形态老化</a></h2>
         <p class="item-summary">腾讯的 ima 的流量是不是差不多也见顶了？这种产品形态是不是也瞬间就“老了”？</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261221-095351/" data-title="程序与艺术皆是语言想多了解艺术" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="程序语言也是一种语言，艺术其实也是一种语言，有点想更多地了解艺术了。" data-published="1797818031" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T09:53:51+08:00">09:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261221-095351/" target="_blank" rel="noopener noreferrer nofollow">程序与艺术皆是语言想多了解艺术</a></h2>
         <p class="item-summary">程序语言也是一种语言，艺术其实也是一种语言，有点想更多地了解艺术了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>开源中国 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>开源中国</h1>
-      <p class="content-sub">共 5 条 · 分类：开发者</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">开源中国</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 分类：开发者</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.oschina.net/news/504547" data-title="🔥ApiGo 接口发布平台 v5.6.3 发布" data-source="开源中国" data-category="开发者" data-summary="ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。 可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。 支持数据脱敏、数据转换、数据加密、协..." data-published="1798170568" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">开源中国</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T11:49:28+08:00">2026-12-25 11:49</time>
         </div>
         <h2 class="item-title"><a href="https://www.oschina.net/news/504547" target="_blank" rel="noopener noreferrer nofollow">🔥ApiGo 接口发布平台 v5.6.3 发布</a></h2>
         <p class="item-summary">ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。 可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。 支持数据脱敏、数据转换、数据加密、协...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.oschina.net/news/504542" data-title="主数据平台1.9.0发布，专注解决单点登录和开放平台" data-source="开源中国" data-category="开发者" data-summary="MDP 主数据平台 V1.9.0 升级日志 更新周期：2026-11-23 ~ 2026-12-24，后端 20 次提交、前端 22 次提交、移动端 2 次提交 1. 新增统一事件机制与可切换的消息队列 在 mdp-base 下新增 md-event 模块组，业务代码只依赖 md-event-api 提供的 EventPublisher，不再直接调用 Spring 工具类发布事件 事件统一封装为带事件 ID..." data-published="1798163669" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">开源中国</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T09:54:29+08:00">2026-12-25 09:54</time>
         </div>
         <h2 class="item-title"><a href="https://www.oschina.net/news/504542" target="_blank" rel="noopener noreferrer nofollow">主数据平台1.9.0发布，专注解决单点登录和开放平台</a></h2>
         <p class="item-summary">MDP 主数据平台 V1.9.0 升级日志 更新周期：2026-11-23 ~ 2026-12-24，后端 20 次提交、前端 22 次提交、移动端 2 次提交 1. 新增统一事件机制与可切换的消息队列 在 mdp-base 下新增 md-event 模块组，业务代码只依赖 md-event-api 提供的 EventPublisher，不再直接调用 Spring 工具类发布事件 事件统一封装为带事件 ID...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.oschina.net/news/504541" data-title="AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段" data-source="开源中国" data-category="开发者" data-summary="2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式。 两年半来，我们的工..." data-published="1798163261" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">开源中国</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T09:47:41+08:00">2026-12-25 09:47</time>
         </div>
         <h2 class="item-title"><a href="https://www.oschina.net/news/504541" target="_blank" rel="noopener noreferrer nofollow">AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段</a></h2>
         <p class="item-summary">2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式。 两年半来，我们的工...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.oschina.net/news/504540" data-title="Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复" data-source="开源中国" data-category="开发者" data-summary="Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题。 新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对..." data-published="1798155034" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">开源中国</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T07:30:34+08:00">2026-12-25 07:30</time>
         </div>
         <h2 class="item-title"><a href="https://www.oschina.net/news/504540" target="_blank" rel="noopener noreferrer nofollow">Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复</a></h2>
         <p class="item-summary">Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题。 新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.oschina.net/news/504539" data-title="JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘" data-source="开源中国" data-category="开发者" data-summary="项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。分三大模块：JimuReport 主攻复杂报表与打印，JimuBI 专注数据大屏与仪表盘可视化，JimuChatBI 提供对话式智能数据分析。 AI 智能生成：..." data-published="1798122888" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">开源中国</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-24T22:34:48+08:00">2026-12-24 22:34</time>
         </div>
         <h2 class="item-title"><a href="https://www.oschina.net/news/504539" target="_blank" rel="noopener noreferrer nofollow">JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘</a></h2>
         <p class="item-summary">项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。分三大模块：JimuReport 主攻复杂报表与打印，JimuBI 专注数据大屏与仪表盘可视化，JimuChatBI 提供对话式智能数据分析。 AI 智能生成：...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

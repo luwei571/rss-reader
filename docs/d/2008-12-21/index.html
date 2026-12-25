@@ -7,9 +7,9 @@
 <title>2008年12月21日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,70 +91,132 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2008年12月21日 周日</h1>
-      <p class="content-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2008年12月21日 周日</h1>
+      <p class="content-sub" id="page-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-1fae7931/" data-title="libfetion短信通知与nagios整合" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="由于安装了nagios，就比较希望服务器出现状况的时候，我能够及时收到报警信息——飞信这时就是最好的选择了。 1、激活手机上的飞信 移动飞信下载地址：http://www.fetion.com.cn/，激活后，记住密码。 2、下载编译sendsms小程序 参见BLOG：http://blog.solrex.cn/..." data-published="1229864460" data-date="2008-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-12-21T21:01:00+08:00">21:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-1fae7931/" target="_blank" rel="noopener noreferrer nofollow">libfetion短信通知与nagios整合</a></h2>
         <p class="item-summary">由于安装了nagios，就比较希望服务器出现状况的时候，我能够及时收到报警信息——飞信这时就是最好的选择了。 1、激活手机上的飞信 移动飞信下载地址：http://www.fetion.com.cn/，激活后，记住密码。 2、下载编译sendsms小程序 参见BLOG：http://blog.solrex.cn/...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-84f6033b/" data-title="nagios监控系统安装(1)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="nagios http://www.nagios.org 完整的nagios中包含几个组成部分： 1、nagios软件本身，必须安装； 2、plugins，必须安装，是nagios用来监测远程主机运行状况的一系列小程序，安装后默认在/usr/local/nagios/libexec下； 3、npre，非必需，如果..." data-published="1229864400" data-date="2008-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-12-21T21:00:00+08:00">21:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-84f6033b/" target="_blank" rel="noopener noreferrer nofollow">nagios监控系统安装(1)</a></h2>
         <p class="item-summary">nagios http://www.nagios.org 完整的nagios中包含几个组成部分： 1、nagios软件本身，必须安装； 2、plugins，必须安装，是nagios用来监测远程主机运行状况的一系列小程序，安装后默认在/usr/local/nagios/libexec下； 3、npre，非必需，如果...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-b94edd54/" data-title="nagios监控系统安装(2)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="6、设置监控报警 需要调整的文件包括： /usr/local/nagios/etc/objects/contacts.cfg /usr/local/nagios/etc/objects/commands.cfg a./usr/local/nagios/etc/objects/contacts.cfg 这里面是联系..." data-published="1229864400" data-date="2008-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-12-21T21:00:00+08:00">21:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-b94edd54/" target="_blank" rel="noopener noreferrer nofollow">nagios监控系统安装(2)</a></h2>
         <p class="item-summary">6、设置监控报警 需要调整的文件包括： /usr/local/nagios/etc/objects/contacts.cfg /usr/local/nagios/etc/objects/commands.cfg a./usr/local/nagios/etc/objects/contacts.cfg 这里面是联系...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-08637bec3c68/" data-title="cacti监控系统安装" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="现在托管的服务器数量在增加，前段时间，已经不断出现各种由于系统管理水平不够，导致的服务器当机、系统不稳定等事件。 因此最近决定安装cacti和nagios这两套开源服务器监控的软件系统，对我们的服务器系统进行监控和报警。 cacti http://www.cacti.net/ 这里是精简的安装指南： http:/..." data-published="1229864340" data-date="2008-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-12-21T20:59:00+08:00">20:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-08637bec3c68/" target="_blank" rel="noopener noreferrer nofollow">cacti监控系统安装</a></h2>
         <p class="item-summary">现在托管的服务器数量在增加，前段时间，已经不断出现各种由于系统管理水平不够，导致的服务器当机、系统不稳定等事件。 因此最近决定安装cacti和nagios这两套开源服务器监控的软件系统，对我们的服务器系统进行监控和报警。 cacti http://www.cacti.net/ 这里是精简的安装指南： http:/...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-c6aba7ef/" data-title="WEB服务器配置(nginx+php+mysql)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="记录备忘，也供有需求的朋友参考，这篇主要是san@xfocus帮着配的:) 准备条件： apt-get install gcc libxml2-dev libmysql++-dev libpng12-dev autoconf libpcre3-dev make bzip2 libevent-dev patch –..." data-published="1229864220" data-date="2008-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-12-21T20:57:00+08:00">20:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-c6aba7ef/" target="_blank" rel="noopener noreferrer nofollow">WEB服务器配置(nginx+php+mysql)</a></h2>
         <p class="item-summary">记录备忘，也供有需求的朋友参考，这篇主要是san@xfocus帮着配的:) 准备条件： apt-get install gcc libxml2-dev libmysql++-dev libpng12-dev autoconf libpcre3-dev make bzip2 libevent-dev patch –...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-072843a9/" data-title="申音:给海归技术创业兄弟的九个忠告(zz)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="firewell推荐的一篇文章，很不错，存档多看几遍 :) 很长一段时间，我对国内IC设计产业的困境感到迷惑不解。 在这个产业里，聚集了中国最聪明的头脑（ 其中绝大多数是海归精英）。政府很舍得花钱支持，VC也很重视，有硅谷的成熟商业模式，又背靠全球最大的移动通信和消费电子市场。 但事实很悲哀，远在整个经济的冬天到..." data-published="1229824080" data-date="2008-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-12-21T09:48:00+08:00">09:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-072843a9/" target="_blank" rel="noopener noreferrer nofollow">申音:给海归技术创业兄弟的九个忠告(zz)</a></h2>
         <p class="item-summary">firewell推荐的一篇文章，很不错，存档多看几遍 :) 很长一段时间，我对国内IC设计产业的困境感到迷惑不解。 在这个产业里，聚集了中国最聪明的头脑（ 其中绝大多数是海归精英）。政府很舍得花钱支持，VC也很重视，有硅谷的成熟商业模式，又背靠全球最大的移动通信和消费电子市场。 但事实很悲哀，远在整个经济的冬天到...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

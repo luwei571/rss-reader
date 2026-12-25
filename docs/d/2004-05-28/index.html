@@ -7,9 +7,9 @@
 <title>2004年5月28日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年5月28日 周五</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年5月28日 周五</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%80%E5%91%A8%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E8%A6%81%E9%97%BB%E7%BB%BC%E8%BF%B0%EF%BC%885-17-5-23%EF%BC%89/" data-title="一周电子商务要闻综述（5.17-5.23）" data-source="张智勇" data-category="资讯" data-summary="\u3000上周取消买家信用限制掀起轩然大波，直接把大批卖家赶到竞争对手那里去了；这周又被中国移动取消了全国SP资质——易趣真是流年不利。\n而邵亦波先生也终于按捺不住出来说话了。关于SP，他的解释是“易趣是因为流量太少(一天仅30条)，而不是因为用户投诉或内容违禁而被取消SP资质。”关于取消信用限制，他的解释是此举为了吸引买家出价，保障卖家长久利益，而且举出例子说现在每天出价人数增加了3400人——不过这星期笔者一人就遇到10多个出价不买的人了，偶还是小打小闹小卖家小生意，真不知道那些大卖家是咋过的？\n" data-published="1085703314" data-date="2004-05-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-05-28T08:15:14+08:00">08:15</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%80%E5%91%A8%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E8%A6%81%E9%97%BB%E7%BB%BC%E8%BF%B0%EF%BC%885-17-5-23%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">一周电子商务要闻综述（5.17-5.23）</a></h2>
         <p class="item-summary">\u3000上周取消买家信用限制掀起轩然大波，直接把大批卖家赶到竞争对手那里去了；这周又被中国移动取消了全国SP资质——易趣真是流年不利。\n而邵亦波先生也终于按捺不住出来说话了。关于SP，他的解释是“易趣是因为流量太少(一天仅30条)，而不是因为用户投诉或内容违禁而被取消SP资质。”关于取消信用限制，他的解释是此举为了吸引买家出价，保障卖家长久利益，而且举出例子说现在每天出价人数增加了3400人——不过这星期笔者一人就遇到10多个出价不买的人了，偶还是小打小闹小卖家小生意，真不知道那些大卖家是咋过的？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

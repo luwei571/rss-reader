@@ -7,9 +7,9 @@
 <title>2025年12月2日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2025年12月2日 周二</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2025年12月2日 周二</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/ordinary/" data-title="普通" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近聊天时，一位出色的年轻人说：我觉得我很普通。Ta 有点难过。Ta 的理由是：身边的朋友都很厉害。Ta 总能看到自己不够好的地方，所以虽然常有人夸，自己并不信。 道理我不太会讲，就先讲自己的事。 多年前，我去安全公司绿盟上班，技术分享氛围很好。研究部的行家们比如 yuange、w3、小四等人经常将他们的心得详细..." data-published="1764685871" data-date="2025-12-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-12-02T22:31:11+08:00">22:31</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ordinary/" target="_blank" rel="noopener noreferrer nofollow">普通</a></h2>
         <p class="item-summary">最近聊天时，一位出色的年轻人说：我觉得我很普通。Ta 有点难过。Ta 的理由是：身边的朋友都很厉害。Ta 总能看到自己不够好的地方，所以虽然常有人夸，自己并不信。 道理我不太会讲，就先讲自己的事。 多年前，我去安全公司绿盟上班，技术分享氛围很好。研究部的行家们比如 yuange、w3、小四等人经常将他们的心得详细...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%BF%91%E6%9C%9F%E6%8C%81%E8%82%A1%E5%85%AC%E5%8F%B8%E6%89%93%E4%BA%A4%E9%81%93%E6%84%9F%E6%83%B3%E4%B9%8B%E7%BE%8E%E5%9B%A2%EF%BC%9A%E5%BD%93%E4%BB%8A%E6%9C%8D%E5%8A%A1%E6%9C%80%E5%B7%AE%E7%9A%84%E7%BD%91%E7%BB%9C%E5%B9%B3%E5%8F%B0/" data-title="近期持股公司打交道感想之美团：当今服务最差的网络平台" data-source="张智勇" data-category="资讯" data-summary="打算每过一段时间，记录一下持股公司的个体感受，虽然都是个人感受，但基本也能反映一些定性的东西。 本来是打算一篇文，逐个记录的，但涉及得太多（一共持有 10 多个公司），一下子写不完就一直搁着，所以决定看时间情况，想写多少写多少。 这次先说美团。 虽然美团一直在和阿里竞争，看着水火不容，实际上美团是最像阿里的公司，糟糕的是：像的是最差那个时候的阿里。也就是，表面上西装革履，道貌岸然，实际根子上已经烂透了。 即使到现在，说起淘宝和拼多多的竞争，人们对拼多多的认知也停留在：砍一刀、仅退款，没道德，等等。。觉得淘宝是被拼多多低价打败了，但我一直坚持认为，淘宝被拼多多超越，本质是服务太差了：价格低，用户会比价，价格差不多哪怕贵一点也会选服务好的；服务差，只要有得选，用户就会逃离。 现在如果要对致力于提升客户体验的公司进行排名，第一无疑是拼多多，不管「仅退款」引起多大的争议，但方向是很明确的，但在拼多多之前，第一是美团，「过期退」「自动退」现在人们觉得理所当然，但在美团之前，客户不自己退款企业是不会主动给你退的，过期没消费也是要客户认倒霉的。 早期的美团，我参与每日的管理晨会，一个很大的感受就是美团对服务的重视，有很多细节，我列举几个 对于客服部，美团最关注的指标是：万订单进线率（就是每1 万个订单，有多少客户打客服电话）。我本来一直下意识以为，不应该是好评率吗？但后来想这个太妙了，最好的服务…" data-published="1764681480" data-date="2025-12-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-12-02T21:18:00+08:00">21:18</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%BF%91%E6%9C%9F%E6%8C%81%E8%82%A1%E5%85%AC%E5%8F%B8%E6%89%93%E4%BA%A4%E9%81%93%E6%84%9F%E6%83%B3%E4%B9%8B%E7%BE%8E%E5%9B%A2%EF%BC%9A%E5%BD%93%E4%BB%8A%E6%9C%8D%E5%8A%A1%E6%9C%80%E5%B7%AE%E7%9A%84%E7%BD%91%E7%BB%9C%E5%B9%B3%E5%8F%B0/" target="_blank" rel="noopener noreferrer nofollow">近期持股公司打交道感想之美团：当今服务最差的网络平台</a></h2>
         <p class="item-summary">打算每过一段时间，记录一下持股公司的个体感受，虽然都是个人感受，但基本也能反映一些定性的东西。 本来是打算一篇文，逐个记录的，但涉及得太多（一共持有 10 多个公司），一下子写不完就一直搁着，所以决定看时间情况，想写多少写多少。 这次先说美团。 虽然美团一直在和阿里竞争，看着水火不容，实际上美团是最像阿里的公司，糟糕的是：像的是最差那个时候的阿里。也就是，表面上西装革履，道貌岸然，实际根子上已经烂透了。 即使到现在，说起淘宝和拼多多的竞争，人们对拼多多的认知也停留在：砍一刀、仅退款，没道德，等等。。觉得淘宝是被拼多多低价打败了，但我一直坚持认为，淘宝被拼多多超越，本质是服务太差了：价格低，用户会比价，价格差不多哪怕贵一点也会选服务好的；服务差，只要有得选，用户就会逃离。 现在如果要对致力于提升客户体验的公司进行排名，第一无疑是拼多多，不管「仅退款」引起多大的争议，但方向是很明确的，但在拼多多之前，第一是美团，「过期退」「自动退」现在人们觉得理所当然，但在美团之前，客户不自己退款企业是不会主动给你退的，过期没消费也是要客户认倒霉的。 早期的美团，我参与每日的管理晨会，一个很大的感受就是美团对服务的重视，有很多细节，我列举几个 对于客服部，美团最关注的指标是：万订单进线率（就是每1 万个订单，有多少客户打客服电话）。我本来一直下意识以为，不应该是好评率吗？但后来想这个太妙了，最好的服务…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

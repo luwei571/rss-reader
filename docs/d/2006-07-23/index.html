@@ -7,9 +7,9 @@
 <title>2006年7月23日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年7月23日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年7月23日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1944/" data-title="少说多做" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在周鸿一的Blog中有一篇提到：在我的观察中，有两类人创业不容易成功，一类人是技术人员，一类人是文人。他们共同的弱点是不容易听进别人的忠告和建议，倒反是老想批评别人。如果你立志做一个评论家你可以这么做，但是要想自己创业，实际上这种批评不产生更多的价值。作为创业者，你更需要研究这些企业的成败，从中汲取营养。有一天做..." data-published="1153584000" data-date="2006-07-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1944/" target="_blank" rel="noopener noreferrer nofollow">少说多做</a></h2>
         <p class="item-summary">在周鸿一的Blog中有一篇提到：在我的观察中，有两类人创业不容易成功，一类人是技术人员，一类人是文人。他们共同的弱点是不容易听进别人的忠告和建议，倒反是老想批评别人。如果你立志做一个评论家你可以这么做，但是要想自己创业，实际上这种批评不产生更多的价值。作为创业者，你更需要研究这些企业的成败，从中汲取营养。有一天做...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1945/" data-title="黄带" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近四周，每周日下午2:00-4:00高强度的跆拳道训练，加上我们每天晚上压腿跳绳俯卧撑仰卧起坐这些体能锻炼，今天下午考段位，大家都顺利通过拿到黄带了，牛逼的glacier居然在带病状态下还比我们做得都棒，直接跳级到高级黄带。我们商量着今晚锻炼的时候，趁他病没好，群殴之，打输了高级黄带俺们轮流扎。 身体是本钱，大..." data-published="1153584000" data-date="2006-07-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1945/" target="_blank" rel="noopener noreferrer nofollow">黄带</a></h2>
         <p class="item-summary">最近四周，每周日下午2:00-4:00高强度的跆拳道训练，加上我们每天晚上压腿跳绳俯卧撑仰卧起坐这些体能锻炼，今天下午考段位，大家都顺利通过拿到黄带了，牛逼的glacier居然在带病状态下还比我们做得都棒，直接跳级到高级黄带。我们商量着今晚锻炼的时候，趁他病没好，群殴之，打输了高级黄带俺们轮流扎。 身体是本钱，大...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

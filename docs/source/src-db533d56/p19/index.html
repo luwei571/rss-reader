@@ -7,9 +7,9 @@
 <title>第 19 页 · 张智勇 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>张智勇</h1>
-      <p class="content-sub">共 1155 条 · 分类：资讯 · 第 19 / 58 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">张智勇</h1>
+      <p class="content-sub" id="page-sub">共 1155 条 · 分类：资讯 · 第 19 / 58 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%9C%9F%E5%8C%85%E5%AD%90%E4%BA%86%EF%BC%88%E9%99%84%E7%BD%91%E5%8D%9A%E4%BC%9A%E7%BE%8E%E5%A5%B3%E7%85%A7%E7%89%87%EF%BC%89/" data-title="已经不是土包子了（附网博会美女照片）" data-source="张智勇" data-category="资讯" data-summary="\u3000去年刚到北京，没几个月赶上网博会，看到好多美女，大开眼界，在里面兜了大半天，直到快清场，才拿着好大一堆赠品，恋恋不舍走人；\n转眼一年过去，网博会又开了，非常期待，中午吃了饭就去，到那一看，还是那么多美女，但看着完全没感觉了；熙熙攘攘的人群，都背着赠送的纸袋子，也完全没兴趣排队领赠品；稍微转了一圈，就轻轻的我走了，正如我轻轻得来，我轻轻的招手，不带走一件赠品。\n" data-published="1162056428" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T01:27:08+08:00">2006-10-29 01:27</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%9C%9F%E5%8C%85%E5%AD%90%E4%BA%86%EF%BC%88%E9%99%84%E7%BD%91%E5%8D%9A%E4%BC%9A%E7%BE%8E%E5%A5%B3%E7%85%A7%E7%89%87%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">已经不是土包子了（附网博会美女照片）</a></h2>
         <p class="item-summary">\u3000去年刚到北京，没几个月赶上网博会，看到好多美女，大开眼界，在里面兜了大半天，直到快清场，才拿着好大一堆赠品，恋恋不舍走人；\n转眼一年过去，网博会又开了，非常期待，中午吃了饭就去，到那一看，还是那么多美女，但看着完全没感觉了；熙熙攘攘的人群，都背着赠送的纸袋子，也完全没兴趣排队领赠品；稍微转了一圈，就轻轻的我走了，正如我轻轻得来，我轻轻的招手，不带走一件赠品。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E5%AF%B9%E5%A4%9A%E6%99%AE%E8%BE%BE%E7%9A%84%E6%8B%8D%E7%85%A7%E5%8A%9F%E8%83%BD%E6%97%A0%E8%AF%9D%E5%8F%AF%E8%AF%B4/" data-title="我对多普达的拍照功能无话可说" data-source="张智勇" data-category="资讯" data-summary="\u3000笔记本丢了我很难过（那可是IBM\u00a0T43啊，高分带指纹、蓝牙的），唯一值得庆幸的是：手机也一起丢了，这样我就有充分的理由换个新手机了\u00a0[confused]\u00a0我查了一些资料，决定从诺基亚和多普达的智能手机中选择一款，诺基亚看好了N70，多普达看好了830或者838；本来TERO\u00a0650的外观让我一见钟情，可惜查了资料说palm的系统日落西山，不像塞班和WM如日中天；N70我觉得它太俗气了，838我觉得它太费劲了，多个小键盘不见得有什么意义，所以最后选择了830，准确地说是810pro，也就是港行的830。\n" data-published="1162055544" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T01:12:24+08:00">2006-10-29 01:12</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E5%AF%B9%E5%A4%9A%E6%99%AE%E8%BE%BE%E7%9A%84%E6%8B%8D%E7%85%A7%E5%8A%9F%E8%83%BD%E6%97%A0%E8%AF%9D%E5%8F%AF%E8%AF%B4/" target="_blank" rel="noopener noreferrer nofollow">我对多普达的拍照功能无话可说</a></h2>
         <p class="item-summary">\u3000笔记本丢了我很难过（那可是IBM\u00a0T43啊，高分带指纹、蓝牙的），唯一值得庆幸的是：手机也一起丢了，这样我就有充分的理由换个新手机了\u00a0[confused]\u00a0我查了一些资料，决定从诺基亚和多普达的智能手机中选择一款，诺基亚看好了N70，多普达看好了830或者838；本来TERO\u00a0650的外观让我一见钟情，可惜查了资料说palm的系统日落西山，不像塞班和WM如日中天；N70我觉得它太俗气了，838我觉得它太费劲了，多个小键盘不见得有什么意义，所以最后选择了830，准确地说是810pro，也就是港行的830。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%93%88%E5%93%88%EF%BC%8C%E7%94%A8%E4%B8%8A%E6%97%A0%E7%BA%BF%E8%B7%AF%E7%94%B1%E5%99%A8%E4%BA%86/" data-title="哈哈，用上无线路由器了" data-source="张智勇" data-category="资讯" data-summary="\u3000现在家里三台电脑，之前一直都是让其中一台电脑拨号，另外两台通过这台上，很麻烦；现在终于鸟枪换炮，不用拨号了；\n可惜本本丢了，否则就可以躺在床上冲浪了。\n" data-published="1161902302" data-date="2006-10-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-27T06:38:22+08:00">2006-10-27 06:38</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%93%88%E5%93%88%EF%BC%8C%E7%94%A8%E4%B8%8A%E6%97%A0%E7%BA%BF%E8%B7%AF%E7%94%B1%E5%99%A8%E4%BA%86/" target="_blank" rel="noopener noreferrer nofollow">哈哈，用上无线路由器了</a></h2>
         <p class="item-summary">\u3000现在家里三台电脑，之前一直都是让其中一台电脑拨号，另外两台通过这台上，很麻烦；现在终于鸟枪换炮，不用拨号了；\n可惜本本丢了，否则就可以躺在床上冲浪了。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%BF%AB%E4%B9%90%E8%B4%AD%EF%BC%8C%E9%9B%85%E8%B4%AD%E4%B9%90%EF%BC%8C%E6%8E%A2%E4%B8%80%E8%84%9A%EF%BC%8C%E7%95%99%E4%B8%80%E6%89%8B%EF%BC%8C%E7%9C%8B%E4%B8%8D%E6%87%82/" data-title="快乐购，雅购乐，探一脚，留一手，看不懂" data-source="张智勇" data-category="资讯" data-summary="\u3000当当、卓越这边杀得难分难解，有些狡猾的家伙坐山观虎斗，不参与、不焦急、不放弃，探一脚、留一手、看不懂…\u00a0…\n我说的是湖南卫视和阿里巴巴们。\n湖南卫视的快乐购其实推出来有段时间了，其实说“推出来”不太妥当，因为只看见它“出来”，没看见它“推”；我知道这个网站是听张翮说的，他回长沙的时候曾经有意加盟快乐购；在此之前，当当网前新顾客经理李坤已经加盟，据说担任湖南卫视网络部副部长，恭喜！此外，我QQ上还有一个朋友（惭愧，忘记哪位了）说过他也在快乐购；储备了大量人才，依托湖南卫视的强大品牌，一点风声没有，实在令人惊诧；另外我也不明白他们干嘛用“happigo.com”这样烂的域名？\n" data-published="1161730385" data-date="2006-10-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-25T06:53:05+08:00">2006-10-25 06:53</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%BF%AB%E4%B9%90%E8%B4%AD%EF%BC%8C%E9%9B%85%E8%B4%AD%E4%B9%90%EF%BC%8C%E6%8E%A2%E4%B8%80%E8%84%9A%EF%BC%8C%E7%95%99%E4%B8%80%E6%89%8B%EF%BC%8C%E7%9C%8B%E4%B8%8D%E6%87%82/" target="_blank" rel="noopener noreferrer nofollow">快乐购，雅购乐，探一脚，留一手，看不懂</a></h2>
         <p class="item-summary">\u3000当当、卓越这边杀得难分难解，有些狡猾的家伙坐山观虎斗，不参与、不焦急、不放弃，探一脚、留一手、看不懂…\u00a0…\n我说的是湖南卫视和阿里巴巴们。\n湖南卫视的快乐购其实推出来有段时间了，其实说“推出来”不太妥当，因为只看见它“出来”，没看见它“推”；我知道这个网站是听张翮说的，他回长沙的时候曾经有意加盟快乐购；在此之前，当当网前新顾客经理李坤已经加盟，据说担任湖南卫视网络部副部长，恭喜！此外，我QQ上还有一个朋友（惭愧，忘记哪位了）说过他也在快乐购；储备了大量人才，依托湖南卫视的强大品牌，一点风声没有，实在令人惊诧；另外我也不明白他们干嘛用“happigo.com”这样烂的域名？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%AA%E4%BA%BA%E4%B8%8D%E7%9C%8B%E5%A5%BD%E6%8D%A2%E7%89%A9%E7%BD%91/" data-title="个人不看好换物网" data-source="张智勇" data-category="资讯" data-summary="\u3000首先恭喜利利、娟娟新婚大吉；\n庆祝晚宴的时候，说起一百万、爱墙、社区中国、换物网…\u00a0…\n社区中国这个点子，很久很久前我就和娟娟讨论过（我们的点子是社区录，受校友录的启发。还打算做个战友录，不过那个麻烦更大），还专门注册个“shequlu.com”（此域名出售）打算做，不过感觉这玩意投资会比较大，所以就无限期拖延下来了；可见站着说话确实不腰疼。\n" data-published="1161726608" data-date="2006-10-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-25T05:50:08+08:00">2006-10-25 05:50</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%AA%E4%BA%BA%E4%B8%8D%E7%9C%8B%E5%A5%BD%E6%8D%A2%E7%89%A9%E7%BD%91/" target="_blank" rel="noopener noreferrer nofollow">个人不看好换物网</a></h2>
         <p class="item-summary">\u3000首先恭喜利利、娟娟新婚大吉；\n庆祝晚宴的时候，说起一百万、爱墙、社区中国、换物网…\u00a0…\n社区中国这个点子，很久很久前我就和娟娟讨论过（我们的点子是社区录，受校友录的启发。还打算做个战友录，不过那个麻烦更大），还专门注册个“shequlu.com”（此域名出售）打算做，不过感觉这玩意投资会比较大，所以就无限期拖延下来了；可见站着说话确实不腰疼。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%B4%B5%E5%9C%88%E7%9C%9F%E4%B9%B1/" data-title="贵圈真乱" data-source="张智勇" data-category="资讯" data-summary="\u3000这边说高燃乱花钱被清理出局，现在80后还剩下戴志康、李想、黄一孟；\n那边说百度CTO刘建国辞职，我前些日子跟当当网的搜索Team要一份数据，突然发现邮件列表里面有个“刘建国”，把我吓了一大、大、大跳，去查了一下通讯录，发现他的职位是“高级搜索工程师”，同名？也太巧合了！\n" data-published="1161725643" data-date="2006-10-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-25T05:34:03+08:00">2006-10-25 05:34</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%B4%B5%E5%9C%88%E7%9C%9F%E4%B9%B1/" target="_blank" rel="noopener noreferrer nofollow">贵圈真乱</a></h2>
         <p class="item-summary">\u3000这边说高燃乱花钱被清理出局，现在80后还剩下戴志康、李想、黄一孟；\n那边说百度CTO刘建国辞职，我前些日子跟当当网的搜索Team要一份数据，突然发现邮件列表里面有个“刘建国”，把我吓了一大、大、大跳，去查了一下通讯录，发现他的职位是“高级搜索工程师”，同名？也太巧合了！\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%AE%BD%E5%88%BA%EF%BC%9A%E7%BD%91%E7%AB%99%E5%A4%87%E6%A1%88%E5%B1%85%E7%84%B6%E6%88%90%E4%B8%BA%E9%9D%9E%E6%B3%95%E7%BD%91%E7%AB%99%E7%9A%84%E5%B8%AE%E5%87%B6/" data-title="讽刺：网站备案居然成为非法网站的帮凶" data-source="张智勇" data-category="资讯" data-summary="\u3000在我看来，网站备案的初衷大概是要打击非法网站，不过现在看来，在更大程度上，他已经沦落为非法网站的帮凶了；\n已经无数次看到非法网站在Buyren和我参与的一些QQ群滥发广告，而且他们总是说“本站已经通过国家备案，备案号XXXX，请放心购物”；\n" data-published="1161176315" data-date="2006-10-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-18T20:58:35+08:00">2006-10-18 20:58</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%AE%BD%E5%88%BA%EF%BC%9A%E7%BD%91%E7%AB%99%E5%A4%87%E6%A1%88%E5%B1%85%E7%84%B6%E6%88%90%E4%B8%BA%E9%9D%9E%E6%B3%95%E7%BD%91%E7%AB%99%E7%9A%84%E5%B8%AE%E5%87%B6/" target="_blank" rel="noopener noreferrer nofollow">讽刺：网站备案居然成为非法网站的帮凶</a></h2>
         <p class="item-summary">\u3000在我看来，网站备案的初衷大概是要打击非法网站，不过现在看来，在更大程度上，他已经沦落为非法网站的帮凶了；\n已经无数次看到非法网站在Buyren和我参与的一些QQ群滥发广告，而且他们总是说“本站已经通过国家备案，备案号XXXX，请放心购物”；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%A5%BF%E6%B1%9F%E6%9C%88%E4%BA%8C%E9%A6%96/" data-title="西江月二首" data-source="张智勇" data-category="资讯" data-summary="今年国庆回家，运气实在不好，丢了手机和电脑，不知谁捡去了；\n丫和吃了水饺，吐个天荒地老，卧室门口小声问：有口热水喝鸟？\u00a0最近状态不好，诗词写得很孬，记得以前在学校，号称普希金鸟！\n公司生活无聊，每天忙着做表，以后请叫我表哥，tulip就是表嫂！\n" data-published="1160392339" data-date="2006-10-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-09T19:12:19+08:00">2006-10-09 19:12</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%A5%BF%E6%B1%9F%E6%9C%88%E4%BA%8C%E9%A6%96/" target="_blank" rel="noopener noreferrer nofollow">西江月二首</a></h2>
         <p class="item-summary">今年国庆回家，运气实在不好，丢了手机和电脑，不知谁捡去了；\n丫和吃了水饺，吐个天荒地老，卧室门口小声问：有口热水喝鸟？\u00a0最近状态不好，诗词写得很孬，记得以前在学校，号称普希金鸟！\n公司生活无聊，每天忙着做表，以后请叫我表哥，tulip就是表嫂！\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%93%AC%E8%8E%B1%E7%9A%84%E5%A9%9A%E4%BF%97/" data-title="蓬莱的婚俗" data-source="张智勇" data-category="资讯" data-summary="网络真奇妙，居然不小心被我搜到这篇文章，而且作者的名字居然是我！不过实际上是我姐姐写的，估计是大学用来交作业的吧？可见我当初的专业有多无聊，呵呵；\n只是不知道怎么这篇文章被发到网络上来了？\n" data-published="1158925349" data-date="2006-09-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-22T19:42:29+08:00">2006-09-22 19:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%93%AC%E8%8E%B1%E7%9A%84%E5%A9%9A%E4%BF%97/" target="_blank" rel="noopener noreferrer nofollow">蓬莱的婚俗</a></h2>
         <p class="item-summary">网络真奇妙，居然不小心被我搜到这篇文章，而且作者的名字居然是我！不过实际上是我姐姐写的，估计是大学用来交作业的吧？可见我当初的专业有多无聊，呵呵；\n只是不知道怎么这篇文章被发到网络上来了？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%BF%99%E4%B8%AA%E6%97%A0%E8%81%8A%E7%9A%84%E7%94%B7%E4%BA%BA/" data-title="这个无聊的男人" data-source="张智勇" data-category="资讯" data-summary="张曼玉化身\u00a0说:\n我的好友向我推荐了一个诚信的白领社交圈,看到那里的朋友都是用真实的姓名、资料和照片，真有种世外桃源的感觉啊！另外还惊喜的发现这里大多是高素质的人群：海外华人、企业家、各界精英、白领俪人、留学生……\u00a0我们都渴望多结识一些对自己事业和生活有帮助的朋友，难道不是吗？直接点击或复制链接加入我的圈子：mypengyou.com/herry\n" data-published="1158919182" data-date="2006-09-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-22T17:59:42+08:00">2006-09-22 17:59</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%BF%99%E4%B8%AA%E6%97%A0%E8%81%8A%E7%9A%84%E7%94%B7%E4%BA%BA/" target="_blank" rel="noopener noreferrer nofollow">这个无聊的男人</a></h2>
         <p class="item-summary">张曼玉化身\u00a0说:\n我的好友向我推荐了一个诚信的白领社交圈,看到那里的朋友都是用真实的姓名、资料和照片，真有种世外桃源的感觉啊！另外还惊喜的发现这里大多是高素质的人群：海外华人、企业家、各界精英、白领俪人、留学生……\u00a0我们都渴望多结识一些对自己事业和生活有帮助的朋友，难道不是吗？直接点击或复制链接加入我的圈子：mypengyou.com/herry\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%BF%99%E4%B8%A4%E4%B8%AA%E6%97%A0%E8%81%8A%E5%A5%B3%E4%BA%BA/" data-title="这两个无聊女人" data-source="张智勇" data-category="资讯" data-summary="阿玛兰塔\u00a008:52:58\n话说几个月前，我买它那会儿，心想照我这么念旧的人，一个用上四五年，3000块不算贵了，于是把它买回了家。岂料人算不如天算，它最终没有在我手中寿终正寝。就在昨晚，大约18：30时，我在轻轨赤峰路站下面买糖炒栗子时，它被一只黑手掏钱，从此，我与它分道扬镳，成了陌路……\n是的，它是我心爱的手机。\n" data-published="1158852129" data-date="2006-09-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-21T23:22:09+08:00">2006-09-21 23:22</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%BF%99%E4%B8%A4%E4%B8%AA%E6%97%A0%E8%81%8A%E5%A5%B3%E4%BA%BA/" target="_blank" rel="noopener noreferrer nofollow">这两个无聊女人</a></h2>
         <p class="item-summary">阿玛兰塔\u00a008:52:58\n话说几个月前，我买它那会儿，心想照我这么念旧的人，一个用上四五年，3000块不算贵了，于是把它买回了家。岂料人算不如天算，它最终没有在我手中寿终正寝。就在昨晚，大约18：30时，我在轻轨赤峰路站下面买糖炒栗子时，它被一只黑手掏钱，从此，我与它分道扬镳，成了陌路……\n是的，它是我心爱的手机。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/buyren%E7%BD%91%E4%B8%8A%E8%B4%AD%E7%89%A9%E8%AE%BA%E5%9D%9B%E5%AE%A3%E5%B8%83%E6%B0%B8%E4%B9%85%E5%B0%81%E6%9D%80yeepay%E6%98%93%E5%AE%9D/" data-title="BuyRen网上购物论坛宣布永久封杀YeePay易宝" data-source="张智勇" data-category="资讯" data-summary="\u3000我自然不会在乎那1000元广告费，但一个大小也算有点名气的电子商务公司，起码的信誉都做不到，让我觉得有点不耻。\n所谓永久封杀，包括：\n1、在论坛永久屏蔽“yeepay.com”这个网址；\n2、永远不再与YeePay进行任何合作。\n" data-published="1158340911" data-date="2006-09-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-09-16T01:21:51+08:00">2006-09-16 01:21</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/buyren%E7%BD%91%E4%B8%8A%E8%B4%AD%E7%89%A9%E8%AE%BA%E5%9D%9B%E5%AE%A3%E5%B8%83%E6%B0%B8%E4%B9%85%E5%B0%81%E6%9D%80yeepay%E6%98%93%E5%AE%9D/" target="_blank" rel="noopener noreferrer nofollow">BuyRen网上购物论坛宣布永久封杀YeePay易宝</a></h2>
         <p class="item-summary">\u3000我自然不会在乎那1000元广告费，但一个大小也算有点名气的电子商务公司，起码的信誉都做不到，让我觉得有点不耻。\n所谓永久封杀，包括：\n1、在论坛永久屏蔽“yeepay.com”这个网址；\n2、永远不再与YeePay进行任何合作。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/30%E5%AE%B6b2c%E7%BD%91%E7%AB%99%E5%85%B1%E5%BA%86buyren%E7%BD%91%E4%B8%8A%E8%B4%AD%E7%89%A9%E8%AE%BA%E5%9D%9B%E4%B8%A4%E5%91%A8%E5%B9%B4%EF%BC%81/" data-title="30家B2C网站共庆BuyRen网上购物论坛两周年！" data-source="张智勇" data-category="资讯" data-summary="\u3000随着消费者网络消费观念的逐渐普及，加上网上购物支撑条件的日益改善，中国网上购物市场获得了长足的发展，而随之诞生的各类网上购物论坛也如雨后春笋般迅速发展起来。这些以交流购物经验、分享购物心得、发放网上购物优惠券为主题的论坛颇受用户喜爱，都有着非常不错的人气。其中，创建于2004年8月的BuyRen网上购物论坛更是靠着创新服务和非常好的用户体验在两年内做到了注册人数5万多，总发贴数超过140万的规模，在网上购物圈子内有着最旺的人气，最佳的信誉和最好的口碑。\n" data-published="1156205522" data-date="2006-08-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-22T08:12:02+08:00">2006-08-22 08:12</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/30%E5%AE%B6b2c%E7%BD%91%E7%AB%99%E5%85%B1%E5%BA%86buyren%E7%BD%91%E4%B8%8A%E8%B4%AD%E7%89%A9%E8%AE%BA%E5%9D%9B%E4%B8%A4%E5%91%A8%E5%B9%B4%EF%BC%81/" target="_blank" rel="noopener noreferrer nofollow">30家B2C网站共庆BuyRen网上购物论坛两周年！</a></h2>
         <p class="item-summary">\u3000随着消费者网络消费观念的逐渐普及，加上网上购物支撑条件的日益改善，中国网上购物市场获得了长足的发展，而随之诞生的各类网上购物论坛也如雨后春笋般迅速发展起来。这些以交流购物经验、分享购物心得、发放网上购物优惠券为主题的论坛颇受用户喜爱，都有着非常不错的人气。其中，创建于2004年8月的BuyRen网上购物论坛更是靠着创新服务和非常好的用户体验在两年内做到了注册人数5万多，总发贴数超过140万的规模，在网上购物圈子内有着最旺的人气，最佳的信誉和最好的口碑。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%83%B3%E6%B3%95/" data-title="我的基本想法" data-source="张智勇" data-category="资讯" data-summary="1、单纯的比较购物在未来很长一段时间内，都不会有明显的增长；\n2、最重要的原因当然是大环境不成熟，但即便以后网上购物有了大幅增长，单纯的比较购物的前景也不容乐观；\n3、目前来看，比较购物着眼于信用，不如着眼于关系；比较购物+社区，会很受欢迎；\n4、同样，C2C市场在国内也是逐渐的在社区化；\n5、就像在阿里巴巴之外，还有中国化工网、中国纺机网….在淘宝之外，也会有55bbs、onlylady…\n6、这是由B2B和C2C的区别决定的，B2B更重视信用和效率，C2C更重视关系；\n7、结论：比较购物的未来是比价+社区；细分C2C市场必然以社区形式存在。\n" data-published="1155305024" data-date="2006-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-11T22:03:44+08:00">2006-08-11 22:03</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%83%B3%E6%B3%95/" target="_blank" rel="noopener noreferrer nofollow">我的基本想法</a></h2>
         <p class="item-summary">1、单纯的比较购物在未来很长一段时间内，都不会有明显的增长；\n2、最重要的原因当然是大环境不成熟，但即便以后网上购物有了大幅增长，单纯的比较购物的前景也不容乐观；\n3、目前来看，比较购物着眼于信用，不如着眼于关系；比较购物+社区，会很受欢迎；\n4、同样，C2C市场在国内也是逐渐的在社区化；\n5、就像在阿里巴巴之外，还有中国化工网、中国纺机网….在淘宝之外，也会有55bbs、onlylady…\n6、这是由B2B和C2C的区别决定的，B2B更重视信用和效率，C2C更重视关系；\n7、结论：比较购物的未来是比价+社区；细分C2C市场必然以社区形式存在。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/shop%E7%BB%93%E5%B0%BE%E7%9A%84%E7%B1%B3/" data-title="shop结尾的米" data-source="张智勇" data-category="资讯" data-summary="4ushop.org\u00a0Deleted\u00a062shop.net\u00a0Deleted\u00a0coshop.org\u00a0Deleted\u00a0d1shop.org\u00a0Deleted\u00a0esshop.net\u00a0Deleted\u00a0feshop.net\u00a0Deleted\u00a0fnshop.net\u00a0Deleted\u00a0gfshop.org\u00a0Deleted\u00a0gtshop.net\u00a0Deleted\u00a0igshop.net\u00a0Deleted\u00a0jjshop.org\u00a0Deleted\u00a0kishop.net\u00a0Deleted\u00a0kshop.org\u00a0Deleted\u00a0kvshop.org\u00a0Deleted\u00a0lashop.org\u00a0Deleted\u00a0ldshop.org\u00a0Deleted\u00a0rtshop.net\u00a0Deleted\u00a0unshop.net\u00a0Deleted\u00a0xxshop.org\u00a0Deleted\u00a0y2shop.net\u00a0Deleted\n" data-published="1155170325" data-date="2006-08-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-10T08:38:45+08:00">2006-08-10 08:38</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/shop%E7%BB%93%E5%B0%BE%E7%9A%84%E7%B1%B3/" target="_blank" rel="noopener noreferrer nofollow">shop结尾的米</a></h2>
         <p class="item-summary">4ushop.org\u00a0Deleted\u00a062shop.net\u00a0Deleted\u00a0coshop.org\u00a0Deleted\u00a0d1shop.org\u00a0Deleted\u00a0esshop.net\u00a0Deleted\u00a0feshop.net\u00a0Deleted\u00a0fnshop.net\u00a0Deleted\u00a0gfshop.org\u00a0Deleted\u00a0gtshop.net\u00a0Deleted\u00a0igshop.net\u00a0Deleted\u00a0jjshop.org\u00a0Deleted\u00a0kishop.net\u00a0Deleted\u00a0kshop.org\u00a0Deleted\u00a0kvshop.org\u00a0Deleted\u00a0lashop.org\u00a0Deleted\u00a0ldshop.org\u00a0Deleted\u00a0rtshop.net\u00a0Deleted\u00a0unshop.net\u00a0Deleted\u00a0xxshop.org\u00a0Deleted\u00a0y2shop.net\u00a0Deleted\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E7%89%9Bb%E5%95%8A%EF%BC%8C%E7%BD%91%E4%B8%8A%E6%9C%89%E5%90%8D%E5%95%8A/" data-title="牛B啊，网上有名啊" data-source="张智勇" data-category="资讯" data-summary="\n妈的这两天垃圾注册、垃圾发帖特别多，原来成为发帖机的重点保护对象了。\n多谢程序作者的认可。\n" data-published="1154776705" data-date="2006-08-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-05T19:18:25+08:00">2006-08-05 19:18</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%89%9Bb%E5%95%8A%EF%BC%8C%E7%BD%91%E4%B8%8A%E6%9C%89%E5%90%8D%E5%95%8A/" target="_blank" rel="noopener noreferrer nofollow">牛B啊，网上有名啊</a></h2>
         <p class="item-summary">\n妈的这两天垃圾注册、垃圾发帖特别多，原来成为发帖机的重点保护对象了。\n多谢程序作者的认可。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%BA%94discuz%E4%B9%8B%E9%82%80%E5%9B%9E%E7%AD%94%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98/" data-title="应Discuz之邀回答一个问题" data-source="张智勇" data-category="资讯" data-summary="其实是好几个问题，都值得思考，我选了其中一个来回答：\nQ：\n除了多媒体之外，社区电子支付和社区搜索正有望成长为社区的标准配置，您认为，这些应用目前的现状如何？还存在哪些问题？是否还有更大的创新空间？\n" data-published="1154462013" data-date="2006-08-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-08-02T03:53:33+08:00">2006-08-02 03:53</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%BA%94discuz%E4%B9%8B%E9%82%80%E5%9B%9E%E7%AD%94%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98/" target="_blank" rel="noopener noreferrer nofollow">应Discuz之邀回答一个问题</a></h2>
         <p class="item-summary">其实是好几个问题，都值得思考，我选了其中一个来回答：\nQ：\n除了多媒体之外，社区电子支付和社区搜索正有望成长为社区的标准配置，您认为，这些应用目前的现状如何？还存在哪些问题？是否还有更大的创新空间？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/2004-2006-%E5%BD%93%E5%BD%93%E7%BD%91-pk-%E5%8D%93%E8%B6%8A%E7%BD%91/" data-title="2004-2006 当当网 PK 卓越网" data-source="张智勇" data-category="资讯" data-summary="\n如图：\n2004年8月下旬，亚马逊收购卓越网；在此之前，卓越的受关注程度一直高于当当；8月下旬到9月初，卓越和当当旗鼓相当；\n" data-published="1154352850" data-date="2006-07-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-31T21:34:10+08:00">2006-07-31 21:34</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/2004-2006-%E5%BD%93%E5%BD%93%E7%BD%91-pk-%E5%8D%93%E8%B6%8A%E7%BD%91/" target="_blank" rel="noopener noreferrer nofollow">2004-2006 当当网 PK 卓越网</a></h2>
         <p class="item-summary">\n如图：\n2004年8月下旬，亚马逊收购卓越网；在此之前，卓越的受关注程度一直高于当当；8月下旬到9月初，卓越和当当旗鼓相当；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%BA%E4%BB%80%E4%B9%88%E9%83%BD%E8%AF%B4%E2%80%9C%E5%86%AC%E5%A4%A9%E6%9D%A5%E4%BA%86%E2%80%9D%E5%91%A2%EF%BC%9F/" data-title="为什么都说“冬天来了”呢？" data-source="张智勇" data-category="资讯" data-summary="N多群里都在哀叹：冬天来了，准备棉袄！\n但我感觉形势一片大好，不是小好。\n N多群里都在哀叹：冬天来了，准备棉袄！ 但我感觉形势一片大好，不是小好。" data-published="1154110634" data-date="2006-07-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-29T02:17:14+08:00">2006-07-29 02:17</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%BA%E4%BB%80%E4%B9%88%E9%83%BD%E8%AF%B4%E2%80%9C%E5%86%AC%E5%A4%A9%E6%9D%A5%E4%BA%86%E2%80%9D%E5%91%A2%EF%BC%9F/" target="_blank" rel="noopener noreferrer nofollow">为什么都说“冬天来了”呢？</a></h2>
         <p class="item-summary">N多群里都在哀叹：冬天来了，准备棉袄！\n但我感觉形势一片大好，不是小好。\n N多群里都在哀叹：冬天来了，准备棉袄！ 但我感觉形势一片大好，不是小好。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/c2c%E7%BD%91%E7%AB%99%E7%9A%84%E7%A8%8E%E6%94%B6%E9%97%AE%E9%A2%98/" data-title="C2C网站的税收问题" data-source="张智勇" data-category="资讯" data-summary="看到一篇批淘宝的文章，和N多挺淘宝的回复；\n批淘宝的主要观点是：1、淘宝偷税、漏税；2、淘宝卖假货、水货；\n挺淘宝的基本观点是：1、老子就是要偷税、漏税；2、老子就是要买（卖）假货、水货；\n" data-published="1153821166" data-date="2006-07-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-25T17:52:46+08:00">2006-07-25 17:52</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/c2c%E7%BD%91%E7%AB%99%E7%9A%84%E7%A8%8E%E6%94%B6%E9%97%AE%E9%A2%98/" target="_blank" rel="noopener noreferrer nofollow">C2C网站的税收问题</a></h2>
         <p class="item-summary">看到一篇批淘宝的文章，和N多挺淘宝的回复；\n批淘宝的主要观点是：1、淘宝偷税、漏税；2、淘宝卖假货、水货；\n挺淘宝的基本观点是：1、老子就是要偷税、漏税；2、老子就是要买（卖）假货、水货；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2022年11月5日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2022年11月5日 周六</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2022年11月5日 周六</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-576/" data-title="创业笔记 576：avatarai.me" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天，Twitter 上看到 avatarAI.me 的作者发推，一天收入一万美金——而他甚至连 Stripe 都还没认证身份。好奇心起，去看了看。目前 avatarai 是上传一批真人照片后，给生成一批头像返回。 第一感觉是，好像不难呀" data-published="1667638574" data-date="2022-11-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-11-05T16:56:14+08:00">16:56</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-576/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 576：avatarai.me</a></h2>
         <p class="item-summary">前些天，Twitter 上看到 avatarAI.me 的作者发推，一天收入一万美金——而他甚至连 Stripe 都还没认证身份。好奇心起，去看了看。目前 avatarai 是上传一批真人照片后，给生成一批头像返回。 第一感觉是，好像不难呀</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-575/" data-title="创业笔记 575：BuildWith 与 Zoomeye" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前段时间，亦仁在他的星球“生财有术”里说了个产品 BuildWith。没听说过的朋友，可以先移步看看这篇文章： https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247648887" data-published="1667638564" data-date="2022-11-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-11-05T16:56:04+08:00">16:56</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-575/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 575：BuildWith 与 Zoomeye</a></h2>
         <p class="item-summary">前段时间，亦仁在他的星球“生财有术”里说了个产品 BuildWith。没听说过的朋友，可以先移步看看这篇文章： https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247648887</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-574/" data-title="创业笔记 574：怎么激活嘉宾" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="早期设计嘉宾这个角色，是星主提到一个场景：有些问题，我并不擅长，但是我有朋友很专业。我想请他进来，为我的读者答疑，应该怎么办？ 前些时候，同事反馈了星主遇到的新问题： 陆续邀请了一些嘉宾到星球答疑，起初也都挺好，但一段时间后，嘉宾们就慢慢不" data-published="1667620580" data-date="2022-11-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-11-05T11:56:20+08:00">11:56</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-574/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 574：怎么激活嘉宾</a></h2>
         <p class="item-summary">早期设计嘉宾这个角色，是星主提到一个场景：有些问题，我并不擅长，但是我有朋友很专业。我想请他进来，为我的读者答疑，应该怎么办？ 前些时候，同事反馈了星主遇到的新问题： 陆续邀请了一些嘉宾到星球答疑，起初也都挺好，但一段时间后，嘉宾们就慢慢不</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

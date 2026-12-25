@@ -7,9 +7,9 @@
 <title>2017年11月9日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2017年11月9日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2017年11月9日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-098/" data-title="创业笔记 98：学产品可以看看 Readhub" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天和一位朋友聊到做产品，我建议： 找一个自己喜欢的产品，仔细摸每一个功能点； 思考每个功能点背后的原因、作用、效果（也可能是负面效果）； 思考每个功能点背后可能用到的技术、成本； 思考如果是你，如果从零开始，你会怎么安排这些功能的上线时" data-published="1510213928" data-date="2017-11-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-11-09T15:52:08+08:00">15:52</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-098/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 98：学产品可以看看 Readhub</a></h2>
         <p class="item-summary">前些天和一位朋友聊到做产品，我建议： 找一个自己喜欢的产品，仔细摸每一个功能点； 思考每个功能点背后的原因、作用、效果（也可能是负面效果）； 思考每个功能点背后可能用到的技术、成本； 思考如果是你，如果从零开始，你会怎么安排这些功能的上线时</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-097/" data-title="创业笔记 97：最近知识星球的迭代慢了" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天大辉找我，问：你最近忙什么呢？小密圈产品节奏慢了。 我挺惭愧，确实这段时间放在产品上的心思少了。 于是正好就拉着他问，这几个需求里，他最需要什么： 直播功能，类似知乎 Live，这样创作者和嘉宾可以向用户提供更多有价值的信息（同时用户也" data-published="1510212541" data-date="2017-11-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-11-09T15:29:01+08:00">15:29</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-097/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 97：最近知识星球的迭代慢了</a></h2>
         <p class="item-summary">昨天大辉找我，问：你最近忙什么呢？小密圈产品节奏慢了。 我挺惭愧，确实这段时间放在产品上的心思少了。 于是正好就拉着他问，这几个需求里，他最需要什么： 直播功能，类似知乎 Live，这样创作者和嘉宾可以向用户提供更多有价值的信息（同时用户也</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

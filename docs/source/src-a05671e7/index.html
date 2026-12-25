@@ -7,9 +7,9 @@
 <title>林子浩的日记本 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>林子浩的日记本</h1>
-      <p class="content-sub">共 24 条 · 分类：资讯 · 第 1 / 2 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">林子浩的日记本</h1>
+      <p class="content-sub" id="page-sub">共 24 条 · 分类：资讯 · 第 1 / 2 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://lzh1.cn/bai-du-bai-ke-shuo-wo-se-qing-di-su/" data-title="百度百科说我的词条包含色情低俗" data-source="林子浩的日记本" data-category="资讯" data-summary="我给自己喜欢的女明星通过网易云AI创作了一首歌，想着给歌做一个百度百科来提高知名度。 我一开始按单曲申请百度百科没给我过我提供了网易云音乐链接作为参考资料都不行，后来我改成了专辑提交结果百度百科跟我说暂不支持收录，还在基本信息栏把国语标注为含有色情低俗、敏感信息或其他违法内容。" data-published="1798092994" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-24T14:16:34+08:00">2026-12-24 14:16</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/bai-du-bai-ke-shuo-wo-se-qing-di-su/" target="_blank" rel="noopener noreferrer nofollow">百度百科说我的词条包含色情低俗</a></h2>
         <p class="item-summary">我给自己喜欢的女明星通过网易云AI创作了一首歌，想着给歌做一个百度百科来提高知名度。 我一开始按单曲申请百度百科没给我过我提供了网易云音乐链接作为参考资料都不行，后来我改成了专辑提交结果百度百科跟我说暂不支持收录，还在基本信息栏把国语标注为含有色情低俗、敏感信息或其他违法内容。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/" data-title="我给这个博客换了个主题" data-source="林子浩的日记本" data-category="资讯" data-summary="publii本身免费的主题只有少数而且不好看，有的主题框架锁死了只能改CSS而且改完了也不好看。 我问开始逛Hexo的主题站看看有没有什么好看的主题，结果发现Insnow主题很简单没有什么复杂的代码。 我将publii开发文档还有Insnow主题的GitHub仓库丢给了Trae CN完整的将这个主题仿出来了。" data-published="1797943917" data-date="2026-12-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-22T20:51:57+08:00">2026-12-22 20:51</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-gei-zhe-ge-bo-ke-huan-liao-ge-zhu-ti/" target="_blank" rel="noopener noreferrer nofollow">我给这个博客换了个主题</a></h2>
         <p class="item-summary">publii本身免费的主题只有少数而且不好看，有的主题框架锁死了只能改CSS而且改完了也不好看。 我问开始逛Hexo的主题站看看有没有什么好看的主题，结果发现Insnow主题很简单没有什么复杂的代码。 我将publii开发文档还有Insnow主题的GitHub仓库丢给了Trae CN完整的将这个主题仿出来了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/" data-title="晚上去市里吃饭了" data-source="林子浩的日记本" data-category="资讯" data-summary="今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。" data-published="1797861224" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T21:53:44+08:00">2026-12-21 21:53</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wan-shang-qu-shi-li-chi-fan-liao/" target="_blank" rel="noopener noreferrer nofollow">晚上去市里吃饭了</a></h2>
         <p class="item-summary">今天一个同学温州放假回来说一起吃个饭，一共四个人我和另一个同学开我的车上去。 车的内外循环有点问题灯不亮也不知道开了没开，光窗户整个玻璃就全是雾很糊开窗雾是没了但是很冷。 吃完饭看到大众的纯电展台去看了一下车，我问销售我的宝来能换吗他跟我说置换是8个点走报废能有12个点。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/" data-title="我开发了Typecho的微语插件" data-source="林子浩的日记本" data-category="资讯" data-summary="微语这个东西我在很多博客都看到了，有的叫微语有的叫朋友圈也有叫碎碎念，我自己的博客故事主题就自带这个功能。 Typecho本身并没有这个功能只有部分主题自带这个功能，我就开发了这个插件通过单页加 [weiyu]短代码渲染实现前台访问。 最初我做的版本是采用分类+文章的形式，就是创建一个分类然后在插件设置里面将这个分类选为微语，然后这个分类所发的文章就变成微语显示。 如果采用这种方式会出现很大的问题，有的主题侧边栏有最新文章微语就会出现在那里因为没有标题就会很难看，还有就是微语也会被RSS订阅源收录每次都需要手动取消【允许在聚合中出现】。 后来我借鉴了我主题里微语的旧方法，在插件设置里面来填写微语，每行一条，格式：日期|正文，追加新行自动排到最上面。日期解析失败、空行、无竖线跳过。 示例：2026-12-20|今天天气不错，出去走了走。 插件设置里面还支持每页显示微语数量和是否关闭分页，如果关闭分页在一定数量后新的微语会替换旧的微语。" data-published="1797775894" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T22:11:34+08:00">2026-12-20 22:11</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-kai-fa-liao-typechode-wei-yu-cha-jian/" target="_blank" rel="noopener noreferrer nofollow">我开发了Typecho的微语插件</a></h2>
         <p class="item-summary">微语这个东西我在很多博客都看到了，有的叫微语有的叫朋友圈也有叫碎碎念，我自己的博客故事主题就自带这个功能。 Typecho本身并没有这个功能只有部分主题自带这个功能，我就开发了这个插件通过单页加 [weiyu]短代码渲染实现前台访问。 最初我做的版本是采用分类+文章的形式，就是创建一个分类然后在插件设置里面将这个分类选为微语，然后这个分类所发的文章就变成微语显示。 如果采用这种方式会出现很大的问题，有的主题侧边栏有最新文章微语就会出现在那里因为没有标题就会很难看，还有就是微语也会被RSS订阅源收录每次都需要手动取消【允许在聚合中出现】。 后来我借鉴了我主题里微语的旧方法，在插件设置里面来填写微语，每行一条，格式：日期|正文，追加新行自动排到最上面。日期解析失败、空行、无竖线跳过。 示例：2026-12-20|今天天气不错，出去走了走。 插件设置里面还支持每页显示微语数量和是否关闭分页，如果关闭分页在一定数量后新的微语会替换旧的微语。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/" data-title="我解决了博客评论实名认证问题" data-source="林子浩的日记本" data-category="资讯" data-summary="最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条&quot;基于移动电话号码&quot;的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。" data-published="1797337628" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T20:27:08+08:00">2026-12-15 20:27</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/" target="_blank" rel="noopener noreferrer nofollow">我解决了博客评论实名认证问题</a></h2>
         <p class="item-summary">最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条&quot;基于移动电话号码&quot;的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/" data-title="给我爷爷老房子送灭火器进门我愣了" data-source="林子浩的日记本" data-category="资讯" data-summary="我爷爷的老房子一直租给一个外地人，最近派出所上门检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。" data-published="1797327503" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T17:38:23+08:00">2026-12-15 17:38</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/" target="_blank" rel="noopener noreferrer nofollow">给我爷爷老房子送灭火器进门我愣了</a></h2>
         <p class="item-summary">我爷爷的老房子一直租给一个外地人，最近派出所上门检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-wai-po-ye-shi-chi-shang-liao-wai-mai/" data-title="我外婆也是吃上了外卖" data-source="林子浩的日记本" data-category="资讯" data-summary="今年都是我阿姨在给我外婆做饭，最近我姨夫一个亲戚去世了阿姨他们就去那边然后中午没有人做饭，我想着买菜做饭还要烧火干脆就点了两份炒年糕我一份我外婆一份。" data-published="1796895511" data-date="2026-12-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-10T17:38:31+08:00">2026-12-10 17:38</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-wai-po-ye-shi-chi-shang-liao-wai-mai/" target="_blank" rel="noopener noreferrer nofollow">我外婆也是吃上了外卖</a></h2>
         <p class="item-summary">今年都是我阿姨在给我外婆做饭，最近我姨夫一个亲戚去世了阿姨他们就去那边然后中午没有人做饭，我想着买菜做饭还要烧火干脆就点了两份炒年糕我一份我外婆一份。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/" data-title="我把AI写的小说做成了有声小说发到了喜马拉雅" data-source="林子浩的日记本" data-category="资讯" data-summary="最早我用微软的TTS生成过有声声音还是很好听的，AI小说没有平台发我就用微软TTS生成有声小说发到了喜马拉雅平台。 https://www.ximalaya.com/album/133892645" data-published="1796563418" data-date="2026-12-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-06T21:23:38+08:00">2026-12-06 21:23</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-ba-aixie-de-xiao-shuo-zuo-cheng-liao-you-sheng-xiao-shuo-fa-dao-liao-xi-ma-la-ya/" target="_blank" rel="noopener noreferrer nofollow">我把AI写的小说做成了有声小说发到了喜马拉雅</a></h2>
         <p class="item-summary">最早我用微软的TTS生成过有声声音还是很好听的，AI小说没有平台发我就用微软TTS生成有声小说发到了喜马拉雅平台。 https://www.ximalaya.com/album/133892645</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/jin-tian-you-gen-wo-yi-fu-yin-wei-you-che-dian-che-tao-lun-liao-qi-lai/" data-title="今天又跟我姨夫因为油车电车讨论了起来" data-source="林子浩的日记本" data-category="资讯" data-summary="我爸是打算在年末他回来的时候换一辆电车，现在开的大众宝来除了喇叭响其他都不响了而且还有三个指示灯常亮。 我姨夫不知道在哪里听说三年后电车都要淘汰而且在他的认知里油车只要没有大问题没达到报废年限就可以无限开，电车最大的问题是电池三年左右下来电池就有问题了。 我同学去年底到今年初买了一辆极氪电车多交了7000有个全车终身质保，我也问了一个在魏牌上班的网友他说一般车企都有八年质保电池，极少数对外说八年实际上也是终身质保。 在我姨夫看来不可能有终身质保或者电池质保八年，他觉得羊毛出在羊身上当你真的去换电池车企就会各种问题。 我觉得电车企业目前来说是不可能倒闭的，因为国家鼓励车企做汽车产业升级，重点支持新能源电车高质量发展。" data-published="1796377332" data-date="2026-12-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-04T17:42:12+08:00">2026-12-04 17:42</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/jin-tian-you-gen-wo-yi-fu-yin-wei-you-che-dian-che-tao-lun-liao-qi-lai/" target="_blank" rel="noopener noreferrer nofollow">今天又跟我姨夫因为油车电车讨论了起来</a></h2>
         <p class="item-summary">我爸是打算在年末他回来的时候换一辆电车，现在开的大众宝来除了喇叭响其他都不响了而且还有三个指示灯常亮。 我姨夫不知道在哪里听说三年后电车都要淘汰而且在他的认知里油车只要没有大问题没达到报废年限就可以无限开，电车最大的问题是电池三年左右下来电池就有问题了。 我同学去年底到今年初买了一辆极氪电车多交了7000有个全车终身质保，我也问了一个在魏牌上班的网友他说一般车企都有八年质保电池，极少数对外说八年实际上也是终身质保。 在我姨夫看来不可能有终身质保或者电池质保八年，他觉得羊毛出在羊身上当你真的去换电池车企就会各种问题。 我觉得电车企业目前来说是不可能倒闭的，因为国家鼓励车企做汽车产业升级，重点支持新能源电车高质量发展。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/fan-chu-yi-ge-da-shui-bei-wo-gei-guan-liao-shui/" data-title="翻出一个大水杯我给灌了水" data-source="林子浩的日记本" data-category="资讯" data-summary="晚上我妈让我把她的理发推子找出来充上电，我翻着发现一个蓝色的袋子打开一看里面是夏日物资，有大水杯、冰丝围脖、防晒套袖、防水手机袋。 这应该是去年夏天饿了么送的夏日关怀物资领过来扔着就忘了，我把水杯洗干净灌上了温开水。" data-published="1796292940" data-date="2026-12-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-03T18:15:40+08:00">2026-12-03 18:15</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/fan-chu-yi-ge-da-shui-bei-wo-gei-guan-liao-shui/" target="_blank" rel="noopener noreferrer nofollow">翻出一个大水杯我给灌了水</a></h2>
         <p class="item-summary">晚上我妈让我把她的理发推子找出来充上电，我翻着发现一个蓝色的袋子打开一看里面是夏日物资，有大水杯、冰丝围脖、防晒套袖、防水手机袋。 这应该是去年夏天饿了么送的夏日关怀物资领过来扔着就忘了，我把水杯洗干净灌上了温开水。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-huan-liao-yi-ge-ping-lun-qu/" data-title="我换了一个评论区" data-source="林子浩的日记本" data-category="资讯" data-summary="原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。" data-published="1796185560" data-date="2026-12-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-02T12:26:00+08:00">2026-12-02 12:26</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-huan-liao-yi-ge-ping-lun-qu/" target="_blank" rel="noopener noreferrer nofollow">我换了一个评论区</a></h2>
         <p class="item-summary">原来我用的是国外的echothread后台有点复杂而且翻译中文也不是很好就决定换。 我把国内的睿言部署了上去就跟已经倒闭的畅言是一样的，不过部署完按钮有问题好在联系官方客服修复了一下。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-li-yong-xian-zhi-de-xu-ni-zhu-ji-zuo-liao-yi-ge-bo-ke-chuan-suo-ping-tai/" data-title="我利用闲置的虚拟主机做了一个博客穿梭平台" data-source="林子浩的日记本" data-category="资讯" data-summary="不知道下一个会看到谁，才是开门的乐趣。 我手里还有一台28年到期的虚拟主机，我利用以前开发的emlog的随机访问博客插件修改增加了一些功能做了一个网站起名为开门。 我也不知道网站能不能做下去就注册了一个纯数字的xyz才5块多一年，域名是36023601.xyz，之所以用这个域名是因为域名本身跟门有很大的关系。 域名拆分开是3602和3601，这两个数字是爱情公寓里面主角们住的房间门牌号，就算最后网站难做下去域名还可以保留毕竟便宜。" data-published="1796116260" data-date="2026-12-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-01T17:11:00+08:00">2026-12-01 17:11</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-li-yong-xian-zhi-de-xu-ni-zhu-ji-zuo-liao-yi-ge-bo-ke-chuan-suo-ping-tai/" target="_blank" rel="noopener noreferrer nofollow">我利用闲置的虚拟主机做了一个博客穿梭平台</a></h2>
         <p class="item-summary">不知道下一个会看到谁，才是开门的乐趣。 我手里还有一台28年到期的虚拟主机，我利用以前开发的emlog的随机访问博客插件修改增加了一些功能做了一个网站起名为开门。 我也不知道网站能不能做下去就注册了一个纯数字的xyz才5块多一年，域名是36023601.xyz，之所以用这个域名是因为域名本身跟门有很大的关系。 域名拆分开是3602和3601，这两个数字是爱情公寓里面主角们住的房间门牌号，就算最后网站难做下去域名还可以保留毕竟便宜。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/gei-wo-de-wei-xiang-zhuang-shi-liao-yi-xia/" data-title="给我的尾箱装饰了一下" data-source="林子浩的日记本" data-category="资讯" data-summary="公益广告收到了立马就给尾箱贴上了。 公益广告收到了立马就给尾箱贴上了。" data-published="1795948740" data-date="2026-11-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-29T18:39:00+08:00">2026-11-29 18:39</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/gei-wo-de-wei-xiang-zhuang-shi-liao-yi-xia/" target="_blank" rel="noopener noreferrer nofollow">给我的尾箱装饰了一下</a></h2>
         <p class="item-summary">公益广告收到了立马就给尾箱贴上了。 公益广告收到了立马就给尾箱贴上了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-feng-kuang-hao-pin-pai-fang-yang-maoke-fu-fan-shou-gei-wo-dian-zan/" data-title="我疯狂薅品牌方羊毛，客服反手给我点赞" data-source="林子浩的日记本" data-category="资讯" data-summary="前几天我在电动车品牌粉丝群发现客服发了一张“宝贝回家”的公益广告贴纸才0.01元我就尝试下单结果红包还能抵扣0.01元。 今天收到了就只有一张我看着自己已经起胶的尾箱就想着多下几单然后把尾箱起胶的纸撕了全部贴上公益广告纸，我问客服能不能重复下单的时候客服说可以还给我点了个赞。" data-published="1795770660" data-date="2026-11-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-27T17:11:00+08:00">2026-11-27 17:11</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-feng-kuang-hao-pin-pai-fang-yang-maoke-fu-fan-shou-gei-wo-dian-zan/" target="_blank" rel="noopener noreferrer nofollow">我疯狂薅品牌方羊毛，客服反手给我点赞</a></h2>
         <p class="item-summary">前几天我在电动车品牌粉丝群发现客服发了一张“宝贝回家”的公益广告贴纸才0.01元我就尝试下单结果红包还能抵扣0.01元。 今天收到了就只有一张我看着自己已经起胶的尾箱就想着多下几单然后把尾箱起胶的纸撕了全部贴上公益广告纸，我问客服能不能重复下单的时候客服说可以还给我点了个赞。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-you-xin-kai-liao-yi-ge-bo-ke/" data-title="我又新开了一个博客" data-source="林子浩的日记本" data-category="资讯" data-summary="手里有一台蓝队云的免费虚拟主机，就拿来做了一个新博客主要是写点健康相关的文章。 博客名字叫萌新博客，文章由AI辅助润色，仅为个人经验分享，不涉及专业医疗。 希望所有博主跟我一起关注健康生活。" data-published="1795431360" data-date="2026-11-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-23T18:56:00+08:00">2026-11-23 18:56</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-you-xin-kai-liao-yi-ge-bo-ke/" target="_blank" rel="noopener noreferrer nofollow">我又新开了一个博客</a></h2>
         <p class="item-summary">手里有一台蓝队云的免费虚拟主机，就拿来做了一个新博客主要是写点健康相关的文章。 博客名字叫萌新博客，文章由AI辅助润色，仅为个人经验分享，不涉及专业医疗。 希望所有博主跟我一起关注健康生活。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/wo-zuo-liao-yi-ge-bo-ke-lun-tan/" data-title="我做了一个博客论坛" data-source="林子浩的日记本" data-category="资讯" data-summary="前几天突然发现清雨博客有个论坛扩展还可以前后端分离单独成一个站，我正好有个免费的虚拟主机就拿来做论坛了，扩展自带的风格不好看就仿了一下DZX5的主题。" data-published="1794915660" data-date="2026-11-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-17T19:41:00+08:00">2026-11-17 19:41</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-zuo-liao-yi-ge-bo-ke-lun-tan/" target="_blank" rel="noopener noreferrer nofollow">我做了一个博客论坛</a></h2>
         <p class="item-summary">前几天突然发现清雨博客有个论坛扩展还可以前后端分离单独成一个站，我正好有个免费的虚拟主机就拿来做论坛了，扩展自带的风格不好看就仿了一下DZX5的主题。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/yong-cnb-mao-zi-yunba-jing-tai-bo-ke-pao-qi-lai/" data-title="用 CNB + 帽子云，把静态博客跑起来" data-source="林子浩的日记本" data-category="资讯" data-summary="国外那几个 Git 仓库 + Cloudflare + Netlify 的组合，国内访问越来越抽风，有时候页面能打开但 Webhook 死活不通，构建状态转半天没反应而且用户访问也不友好。加上Makers 商业化不再按照次数计费后，我把手上的静态站部署到了 CNB 存代码、跑构建，帽子云托管页面。 ：代码在 CNB，页面在帽子云，国内访问稳，静态站免费。 不买服务器，不配 Nginx，不自己管证书。 CNB 上建个组织，再建仓库，比如 my-blog。 纯静态（HTML/CSS/JS）直接推根目录 index.html 就行。 用 Hexo / Vite / 其他框架，正常放源码，构建完再交给帽子云。 以…" data-published="1794727260" data-date="2026-11-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-15T15:21:00+08:00">2026-11-15 15:21</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/yong-cnb-mao-zi-yunba-jing-tai-bo-ke-pao-qi-lai/" target="_blank" rel="noopener noreferrer nofollow">用 CNB + 帽子云，把静态博客跑起来</a></h2>
         <p class="item-summary">国外那几个 Git 仓库 + Cloudflare + Netlify 的组合，国内访问越来越抽风，有时候页面能打开但 Webhook 死活不通，构建状态转半天没反应而且用户访问也不友好。加上Makers 商业化不再按照次数计费后，我把手上的静态站部署到了 CNB 存代码、跑构建，帽子云托管页面。 ：代码在 CNB，页面在帽子云，国内访问稳，静态站免费。 不买服务器，不配 Nginx，不自己管证书。 CNB 上建个组织，再建仓库，比如 my-blog。 纯静态（HTML/CSS/JS）直接推根目录 index.html 就行。 用 Hexo / Vite / 其他框架，正常放源码，构建完再交给帽子云。 以…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/yi-wai-zhong-jiang-liao/" data-title="意外中奖了" data-source="林子浩的日记本" data-category="资讯" data-summary="之前电动车品牌方推出了一个二手跳蚤市场，我以为就是个二手交易的平台。 我闲着无聊把一个客服照片挂了上去还引起不小反响。 周二的时候客服发了一张中奖图上面有我的名字中了一个骑行眼镜，我才知道跳蚤市场不只是跳蚤市场还关联了一个小活动。" data-published="1794475260" data-date="2026-11-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-12T17:21:00+08:00">2026-11-12 17:21</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/yi-wai-zhong-jiang-liao/" target="_blank" rel="noopener noreferrer nofollow">意外中奖了</a></h2>
         <p class="item-summary">之前电动车品牌方推出了一个二手跳蚤市场，我以为就是个二手交易的平台。 我闲着无聊把一个客服照片挂了上去还引起不小反响。 周二的时候客服发了一张中奖图上面有我的名字中了一个骑行眼镜，我才知道跳蚤市场不只是跳蚤市场还关联了一个小活动。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/chai-dian-yi-wei-zhe-ge-bo-ke-yao-wan-dan-liao/" data-title="差点以为这个博客要完蛋了" data-source="林子浩的日记本" data-category="资讯" data-summary="昨天晚上修改了一下友情链接结果第一次同步失败了第二次成功了但是部署完没有效果，反复试了很多次都是这样部署的时候还是停留在上一次修改。 实在没办法只能把桌面软件关闭了重新打开然后同步到cnb在申请部署内容成功同步到了网站并部署成功了。" data-published="1794284220" data-date="2026-11-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-10T12:17:00+08:00">2026-11-10 12:17</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/chai-dian-yi-wei-zhe-ge-bo-ke-yao-wan-dan-liao/" target="_blank" rel="noopener noreferrer nofollow">差点以为这个博客要完蛋了</a></h2>
         <p class="item-summary">昨天晚上修改了一下友情链接结果第一次同步失败了第二次成功了但是部署完没有效果，反复试了很多次都是这样部署的时候还是停留在上一次修改。 实在没办法只能把桌面软件关闭了重新打开然后同步到cnb在申请部署内容成功同步到了网站并部署成功了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/ya-ke-zhen-suo/" data-title="牙科诊所" data-source="林子浩的日记本" data-category="资讯" data-summary="昨天晚上医生通知我可以去弄牙齿了。 早上起来还是有点冷有个大叔还穿着短袖，不过到了中午就有点热起来来了但是冷风吹来还是凉飕飕的。 八点多开始一直弄到十一点多才结束回家，中途还有点痛医生给打了一针麻药。 今天周一路上也没有怎么堵车，居然没有赶早班的人。" data-published="1794202920" data-date="2026-11-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-09T13:42:00+08:00">2026-11-09 13:42</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/ya-ke-zhen-suo/" target="_blank" rel="noopener noreferrer nofollow">牙科诊所</a></h2>
         <p class="item-summary">昨天晚上医生通知我可以去弄牙齿了。 早上起来还是有点冷有个大叔还穿着短袖，不过到了中午就有点热起来来了但是冷风吹来还是凉飕飕的。 八点多开始一直弄到十一点多才结束回家，中途还有点痛医生给打了一针麻药。 今天周一路上也没有怎么堵车，居然没有赶早班的人。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2024年2月1日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年2月1日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年2月1日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/courage-and-serenity/" data-title="勇气与平静" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个周末，神交已久的五哥和八老师来深圳，我邀请他们来公司里讲讲“破解好照片”这个主题。五哥给报名的朋友们提了个要求：找出自己特别喜欢的一张照片。他应该是想教大家如何鉴赏照片，如何拍出那样的照片。我思前想后，挑了两张。第一张是寇德卡的。他用的是 24 毫米的镜头——需要凑得特别近拍。 ​ 选这张，固然是照片有张力，..." data-published="1706800641" data-date="2024-02-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-01T23:17:21+08:00">23:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/courage-and-serenity/" target="_blank" rel="noopener noreferrer nofollow">勇气与平静</a></h2>
         <p class="item-summary">这个周末，神交已久的五哥和八老师来深圳，我邀请他们来公司里讲讲“破解好照片”这个主题。五哥给报名的朋友们提了个要求：找出自己特别喜欢的一张照片。他应该是想教大家如何鉴赏照片，如何拍出那样的照片。我思前想后，挑了两张。第一张是寇德卡的。他用的是 24 毫米的镜头——需要凑得特别近拍。 ​ 选这张，固然是照片有张力，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/wechat-moments-no-typo-fix/" data-title="微信朋友圈不能改错别字" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天聊起 EasyDay（小日子）时，设计师很强烈地想要&quot;取消打卡&quot;功能——因为有时误打卡，不能撤销，她就很难受。这个功能最早是被我拒绝的，原因是：打了就打了，没必要取消。没有取消时，一天可以打多卡，反而是个&quot;作弊&quot;的小空间——适当留点这样的空间是好的。增加取消，反而增加了复杂度，用户需要动脑子想一下要不要取消。..." data-published="1706752800" data-date="2024-02-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-02-01T10:00:00+08:00">10:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/wechat-moments-no-typo-fix/" target="_blank" rel="noopener noreferrer nofollow">微信朋友圈不能改错别字</a></h2>
         <p class="item-summary">今天聊起 EasyDay（小日子）时，设计师很强烈地想要&quot;取消打卡&quot;功能——因为有时误打卡，不能撤销，她就很难受。这个功能最早是被我拒绝的，原因是：打了就打了，没必要取消。没有取消时，一天可以打多卡，反而是个&quot;作弊&quot;的小空间——适当留点这样的空间是好的。增加取消，反而增加了复杂度，用户需要动脑子想一下要不要取消。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

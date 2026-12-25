@@ -7,9 +7,9 @@
 <title>2026年11月28日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年11月28日 周六</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年11月28日 周六</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/42" data-title="墨迹博客 for PHP版本 新版上线" data-source="华立博客" data-category="资讯" data-summary="墨迹博客是一体化个人博客门户应用，提供日志、随记、相册、归档、标签、观影/读书/小说/音乐空间、愿望清单、收藏、友情链接、博友圈 RSS 聚合、留言与评论等完整前台页面，并配套后台管理与旧站数据导入工具。" data-published="1795851921" data-date="2026-11-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-28T15:45:21+08:00">15:45</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/42" target="_blank" rel="noopener noreferrer nofollow">墨迹博客 for PHP版本 新版上线</a></h2>
         <p class="item-summary">墨迹博客是一体化个人博客门户应用，提供日志、随记、相册、归档、标签、观影/读书/小说/音乐空间、愿望清单、收藏、友情链接、博友圈 RSS 聚合、留言与评论等完整前台页面，并配套后台管理与旧站数据导入工具。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/using-ai-or-making-wishes/" data-title="你是在使用 AI，还是在向 AI 许愿？" data-source="愆伏" data-category="资讯" data-summary="当 AI 成为一盏许愿神灯" data-published="1795834308" data-date="2026-11-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-28T10:51:48+08:00">10:51</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/using-ai-or-making-wishes/" target="_blank" rel="noopener noreferrer nofollow">你是在使用 AI，还是在向 AI 许愿？</a></h2>
         <p class="item-summary">当 AI 成为一盏许愿神灯</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/agent-tool-selection-2026-11/" data-title="AI Agent 工具选型：手机、多主机与研究写作" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="比较 Amp、Herdr、Orca、Cindy、Happy、Open WebUI 等工具，场景是常出差、手机含鸿蒙 NEXT、固定 Mac 与 Linux 主机、以研究写作为主。结论：主力用 Cindy，记忆存为自有 Markdown，鸿蒙只走浏览器。" data-published="1795795200" data-date="2026-11-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/agent-tool-selection-2026-11/" target="_blank" rel="noopener noreferrer nofollow">AI Agent 工具选型：手机、多主机与研究写作</a></h2>
         <p class="item-summary">比较 Amp、Herdr、Orca、Cindy、Happy、Open WebUI 等工具，场景是常出差、手机含鸿蒙 NEXT、固定 Mac 与 Linux 主机、以研究写作为主。结论：主力用 Cindy，记忆存为自有 Markdown，鸿蒙只走浏览器。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/ipad-oil-painting-guide/" data-title="iPad 与 Apple Pencil Pro 油画入门指南" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="针对零基础初学者的平板数字油画调研与分步实操指南，对比 iPad、安卓与鸿蒙软件及原生笔刷，提供 Adobe Fresco 与 Procreate 5.4+ 各自独立的红苹果入门课，以及海边日落云霞和白瓷瓶向日葵两套进阶图文教程。" data-published="1795795200" data-date="2026-11-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/ipad-oil-painting-guide/" target="_blank" rel="noopener noreferrer nofollow">iPad 与 Apple Pencil Pro 油画入门指南</a></h2>
         <p class="item-summary">针对零基础初学者的平板数字油画调研与分步实操指南，对比 iPad、安卓与鸿蒙软件及原生笔刷，提供 Adobe Fresco 与 Procreate 5.4+ 各自独立的红苹果入门课，以及海边日落云霞和白瓷瓶向日葵两套进阶图文教程。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

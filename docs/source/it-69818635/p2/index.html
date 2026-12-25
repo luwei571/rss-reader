@@ -7,9 +7,9 @@
 <title>第 2 页 · IT之家 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>IT之家</h1>
-      <p class="content-sub">共 41 条 · 分类：国内科技 · 第 2 / 3 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">IT之家</h1>
+      <p class="content-sub" id="page-sub">共 41 条 · 分类：国内科技 · 第 2 / 3 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.ithome.com/1/047/387.htm" data-title="拆卸过程中设备出现卡滞，美加宇航员未能完成国际空间站故障模块更换任务" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据新华社报道，当地时间 24 日，美国航空航天局披露，国际空间站两名宇航员当天进行了历时约 6 小时 20 分钟的太空行走，以更换空间站一个故障泵模块，但因 拆卸过程中遇到设备卡滞 ，模块更换工作未能完成。 据介绍，此次出舱的两名宇航员分别是美航空航天局宇航员阿尼尔 · 梅农和加拿大航天局宇航员乔舒亚 · 库特里克。两人成功拆除了故障泵模块上 4 个流体管线快速断开接头中的两个。这些管线输送用于冷却空间站系统的氨。 但在拆除过程中，宇航员遇到 装置卡滞问题 ，未能拆除全部 4 个接头。 地面团队随后决定让两名宇航员转而执行其他任务。工程人员将利用宇航员在舱外活动中获取的信息和拍摄的照片，制定后续拆除方案。拆除所有快速断开接头是用备用泵模块替换故障模块的必要步骤。 美航空航天局说，计划 再进行一次或多次太空行走任务 ，以完成故障泵模块更换工作。后续太空行走任务的时间安排正在重新评估。 据IT之家此前报道，当地时间 21 日，美国航空航天局通报，国际空间站两套负责调节温度的外部冷却回路中，B 回路于美东时间当天上午 9 时 30 分左右（北京时间 12 月 21 日晚 10 时 30 分）意外停机。 国际空间站投入使用至今已有 25 年以上，自 2000 年 11 月以来一直有宇航员轮换驻留，如今已逐渐显露出老化迹象。 相关阅读： 《 国际空间站一冷却…" data-published="1798170611" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T11:50:11+08:00">2026-12-25 11:50</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/387.htm" target="_blank" rel="noopener noreferrer nofollow">拆卸过程中设备出现卡滞，美加宇航员未能完成国际空间站故障模块更换任务</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，据新华社报道，当地时间 24 日，美国航空航天局披露，国际空间站两名宇航员当天进行了历时约 6 小时 20 分钟的太空行走，以更换空间站一个故障泵模块，但因 拆卸过程中遇到设备卡滞 ，模块更换工作未能完成。 据介绍，此次出舱的两名宇航员分别是美航空航天局宇航员阿尼尔 · 梅农和加拿大航天局宇航员乔舒亚 · 库特里克。两人成功拆除了故障泵模块上 4 个流体管线快速断开接头中的两个。这些管线输送用于冷却空间站系统的氨。 但在拆除过程中，宇航员遇到 装置卡滞问题 ，未能拆除全部 4 个接头。 地面团队随后决定让两名宇航员转而执行其他任务。工程人员将利用宇航员在舱外活动中获取的信息和拍摄的照片，制定后续拆除方案。拆除所有快速断开接头是用备用泵模块替换故障模块的必要步骤。 美航空航天局说，计划 再进行一次或多次太空行走任务 ，以完成故障泵模块更换工作。后续太空行走任务的时间安排正在重新评估。 据IT之家此前报道，当地时间 21 日，美国航空航天局通报，国际空间站两套负责调节温度的外部冷却回路中，B 回路于美东时间当天上午 9 时 30 分左右（北京时间 12 月 21 日晚 10 时 30 分）意外停机。 国际空间站投入使用至今已有 25 年以上，自 2000 年 11 月以来一直有宇航员轮换驻留，如今已逐渐显露出老化迹象。 相关阅读： 《 国际空间站一冷却…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/376.htm" data-title="明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却没有与内容提供方分享收益 。 这份文件由 Jason Kint 分析，其中收录了多名 Meta 员工的内部言论。一名员工承认，Meta 削弱了网站与用户之间的直接联系；另一人担心，公司的 AI 服务会把原本流向出版商网站的流量引走。还有员工直言，AI 为用户创造的价值与出版商获得的价值存在冲突。 图源：Pixabay 据IT之家了解，《Entrepreneur》指控，Meta 在训练 Llama 4 时 使用了该杂志网站上的 71.5 万个页面 ，以及其出版的书籍内容。杂志方面认为，Meta 有意让 AI 直接提供答案， 减少用户点击链接访问出版商网站 的机会。其援引的一项内部测试显示，Meta AI 只有 0.24% 的回答包含外部引用。 该杂志还称，AI 工具的普及对其图书销售造成了直接影响。2024 年 Meta 发布 Llama 3 后，内容与该模型回答最为相似的图书， 销量比内容相似度较低的图书下降了 60% 。 诉讼还披露了 Meta 下载盗版图书的另一项细节：…" data-published="1798170004" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T11:40:04+08:00">2026-12-25 11:40</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/376.htm" target="_blank" rel="noopener noreferrer nofollow">明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却没有与内容提供方分享收益 。 这份文件由 Jason Kint 分析，其中收录了多名 Meta 员工的内部言论。一名员工承认，Meta 削弱了网站与用户之间的直接联系；另一人担心，公司的 AI 服务会把原本流向出版商网站的流量引走。还有员工直言，AI 为用户创造的价值与出版商获得的价值存在冲突。 图源：Pixabay 据IT之家了解，《Entrepreneur》指控，Meta 在训练 Llama 4 时 使用了该杂志网站上的 71.5 万个页面 ，以及其出版的书籍内容。杂志方面认为，Meta 有意让 AI 直接提供答案， 减少用户点击链接访问出版商网站 的机会。其援引的一项内部测试显示，Meta AI 只有 0.24% 的回答包含外部引用。 该杂志还称，AI 工具的普及对其图书销售造成了直接影响。2024 年 Meta 发布 Llama 3 后，内容与该模型回答最为相似的图书， 销量比内容相似度较低的图书下降了 60% 。 诉讼还披露了 Meta 下载盗版图书的另一项细节：…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/368.htm" data-title="罗技回应 macOS 27.3 版 Logi Options+ 弹窗：不读取个人数据，高级功能仍需授权" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，罗技（Logitech）今天（12 月 25 日）更新官方支持文档，明确在苹果 macOS 27.3 系统中， 其应用 Logi Options+ 所弹出的新警告，源于苹果新增的防 AI 越权保护。 科技媒体 AppleInsider 指出，近期不少 macOS 27.3 Golden Gate 用户反馈，罗技 Logi Options+ 会弹出“系统和应用保护覆盖”权限警告。 在 macOS 27.3 上安装或更新 Logi Options+ 后，系统会弹出标题为“您的 Mac 将无法保护您的数据免受‘Logi Options+.app’的影响”的提示，并请求“系统和应用程序保护覆盖”权限。 弹窗还列出读取、更改、删除和导出所有数据，查看隐藏及最近删除的照片，查看历史记录等描述。IT之家附上相关截图如下： 对此，罗技回应称这一提示源于苹果的权限分层方式，并不代表软件会读取用户的个人内容。 罗技强调，Logi Options+ 不会访问、读取、收集、编辑或导出用户的照片、信息、电子邮件、浏览历史记录或个人文件，也不会监控网络会话，或捕获用户输入的文本和密码。 该权限仅用于执行用户自行设置的按键映射、快捷键、手势、滚动行为和应用专属配置文件，并识别当前处于焦点的应用，以便套用对应的配置。 罗技表示，用户可以自行决定是否授权。不授予“系统和应用程序保护…" data-published="1798169647" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T11:34:07+08:00">2026-12-25 11:34</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/368.htm" target="_blank" rel="noopener noreferrer nofollow">罗技回应 macOS 27.3 版 Logi Options+ 弹窗：不读取个人数据，高级功能仍需授权</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，罗技（Logitech）今天（12 月 25 日）更新官方支持文档，明确在苹果 macOS 27.3 系统中， 其应用 Logi Options+ 所弹出的新警告，源于苹果新增的防 AI 越权保护。 科技媒体 AppleInsider 指出，近期不少 macOS 27.3 Golden Gate 用户反馈，罗技 Logi Options+ 会弹出“系统和应用保护覆盖”权限警告。 在 macOS 27.3 上安装或更新 Logi Options+ 后，系统会弹出标题为“您的 Mac 将无法保护您的数据免受‘Logi Options+.app’的影响”的提示，并请求“系统和应用程序保护覆盖”权限。 弹窗还列出读取、更改、删除和导出所有数据，查看隐藏及最近删除的照片，查看历史记录等描述。IT之家附上相关截图如下： 对此，罗技回应称这一提示源于苹果的权限分层方式，并不代表软件会读取用户的个人内容。 罗技强调，Logi Options+ 不会访问、读取、收集、编辑或导出用户的照片、信息、电子邮件、浏览历史记录或个人文件，也不会监控网络会话，或捕获用户输入的文本和密码。 该权限仅用于执行用户自行设置的按键映射、快捷键、手势、滚动行为和应用专属配置文件，并识别当前处于焦点的应用，以便套用对应的配置。 罗技表示，用户可以自行决定是否授权。不授予“系统和应用程序保护…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/326.htm" data-title="曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。 目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，业务覆盖杭州、苏州等 7 座城市，持续推动技术验证与运营实践。 根据介绍，曹操出行正加快推进原生 Robotaxi 产品研发，并进一步完善绿色智能通行岛等面向规模化运营的配套设施。据IT之家了解，今年 10 月，曹操出行与吉利汽车等合作伙伴联合打造的 中国首款原生开发 Robotaxi 首台工程样车正式下线 ，标志着项目正式进入量产级方案实车验证阶段。 今年 7 月，曹操出行宣布 开放 Robotaxi 主驾无安全员测试 ，旨在以特定站点触发派单的运营机制，在确保安全的基础上，小规模、可控地验证主驾无安全员运营的稳定性与服务可靠性。" data-published="1798167216" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:53:36+08:00">2026-12-25 10:53</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/326.htm" target="_blank" rel="noopener noreferrer nofollow">曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。 目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，业务覆盖杭州、苏州等 7 座城市，持续推动技术验证与运营实践。 根据介绍，曹操出行正加快推进原生 Robotaxi 产品研发，并进一步完善绿色智能通行岛等面向规模化运营的配套设施。据IT之家了解，今年 10 月，曹操出行与吉利汽车等合作伙伴联合打造的 中国首款原生开发 Robotaxi 首台工程样车正式下线 ，标志着项目正式进入量产级方案实车验证阶段。 今年 7 月，曹操出行宣布 开放 Robotaxi 主驾无安全员测试 ，旨在以特定站点触发派单的运营机制，在确保安全的基础上，小规模、可控地验证主驾无安全员运营的稳定性与服务可靠性。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/325.htm" data-title="消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支持 10W 有线充电。 此外，消息源 TechHome100 还指出 Nothing Phone (4c) 手机摄像头排布方案与 TCL 60R 5G 基本一致，只有闪光灯装配位置有所差异。 规格方面，该机配备一块 6.67 英寸 1600x720 分辨率 120Hz IPS LCD 面板，匹配 8Mp 前置自拍摄像头，手机后置 50Mp 主摄及辅助摄像头。 该机采用联发科天玑 6300 处理器，匹配 4GB RAM 和 128GB 存储空间，搭载 5200mAh 电池（支持 33W 有线充电）。" data-published="1798166752" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:45:52+08:00">2026-12-25 10:45</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/325.htm" target="_blank" rel="noopener noreferrer nofollow">消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充电，而 TCL 60R 5G 手机支持 10W 有线充电。 此外，消息源 TechHome100 还指出 Nothing Phone (4c) 手机摄像头排布方案与 TCL 60R 5G 基本一致，只有闪光灯装配位置有所差异。 规格方面，该机配备一块 6.67 英寸 1600x720 分辨率 120Hz IPS LCD 面板，匹配 8Mp 前置自拍摄像头，手机后置 50Mp 主摄及辅助摄像头。 该机采用联发科天玑 6300 处理器，匹配 4GB RAM 和 128GB 存储空间，搭载 5200mAh 电池（支持 33W 有线充电）。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/324.htm" data-title="绿联推出 2026 充电宝以旧换新活动：品牌老用户至高可获 50% 优惠补贴" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，绿联宣布启动“2026 绿联充电宝以旧换新”活动，本次活动自即日起持续至 2027 年 1 月 24 日结束，凡持有线上购买的非 2026 新国标（执行标准：GB 47372-2026）绿联充电宝用户，凭有效购买凭证即可参与，其他品牌充电宝用户同样可参与本次活动，每位用户限参与一次。 绿联表示，将根据原充电宝产品订单的实付金额区间，向品牌老用户发放对应 50% 的优惠补贴， 至高可补贴 500 元（例如实付 60 元及以下补贴 30 元，实付 900.01 元及以上补贴 500 元） ，持有其他品牌充电宝的用户，凭有效购买凭证也可享受 20 元优惠券补贴，IT之家随附具体列表： 充电宝订单实付金额 优惠券补贴额度 ≤60 元 30 元优惠券 60.01 元 ~80 元 40 元优惠券 80.01 元 ~100 元 50 元优惠券 100.01 元 ~120 元 60 元优惠券 120.01 元 ~140 元 70 元优惠券 140.01 元 ~160 元 80 元优惠券 160.01 元 ~180 元 90 元优惠券 180.01 元 ~200 元 100 元优惠券 200.01 元 ~300 元 150 元优惠券 300.01 元 ~500 元 250 元优惠券 500.01 元 ~700 元 350 元优惠券 700.01 元 ~900 元 4…" data-published="1798166090" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:34:50+08:00">2026-12-25 10:34</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/324.htm" target="_blank" rel="noopener noreferrer nofollow">绿联推出 2026 充电宝以旧换新活动：品牌老用户至高可获 50% 优惠补贴</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，绿联宣布启动“2026 绿联充电宝以旧换新”活动，本次活动自即日起持续至 2027 年 1 月 24 日结束，凡持有线上购买的非 2026 新国标（执行标准：GB 47372-2026）绿联充电宝用户，凭有效购买凭证即可参与，其他品牌充电宝用户同样可参与本次活动，每位用户限参与一次。 绿联表示，将根据原充电宝产品订单的实付金额区间，向品牌老用户发放对应 50% 的优惠补贴， 至高可补贴 500 元（例如实付 60 元及以下补贴 30 元，实付 900.01 元及以上补贴 500 元） ，持有其他品牌充电宝的用户，凭有效购买凭证也可享受 20 元优惠券补贴，IT之家随附具体列表： 充电宝订单实付金额 优惠券补贴额度 ≤60 元 30 元优惠券 60.01 元 ~80 元 40 元优惠券 80.01 元 ~100 元 50 元优惠券 100.01 元 ~120 元 60 元优惠券 120.01 元 ~140 元 70 元优惠券 140.01 元 ~160 元 80 元优惠券 160.01 元 ~180 元 90 元优惠券 180.01 元 ~200 元 100 元优惠券 200.01 元 ~300 元 150 元优惠券 300.01 元 ~500 元 250 元优惠券 500.01 元 ~700 元 350 元优惠券 700.01 元 ~900 元 4…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/323.htm" data-title="广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，今天（25 日）上午，广汽埃安 AION N60 的新增车型 510 Pro 正式上市，官方指导价 10.98 万元，焕新价 9.98 万元。 埃安 N60 510 Pro 采用最新设计语言，车身前后均采用贯穿式灯带，配合 AION 品牌 Logo，进一步提升车辆辨识度。 新车长宽高分别为 4615*1860（1883）*1673mm，轴距 2775mm。车尾设计同样较为简洁，下包围两侧配备通风口和银色护板，支持近 90° 最大后门开启角 +410mm 最低门槛。 据IT之家了解，埃安 N60 搭载 ADiGO 6.0 系统，集成 AI 语音大模型、华为星云空间、自定义多场景模式等多种功能。该车第二排靠背还支持 117° 至 137° 无级调节，车内得房率达 75.3%。 新车作为入门车型，配置上取消了激光雷达；搭载广汽埃安弹匣电池 2.0，容量为 57.43kWh，纯电续航里程为 510km；搭载非晶合金碳化硅电驱，百公里电耗低至 11.7kWh。" data-published="1798165995" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:33:15+08:00">2026-12-25 10:33</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/323.htm" target="_blank" rel="noopener noreferrer nofollow">广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，今天（25 日）上午，广汽埃安 AION N60 的新增车型 510 Pro 正式上市，官方指导价 10.98 万元，焕新价 9.98 万元。 埃安 N60 510 Pro 采用最新设计语言，车身前后均采用贯穿式灯带，配合 AION 品牌 Logo，进一步提升车辆辨识度。 新车长宽高分别为 4615*1860（1883）*1673mm，轴距 2775mm。车尾设计同样较为简洁，下包围两侧配备通风口和银色护板，支持近 90° 最大后门开启角 +410mm 最低门槛。 据IT之家了解，埃安 N60 搭载 ADiGO 6.0 系统，集成 AI 语音大模型、华为星云空间、自定义多场景模式等多种功能。该车第二排靠背还支持 117° 至 137° 无级调节，车内得房率达 75.3%。 新车作为入门车型，配置上取消了激光雷达；搭载广汽埃安弹匣电池 2.0，容量为 57.43kWh，纯电续航里程为 510km；搭载非晶合金碳化硅电驱，百公里电耗低至 11.7kWh。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/322.htm" data-title="苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图如下： 从图片来看，该盖板玻璃四边均带有弧度，延续了外界此前对苹果纪念版机型采用全曲面设计的预期，此外图中玻璃上方仍保留灵动岛开孔。 延伸阅读 综合多方爆料，苹果预计将跳过 iPhone 19，于 2027 年直接推出 iPhone 20，以纪念 iPhone 诞生 20 周年，这一命名逻辑复刻了 2017 年跳过 iPhone 9、推出 iPhone X 的做法。 所谓“四曲面”并非把显示面板掰弯，而是“2D 直屏 + 四微曲玻璃盖板”方案：OLED 面板本身仍是纯平，通过外层玻璃四周的弧度与光学折射来弱化屏幕黑边，营造接近无边框的观感，同时可降低误触风险。 博主 @i冰宇宙 此前（2026 年 11 月）曾爆料称，苹果正在为 iPhone 20 周年开发 4 款机型，其中 2 款采用平面玻璃盖板、2 款采用四曲面玻璃盖板，四曲面方案已打样约 3 年，曲面边框约 1mm。 至于灵动岛开孔为何仍在，原因在于屏下 Face ID 尚需兼顾红外传感器识别精度、显示效果与前摄成像，未达量产标准，苹果倾向于先缩小开孔而非直接取消；真正的无孔全面屏可能要到这一代之后的机型才会落地。" data-published="1798165863" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:31:03+08:00">2026-12-25 10:31</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/322.htm" target="_blank" rel="noopener noreferrer nofollow">苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图如下： 从图片来看，该盖板玻璃四边均带有弧度，延续了外界此前对苹果纪念版机型采用全曲面设计的预期，此外图中玻璃上方仍保留灵动岛开孔。 延伸阅读 综合多方爆料，苹果预计将跳过 iPhone 19，于 2027 年直接推出 iPhone 20，以纪念 iPhone 诞生 20 周年，这一命名逻辑复刻了 2017 年跳过 iPhone 9、推出 iPhone X 的做法。 所谓“四曲面”并非把显示面板掰弯，而是“2D 直屏 + 四微曲玻璃盖板”方案：OLED 面板本身仍是纯平，通过外层玻璃四周的弧度与光学折射来弱化屏幕黑边，营造接近无边框的观感，同时可降低误触风险。 博主 @i冰宇宙 此前（2026 年 11 月）曾爆料称，苹果正在为 iPhone 20 周年开发 4 款机型，其中 2 款采用平面玻璃盖板、2 款采用四曲面玻璃盖板，四曲面方案已打样约 3 年，曲面边框约 1mm。 至于灵动岛开孔为何仍在，原因在于屏下 Face ID 尚需兼顾红外传感器识别精度、显示效果与前摄成像，未达量产标准，苹果倾向于先缩小开孔而非直接取消；真正的无孔全面屏可能要到这一代之后的机型才会落地。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/319.htm" data-title="长电科技通告：江阴厂区火情已被及时扑灭，未造成人员伤亡" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，半导体封装测试企业长电科技 (JCET) 昨晚发布情况说明，报告其江阴厂区一厂房在例行停电检修及施工中屋顶发生火情。 该火情已被及时扑灭 ， 未造成人员伤亡 。 经初步排查，过火范围主要位于厂房屋顶， 未直接波及主要生产区域 。本次起火的原因目前仍在调查中。长电科技正协同相关单位开展后续评估与处置工作。 参考 https://www.jcetglobal.com/site/news-detail ?id=2075" data-published="1798165769" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:29:29+08:00">2026-12-25 10:29</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/319.htm" target="_blank" rel="noopener noreferrer nofollow">长电科技通告：江阴厂区火情已被及时扑灭，未造成人员伤亡</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，半导体封装测试企业长电科技 (JCET) 昨晚发布情况说明，报告其江阴厂区一厂房在例行停电检修及施工中屋顶发生火情。 该火情已被及时扑灭 ， 未造成人员伤亡 。 经初步排查，过火范围主要位于厂房屋顶， 未直接波及主要生产区域 。本次起火的原因目前仍在调查中。长电科技正协同相关单位开展后续评估与处置工作。 参考 https://www.jcetglobal.com/site/news-detail ?id=2075</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/310.htm" data-title="荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512GB 存储空间：2799 元 京东 荣耀 X10 Note 手机 国补后 1614.5 元起 直达链接 该机尺寸为 177x101x7.9mm，重量 278g，提供曜石黑、月影白和鸿福红三款配色，正面配备一块 7.5 英寸 16:9 比例 1080P 120Hz LTPS LCD 居中单孔面板（亮度 750 尼特），匹配 5Mp 前置自拍摄像头和 50Mp 后置摄像头。 该机搭载骁龙 4 Gen4 处理器，手机内置 9000mAh 电池（支持 45W 有线充电），支持 5G 插卡通信，同时提供侧边指纹，双扬声器，5G 双卡，NFC，满级防尘防水、400% 音量特性。" data-published="1798165578" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:26:18+08:00">2026-12-25 10:26</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/310.htm" target="_blank" rel="noopener noreferrer nofollow">荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空间：1899 元 6GB RAM+256GB 存储空间：2099 元 8GB RAM + 256GB 存储空间：2399 元 8GB RAM + 512GB 存储空间：2799 元 京东 荣耀 X10 Note 手机 国补后 1614.5 元起 直达链接 该机尺寸为 177x101x7.9mm，重量 278g，提供曜石黑、月影白和鸿福红三款配色，正面配备一块 7.5 英寸 16:9 比例 1080P 120Hz LTPS LCD 居中单孔面板（亮度 750 尼特），匹配 5Mp 前置自拍摄像头和 50Mp 后置摄像头。 该机搭载骁龙 4 Gen4 处理器，手机内置 9000mAh 电池（支持 45W 有线充电），支持 5G 插卡通信，同时提供侧边指纹，双扬声器，5G 双卡，NFC，满级防尘防水、400% 音量特性。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/309.htm" data-title="日本翻译公司下达“工作禁令”：除了 3 类事，其他全归 AI" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，科技媒体 Business Insider 最新报道称，总部位于东京的翻译公司 MetaReal 于当地时间 12 月 23 日星期二发布“工作禁令”，要求除三类工作外，其余一律交给 AI。 IT之家援引博文介绍，根据规定，员工只能从事三类工作： 发现需要解决的问题、做出决策，以及需要与人直接互动的工作，其余任务必须交给 AI。 员工如果想亲自完成某项工作，须在开工前提交例外申请，写明任务内容，并说明为何不能交给 AI，只有已获申请的任务才能由人来做。MetaReal 还推行严苛的…" data-published="1798165475" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:24:35+08:00">2026-12-25 10:24</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/309.htm" target="_blank" rel="noopener noreferrer nofollow">日本翻译公司下达“工作禁令”：除了 3 类事，其他全归 AI</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，科技媒体 Business Insider 最新报道称，总部位于东京的翻译公司 MetaReal 于当地时间 12 月 23 日星期二发布“工作禁令”，要求除三类工作外，其余一律交给 AI。 IT之家援引博文介绍，根据规定，员工只能从事三类工作： 发现需要解决的问题、做出决策，以及需要与人直接互动的工作，其余任务必须交给 AI。 员工如果想亲自完成某项工作，须在开工前提交例外申请，写明任务内容，并说明为何不能交给 AI，只有已获申请的任务才能由人来做。MetaReal 还推行严苛的…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/307.htm" data-title="比亚迪智能化发布会定档 12 月 27 日，号称将“超越期待”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计同比下降 1.44%。" data-published="1798165008" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:16:48+08:00">2026-12-25 10:16</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/307.htm" target="_blank" rel="noopener noreferrer nofollow">比亚迪智能化发布会定档 12 月 27 日，号称将“超越期待”</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计同比下降 1.44%。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/306.htm" data-title="国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EFLOPS（每秒百亿亿次浮点运算），全省智算资源仍在持续接入中 。 在服务供给方面，目前平台已上架 310 款算力商品，汇集 48 个“AI+”创新应用，支持按性能、价格、时延等条件精准匹配算力资源，并集聚首批 60 名 FDE（前线部署工程师）技术专家、25 项 AI 基线方案，形成从算力资源供给到人工智能应用落地的一站式服务能力。" data-published="1798164985" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:16:25+08:00">2026-12-25 10:16</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/306.htm" target="_blank" rel="noopener noreferrer nofollow">国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EFLOPS（每秒百亿亿次浮点运算），全省智算资源仍在持续接入中 。 在服务供给方面，目前平台已上架 310 款算力商品，汇集 48 个“AI+”创新应用，支持按性能、价格、时延等条件精准匹配算力资源，并集聚首批 60 名 FDE（前线部署工程师）技术专家、25 项 AI 基线方案，形成从算力资源供给到人工智能应用落地的一站式服务能力。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/305.htm" data-title="不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。 IT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。 在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。实时时间重建则利用上一帧的降噪结果、运动矢量和深度信息来重建当前帧。 不同传统空间降噪只处理单帧画面，时间降噪会利用多帧累积的信息。它能在保留细节的同时提升时间稳定性，减少运动画面中的闪烁。 此外模型的输入包括带噪颜色、漫反射与镜面反射反照率、表面法线、粗糙度、深度以及 2.5D 运动矢量，并支持最高 3 倍的 AI 超采样。 英特尔的 OIDN 3.0 Alpha 利用其全新的 AI 降噪架构，从噪声极大的输入图像中重建出清晰、细节丰富的光线追踪图像。图源：英特尔。 首个 Alpha 版本支持时间降噪加超采样，以及空间降噪两种实时视口滤镜，目前二者都要求使用配备 XMX（Xe 矩阵扩展）AI 加速单元的英特尔 GPU。 按照 GitHub 路线图，覆盖英特尔、NVIDIA、AMD、苹果 GPU，以及支持 AMX-F…" data-published="1798164774" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:12:54+08:00">2026-12-25 10:12</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/305.htm" target="_blank" rel="noopener noreferrer nofollow">不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文， 宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）的首个 Alpha 版本。 IT之家援引推文内容介绍，新版为了更快、更高质量地完成光追图像的空间与时间重建，升级采用全新的内核预测神经网络架构。 在技术实现上，新架构保留了 U-Net 设计，不过预测方式由直接预测图像转为预测内核。实时时间重建则利用上一帧的降噪结果、运动矢量和深度信息来重建当前帧。 不同传统空间降噪只处理单帧画面，时间降噪会利用多帧累积的信息。它能在保留细节的同时提升时间稳定性，减少运动画面中的闪烁。 此外模型的输入包括带噪颜色、漫反射与镜面反射反照率、表面法线、粗糙度、深度以及 2.5D 运动矢量，并支持最高 3 倍的 AI 超采样。 英特尔的 OIDN 3.0 Alpha 利用其全新的 AI 降噪架构，从噪声极大的输入图像中重建出清晰、细节丰富的光线追踪图像。图源：英特尔。 首个 Alpha 版本支持时间降噪加超采样，以及空间降噪两种实时视口滤镜，目前二者都要求使用配备 XMX（Xe 矩阵扩展）AI 加速单元的英特尔 GPU。 按照 GitHub 路线图，覆盖英特尔、NVIDIA、AMD、苹果 GPU，以及支持 AMX-F…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/304.htm" data-title="第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的封装布局改善了散热表现，同步提升了 AI 运算性能与能效。 据介绍，Exynos 2700 采用第二代 2nm GAA（环绕栅极）工艺制造， 是 2025 年发布的 Exynos 2600 的继任产品，目前已进入量产阶段 。 Exynos 2700 相较前代产品最显著的变化在于封装架构。此前三星电子采用 AP 与 DRAM 垂直堆叠的设计，新款芯片则改用并排封装（SbS）技术，将两颗芯片并排放置，以改善 AP 的散热表现。三星电子内部测试显示，与前代产品相比，Exynos 2700 的热阻最高降低 20%。此前，三星已在 Exynos 2600 中引入名为 Heat Path Block（HPB）的铜基散热组件。 CPU 性能方面，三星电子在 Exynos 2600 中搭载了一颗 Arm C1-Ultra 高性能核心，而 Exynos 2700 则升级为两颗新一代 C2-Ultra 核心，最高主频从 3.8GHz 提升至 4.24GHz。 与前代产品相比，新款芯片的 CPU 性能最高提升 19%，能效最高提升 38% 。 在负责 AI 任务的 NPU 方面，三星通过改进内部存储架构和数…" data-published="1798164766" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:12:46+08:00">2026-12-25 10:12</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/304.htm" target="_blank" rel="noopener noreferrer nofollow">第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，据韩媒 The Elec 报道，三星电子现已在其网站披露新一代移动应用处理器（AP）Exynos 2700 的详细规格，该产品主要通过重新设计 AP 与 DRAM 的封装布局改善了散热表现，同步提升了 AI 运算性能与能效。 据介绍，Exynos 2700 采用第二代 2nm GAA（环绕栅极）工艺制造， 是 2025 年发布的 Exynos 2600 的继任产品，目前已进入量产阶段 。 Exynos 2700 相较前代产品最显著的变化在于封装架构。此前三星电子采用 AP 与 DRAM 垂直堆叠的设计，新款芯片则改用并排封装（SbS）技术，将两颗芯片并排放置，以改善 AP 的散热表现。三星电子内部测试显示，与前代产品相比，Exynos 2700 的热阻最高降低 20%。此前，三星已在 Exynos 2600 中引入名为 Heat Path Block（HPB）的铜基散热组件。 CPU 性能方面，三星电子在 Exynos 2600 中搭载了一颗 Arm C1-Ultra 高性能核心，而 Exynos 2700 则升级为两颗新一代 C2-Ultra 核心，最高主频从 3.8GHz 提升至 4.24GHz。 与前代产品相比，新款芯片的 CPU 性能最高提升 19%，能效最高提升 38% 。 在负责 AI 任务的 NPU 方面，三星通过改进内部存储架构和数…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/302.htm" data-title="2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。 入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶尖智慧的成果。 美国 Arc 研究所与英伟达公司联合斯坦福大学、加州大学伯克利分校及旧金山分校等机构， 发布了迄今规模最大、能力最强的生物学基础模型 —— Evo 2 。 它以超过十万个物种、9.3 万亿个核苷酸为“教材”，从猛犸象到细菌，几乎通读了整棵生命之树。 四名宇航员创载人飞行最远纪录 今年 4 月，美国新一代登月火箭“太空发射系统”（SLS）搭载“猎户座”飞船升空，将 4 名宇航员送往月球方向，执行约 10 天的绕月测试飞行。 ▲ 图源 NASA 任务结束后， 飞船抵达距地球最远约 40.68 万公里的深空位置 ，刷新了 1970 年阿波罗 13 号保持的约 40.02 万公里载人飞行纪录， 4 名宇航员由此成为半个多世纪以来飞得最远的人类 。 脑机接口新技术让瘫痪失语者重建沟通能力 6 月，《自然 · 医学》杂志报道了一种皮质内脑机接口（BCI）的突破。 新技术让一名重度瘫痪失语者，能够在近两年的时间里几乎每天在家中使用多模态 BCI， 独立进行语音沟通并操作…" data-published="1798164421" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:07:01+08:00">2026-12-25 10:07</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/302.htm" target="_blank" rel="noopener noreferrer nofollow">2026 年国际十大科技新闻揭晓：人类飞行最远新纪录、AI 接连攻克多项数学难题等</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，据科技日报报道，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国际十大科技新闻 于 12 月 24 日揭晓。 入选的 2026 年国际十大科技新闻分别是： 规模最大生物学 AI 模型进化到“设计”生命 今年 3 月，《自然》杂志发表了一项汇聚 AI 与生命科学顶尖智慧的成果。 美国 Arc 研究所与英伟达公司联合斯坦福大学、加州大学伯克利分校及旧金山分校等机构， 发布了迄今规模最大、能力最强的生物学基础模型 —— Evo 2 。 它以超过十万个物种、9.3 万亿个核苷酸为“教材”，从猛犸象到细菌，几乎通读了整棵生命之树。 四名宇航员创载人飞行最远纪录 今年 4 月，美国新一代登月火箭“太空发射系统”（SLS）搭载“猎户座”飞船升空，将 4 名宇航员送往月球方向，执行约 10 天的绕月测试飞行。 ▲ 图源 NASA 任务结束后， 飞船抵达距地球最远约 40.68 万公里的深空位置 ，刷新了 1970 年阿波罗 13 号保持的约 40.02 万公里载人飞行纪录， 4 名宇航员由此成为半个多世纪以来飞得最远的人类 。 脑机接口新技术让瘫痪失语者重建沟通能力 6 月，《自然 · 医学》杂志报道了一种皮质内脑机接口（BCI）的突破。 新技术让一名重度瘫痪失语者，能够在近两年的时间里几乎每天在家中使用多模态 BCI， 独立进行语音沟通并操作…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/301.htm" data-title="盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，盖世小鸡 (GameSir) 与世嘉经典游戏 IP《人中之龙》（如龙）合作推出的联名款 G7 Pro 手柄现已在国行渠道上市， 标价为 549 元 。 这款 XBOX 授权控制器主体采用经典银红配色，装饰以“堂岛之龙”图案，ABXY 字符刻印也与游戏日本黑道主题相契合；充电底座则反以红色为主并配有银色的东城会徽记。 盖世小鸡 G7 Pro 手柄支持三模连接，搭载定制隧道磁阻 (TMR) 传感器摇杆，扳机可在霍尔效应传感器 / 微动 2 种模式间切换，搭载光学微动 ABXY、微动 D-Pad、轻触开关肩键，额外提供微动小肩键和轻触开关背键，集成两对震动马达。 其三维 152×103×58 (mm)，内置 1200mAh 电池，质量 272g，在 PC 端回报率可达“双”1kHz 并支持体感映射。 京东 盖世小鸡 × 如龙 G7 Pro 手柄 549 元 直达链接" data-published="1798164172" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:02:52+08:00">2026-12-25 10:02</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/301.htm" target="_blank" rel="noopener noreferrer nofollow">盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，盖世小鸡 (GameSir) 与世嘉经典游戏 IP《人中之龙》（如龙）合作推出的联名款 G7 Pro 手柄现已在国行渠道上市， 标价为 549 元 。 这款 XBOX 授权控制器主体采用经典银红配色，装饰以“堂岛之龙”图案，ABXY 字符刻印也与游戏日本黑道主题相契合；充电底座则反以红色为主并配有银色的东城会徽记。 盖世小鸡 G7 Pro 手柄支持三模连接，搭载定制隧道磁阻 (TMR) 传感器摇杆，扳机可在霍尔效应传感器 / 微动 2 种模式间切换，搭载光学微动 ABXY、微动 D-Pad、轻触开关肩键，额外提供微动小肩键和轻触开关背键，集成两对震动马达。 其三维 152×103×58 (mm)，内置 1200mAh 电池，质量 272g，在 PC 端回报率可达“双”1kHz 并支持体感映射。 京东 盖世小鸡 × 如龙 G7 Pro 手柄 549 元 直达链接</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/300.htm" data-title="2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大科技新闻分别是： 加强基础研究座谈会召开 可扩展量子中继基本模块成功构建 全球首款侵入式脑机接口医疗器械获批上市 多年生水稻“基因开关”找到 “韬定律”引发广泛关注 我国运载火箭回收实现海陆“双突破” 两位中国数学家获菲尔兹奖 我国科学家证实胶球存在 钍-229 核光钟研制成功 中国空间站造出已知最冷物质 加强基础研究座谈会召开 4 月 30 日，加强基础研究座谈会召开。这次会议对加强基础研究、推进科技强国建设具有重要里程碑意义。基础研究是整个科学体系的源头，是所有技术问题的总机关。 当前，新一轮科技革命和产业变革加速突破，全球科技竞争更加聚焦基础前沿领域，原创性颠覆性创新的重要性日益凸显，迫切需要我们进一步加强基础研究，从源头和底层解决关键技术问题，从战略和全局高度不断深化认识，切实把基础研究工作摆上重要日程，持续抓下去，不断抓出新成效，才能把科技命脉和发展主动权牢牢掌握在自己手中。 可扩展量子中继基本模块成功构建 在量子通信迈向网络化的征途中，一道困扰全球近 30 年的关键障碍被中国科学家率先跨越。中国科学技术大学潘建伟院士团队与合作者在国际上首次构建出可扩展量子中继的基本模块，使…" data-published="1798164026" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T10:00:26+08:00">2026-12-25 10:00</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/300.htm" target="_blank" rel="noopener noreferrer nofollow">2026 年国内十大科技新闻揭晓：华为“韬定律”、两位中国数学家获菲尔兹奖等入选</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，由科技日报社主办、部分两院院士和媒体负责人共同评选的 2026 年国内、国际十大科技新闻，于昨天（24 日）正式揭晓。 据IT之家了解， 入选的 2026 年国内十大科技新闻分别是： 加强基础研究座谈会召开 可扩展量子中继基本模块成功构建 全球首款侵入式脑机接口医疗器械获批上市 多年生水稻“基因开关”找到 “韬定律”引发广泛关注 我国运载火箭回收实现海陆“双突破” 两位中国数学家获菲尔兹奖 我国科学家证实胶球存在 钍-229 核光钟研制成功 中国空间站造出已知最冷物质 加强基础研究座谈会召开 4 月 30 日，加强基础研究座谈会召开。这次会议对加强基础研究、推进科技强国建设具有重要里程碑意义。基础研究是整个科学体系的源头，是所有技术问题的总机关。 当前，新一轮科技革命和产业变革加速突破，全球科技竞争更加聚焦基础前沿领域，原创性颠覆性创新的重要性日益凸显，迫切需要我们进一步加强基础研究，从源头和底层解决关键技术问题，从战略和全局高度不断深化认识，切实把基础研究工作摆上重要日程，持续抓下去，不断抓出新成效，才能把科技命脉和发展主动权牢牢掌握在自己手中。 可扩展量子中继基本模块成功构建 在量子通信迈向网络化的征途中，一道困扰全球近 30 年的关键障碍被中国科学家率先跨越。中国科学技术大学潘建伟院士团队与合作者在国际上首次构建出可扩展量子中继的基本模块，使…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/299.htm" data-title="两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通过语音指令操控角色进行游戏 。 于是，这两名主播分别使用 Skydive 控制游戏角色，在《堡垒之夜》创意模式中展开对战，最终 StableRonaldo 以 3:0 获胜。不过， 从实际表现来看，AI 对于射击等基本语音指令的响应仍然比较迟缓，目前还难以胜任节奏紧凑的游戏对战 。 对此，Epic Games 紧急发布最新公告， 明确表示禁止玩家使用 AI 在公开岛屿中与其他玩家对战，相关行为将被视为与普通外挂相同的作弊行为 。不过，官方同时承认，AI 在游戏开发中确实存在合理用途，例如创作者可以利用 AI 测试尚未公开的岛屿。 值得一提的是，Epic Games 首席执行官 Tim Sweeney 一直是 AI 技术的积极支持者，曾多次表态支持利用 AI 加速游戏开发，同时强调创意仍应由人类主导。因此，Epic 此次针对玩家使用 AI 的警告也引发…" data-published="1798163927" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T09:58:47+08:00">2026-12-25 09:58</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/299.htm" target="_blank" rel="noopener noreferrer nofollow">两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否则相关账号可能面临封禁”，不过相应公告引起了一定争议。 回顾前情，OpenAI 于 12 月 14 推出了 Skydive 功能，该功能可以监控用户屏幕，并根据语音指令自动操作键盘和鼠标。 因此有主播 Lacy 和 StableRonaldo 很快想到在游戏中测试这项功能，尝试实现仅通过语音指令操控角色进行游戏 。 于是，这两名主播分别使用 Skydive 控制游戏角色，在《堡垒之夜》创意模式中展开对战，最终 StableRonaldo 以 3:0 获胜。不过， 从实际表现来看，AI 对于射击等基本语音指令的响应仍然比较迟缓，目前还难以胜任节奏紧凑的游戏对战 。 对此，Epic Games 紧急发布最新公告， 明确表示禁止玩家使用 AI 在公开岛屿中与其他玩家对战，相关行为将被视为与普通外挂相同的作弊行为 。不过，官方同时承认，AI 在游戏开发中确实存在合理用途，例如创作者可以利用 AI 测试尚未公开的岛屿。 值得一提的是，Epic Games 首席执行官 Tim Sweeney 一直是 AI 技术的积极支持者，曾多次表态支持利用 AI 加速游戏开发，同时强调创意仍应由人类主导。因此，Epic 此次针对玩家使用 AI 的警告也引发…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.ithome.com/1/047/298.htm" data-title="让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，以 25 岁女 CEO 阿姆丽塔 · 巴辛（Amrita Bhasin）为视角， 指出 AI 智能体虽能提升团队效率，但反而拉长工作时间，让其更难真正从工作中抽身。 巴辛是库存管理软件公司 Sotira 的联合创始人兼首席执行官，现年 25 岁，公司主要为制造商、零售商和品牌商提供过剩库存管理软件，目前只有 4 名开发人员。 巴辛表示在其小团队中，AI 智能体已深度参与日常运营，覆盖销售流程、设计、客户演示、演示文稿和网站建设等工作。她本人一次最多同时管理 5 到 8 个智能体，职责包括分派任务、审核成果和提供反馈。 巴辛坦言 AI 智能体在设计环节，能明显提升工作效率。巴辛称，设计并非团队的核心强项，过去常需聘请海外设计师制作原型或更新网站，报价在 5,000 至 10,000 美元 （IT之家注：现汇率约合 33,444 至 66,887 元人民币） 之间，还要跨时区沟通并经历多轮修改。 图源：阿姆丽塔 · 巴辛（Amrita Bhasin） 她如今把智能体接入 Figma 和 Webflow，用自然语言说明配色、功能、文案和视觉方向即可。原本需要一到两周的工作，有时只需几分钟。 不过，她强调这并非“完全撒手”，智能体生成的颜色、字体和图片仍可能出现怪异或格式不当的…" data-published="1798163490" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T09:51:30+08:00">2026-12-25 09:51</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/298.htm" target="_blank" rel="noopener noreferrer nofollow">让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时</a></h2>
         <p class="item-summary">IT之家 12 月 25 日消息，科技媒体 Business Insider 昨日（12 月 24 日）发布博文，以 25 岁女 CEO 阿姆丽塔 · 巴辛（Amrita Bhasin）为视角， 指出 AI 智能体虽能提升团队效率，但反而拉长工作时间，让其更难真正从工作中抽身。 巴辛是库存管理软件公司 Sotira 的联合创始人兼首席执行官，现年 25 岁，公司主要为制造商、零售商和品牌商提供过剩库存管理软件，目前只有 4 名开发人员。 巴辛表示在其小团队中，AI 智能体已深度参与日常运营，覆盖销售流程、设计、客户演示、演示文稿和网站建设等工作。她本人一次最多同时管理 5 到 8 个智能体，职责包括分派任务、审核成果和提供反馈。 巴辛坦言 AI 智能体在设计环节，能明显提升工作效率。巴辛称，设计并非团队的核心强项，过去常需聘请海外设计师制作原型或更新网站，报价在 5,000 至 10,000 美元 （IT之家注：现汇率约合 33,444 至 66,887 元人民币） 之间，还要跨时区沟通并经历多轮修改。 图源：阿姆丽塔 · 巴辛（Amrita Bhasin） 她如今把智能体接入 Figma 和 Webflow，用自然语言说明配色、功能、文案和视觉方向即可。原本需要一到两周的工作，有时只需几分钟。 不过，她强调这并非“完全撒手”，智能体生成的颜色、字体和图片仍可能出现怪异或格式不当的…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2026年12月13日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年12月13日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年12月13日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261213-103134/" data-title="多看闲书电影厚积薄发" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近一段时间，看多用多了 AI，也看多了各种“震惊瘫坐”、“惨绝人寰”的对 AI 的形容，我又接受此前 Tony 跟我说的：岁月本长，天地本宽。最近花了更多时间看闲书、看电影和思考了。可能这正是需要厚积薄发的时候。" data-published="1797129094" data-date="2026-12-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-13T10:31:34+08:00">10:31</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261213-103134/" target="_blank" rel="noopener noreferrer nofollow">多看闲书电影厚积薄发</a></h2>
         <p class="item-summary">最近一段时间，看多用多了 AI，也看多了各种“震惊瘫坐”、“惨绝人寰”的对 AI 的形容，我又接受此前 Tony 跟我说的：岁月本长，天地本宽。最近花了更多时间看闲书、看电影和思考了。可能这正是需要厚积薄发的时候。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261213-102129/" data-title="回归普通桌面系统更专注" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Omarchy 的“大厨精选”理念，终于我受不了了，回到了普通的 Gnome 之后，发现我反而可以更专心地用电脑完成任务，而不是用电脑。对 Linux 新手来说，还是类似 Ubuntu、Fedora 这样相对简单易用且稳定的系统，会更加友好。" data-published="1797128489" data-date="2026-12-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-13T10:21:29+08:00">10:21</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261213-102129/" target="_blank" rel="noopener noreferrer nofollow">回归普通桌面系统更专注</a></h2>
         <p class="item-summary">Omarchy 的“大厨精选”理念，终于我受不了了，回到了普通的 Gnome 之后，发现我反而可以更专心地用电脑完成任务，而不是用电脑。对 Linux 新手来说，还是类似 Ubuntu、Fedora 这样相对简单易用且稳定的系统，会更加友好。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/company-in-ai-era-2026-12/" data-title="公司为什么存在，AI 之后还要不要公司" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="公司当初解决什么问题，今天解决什么问题，AI 时代这些问题还在不在，小公司的护城河在哪里。" data-published="1797091200" data-date="2026-12-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-13T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/company-in-ai-era-2026-12/" target="_blank" rel="noopener noreferrer nofollow">公司为什么存在，AI 之后还要不要公司</a></h2>
         <p class="item-summary">公司当初解决什么问题，今天解决什么问题，AI 时代这些问题还在不在，小公司的护城河在哪里。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

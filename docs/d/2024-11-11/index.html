@@ -7,9 +7,9 @@
 <title>2024年11月11日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年11月11日 周一</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年11月11日 周一</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/latka/" data-title="Latka" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="睡前又花了点时间看了看 https://getlatka.com/saas-companies、https://founderpath.com/founderled。 前者是这位创业者做了大量的访谈，整理了一份 SaaS 行业的数据库，79 美金/月。 后者看起来是个试图让这件事可以循环起来的尝试——构建一个社区..." data-published="1731332940" data-date="2024-11-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-11-11T21:49:00+08:00">21:49</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/latka/" target="_blank" rel="noopener noreferrer nofollow">Latka</a></h2>
         <p class="item-summary">睡前又花了点时间看了看 https://getlatka.com/saas-companies、https://founderpath.com/founderled。 前者是这位创业者做了大量的访谈，整理了一份 SaaS 行业的数据库，79 美金/月。 后者看起来是个试图让这件事可以循环起来的尝试——构建一个社区...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/gumroad/" data-title="Gumroad" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Gumroad 的官网是：https://gumroad.com/ 。创始人的 Blog 是：https://sahillavingia.com/ 。创始人有篇文章：https://sahillavingia.com/work ，写了他们不开会，没有全职员工的做法，很酷。 简单来说，Gumroad 是给创作者提供..." data-published="1731287880" data-date="2024-11-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-11-11T09:18:00+08:00">09:18</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/gumroad/" target="_blank" rel="noopener noreferrer nofollow">Gumroad</a></h2>
         <p class="item-summary">Gumroad 的官网是：https://gumroad.com/ 。创始人的 Blog 是：https://sahillavingia.com/ 。创始人有篇文章：https://sahillavingia.com/work ，写了他们不开会，没有全职员工的做法，很酷。 简单来说，Gumroad 是给创作者提供...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

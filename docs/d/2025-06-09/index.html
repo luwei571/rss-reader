@@ -7,9 +7,9 @@
 <title>2025年6月9日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2025年6月9日 周一</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2025年6月9日 周一</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-838/" data-title="创业笔记 838：回答同事的创新项目问题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最后一个有关“MVP”的问题是我问的，PPT中的【关于MVP】解释，我非常认同，我仅对项目时间上有疑问： 我想问，“3 个月”是自然月吗，如果隔天加班，算下来：3 个月实际花在项目的时间上大概 30 天。slaxnote第一版上线，全职的产" data-published="1749481767" data-date="2025-06-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-06-09T23:09:27+08:00">23:09</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-838/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 838：回答同事的创新项目问题</a></h2>
         <p class="item-summary">最后一个有关“MVP”的问题是我问的，PPT中的【关于MVP】解释，我非常认同，我仅对项目时间上有疑问： 我想问，“3 个月”是自然月吗，如果隔天加班，算下来：3 个月实际花在项目的时间上大概 30 天。slaxnote第一版上线，全职的产</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-837/" data-title="创业笔记 837：常识和同理心" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="想了想，工作中的很多判断，都可以用常识和同理心来做决定。 规矩制定的时候，往往有当时的环境约束，大概率跟当下不一样。定下规则，本意是让事情好办，如果一条规矩到头来与常识相违背，那就值得再思考。 举两个例子，或许后续，同事们更有信心做决策。接" data-published="1749459190" data-date="2025-06-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-06-09T16:53:10+08:00">16:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-837/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 837：常识和同理心</a></h2>
         <p class="item-summary">想了想，工作中的很多判断，都可以用常识和同理心来做决定。 规矩制定的时候，往往有当时的环境约束，大概率跟当下不一样。定下规则，本意是让事情好办，如果一条规矩到头来与常识相违背，那就值得再思考。 举两个例子，或许后续，同事们更有信心做决策。接</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-836/" data-title="创业笔记 836：涉外商标的坑" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天收到知识产权代理律师的邮件，告诉我们 Slax 商标有问题——此前 Starry 商标也是如此：先花一笔钱注册下来，小小开心了一下。一段时间以后，有人提异议，应数成本不低。比如这次： 外所律师认为针对目前对方所提无效材料及主张，建议贵" data-published="1749431865" data-date="2025-06-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-06-09T09:17:45+08:00">09:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-836/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 836：涉外商标的坑</a></h2>
         <p class="item-summary">前些天收到知识产权代理律师的邮件，告诉我们 Slax 商标有问题——此前 Starry 商标也是如此：先花一笔钱注册下来，小小开心了一下。一段时间以后，有人提异议，应数成本不低。比如这次： 外所律师认为针对目前对方所提无效材料及主张，建议贵</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

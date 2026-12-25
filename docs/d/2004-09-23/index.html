@@ -7,9 +7,9 @@
 <title>2004年9月23日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年9月23日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年9月23日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%85%B3%E4%BA%8E%E2%80%9C6688%E5%BC%BA%E5%A5%B8alexa%E6%8E%92%E5%90%8D%E2%80%9D%E4%B9%9F%E8%AE%B8%E6%88%91%E9%94%99%E4%BA%86/" data-title="关于“6688强奸ALEXA排名”也许我错了" data-source="张智勇" data-category="资讯" data-summary="\u3000我的确不想掩饰对6688的鄙视！但我不会因为仇恨而失去起码的诚实——否则与6688何异？\n所以我得承认，关于那篇“ALEXA排名又被强奸，这次是6688干的好事！”，也许我错了，理由有两点：\n" data-published="1095892888" data-date="2004-09-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-09-23T06:41:28+08:00">06:41</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%85%B3%E4%BA%8E%E2%80%9C6688%E5%BC%BA%E5%A5%B8alexa%E6%8E%92%E5%90%8D%E2%80%9D%E4%B9%9F%E8%AE%B8%E6%88%91%E9%94%99%E4%BA%86/" target="_blank" rel="noopener noreferrer nofollow">关于“6688强奸ALEXA排名”也许我错了</a></h2>
         <p class="item-summary">\u3000我的确不想掩饰对6688的鄙视！但我不会因为仇恨而失去起码的诚实——否则与6688何异？\n所以我得承认，关于那篇“ALEXA排名又被强奸，这次是6688干的好事！”，也许我错了，理由有两点：\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-499/" data-title="孙子的checklist" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在palm里拷了些电子书，昨天在广州到南宁的火车上，背了几小段《孙子兵法》，看到其中的：“故校之以计，而索其情，曰：主孰有道？将孰有能？天地孰得？法令孰行？兵众孰强？士卒孰练？赏罚孰明？吾以此知胜负矣。” 平时竞标前，有时希望尽量做得漂亮，会列个checklist；glacier和wollf结婚时，怕漏掉些重要的..." data-published="1095868800" data-date="2004-09-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-09-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-499/" target="_blank" rel="noopener noreferrer nofollow">孙子的checklist</a></h2>
         <p class="item-summary">在palm里拷了些电子书，昨天在广州到南宁的火车上，背了几小段《孙子兵法》，看到其中的：“故校之以计，而索其情，曰：主孰有道？将孰有能？天地孰得？法令孰行？兵众孰强？士卒孰练？赏罚孰明？吾以此知胜负矣。” 平时竞标前，有时希望尽量做得漂亮，会列个checklist；glacier和wollf结婚时，怕漏掉些重要的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

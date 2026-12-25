@@ -7,9 +7,9 @@
 <title>2017年3月24日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2017年3月24日 周五</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2017年3月24日 周五</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-046/" data-title="创业笔记 46：Slack 再体验" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有一段时间，我对 Slack 的崛起很兴奋（可能有几个原因，一来我经历过 IRC 聊天的时代，对类似 IRC 的沟通体验很怀念，二来是我当时想做对企业有价值的 SaaS 产品，任务管理太多也太容易复制了，Slack 的成长空间更具想象力）。" data-published="1490343578" data-date="2017-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-24T16:19:38+08:00">16:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-046/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 46：Slack 再体验</a></h2>
         <p class="item-summary">有一段时间，我对 Slack 的崛起很兴奋（可能有几个原因，一来我经历过 IRC 聊天的时代，对类似 IRC 的沟通体验很怀念，二来是我当时想做对企业有价值的 SaaS 产品，任务管理太多也太容易复制了，Slack 的成长空间更具想象力）。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-045/" data-title="创业笔记 45：工程师文化" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="从 TK 微博看到的一段话： 前阵子听某公司技术负责人讲他们的工程师文化，我总结了一下：1、不养闲人，选择能“在一起”的人。 进人慢，出人快，该淘汰就淘汰。 追求技术巅峰，鼓励内部分享。 技术上任何人可以挑战任何人，你行你就上。 不做技术/" data-published="1490343036" data-date="2017-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-24T16:10:36+08:00">16:10</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-045/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 45：工程师文化</a></h2>
         <p class="item-summary">从 TK 微博看到的一段话： 前阵子听某公司技术负责人讲他们的工程师文化，我总结了一下：1、不养闲人，选择能“在一起”的人。 进人慢，出人快，该淘汰就淘汰。 追求技术巅峰，鼓励内部分享。 技术上任何人可以挑战任何人，你行你就上。 不做技术/</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-044/" data-title="创业笔记 44：一位老同学的成长历程" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="来一碗鸡汤：一位我关系很好的高中同学，家境普通，大专会计专业，成长过程却颇值得记一笔。 毕业后到一家颇大的企业应聘会计电算化岗位，他不懂电脑——连开机都不懂的那种……于是白天正常工作，下班后，天天在单位呆到深夜。两年多后，他们单位使用的简易" data-published="1490341665" data-date="2017-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-24T15:47:45+08:00">15:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-044/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 44：一位老同学的成长历程</a></h2>
         <p class="item-summary">来一碗鸡汤：一位我关系很好的高中同学，家境普通，大专会计专业，成长过程却颇值得记一笔。 毕业后到一家颇大的企业应聘会计电算化岗位，他不懂电脑——连开机都不懂的那种……于是白天正常工作，下班后，天天在单位呆到深夜。两年多后，他们单位使用的简易</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-043/" data-title="创业笔记 43：得到产品想到哪记到哪" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="小密圈和得到同在「知识付费」领域。得到已经很出色了，小密圈刚起步。得到输出精品内容，小密圈是社区。得到音频为主，小密圈还是文字为主。 得到的 app 是这几年比较难得的 app 精品，列几个细节： iPhone 和 iPad 使用不同的界面" data-published="1490340677" data-date="2017-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-24T15:31:17+08:00">15:31</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-043/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 43：得到产品想到哪记到哪</a></h2>
         <p class="item-summary">小密圈和得到同在「知识付费」领域。得到已经很出色了，小密圈刚起步。得到输出精品内容，小密圈是社区。得到音频为主，小密圈还是文字为主。 得到的 app 是这几年比较难得的 app 精品，列几个细节： iPhone 和 iPad 使用不同的界面</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%91%A1%E8%90%84%E9%85%92%E7%9A%84%E5%B8%B8%E8%AF%86/" data-title="葡萄酒的常识" data-source="张智勇" data-category="资讯" data-summary="葡萄酒的种类 1、葡萄酒包含红葡萄酒、白葡萄酒、桃红葡萄酒；中国常称葡萄酒为红酒，一方面是因为葡萄酒以红葡萄酒为主，二方面是中国人习惯按白酒、黄酒这样的命名方式，且红比较喜庆。\n" data-published="1490322520" data-date="2017-03-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-24T10:28:40+08:00">10:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%91%A1%E8%90%84%E9%85%92%E7%9A%84%E5%B8%B8%E8%AF%86/" target="_blank" rel="noopener noreferrer nofollow">葡萄酒的常识</a></h2>
         <p class="item-summary">葡萄酒的种类 1、葡萄酒包含红葡萄酒、白葡萄酒、桃红葡萄酒；中国常称葡萄酒为红酒，一方面是因为葡萄酒以红葡萄酒为主，二方面是中国人习惯按白酒、黄酒这样的命名方式，且红比较喜庆。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

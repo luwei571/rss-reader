@@ -7,9 +7,9 @@
 <title>2007年7月28日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,70 +91,132 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年7月28日 周六</h1>
-      <p class="content-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年7月28日 周六</h1>
+      <p class="content-sub" id="page-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2784/" data-title="PCHOME和泡泡网上的超级巡警 :)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="各位兄弟要是有空，也不妨多帮超级巡警写点应用心得的文章，俺请吃饭，哈哈 😁 流氓木马专杀器 超级巡警4.0版再测试 一周酷软回顾 OneCare 冰刃 超级巡警等" data-published="1185552000" data-date="2007-07-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2784/" target="_blank" rel="noopener noreferrer nofollow">PCHOME和泡泡网上的超级巡警 :)</a></h2>
         <p class="item-summary">各位兄弟要是有空，也不妨多帮超级巡警写点应用心得的文章，俺请吃饭，哈哈 😁 流氓木马专杀器 超级巡警4.0版再测试 一周酷软回顾 OneCare 冰刃 超级巡警等</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2786/" data-title="变形金刚" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="积木？容器？变形金刚？ 客户端安全产品的发展方向会是什么，似乎找到了点思路，随手写下，免得忘了。" data-published="1185552000" data-date="2007-07-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2786/" target="_blank" rel="noopener noreferrer nofollow">变形金刚</a></h2>
         <p class="item-summary">积木？容器？变形金刚？ 客户端安全产品的发展方向会是什么，似乎找到了点思路，随手写下，免得忘了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2787/" data-title="财报就像一本故事书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这两天在翻看刘顺仁的《财报就像一本故事书》，不过这些天工作强度有些大，没有完整的时间阅读，只是枕边厕上，偶尔翻阅。 才翻了四章，觉得作者写得很是深入浅出，对我这样不懂财务，就希望学些财务知识的人来说，很是实用。 推荐一下。" data-published="1185552000" data-date="2007-07-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2787/" target="_blank" rel="noopener noreferrer nofollow">财报就像一本故事书</a></h2>
         <p class="item-summary">这两天在翻看刘顺仁的《财报就像一本故事书》，不过这些天工作强度有些大，没有完整的时间阅读，只是枕边厕上，偶尔翻阅。 才翻了四章，觉得作者写得很是深入浅出，对我这样不懂财务，就希望学些财务知识的人来说，很是实用。 推荐一下。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2785/" data-title="泼脏水的艺术" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="超级巡警最近的发展势头比较好，于是又有人看不过眼了，在XFOCUS上开始有人放起冷箭来了，节录几句，学习一下泼脏水的艺术： 看了下脱壳列表，咦，怪了，好像跟某公司的列表特别像，怎么会这么像？难道是抄袭的某公司的引擎？ 这种脱壳方法，国内的某企业貌似以前也是这么干的 你就说老实话吧，这个“虚拟机脱壳”是不是你写的 ..." data-published="1185552000" data-date="2007-07-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2785/" target="_blank" rel="noopener noreferrer nofollow">泼脏水的艺术</a></h2>
         <p class="item-summary">超级巡警最近的发展势头比较好，于是又有人看不过眼了，在XFOCUS上开始有人放起冷箭来了，节录几句，学习一下泼脏水的艺术： 看了下脱壳列表，咦，怪了，好像跟某公司的列表特别像，怎么会这么像？难道是抄袭的某公司的引擎？ 这种脱壳方法，国内的某企业貌似以前也是这么干的 你就说老实话吧，这个“虚拟机脱壳”是不是你写的 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2788/" data-title="铁卷在电子电路设计行业的应用" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近一周多的时间，铁卷接连在两家电子电路设计企业进行大范围部署，也因此对各类单片机、嵌入式的程序有了进一步的了解，目前测试并在实际应用中使用正常的软件包括Wave、CodeWarrior、Keil、IsaGraf Pro、CCStudio、EDE(TaskingC196)、IspLever、PCschematic..." data-published="1185552000" data-date="2007-07-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2788/" target="_blank" rel="noopener noreferrer nofollow">铁卷在电子电路设计行业的应用</a></h2>
         <p class="item-summary">最近一周多的时间，铁卷接连在两家电子电路设计企业进行大范围部署，也因此对各类单片机、嵌入式的程序有了进一步的了解，目前测试并在实际应用中使用正常的软件包括Wave、CodeWarrior、Keil、IsaGraf Pro、CCStudio、EDE(TaskingC196)、IspLever、PCschematic...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2789/" data-title="用超级巡警批量清除被挂马的网页" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="经常看到网上有人在问：什么原因导致所有网页文件都被加了iframe？ 至少可能有两种原因： 1、网站被挂马，所有页面被骇客加了iframe并指向木马文件； 2、中了ARP病毒，例如这个链接中接到的8w8w8w病毒； 不管哪种原因，杀毒的方法并不复杂，但杀毒之后，所有网页中都还有着那条被插入的iframe，怎么处理..." data-published="1185552000" data-date="2007-07-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-28T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2789/" target="_blank" rel="noopener noreferrer nofollow">用超级巡警批量清除被挂马的网页</a></h2>
         <p class="item-summary">经常看到网上有人在问：什么原因导致所有网页文件都被加了iframe？ 至少可能有两种原因： 1、网站被挂马，所有页面被骇客加了iframe并指向木马文件； 2、中了ARP病毒，例如这个链接中接到的8w8w8w病毒； 不管哪种原因，杀毒的方法并不复杂，但杀毒之后，所有网页中都还有着那条被插入的iframe，怎么处理...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

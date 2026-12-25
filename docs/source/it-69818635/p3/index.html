@@ -7,9 +7,9 @@
 <title>第 3 页 · IT之家 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,18 +91,47 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>IT之家</h1>
-      <p class="content-sub">共 41 条 · 分类：国内科技 · 第 3 / 3 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">IT之家</h1>
+      <p class="content-sub" id="page-sub">共 41 条 · 分类：国内科技 · 第 3 / 3 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.ithome.com/1/047/297.htm" data-title="IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！" data-source="IT之家" data-category="国内科技" data-summary="距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今天的IT之家 9.0！ 9.0，全新在哪里？ 向安卓 / iOS / 鸿蒙端看齐 这次更新是IT之家客户端全量功能的一次性补全：资讯浏览、朗读播报、评论互动、圈子、好物、发现、搜索、收藏、浏览历史、消息推送、深色模式、字号调节，以及直播、新闻日历、产品百科，全部都在，整体覆盖基本看齐安卓 / iOS / 鸿蒙移动端。该有的阅读、互动和工具体验，这一次一样不缺，打开就是完整的IT之家！ 专为 Win11/Win10 优化 ❶ 原生界面。 WinUI / Fluent Design，控件基本采用 Windows 原生控件编写。Windows 11 上默认云母材质，设置里能切云母 Alt、亚克力、薄亚克力或纯色；Windows 10 默认亚克力。 ▲ 资讯首页 ▲ 圈子首页 ▲ 发现页 ▲ 我的页面 ❷ 窗口自适应分栏。 窗口拉宽时自动切换为左列表右正文分栏模式；窗口变窄即变为“手机模式”。当然你也可…" data-published="1798163256" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
           <time class="item-time" datetime="2026-12-25T09:47:36+08:00">2026-12-25 09:47</time>
         </div>
         <h2 class="item-title"><a href="https://www.ithome.com/1/047/297.htm" target="_blank" rel="noopener noreferrer nofollow">IT之家 Windows 版 9.0 重磅上架：WinUI 重构、全功能、Win11/10 专属优化！</a></h2>
         <p class="item-summary">距离IT之家 UWP 客户端上一次大版本 7.0 更新，已经过去整整五年。今日，IT之家 Windows 客户端终于以全新面貌 ——9.0 全新 WinUI 重构版，再次和大家见面了，喜欢在电脑上刷IT之家的小伙伴们，快 去商店下载 吧。 抱歉，着实让大家久等了。在此也感谢所有参与内测、公测的家友 —— 大魔导和他的伙伴们 3 个月、1034 次提交，加上大家一条条宝贵的建议和反馈，才有了今天的IT之家 9.0！ 9.0，全新在哪里？ 向安卓 / iOS / 鸿蒙端看齐 这次更新是IT之家客户端全量功能的一次性补全：资讯浏览、朗读播报、评论互动、圈子、好物、发现、搜索、收藏、浏览历史、消息推送、深色模式、字号调节，以及直播、新闻日历、产品百科，全部都在，整体覆盖基本看齐安卓 / iOS / 鸿蒙移动端。该有的阅读、互动和工具体验，这一次一样不缺，打开就是完整的IT之家！ 专为 Win11/Win10 优化 ❶ 原生界面。 WinUI / Fluent Design，控件基本采用 Windows 原生控件编写。Windows 11 上默认云母材质，设置里能切云母 Alt、亚克力、薄亚克力或纯色；Windows 10 默认亚克力。 ▲ 资讯首页 ▲ 圈子首页 ▲ 发现页 ▲ 我的页面 ❷ 窗口自适应分栏。 窗口拉宽时自动切换为左列表右正文分栏模式；窗口变窄即变为“手机模式”。当然你也可…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -134,11 +163,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

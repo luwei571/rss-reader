@@ -7,9 +7,9 @@
 <title>2005年8月6日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年8月6日 周六</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年8月6日 周六</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/it%E9%A9%AC%E5%AE%B6%E5%86%9B/" data-title="IT马家军" data-source="张智勇" data-category="资讯" data-summary="\u3000马家军最初指马俊仁的女子长跑队（或者马拉松队），后来有好事者把马季的弟子们统称为“相声马家军”。\n有几次需要提到马云的几个网站的整体的时候，都不知道该怎么说，单独说阿里巴巴、淘宝、支付宝都不合适；比如今天在论坛谈到快钱，我想说快钱没法跟XXX比，这里的XXX替换成阿里巴巴、淘宝都不合适；如果替换成支付宝，则与我的本意有出入；后来灵机一动，感觉说马家军比较合适。\n" data-published="1123288254" data-date="2005-08-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-06T08:30:54+08:00">08:30</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/it%E9%A9%AC%E5%AE%B6%E5%86%9B/" target="_blank" rel="noopener noreferrer nofollow">IT马家军</a></h2>
         <p class="item-summary">\u3000马家军最初指马俊仁的女子长跑队（或者马拉松队），后来有好事者把马季的弟子们统称为“相声马家军”。\n有几次需要提到马云的几个网站的整体的时候，都不知道该怎么说，单独说阿里巴巴、淘宝、支付宝都不合适；比如今天在论坛谈到快钱，我想说快钱没法跟XXX比，这里的XXX替换成阿里巴巴、淘宝都不合适；如果替换成支付宝，则与我的本意有出入；后来灵机一动，感觉说马家军比较合适。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1175/" data-title="瘦客户时代与 I170 的客户端" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="I170 的“记事本”功能让我看到了网络知识管理工具的一个影子。 几年后，带宽不再是瓶颈，智能手持设备更多地装在人们口袋时，我们需要为这些手持设备做哪些应用？ 除了日程管理、通讯录管理之外，知识管理也该走上舞台了。 I170 的朋友们在他们预定的 10 号发布之前，让我先尝试了他们的 PC 客户端，虽然只是雏形（..." data-published="1123257600" data-date="2005-08-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-08-06T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1175/" target="_blank" rel="noopener noreferrer nofollow">瘦客户时代与 I170 的客户端</a></h2>
         <p class="item-summary">I170 的“记事本”功能让我看到了网络知识管理工具的一个影子。 几年后，带宽不再是瓶颈，智能手持设备更多地装在人们口袋时，我们需要为这些手持设备做哪些应用？ 除了日程管理、通讯录管理之外，知识管理也该走上舞台了。 I170 的朋友们在他们预定的 10 号发布之前，让我先尝试了他们的 PC 客户端，虽然只是雏形（...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2022年7月22日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2022年7月22日 周五</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2022年7月22日 周五</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-548/" data-title="创业笔记 548：喜马拉雅招股说明书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2022 年 3 月底，喜马拉雅申请在港交所上市，发布了招股说明书，之前我没留心，这两天居家，就翻看学习了，记录一些看到的点：" data-published="1658474044" data-date="2022-07-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-07-22T15:14:04+08:00">15:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-548/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 548：喜马拉雅招股说明书</a></h2>
         <p class="item-summary">2022 年 3 月底，喜马拉雅申请在港交所上市，发布了招股说明书，之前我没留心，这两天居家，就翻看学习了，记录一些看到的点：</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-547/" data-title="创业笔记 547：微信公开课 2018" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几天居家办公，干脆看点书，想点事。翻出微信公开课来复习一下。 与跳一跳外挂对抗的方法中，有一部分是：需要练习才能达到很好的水平，因此需要符合成长曲线，不符合的大概率是外挂。 对产品的思考 好产品自己会说话，启动页就是微信的发布会 微信是一" data-published="1658459492" data-date="2022-07-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-07-22T11:11:32+08:00">11:11</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-547/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 547：微信公开课 2018</a></h2>
         <p class="item-summary">这几天居家办公，干脆看点书，想点事。翻出微信公开课来复习一下。 与跳一跳外挂对抗的方法中，有一部分是：需要练习才能达到很好的水平，因此需要符合成长曲线，不符合的大概率是外挂。 对产品的思考 好产品自己会说话，启动页就是微信的发布会 微信是一</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>第 2 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 2 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 2 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/research/stanford-berkeley/" data-title="斯坦福与伯克利" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="比较斯坦福与伯克利的本科教学、科研、教授、创业、资金、住房和治安。用同年班级与安全数据，说明两校优势及费用如何改变选择。" data-published="1798176471" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T13:27:51+08:00">2026-12-25 13:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/stanford-berkeley/" target="_blank" rel="noopener noreferrer nofollow">斯坦福与伯克利</a></h2>
         <p class="item-summary">比较斯坦福与伯克利的本科教学、科研、教授、创业、资金、住房和治安。用同年班级与安全数据，说明两校优势及费用如何改变选择。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/rodin-sculpture/" data-title="罗丹的雕塑" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="通过八幅馆藏照片，解释罗丹的美感与风格变化，并区分雕塑材料、生前铸件、身后铸件与复制品。" data-published="1798176471" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T13:27:51+08:00">2026-12-25 13:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/rodin-sculpture/" target="_blank" rel="noopener noreferrer nofollow">罗丹的雕塑</a></h2>
         <p class="item-summary">通过八幅馆藏照片，解释罗丹的美感与风格变化，并区分雕塑材料、生前铸件、身后铸件与复制品。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/binance-hot-wallet-incident-2026-10/" data-title="币安热钱包安全事件" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2026 年 10 月币安热钱包安全事件研究：官方初步报告所述的入侵经过、EIP-7702 委托、冻结与洗钱进展，以及仍待查明的证据缺口。" data-published="1798176471" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T13:27:51+08:00">2026-12-25 13:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/binance-hot-wallet-incident-2026-10/" target="_blank" rel="noopener noreferrer nofollow">币安热钱包安全事件</a></h2>
         <p class="item-summary">2026 年 10 月币安热钱包安全事件研究：官方初步报告所述的入侵经过、EIP-7702 委托、冻结与洗钱进展，以及仍待查明的证据缺口。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/prd-epaper-suppliers/" data-title="深圳及珠三角墨水屏设备采购调研" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="比较深圳及珠三角墨水屏设备、开发套件与小批量采购，附联网限制、样机预算和验收计划。" data-published="1798176471" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T13:27:51+08:00">2026-12-25 13:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/prd-epaper-suppliers/" target="_blank" rel="noopener noreferrer nofollow">深圳及珠三角墨水屏设备采购调研</a></h2>
         <p class="item-summary">比较深圳及珠三角墨水屏设备、开发套件与小批量采购，附联网限制、样机预算和验收计划。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/spatiotemporal-composability/" data-title="让软件插件随装随拆" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="用初中生能看懂的话，讲论文 A Programming Paradigm for Spatiotemporal Composability（arXiv:2608.25512）：插件怎样随装随拆、拆得干净。" data-published="1798176471" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T13:27:51+08:00">2026-12-25 13:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/spatiotemporal-composability/" target="_blank" rel="noopener noreferrer nofollow">让软件插件随装随拆</a></h2>
         <p class="item-summary">用初中生能看懂的话，讲论文 A Programming Paradigm for Spatiotemporal Composability（arXiv:2608.25512）：插件怎样随装随拆、拆得干净。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/business-trip-checklist/" data-title="出差检查清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="出差前逐层检查：每次必查 20 项，出国再加签证、保险和药品，去美国、英国、日本各有一层。规则核对于 2026-12-25，适用中国护照、常住新加坡的短期商务出行。" data-published="1798128000" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-25T00:00:00+08:00">2026-12-25 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/business-trip-checklist/" target="_blank" rel="noopener noreferrer nofollow">出差检查清单</a></h2>
         <p class="item-summary">出差前逐层检查：每次必查 20 项，出国再加签证、保险和药品，去美国、英国、日本各有一层。规则核对于 2026-12-25，适用中国护照、常住新加坡的短期商务出行。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261224-191549/" data-title="知识星球桌面版成创作者工作台" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这两天抽了些间隙，做了一个知识星球的桌面版，顺便也可以是自己的“创作者工作台”，同时也是给还不相信 AI 的同事打个样。做完之后，意外地发现自己还蛮喜欢用的，说不定过几天可以发布呢。" data-published="1798110949" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-24T19:15:49+08:00">2026-12-24 19:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261224-191549/" target="_blank" rel="noopener noreferrer nofollow">知识星球桌面版成创作者工作台</a></h2>
         <p class="item-summary">这两天抽了些间隙，做了一个知识星球的桌面版，顺便也可以是自己的“创作者工作台”，同时也是给还不相信 AI 的同事打个样。做完之后，意外地发现自己还蛮喜欢用的，说不定过几天可以发布呢。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261224-070454/" data-title="两年前放弃的业务有人做成了" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前天听朋友说，他们团队有同事把一个业务跑正了，最高单个用户付费 100w 做定制。那个业务我两年前试过，浅尝辄止。有意思。" data-published="1798067094" data-date="2026-12-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-24T07:04:54+08:00">2026-12-24 07:04</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261224-070454/" target="_blank" rel="noopener noreferrer nofollow">两年前放弃的业务有人做成了</a></h2>
         <p class="item-summary">前天听朋友说，他们团队有同事把一个业务跑正了，最高单个用户付费 100w 做定制。那个业务我两年前试过，浅尝辄止。有意思。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261221-095740/" data-title="再读人月神话的别样收获" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在 2026 年底再读《人月神话》，好像别有一番收获。" data-published="1797818260" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T09:57:40+08:00">2026-12-21 09:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261221-095740/" target="_blank" rel="noopener noreferrer nofollow">再读人月神话的别样收获</a></h2>
         <p class="item-summary">在 2026 年底再读《人月神话》，好像别有一番收获。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261221-095538/" data-title="腾讯ima流量见顶产品形态老化" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="腾讯的 ima 的流量是不是差不多也见顶了？这种产品形态是不是也瞬间就“老了”？" data-published="1797818138" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T09:55:38+08:00">2026-12-21 09:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261221-095538/" target="_blank" rel="noopener noreferrer nofollow">腾讯ima流量见顶产品形态老化</a></h2>
         <p class="item-summary">腾讯的 ima 的流量是不是差不多也见顶了？这种产品形态是不是也瞬间就“老了”？</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261221-095351/" data-title="程序与艺术皆是语言想多了解艺术" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="程序语言也是一种语言，艺术其实也是一种语言，有点想更多地了解艺术了。" data-published="1797818031" data-date="2026-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-21T09:53:51+08:00">2026-12-21 09:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261221-095351/" target="_blank" rel="noopener noreferrer nofollow">程序与艺术皆是语言想多了解艺术</a></h2>
         <p class="item-summary">程序语言也是一种语言，艺术其实也是一种语言，有点想更多地了解艺术了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261220-150125/" data-title="刚刚一瞬间的太阳和云好好看" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="刚刚一瞬间的太阳和云好好看" data-published="1797750085" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T15:01:25+08:00">2026-12-20 15:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261220-150125/" target="_blank" rel="noopener noreferrer nofollow">刚刚一瞬间的太阳和云好好看</a></h2>
         <p class="item-summary">刚刚一瞬间的太阳和云好好看</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261220-142807/" data-title="退订Claude转用Codex和Gemi" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="准备把 Claude 先退订了，现在 Codex 和 Gemini 其实还蛮够用的，就不受那鸟气了。" data-published="1797748087" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T14:28:07+08:00">2026-12-20 14:28</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261220-142807/" target="_blank" rel="noopener noreferrer nofollow">退订Claude转用Codex和Gemi</a></h2>
         <p class="item-summary">准备把 Claude 先退订了，现在 Codex 和 Gemini 其实还蛮够用的，就不受那鸟气了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/checklists/security-day/" data-title="安全日清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="适用：30 到 200 人的小团队；设备：手机、笔记本、公司 SaaS；用时 2 到 3 小时 用法：每人做“所有人”一节，再做自己岗位的一节。标了“必做”的当天做完，做不完的当面告诉负责人 2025 到 2026 年的几起公开大案，入口都是人： Bybit 从一台开发者电脑上运行的恶意程序开始， 币安 从一台 DevOps 笔记本开始，新加坡假高管案从一条 WhatsApp 消息开始。 每一条是一个操作，写了在哪里点或敲什么命令。清查只在系统里做：发现问题当场删、当场改。不把密码、管理员名单、权限分布抄到纸上、文档或群里，这类记录一旦泄露，就是一张现成的攻击地图。 菜单路径以 2026 年 11 月的 iOS、macOS、Windows 和各产品网页版为准。版本不同时，在设置里搜关键词。 一、所有人 1.1 手机和电脑 手机和电脑装上系统更新，打开自动更新。 （必做） iPhone： 设置 → 通用 → 软件更新 → 自动更新 。Mac： 系统设置 → 通用 → 软件更新 。Windows： 设置 → Windows 更新 。 浏览器、WhatsApp、微信、会议软件更新到最新。 （…" data-published="1797738439" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T11:47:19+08:00">2026-12-20 11:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/checklists/security-day/" target="_blank" rel="noopener noreferrer nofollow">安全日清单</a></h2>
         <p class="item-summary">适用：30 到 200 人的小团队；设备：手机、笔记本、公司 SaaS；用时 2 到 3 小时 用法：每人做“所有人”一节，再做自己岗位的一节。标了“必做”的当天做完，做不完的当面告诉负责人 2025 到 2026 年的几起公开大案，入口都是人： Bybit 从一台开发者电脑上运行的恶意程序开始， 币安 从一台 DevOps 笔记本开始，新加坡假高管案从一条 WhatsApp 消息开始。 每一条是一个操作，写了在哪里点或敲什么命令。清查只在系统里做：发现问题当场删、当场改。不把密码、管理员名单、权限分布抄到纸上、文档或群里，这类记录一旦泄露，就是一张现成的攻击地图。 菜单路径以 2026 年 11 月的 iOS、macOS、Windows 和各产品网页版为准。版本不同时，在设置里搜关键词。 一、所有人 1.1 手机和电脑 手机和电脑装上系统更新，打开自动更新。 （必做） iPhone： 设置 → 通用 → 软件更新 → 自动更新 。Mac： 系统设置 → 通用 → 软件更新 。Windows： 设置 → Windows 更新 。 浏览器、WhatsApp、微信、会议软件更新到最新。 （…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/csa-cyber-essentials-2025/" data-title="CSA Cyber Essentials 标志（2025 年 4 月第二版）全部条款中文版" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="新加坡网络安全局 Cyber Essentials 标志第二版的全部 75 条条款中文版，标出 46 条要求和 29 条建议，附云、OT、AI 补充条款、认证范围、流程和资助。" data-published="1797696000" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T00:00:00+08:00">2026-12-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/csa-cyber-essentials-2025/" target="_blank" rel="noopener noreferrer nofollow">CSA Cyber Essentials 标志（2025 年 4 月第二版）全部条款中文版</a></h2>
         <p class="item-summary">新加坡网络安全局 Cyber Essentials 标志第二版的全部 75 条条款中文版，标出 46 条要求和 29 条建议，附云、OT、AI 补充条款、认证范围、流程和资助。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/fallibleinc-developer-security-checklist/" data-title="FallibleInc 开发者安全清单：60 条中文版" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="FallibleInc Security Guide for Developers 安全清单全部 60 条的中文版，按原分组排成上线前核对表，过时条目附现状注和出处。" data-published="1797696000" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T00:00:00+08:00">2026-12-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/fallibleinc-developer-security-checklist/" target="_blank" rel="noopener noreferrer nofollow">FallibleInc 开发者安全清单：60 条中文版</a></h2>
         <p class="item-summary">FallibleInc Security Guide for Developers 安全清单全部 60 条的中文版，按原分组排成上线前核对表，过时条目附现状注和出处。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/ncsc-small-org-phishing-2026/" data-title="NCSC 小组织网络安全指南和防钓鱼四层防御：中文全文整理" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="英国 NCSC 小组织网络安全指南（2026-04-09）六页和防钓鱼指南四层防御的中文全文整理，动作项做成可勾选清单。" data-published="1797696000" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T00:00:00+08:00">2026-12-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/ncsc-small-org-phishing-2026/" target="_blank" rel="noopener noreferrer nofollow">NCSC 小组织网络安全指南和防钓鱼四层防御：中文全文整理</a></h2>
         <p class="item-summary">英国 NCSC 小组织网络安全指南（2026-04-09）六页和防钓鱼指南四层防御的中文全文整理，动作项做成可勾选清单。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/reddit-google-ai-search-traffic/" data-title="Reddit 与 Google AI 搜索：流量去了哪里" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Reddit CEO 说 Google AI Mode 不带流量。梳理背景、他此前的说法、点击实验和同类公司的财报，判断这句话对不对。" data-published="1797696000" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T00:00:00+08:00">2026-12-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/reddit-google-ai-search-traffic/" target="_blank" rel="noopener noreferrer nofollow">Reddit 与 Google AI 搜索：流量去了哪里</a></h2>
         <p class="item-summary">Reddit CEO 说 Google AI Mode 不带流量。梳理背景、他此前的说法、点击实验和同类公司的财报，判断这句话对不对。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/boox-poke7-google-apps-2026-12/" data-title="Boox Poke 7 / 7 Pro 国行版安装 Google 应用和第三方应用" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="国行 Poke7 Pro 不 root，用 ADB 和 Aurora Store 装上 Google Keep、微信输入法并更新 Google Play 服务：Play 商店为什么打不开，Keep 为什么提示设备不兼容，以及具体步骤。" data-published="1797696000" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T00:00:00+08:00">2026-12-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/boox-poke7-google-apps-2026-12/" target="_blank" rel="noopener noreferrer nofollow">Boox Poke 7 / 7 Pro 国行版安装 Google 应用和第三方应用</a></h2>
         <p class="item-summary">国行 Poke7 Pro 不 root，用 ADB 和 Aurora Store 装上 Google Keep、微信输入法并更新 Google Play 服务：Play 商店为什么打不开，Keep 为什么提示设备不兼容，以及具体步骤。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/cindy-vs-claude-projects-2026-12/" data-title="Cindy 与 Claude Projects 的对比" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Cindy 与新版 Projects 在运行位置、模型、费用、入口、多人使用、数据六个方面的逐项对比，以及公司的用法。" data-published="1797696000" data-date="2026-12-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-20T00:00:00+08:00">2026-12-20 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/cindy-vs-claude-projects-2026-12/" target="_blank" rel="noopener noreferrer nofollow">Cindy 与 Claude Projects 的对比</a></h2>
         <p class="item-summary">Cindy 与新版 Projects 在运行位置、模型、费用、入口、多人使用、数据六个方面的逐项对比，以及公司的用法。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

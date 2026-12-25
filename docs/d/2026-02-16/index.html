@@ -7,9 +7,9 @@
 <title>2026年2月16日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年2月16日 周一</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年2月16日 周一</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-912/" data-title="创业笔记 912：培训的减法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前两天跟一些 NUS EMBA 的同学们做了个交流，交流之后，我找 zee 请教可以改进的地方，他的建议有： – 环节设计：建议每 30 分钟左右组织一个小活动或小互动。这样大家更容易 involve 进来，保持参与感。比如让小白直接上手" data-published="1771254857" data-date="2026-02-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-02-16T23:14:17+08:00">23:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-912/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 912：培训的减法</a></h2>
         <p class="item-summary">前两天跟一些 NUS EMBA 的同学们做了个交流，交流之后，我找 zee 请教可以改进的地方，他的建议有： – 环节设计：建议每 30 分钟左右组织一个小活动或小互动。这样大家更容易 involve 进来，保持参与感。比如让小白直接上手</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-911/" data-title="创业笔记 911：知识星球能不能支持邮箱登录" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天在看 substack 的时候，意识到他们用邮件列表，是一件“难而正确的事”，邮件可以导出，因此对创作者来说可以放心地使用，不满意就迁移。且用户订阅时明确知道他把邮箱给了这个创作者。 知识星球是不是也可以做邮箱登录？ 最主要的难点是：邮" data-published="1771243551" data-date="2026-02-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-02-16T20:05:51+08:00">20:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-911/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 911：知识星球能不能支持邮箱登录</a></h2>
         <p class="item-summary">今天在看 substack 的时候，意识到他们用邮件列表，是一件“难而正确的事”，邮件可以导出，因此对创作者来说可以放心地使用，不满意就迁移。且用户订阅时明确知道他把邮箱给了这个创作者。 知识星球是不是也可以做邮箱登录？ 最主要的难点是：邮</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-910/" data-title="创业笔记 910：让知识星球支持语音输入" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几天考虑，应该让知识星球支持语音输入，写一个最粗糙的 pitch。 问题 星主的创作并不容易——很多人并没有非常趁手的写作工具，只是就简单地打开知识星球 App 就开始写作。而知识星球 App 并没有非常好地为他们优化写作功能。 解法 支" data-published="1771231529" data-date="2026-02-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-02-16T16:45:29+08:00">16:45</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-910/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 910：让知识星球支持语音输入</a></h2>
         <p class="item-summary">这几天考虑，应该让知识星球支持语音输入，写一个最粗糙的 pitch。 问题 星主的创作并不容易——很多人并没有非常趁手的写作工具，只是就简单地打开知识星球 App 就开始写作。而知识星球 App 并没有非常好地为他们优化写作功能。 解法 支</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-909/" data-title="创业笔记 909：学习 substack" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看到一篇文章（substack-2025-stats-cn.pdf）写 substack 2025 年的趋势，AI 翻译了放到附件。顺便启动让 AI 做了一轮思考研究（come-for-tool-stay-for-network-resea" data-published="1771211418" data-date="2026-02-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-02-16T11:10:18+08:00">11:10</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-909/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 909：学习 substack</a></h2>
         <p class="item-summary">看到一篇文章（substack-2025-stats-cn.pdf）写 substack 2025 年的趋势，AI 翻译了放到附件。顺便启动让 AI 做了一轮思考研究（come-for-tool-stay-for-network-resea</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2021年6月23日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2021年6月23日 周三</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2021年6月23日 周三</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-426/" data-title="创业笔记 426：字体版权问题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="之前遇到了字体公司找苹果投诉，称知识星球侵犯其知识产权，要求苹果下架知识星球的事件。目前事情已经初步告一段落（尚未完全结束），我简单梳理来龙去脉： 我们一直对知识产权比较重视，尽可能不主动违规； 近期有出版社请我们协助推广书籍，该出版社的设" data-published="1624444337" data-date="2021-06-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-06-23T18:32:17+08:00">18:32</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-426/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 426：字体版权问题</a></h2>
         <p class="item-summary">之前遇到了字体公司找苹果投诉，称知识星球侵犯其知识产权，要求苹果下架知识星球的事件。目前事情已经初步告一段落（尚未完全结束），我简单梳理来龙去脉： 我们一直对知识产权比较重视，尽可能不主动违规； 近期有出版社请我们协助推广书籍，该出版社的设</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/seven-years-paid-community/" data-title="七年知识星球经验，剖析付费社群本质" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="面临的挑战 飞哥做自媒体，持续创作几年，积累了一批读者，平时能接些广告。他想做付费社群，期待有更高更稳定的收入，并且与读者连接更紧密。琢磨许久，却被飞嫂泼了凉水。飞嫂认为，要做付费社群，得先解决一些挑战： 挑战一是，足够大的用户基数 x 高转化率 = 成功的付费社群。现在用户不够多，大概率做不起来，不如不做； 挑..." data-published="1624404749" data-date="2021-06-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-06-23T07:32:29+08:00">07:32</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/seven-years-paid-community/" target="_blank" rel="noopener noreferrer nofollow">七年知识星球经验，剖析付费社群本质</a></h2>
         <p class="item-summary">面临的挑战 飞哥做自媒体，持续创作几年，积累了一批读者，平时能接些广告。他想做付费社群，期待有更高更稳定的收入，并且与读者连接更紧密。琢磨许久，却被飞嫂泼了凉水。飞嫂认为，要做付费社群，得先解决一些挑战： 挑战一是，足够大的用户基数 x 高转化率 = 成功的付费社群。现在用户不够多，大概率做不起来，不如不做； 挑...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

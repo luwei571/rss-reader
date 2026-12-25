@@ -7,9 +7,9 @@
 <title>2006年10月29日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年10月29日 周日</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年10月29日 周日</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E6%94%B6%E8%B4%AD%E5%8F%A3%E7%A2%91%E7%BD%91%EF%BC%9F/" data-title="阿里巴巴收购口碑网？" data-source="张智勇" data-category="资讯" data-summary="\u3000说是阿里巴巴收购了口碑网，证据是在雅虎中国首页有链接，收没收购我不知道，但证据明显不靠谱——口碑网的链接在雅虎中国挂了很久很久很久了，大概和雅购乐一样久；似乎是上次雅虎中国改版后就有了。\n" data-published="1162078846" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T07:40:46+08:00">07:40</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E6%94%B6%E8%B4%AD%E5%8F%A3%E7%A2%91%E7%BD%91%EF%BC%9F/" target="_blank" rel="noopener noreferrer nofollow">阿里巴巴收购口碑网？</a></h2>
         <p class="item-summary">\u3000说是阿里巴巴收购了口碑网，证据是在雅虎中国首页有链接，收没收购我不知道，但证据明显不靠谱——口碑网的链接在雅虎中国挂了很久很久很久了，大概和雅购乐一样久；似乎是上次雅虎中国改版后就有了。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/google%E5%8F%91adwords%E4%BC%98%E6%83%A0%E5%88%B8%E4%BA%86/" data-title="Google发adwords优惠券了" data-source="张智勇" data-category="资讯" data-summary="\u3000（更新：已经发完了，没了）\n领取地址是：http://services.google.com/ads_inquiry/ecomxpo2006\n不知道：\n" data-published="1162063680" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T03:28:00+08:00">03:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/google%E5%8F%91adwords%E4%BC%98%E6%83%A0%E5%88%B8%E4%BA%86/" target="_blank" rel="noopener noreferrer nofollow">Google发adwords优惠券了</a></h2>
         <p class="item-summary">\u3000（更新：已经发完了，没了）\n领取地址是：http://services.google.com/ads_inquiry/ecomxpo2006\n不知道：\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%BF%90%E5%8A%A8%E7%BD%91%E6%B8%B8%EF%BC%8C%E4%B9%9F%E8%AE%B8%E6%98%AF%E4%B8%AA%E5%A5%BD%E4%B8%BB%E6%84%8F%EF%BC%81/" data-title="运动+网游，也许是个好主意！" data-source="张智勇" data-category="资讯" data-summary="\u3000这次网博会，除了美女外，能让我眼睛一亮的，也只有“运动+网游”的组合了。\n在盛大展台前，看见几辆健身车，健身车前面是一个大屏幕，大屏幕上是《疯狂赛车》的画面；也就是说，健身车的两个握手控制方向，而让赛车的前进，就蹬健身车，让赛车加速，自然，就拼命蹬车，我试了一下，非常有意思，娱乐的同时，还锻炼了身体。\n" data-published="1162060460" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T02:34:20+08:00">02:34</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%BF%90%E5%8A%A8%E7%BD%91%E6%B8%B8%EF%BC%8C%E4%B9%9F%E8%AE%B8%E6%98%AF%E4%B8%AA%E5%A5%BD%E4%B8%BB%E6%84%8F%EF%BC%81/" target="_blank" rel="noopener noreferrer nofollow">运动+网游，也许是个好主意！</a></h2>
         <p class="item-summary">\u3000这次网博会，除了美女外，能让我眼睛一亮的，也只有“运动+网游”的组合了。\n在盛大展台前，看见几辆健身车，健身车前面是一个大屏幕，大屏幕上是《疯狂赛车》的画面；也就是说，健身车的两个握手控制方向，而让赛车的前进，就蹬健身车，让赛车加速，自然，就拼命蹬车，我试了一下，非常有意思，娱乐的同时，还锻炼了身体。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%9C%9F%E5%8C%85%E5%AD%90%E4%BA%86%EF%BC%88%E9%99%84%E7%BD%91%E5%8D%9A%E4%BC%9A%E7%BE%8E%E5%A5%B3%E7%85%A7%E7%89%87%EF%BC%89/" data-title="已经不是土包子了（附网博会美女照片）" data-source="张智勇" data-category="资讯" data-summary="\u3000去年刚到北京，没几个月赶上网博会，看到好多美女，大开眼界，在里面兜了大半天，直到快清场，才拿着好大一堆赠品，恋恋不舍走人；\n转眼一年过去，网博会又开了，非常期待，中午吃了饭就去，到那一看，还是那么多美女，但看着完全没感觉了；熙熙攘攘的人群，都背着赠送的纸袋子，也完全没兴趣排队领赠品；稍微转了一圈，就轻轻的我走了，正如我轻轻得来，我轻轻的招手，不带走一件赠品。\n" data-published="1162056428" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T01:27:08+08:00">01:27</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%9C%9F%E5%8C%85%E5%AD%90%E4%BA%86%EF%BC%88%E9%99%84%E7%BD%91%E5%8D%9A%E4%BC%9A%E7%BE%8E%E5%A5%B3%E7%85%A7%E7%89%87%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">已经不是土包子了（附网博会美女照片）</a></h2>
         <p class="item-summary">\u3000去年刚到北京，没几个月赶上网博会，看到好多美女，大开眼界，在里面兜了大半天，直到快清场，才拿着好大一堆赠品，恋恋不舍走人；\n转眼一年过去，网博会又开了，非常期待，中午吃了饭就去，到那一看，还是那么多美女，但看着完全没感觉了；熙熙攘攘的人群，都背着赠送的纸袋子，也完全没兴趣排队领赠品；稍微转了一圈，就轻轻的我走了，正如我轻轻得来，我轻轻的招手，不带走一件赠品。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%91%E5%AF%B9%E5%A4%9A%E6%99%AE%E8%BE%BE%E7%9A%84%E6%8B%8D%E7%85%A7%E5%8A%9F%E8%83%BD%E6%97%A0%E8%AF%9D%E5%8F%AF%E8%AF%B4/" data-title="我对多普达的拍照功能无话可说" data-source="张智勇" data-category="资讯" data-summary="\u3000笔记本丢了我很难过（那可是IBM\u00a0T43啊，高分带指纹、蓝牙的），唯一值得庆幸的是：手机也一起丢了，这样我就有充分的理由换个新手机了\u00a0[confused]\u00a0我查了一些资料，决定从诺基亚和多普达的智能手机中选择一款，诺基亚看好了N70，多普达看好了830或者838；本来TERO\u00a0650的外观让我一见钟情，可惜查了资料说palm的系统日落西山，不像塞班和WM如日中天；N70我觉得它太俗气了，838我觉得它太费劲了，多个小键盘不见得有什么意义，所以最后选择了830，准确地说是810pro，也就是港行的830。\n" data-published="1162055544" data-date="2006-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-10-29T01:12:24+08:00">01:12</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%91%E5%AF%B9%E5%A4%9A%E6%99%AE%E8%BE%BE%E7%9A%84%E6%8B%8D%E7%85%A7%E5%8A%9F%E8%83%BD%E6%97%A0%E8%AF%9D%E5%8F%AF%E8%AF%B4/" target="_blank" rel="noopener noreferrer nofollow">我对多普达的拍照功能无话可说</a></h2>
         <p class="item-summary">\u3000笔记本丢了我很难过（那可是IBM\u00a0T43啊，高分带指纹、蓝牙的），唯一值得庆幸的是：手机也一起丢了，这样我就有充分的理由换个新手机了\u00a0[confused]\u00a0我查了一些资料，决定从诺基亚和多普达的智能手机中选择一款，诺基亚看好了N70，多普达看好了830或者838；本来TERO\u00a0650的外观让我一见钟情，可惜查了资料说palm的系统日落西山，不像塞班和WM如日中天；N70我觉得它太俗气了，838我觉得它太费劲了，多个小键盘不见得有什么意义，所以最后选择了830，准确地说是810pro，也就是港行的830。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

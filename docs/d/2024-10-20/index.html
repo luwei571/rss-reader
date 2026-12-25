@@ -7,9 +7,9 @@
 <title>2024年10月20日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年10月20日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年10月20日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/cofounder-discussion-checklist/" data-title="创业寻找联合创始人时，可以一起探讨的问题清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="First Round Capital 给联合创始人的 50 个问题中文版：工作风格、角色分配、股权、冲突处理。找合伙人前各自填一份，交换着读。" data-published="1729436966" data-date="2024-10-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-10-20T23:09:26+08:00">23:09</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cofounder-discussion-checklist/" target="_blank" rel="noopener noreferrer nofollow">创业寻找联合创始人时，可以一起探讨的问题清单</a></h2>
         <p class="item-summary">First Round Capital 给联合创始人的 50 个问题中文版：工作风格、角色分配、股权、冲突处理。找合伙人前各自填一份，交换着读。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%B1%86%E7%93%A3Top250%E9%87%8C%E7%9A%845%E9%83%A8%E9%98%BF%E5%8A%A0%E8%8E%8E%E4%BD%9C%E5%93%81%E5%89%A7%E9%80%8F/" data-title="豆瓣 Top250 里的 5 部阿加莎作品剧透" data-source="张智勇" data-category="资讯" data-summary="本文没什么价值，就是记录一下自己读的几本阿加莎作品，读过阿加莎和计划读阿加莎的不建议阅读本文，不计划读阿加莎但想了解一下的话可以看看。\n豆瓣TOP250 前几天理了一下豆瓣TOP250，主要是看哪些作家最受欢迎，发现阿加莎有5本，又看了下是那5本，发现《罗杰疑案》《尼罗河上的惨案》《无人生还》都看过，《东方快车谋杀案》被剧透过感觉就没什么意思了就没看，然后还有一本《帷幕》。\n" data-published="1729428720" data-date="2024-10-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-10-20T20:52:00+08:00">20:52</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%B1%86%E7%93%A3Top250%E9%87%8C%E7%9A%845%E9%83%A8%E9%98%BF%E5%8A%A0%E8%8E%8E%E4%BD%9C%E5%93%81%E5%89%A7%E9%80%8F/" target="_blank" rel="noopener noreferrer nofollow">豆瓣 Top250 里的 5 部阿加莎作品剧透</a></h2>
         <p class="item-summary">本文没什么价值，就是记录一下自己读的几本阿加莎作品，读过阿加莎和计划读阿加莎的不建议阅读本文，不计划读阿加莎但想了解一下的话可以看看。\n豆瓣TOP250 前几天理了一下豆瓣TOP250，主要是看哪些作家最受欢迎，发现阿加莎有5本，又看了下是那5本，发现《罗杰疑案》《尼罗河上的惨案》《无人生还》都看过，《东方快车谋杀案》被剧透过感觉就没什么意思了就没看，然后还有一本《帷幕》。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

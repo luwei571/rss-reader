@@ -7,9 +7,9 @@
 <title>2005年7月12日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年7月12日 周二</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年7月12日 周二</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E8%AE%BA%E5%9D%9B%E7%AE%A1%E7%90%86%E7%9A%84%E5%87%A0%E4%B8%AA%E8%A6%81%E7%82%B9/" data-title="论坛管理的几个要点" data-source="张智勇" data-category="资讯" data-summary="1、耐心耐心再耐心的回答会员的每一个问题，把每个会员都当成是论坛唯一的一个会员；\n2、每日导入数据的时候，顺便支付，顺便看申请商人的帖子，顺便返点；\n" data-published="1121126384" data-date="2005-07-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-12T07:59:44+08:00">07:59</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%AE%BA%E5%9D%9B%E7%AE%A1%E7%90%86%E7%9A%84%E5%87%A0%E4%B8%AA%E8%A6%81%E7%82%B9/" target="_blank" rel="noopener noreferrer nofollow">论坛管理的几个要点</a></h2>
         <p class="item-summary">1、耐心耐心再耐心的回答会员的每一个问题，把每个会员都当成是论坛唯一的一个会员；\n2、每日导入数据的时候，顺便支付，顺便看申请商人的帖子，顺便返点；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1065/" data-title="游刃基线安全系统代理商培训提纲" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="明天要做一个代理商培训，ppt还没来得及写，先列个提纲，理顺一下思路。 明天要做一个代理商培训，ppt还没来得及写，先列个提纲，理顺一下思路。" data-published="1121097600" data-date="2005-07-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-12T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1065/" target="_blank" rel="noopener noreferrer nofollow">游刃基线安全系统代理商培训提纲</a></h2>
         <p class="item-summary">明天要做一个代理商培训，ppt还没来得及写，先列个提纲，理顺一下思路。 明天要做一个代理商培训，ppt还没来得及写，先列个提纲，理顺一下思路。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1064/" data-title="这年头，大白天的……" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几天看新闻，感觉社会治安似乎越来越乱，是我在杞人忧天吗？ 7月5日深圳科技园发生惨案UT斯达康员工Sponsor身中五刀 男子驾车途中头部中枪 滚出驾驶室爬行数米身亡 都是大白天，都在闹市区，普通民众到哪里去找安全感？" data-published="1121097600" data-date="2005-07-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-07-12T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1064/" target="_blank" rel="noopener noreferrer nofollow">这年头，大白天的……</a></h2>
         <p class="item-summary">这几天看新闻，感觉社会治安似乎越来越乱，是我在杞人忧天吗？ 7月5日深圳科技园发生惨案UT斯达康员工Sponsor身中五刀 男子驾车途中头部中枪 滚出驾驶室爬行数米身亡 都是大白天，都在闹市区，普通民众到哪里去找安全感？</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

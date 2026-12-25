@@ -7,9 +7,9 @@
 <title>第 3 页 · 华立博客 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,45 +91,92 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>华立博客</h1>
-      <p class="content-sub">共 44 条 · 分类：资讯 · 第 3 / 3 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">华立博客</h1>
+      <p class="content-sub" id="page-sub">共 44 条 · 分类：资讯 · 第 3 / 3 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/21" data-title="CMD进程守护" data-source="华立博客" data-category="资讯" data-summary="本文主要分享了一款作者多年前编写的CMD批处理进程守护工具。该工具专门用于监控微信开发者工具的运行状态，通过循环检测目标进程的数量，判断其是否正常运行。当检测到进程数低于设定的最低阈值时，脚本会自动触发程序重新启动，确保开发环境的稳定。用户可根据实际需求调整检测间隔、进程名称及启动路径等参数，非常适合在生产环境中常驻运行，有效避免因程序崩溃导致的开发中断，提升开发效率。" data-published="1538586720" data-date="2018-10-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2018-10-04T01:12:00+08:00">2018-10-04 01:12</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/21" target="_blank" rel="noopener noreferrer nofollow">CMD进程守护</a></h2>
         <p class="item-summary">本文主要分享了一款作者多年前编写的CMD批处理进程守护工具。该工具专门用于监控微信开发者工具的运行状态，通过循环检测目标进程的数量，判断其是否正常运行。当检测到进程数低于设定的最低阈值时，脚本会自动触发程序重新启动，确保开发环境的稳定。用户可根据实际需求调整检测间隔、进程名称及启动路径等参数，非常适合在生产环境中常驻运行，有效避免因程序崩溃导致的开发中断，提升开发效率。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/13" data-title="定江山后的《背后势力》" data-source="华立博客" data-category="资讯" data-summary="本文由观看三国及历史解说视频有感而发，深入探讨了“背后势力”这一概念。文章指出，背后势力是打江山稳定后衍生出的新生派系，如历史上的左右派。作者从“前”与“后”两个维度剖析其由来，并辩证分析其利弊：既能助力初期快速建设，也可能带来致命伤害。最后提出，因其因利益而生，可通过利益手段进行有效掌控，以避免利益受损，为组织稳定提供深思。" data-published="1470965820" data-date="2016-08-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2016-08-12T09:37:00+08:00">2016-08-12 09:37</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/13" target="_blank" rel="noopener noreferrer nofollow">定江山后的《背后势力》</a></h2>
         <p class="item-summary">本文由观看三国及历史解说视频有感而发，深入探讨了“背后势力”这一概念。文章指出，背后势力是打江山稳定后衍生出的新生派系，如历史上的左右派。作者从“前”与“后”两个维度剖析其由来，并辩证分析其利弊：既能助力初期快速建设，也可能带来致命伤害。最后提出，因其因利益而生，可通过利益手段进行有效掌控，以避免利益受损，为组织稳定提供深思。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/19" data-title="Wnpmc v0.3.0 bulid 20130610 最新版下载" data-source="华立博客" data-category="资讯" data-summary="本文发布Wnpmc v0.3.0最新版本，介绍一款Windows下绿色免安装的集成开发环境，集成NGINX、PHP、MYSQL、ZEND及Memcached等组件，解压至D盘根目录即可运行。文中详细说明了通过菜单命令操作、绑定域名配置方法及注意事项，并列出各组件具体版本信息，同时提供夸克与百度网盘下载链接，附常见启动问题的解决方法及历史版本下载地址，方便开发者快速部署使用。" data-published="1370830980" data-date="2013-06-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2013-06-10T10:23:00+08:00">2013-06-10 10:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/19" target="_blank" rel="noopener noreferrer nofollow">Wnpmc v0.3.0 bulid 20130610 最新版下载</a></h2>
         <p class="item-summary">本文发布Wnpmc v0.3.0最新版本，介绍一款Windows下绿色免安装的集成开发环境，集成NGINX、PHP、MYSQL、ZEND及Memcached等组件，解压至D盘根目录即可运行。文中详细说明了通过菜单命令操作、绑定域名配置方法及注意事项，并列出各组件具体版本信息，同时提供夸克与百度网盘下载链接，附常见启动问题的解决方法及历史版本下载地址，方便开发者快速部署使用。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/20" data-title="windows 服务器自动备份任务 下载 批处理" data-source="华立博客" data-category="资讯" data-summary="本文整理分享了Windows服务器自动备份任务的实用批处理方案。包含两套集成命令：一是停止MySQL后按日期备份数据库至指定文件夹，重启数据库完成备份；二是备份后利用WinRAR加密打包，再清理临时备份文件。还介绍通过wget下载备份文件的操作，以及借助任务计划设置自动备份的步骤，附带相关命令拆解说明，便于用户提取使用。" data-published="1370398980" data-date="2013-06-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2013-06-05T10:23:00+08:00">2013-06-05 10:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/20" target="_blank" rel="noopener noreferrer nofollow">windows 服务器自动备份任务 下载 批处理</a></h2>
         <p class="item-summary">本文整理分享了Windows服务器自动备份任务的实用批处理方案。包含两套集成命令：一是停止MySQL后按日期备份数据库至指定文件夹，重启数据库完成备份；二是备份后利用WinRAR加密打包，再清理临时备份文件。还介绍通过wget下载备份文件的操作，以及借助任务计划设置自动备份的步骤，附带相关命令拆解说明，便于用户提取使用。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -161,11 +208,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

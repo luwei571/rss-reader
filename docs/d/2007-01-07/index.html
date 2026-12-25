@@ -7,9 +7,9 @@
 <title>2007年1月7日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年1月7日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年1月7日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2390/" data-title="崔英杰的辩护律师所作辩护词结尾" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="**北京市义派律师事务所 律师：夏霖** 尊敬的法官、尊敬的检察官：贩夫走卒、引车卖浆，是古已有之的正当职业。我的当事人来到城市，被生活所迫，从事这样一份卑微贫贱的工作，生活窘困，收入微 薄。但他始终善良纯朴，无论这个社会怎样伤害他，他没有偷盗没有抢劫，没有以伤害他人的方式生存。我在法庭上庄严地向各位发问，当一个..." data-published="1168099200" data-date="2007-01-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-01-07T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2390/" target="_blank" rel="noopener noreferrer nofollow">崔英杰的辩护律师所作辩护词结尾</a></h2>
         <p class="item-summary">**北京市义派律师事务所 律师：夏霖** 尊敬的法官、尊敬的检察官：贩夫走卒、引车卖浆，是古已有之的正当职业。我的当事人来到城市，被生活所迫，从事这样一份卑微贫贱的工作，生活窘困，收入微 薄。但他始终善良纯朴，无论这个社会怎样伤害他，他没有偷盗没有抢劫，没有以伤害他人的方式生存。我在法庭上庄严地向各位发问，当一个...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2391/" data-title="高质换取高利润" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="足有两年没见ben，原来他是去年被公司外派到日本工作了。这回他难得回了香港，就绕过来深圳，大伙相见甚欢。午餐的时候，我们问起了ben在日本的见闻 和感受，他想了想，很认真地说了几点他对日本、日本人的一些整体优缺点的判断，其中ben提到的一点他感受比较深的是：日本人非常重视产品和服务的质量。 他举了个例子： 在他住..." data-published="1168099200" data-date="2007-01-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-01-07T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2391/" target="_blank" rel="noopener noreferrer nofollow">高质换取高利润</a></h2>
         <p class="item-summary">足有两年没见ben，原来他是去年被公司外派到日本工作了。这回他难得回了香港，就绕过来深圳，大伙相见甚欢。午餐的时候，我们问起了ben在日本的见闻 和感受，他想了想，很认真地说了几点他对日本、日本人的一些整体优缺点的判断，其中ben提到的一点他感受比较深的是：日本人非常重视产品和服务的质量。 他举了个例子： 在他住...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

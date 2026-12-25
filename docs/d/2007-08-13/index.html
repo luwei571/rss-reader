@@ -7,9 +7,9 @@
 <title>2007年8月13日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年8月13日 周一</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年8月13日 周一</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2814/" data-title="超级巡警 4.0 beta4发布" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="超级巡警v4 beta4 改动： 1.正式开始美化皮肤，支持更换和升级皮肤文件，皮肤文件为skin.res，用户只需按照我们的要求制作自己喜爱的皮肤，使用皮肤工具生成皮肤库即可，皮肤库工具近期小范围测试发放。 2.增加更多的壳识别和壳种类检测。 3.解决卡巴斯基会在本程序加载时报警的提示。 4.修正补丁检查的小B..." data-published="1186934400" data-date="2007-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-08-13T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2814/" target="_blank" rel="noopener noreferrer nofollow">超级巡警 4.0 beta4发布</a></h2>
         <p class="item-summary">超级巡警v4 beta4 改动： 1.正式开始美化皮肤，支持更换和升级皮肤文件，皮肤文件为skin.res，用户只需按照我们的要求制作自己喜爱的皮肤，使用皮肤工具生成皮肤库即可，皮肤库工具近期小范围测试发放。 2.增加更多的壳识别和壳种类检测。 3.解决卡巴斯基会在本程序加载时报警的提示。 4.修正补丁检查的小B...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2813/" data-title="电子文档安全系统厂商及网址列表" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个表格是zzzevazzz贴到CHINACISSP论坛上的，同行可为师，记下来，俺可以时不时去学习一下。 为了突出俺们公司，俺高亮显示一下大成天下 ;) 公司 产品 网址 AirZip FileSECURE http://www.airzip.com.cn/ MarkAny Document SAFER htt..." data-published="1186934400" data-date="2007-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-08-13T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2813/" target="_blank" rel="noopener noreferrer nofollow">电子文档安全系统厂商及网址列表</a></h2>
         <p class="item-summary">这个表格是zzzevazzz贴到CHINACISSP论坛上的，同行可为师，记下来，俺可以时不时去学习一下。 为了突出俺们公司，俺高亮显示一下大成天下 ;) 公司 产品 网址 AirZip FileSECURE http://www.airzip.com.cn/ MarkAny Document SAFER htt...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2817/" data-title="海尔：大企业也是允许犯错的" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="事件的原委： 1、8月11日，网友阿达、mopery的提示超级巡警团队，认为海尔的首页可能被挂马； 2、超级巡警团队检查后确认海尔官方首页被挂木马，因该网页头部存在： 代码，有网友认为是海尔网站服务器机房遭受ARP病毒欺骗，从而造成这一情况，经过Avert小组成员对该网段其它主机分析，初步否定了这一观点； 3、超..." data-published="1186934400" data-date="2007-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-08-13T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2817/" target="_blank" rel="noopener noreferrer nofollow">海尔：大企业也是允许犯错的</a></h2>
         <p class="item-summary">事件的原委： 1、8月11日，网友阿达、mopery的提示超级巡警团队，认为海尔的首页可能被挂马； 2、超级巡警团队检查后确认海尔官方首页被挂木马，因该网页头部存在： 代码，有网友认为是海尔网站服务器机房遭受ARP病毒欺骗，从而造成这一情况，经过Avert小组成员对该网段其它主机分析，初步否定了这一观点； 3、超...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2816/" data-title="铁卷的成功案例" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="嘿嘿，有多少人是被标题骗进来的？ 今儿有个哥们问我：“你们那个做电子文档保护的东西，到底卖没卖过啊？我看你们同行的网站上，大大小小成功案例，好歹都有个十来家啊。” 自家哥们都有这疑问，想必准客户们的疑虑是更大的，所以俺考虑，得解释解释…… 在我看来，要成为好的“案例”，至少需要： 1、企业管理水平较高：这样的企业..." data-published="1186934400" data-date="2007-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-08-13T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2816/" target="_blank" rel="noopener noreferrer nofollow">铁卷的成功案例</a></h2>
         <p class="item-summary">嘿嘿，有多少人是被标题骗进来的？ 今儿有个哥们问我：“你们那个做电子文档保护的东西，到底卖没卖过啊？我看你们同行的网站上，大大小小成功案例，好歹都有个十来家啊。” 自家哥们都有这疑问，想必准客户们的疑虑是更大的，所以俺考虑，得解释解释…… 在我看来，要成为好的“案例”，至少需要： 1、企业管理水平较高：这样的企业...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2815/" data-title="有意思的阿里妈妈" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一家家的公司并购案，显见网络广告蔚然成风。 而眼见google的adwords和百度的竞价广告日渐红火之际，阿里巴巴推出的新产品阿里妈妈，看来很有可能后来居上。 阿里妈妈，说白了就是网站的站长（包括BLOG的主人）可以通过她来卖广告位，而这个广告位的定价可以自主决定。 我觉得阿里妈妈的好处在于： 1、按时间计费和..." data-published="1186934400" data-date="2007-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-08-13T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2815/" target="_blank" rel="noopener noreferrer nofollow">有意思的阿里妈妈</a></h2>
         <p class="item-summary">一家家的公司并购案，显见网络广告蔚然成风。 而眼见google的adwords和百度的竞价广告日渐红火之际，阿里巴巴推出的新产品阿里妈妈，看来很有可能后来居上。 阿里妈妈，说白了就是网站的站长（包括BLOG的主人）可以通过她来卖广告位，而这个广告位的定价可以自主决定。 我觉得阿里妈妈的好处在于： 1、按时间计费和...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

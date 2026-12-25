@@ -7,9 +7,9 @@
 <title>2007年7月1日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年7月1日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年7月1日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2738/" data-title="Online Dictionary Widget" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个在线字典的作者郭洪涛，采用的是dict.cn（美国印第安纳大学的中国留学生创建的一个在线字典）和金山詞霸在线版的服务，作为英汉词典软件，非常好用。" data-published="1183219200" data-date="2007-07-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2738/" target="_blank" rel="noopener noreferrer nofollow">Online Dictionary Widget</a></h2>
         <p class="item-summary">这个在线字典的作者郭洪涛，采用的是dict.cn（美国印第安纳大学的中国留学生创建的一个在线字典）和金山詞霸在线版的服务，作为英汉词典软件，非常好用。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2737/" data-title="OSX上两个免费的截图widget" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1、vanillasoap出品的capture，功能很强，可以截取全屏、窗口、widget或选定窗口，可以按大小比例或图像质量存储，并且能够选择截屏后放在剪贴板中，或者保存为多种图像格式。 2、Steven写的Screenshoot plus，功能相对简单些，但也很酷 ;)" data-published="1183219200" data-date="2007-07-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2737/" target="_blank" rel="noopener noreferrer nofollow">OSX上两个免费的截图widget</a></h2>
         <p class="item-summary">1、vanillasoap出品的capture，功能很强，可以截取全屏、窗口、widget或选定窗口，可以按大小比例或图像质量存储，并且能够选择截屏后放在剪贴板中，或者保存为多种图像格式。 2、Steven写的Screenshoot plus，功能相对简单些，但也很酷 ;)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2739/" data-title="馋涎欲滴的周末" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="又到了让人馋涎欲滴的周末，昨天小鼻涕心情好，一大早就去采购，中午拉了glacier、wollf、小黑、 王晟到家来尝手艺，中午的午餐满满当当一桌子，啤酒鸭、土豆烧鸡翅、炒花蛤、家常豆腐、石菇排骨汤、拍黄瓜、辣椒圈、改良版的一个啥啥鸡块……每人还喝了 两易拉罐汀州酒娘，边吃边喝边看黑客帝国，这回吃喝完毕，大伙儿全晕..." data-published="1183219200" data-date="2007-07-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-07-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2739/" target="_blank" rel="noopener noreferrer nofollow">馋涎欲滴的周末</a></h2>
         <p class="item-summary">又到了让人馋涎欲滴的周末，昨天小鼻涕心情好，一大早就去采购，中午拉了glacier、wollf、小黑、 王晟到家来尝手艺，中午的午餐满满当当一桌子，啤酒鸭、土豆烧鸡翅、炒花蛤、家常豆腐、石菇排骨汤、拍黄瓜、辣椒圈、改良版的一个啥啥鸡块……每人还喝了 两易拉罐汀州酒娘，边吃边喝边看黑客帝国，这回吃喝完毕，大伙儿全晕...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

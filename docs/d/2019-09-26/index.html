@@ -7,9 +7,9 @@
 <title>2019年9月26日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2019年9月26日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2019年9月26日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-293/" data-title="创业笔记 293：纯银对知识星球的两个逻辑推导" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="cicada @wulujia 老师，我们认真探讨一下，这里互相叫老师当然是开玩笑。 我对知识星球的生态的确不了解，换个角度看，产品价值观的输出也是好事，如果能梳理观点与表述，让我这样的潜在用户更准确地了解知识星球的价值观，也许能影响到更多" data-published="1569499527" data-date="2019-09-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-09-26T20:05:27+08:00">20:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-293/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 293：纯银对知识星球的两个逻辑推导</a></h2>
         <p class="item-summary">cicada @wulujia 老师，我们认真探讨一下，这里互相叫老师当然是开玩笑。 我对知识星球的生态的确不了解，换个角度看，产品价值观的输出也是好事，如果能梳理观点与表述，让我这样的潜在用户更准确地了解知识星球的价值观，也许能影响到更多</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-292/" data-title="创业笔记 292：又一次事故" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天提到，因为池老师的测试，我们发生了一次事故（当然也是发现了一个漏洞），之后上了个新的安全功能：消息推送需要经过更高等级的安全检查后才可以执行。 这里的“安全检查”，是某家合作伙伴提供的服务，判断内容是否存在安全风险。我们基于这个判断做" data-published="1569486459" data-date="2019-09-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-09-26T16:27:39+08:00">16:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-292/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 292：又一次事故</a></h2>
         <p class="item-summary">前几天提到，因为池老师的测试，我们发生了一次事故（当然也是发现了一个漏洞），之后上了个新的安全功能：消息推送需要经过更高等级的安全检查后才可以执行。 这里的“安全检查”，是某家合作伙伴提供的服务，判断内容是否存在安全风险。我们基于这个判断做</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

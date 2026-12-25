@@ -7,9 +7,9 @@
 <title>2006年11月23日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年11月23日 周四</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年11月23日 周四</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2253/" data-title="评论：评论：又见无间道" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="原文章：评论：又见无间道 无间……无间……无间地狱…… 这个故事很简单，两家公司A和B，A想要B公司的产品源码，于是通过中介找到B公司的内部人员，估计是许以重金，于是晚上拆硬盘后全盘复制带走…… 然后东窗事发，该入狱的，就入狱了…… 可惜了，在我进入这个行业前，就跟他网上有过交流的…… 提醒一下做安全的小兄弟们，..." data-published="1164211200" data-date="2006-11-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-11-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2253/" target="_blank" rel="noopener noreferrer nofollow">评论：评论：又见无间道</a></h2>
         <p class="item-summary">原文章：评论：又见无间道 无间……无间……无间地狱…… 这个故事很简单，两家公司A和B，A想要B公司的产品源码，于是通过中介找到B公司的内部人员，估计是许以重金，于是晚上拆硬盘后全盘复制带走…… 然后东窗事发，该入狱的，就入狱了…… 可惜了，在我进入这个行业前，就跟他网上有过交流的…… 提醒一下做安全的小兄弟们，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2254/" data-title="我也show一下记数器 :)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="两个记数器，分别是：http://wulujia.com和http://blog.xfocus.net/wlj/上的，加起来也过了150万啦 😈" data-published="1164211200" data-date="2006-11-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-11-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2254/" target="_blank" rel="noopener noreferrer nofollow">我也show一下记数器 :)</a></h2>
         <p class="item-summary">两个记数器，分别是：http://wulujia.com和http://blog.xfocus.net/wlj/上的，加起来也过了150万啦 😈</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2251/" data-title="转折" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨晚跟原来华泰网安的一帮兄弟们聚餐，大家多少又恢复了些当年酒桌了八秒消灭一条鱼的英姿，导致后来不得不规定：吃饭的时候，臀部离座面积不得超过50%…… 还是蛮感叹的，要不是华泰，当年兄弟们，有挖下水道的，有开中巴的，有卖喇叭的，有做会计的，有操纵大型机械的……也不会走到一块儿来。而且，这些人，现在在这个行业中，还干..." data-published="1164211200" data-date="2006-11-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-11-23T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2251/" target="_blank" rel="noopener noreferrer nofollow">转折</a></h2>
         <p class="item-summary">昨晚跟原来华泰网安的一帮兄弟们聚餐，大家多少又恢复了些当年酒桌了八秒消灭一条鱼的英姿，导致后来不得不规定：吃饭的时候，臀部离座面积不得超过50%…… 还是蛮感叹的，要不是华泰，当年兄弟们，有挖下水道的，有开中巴的，有卖喇叭的，有做会计的，有操纵大型机械的……也不会走到一块儿来。而且，这些人，现在在这个行业中，还干...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

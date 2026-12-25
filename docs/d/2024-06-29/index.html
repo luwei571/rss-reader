@@ -7,9 +7,9 @@
 <title>2024年6月29日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年6月29日 周六</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年6月29日 周六</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-747/" data-title="创业笔记 747：slax reader 是什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="是一个稍后阅读工具。类似 readwise、raindrop、pocket。解决我的问题有：收藏的 url 经常 404、收藏链接以便后续阅读或查询。 是一个督促学习工具。类似 duolingo，变着法子催促用户学习。解决我的问题是：收藏链" data-published="1719652626" data-date="2024-06-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-06-29T17:17:06+08:00">17:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-747/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 747：slax reader 是什么</a></h2>
         <p class="item-summary">是一个稍后阅读工具。类似 readwise、raindrop、pocket。解决我的问题有：收藏的 url 经常 404、收藏链接以便后续阅读或查询。 是一个督促学习工具。类似 duolingo，变着法子催促用户学习。解决我的问题是：收藏链</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/photography-and-product/" data-title="拍照片和做产品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我喜欢拍照，希望能记录点自己觉得值得记的。我也喜欢做产品，希望解决一些自己能解决的问题。这两者，有些相似的地方，比如： 拍照，一得能看见。二得能取舍。三得能拍到。要做到，一种脑力锻炼方法是读图。 关于看见：看见别人看不见的。 有人会说，只要不瞎，都能看见。但如果你看见的，和到过这个地方的所有人都一样，那能拍到的，..." data-published="1719636882" data-date="2024-06-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-06-29T12:54:42+08:00">12:54</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/photography-and-product/" target="_blank" rel="noopener noreferrer nofollow">拍照片和做产品</a></h2>
         <p class="item-summary">我喜欢拍照，希望能记录点自己觉得值得记的。我也喜欢做产品，希望解决一些自己能解决的问题。这两者，有些相似的地方，比如： 拍照，一得能看见。二得能取舍。三得能拍到。要做到，一种脑力锻炼方法是读图。 关于看见：看见别人看不见的。 有人会说，只要不瞎，都能看见。但如果你看见的，和到过这个地方的所有人都一样，那能拍到的，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-746/" data-title="创业笔记 746：做产品和拍照的相似之处" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我喜欢拍照，希望能记录点自己觉得值得记的。我也喜欢做产品，希望解决一些自己能解决的问题。这两者，有些相似的地方，比如： 拍照，一得能看见。二得能取舍。三得能拍到。要做到，一种脑力锻炼方法是读图。 关于看见：看见别人看不见的。 有人会说，只要" data-published="1719630000" data-date="2024-06-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-06-29T11:00:00+08:00">11:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-746/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 746：做产品和拍照的相似之处</a></h2>
         <p class="item-summary">我喜欢拍照，希望能记录点自己觉得值得记的。我也喜欢做产品，希望解决一些自己能解决的问题。这两者，有些相似的地方，比如： 拍照，一得能看见。二得能取舍。三得能拍到。要做到，一种脑力锻炼方法是读图。 关于看见：看见别人看不见的。 有人会说，只要</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

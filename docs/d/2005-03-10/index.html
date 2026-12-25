@@ -7,9 +7,9 @@
 <title>2005年3月10日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年3月10日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年3月10日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E6%8F%90%E9%AB%98%E8%BD%AF%E6%96%87%E5%B9%BF%E5%91%8A%E6%95%88%E6%9E%9C%E7%9A%84%E4%B8%80%E4%B8%AA%E5%B0%8F%E6%8A%80%E5%B7%A7%EF%BC%88donews%E7%89%88%EF%BC%89/" data-title="提高软文广告效果的一个小技巧（donews版）" data-source="张智勇" data-category="资讯" data-summary="\u3000最好的位置，当然，是最上面的“IT原创”，不过大家的文章都往这里发，运气不好的话，没几个小时，你的文章就被挤没了；这时可以到后台修改，把文章发到“电信*互联网”，据我发现，这里的文章一般可以保持3天以上，多的时候甚至可以保存一个多星期；而且，这里的宣传效果也不错。\n" data-published="1110468731" data-date="2005-03-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-03-10T23:32:11+08:00">23:32</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%8F%90%E9%AB%98%E8%BD%AF%E6%96%87%E5%B9%BF%E5%91%8A%E6%95%88%E6%9E%9C%E7%9A%84%E4%B8%80%E4%B8%AA%E5%B0%8F%E6%8A%80%E5%B7%A7%EF%BC%88donews%E7%89%88%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">提高软文广告效果的一个小技巧（donews版）</a></h2>
         <p class="item-summary">\u3000最好的位置，当然，是最上面的“IT原创”，不过大家的文章都往这里发，运气不好的话，没几个小时，你的文章就被挤没了；这时可以到后台修改，把文章发到“电信*互联网”，据我发现，这里的文章一般可以保持3天以上，多的时候甚至可以保存一个多星期；而且，这里的宣传效果也不错。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%BA%E8%8A%82%E7%9C%81%E7%B3%BB%E7%BB%9F%E8%B5%84%E6%BA%90%EF%BC%8C%E5%AF%B9buyren%E5%81%9A%E4%BA%86%E7%BB%86%E8%8A%82%E4%B8%8A%E7%9A%84%E8%B0%83%E6%95%B4/" data-title="为节省系统资源，对BuyRen做了细节上的调整" data-source="张智勇" data-category="资讯" data-summary="\u30001、对搜索结果等页面做了优化，砍掉几个“target=_blank”，这样就会有效地防止会员打开多个窗口了，我通常会打开10多个窗口；\n2、取消了siteshow功能，这个功能会频繁读取数据库，严重损耗系统资源；\n" data-published="1110467432" data-date="2005-03-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-03-10T23:10:32+08:00">23:10</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%BA%E8%8A%82%E7%9C%81%E7%B3%BB%E7%BB%9F%E8%B5%84%E6%BA%90%EF%BC%8C%E5%AF%B9buyren%E5%81%9A%E4%BA%86%E7%BB%86%E8%8A%82%E4%B8%8A%E7%9A%84%E8%B0%83%E6%95%B4/" target="_blank" rel="noopener noreferrer nofollow">为节省系统资源，对BuyRen做了细节上的调整</a></h2>
         <p class="item-summary">\u30001、对搜索结果等页面做了优化，砍掉几个“target=_blank”，这样就会有效地防止会员打开多个窗口了，我通常会打开10多个窗口；\n2、取消了siteshow功能，这个功能会频繁读取数据库，严重损耗系统资源；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

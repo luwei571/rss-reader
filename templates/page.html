@@ -9,7 +9,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="{{ROOT}}static/style.css?v={{STYLE_VER}}">
 </head>
-<body>
+<body data-root="{{ROOT}}" data-search-ver="{{SEARCH_VER}}">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="{{ROOT}}index.html">Reader</a>
@@ -28,17 +28,43 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>{{PAGE_HEADING}}</h1>
-      <p class="content-sub">{{PAGE_SUB}}</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">{{PAGE_HEADING}}</h1>
+      <p class="content-sub" id="page-sub">{{PAGE_SUB}}</p>
     </div>
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
 {{ITEMS}}
 {{PAGER}}
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>{{FOOTER}}</p>
 </footer>
+<script src="{{ROOT}}static/reader.js?v={{APP_VER}}" defer></script>
 </body>
 </html>

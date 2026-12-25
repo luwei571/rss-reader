@@ -7,9 +7,9 @@
 <title>2026年8月24日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年8月24日 周一</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年8月24日 周一</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.tortorse.com/archives/zhejiang-university-1947-grandfather/" data-title="在浙大的走廊里，我看见了1947年的爷爷" data-source="愆伏" data-category="资讯" data-summary="浙江大学老校区求是碑" data-published="1787578740" data-date="2026-08-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-24T21:39:00+08:00">21:39</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/zhejiang-university-1947-grandfather/" target="_blank" rel="noopener noreferrer nofollow">在浙大的走廊里，我看见了1947年的爷爷</a></h2>
         <p class="item-summary">浙江大学老校区求是碑</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://mianao.info/add-chinese-english-translation-to-rime-ice/" data-title="为雾凇拼音添加中英互译释义" data-source="不吐不快" data-category="资讯" data-summary="最近看到一个开源输入法：水杉输入法，一款开源的自由 Windows 输入法，面向 Windows 10 / Windows 11，由 @FlyanLu 开发。 链接：https://github.com/metasequoiaime/MetasequoiaImeTsf 功能很强大，AI 加持，云联想，语音输入等等，不知道开发者搞了多久，估计至少有一年吧。最让我喜欢的一个功能是候选词的中英" data-published="1787571600" data-date="2026-08-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">不吐不快</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-24T19:40:00+08:00">19:40</time>
         </div>
         <h2 class="item-title"><a href="https://mianao.info/add-chinese-english-translation-to-rime-ice/" target="_blank" rel="noopener noreferrer nofollow">为雾凇拼音添加中英互译释义</a></h2>
         <p class="item-summary">最近看到一个开源输入法：水杉输入法，一款开源的自由 Windows 输入法，面向 Windows 10 / Windows 11，由 @FlyanLu 开发。 链接：https://github.com/metasequoiaime/MetasequoiaImeTsf 功能很强大，AI 加持，云联想，语音输入等等，不知道开发者搞了多久，估计至少有一年吧。最让我喜欢的一个功能是候选词的中英</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/brave-origin-blind-token/" data-title="Brave Origin 盲签名方案" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Brave Origin 买断版靠盲签名激活，服务器不知道是谁在用。用一组小学算术把盲签名走一遍，看它怎么做到既验证付费又不留查表记录。" data-published="1787559964" data-date="2026-08-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-24T16:26:04+08:00">16:26</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/brave-origin-blind-token/" target="_blank" rel="noopener noreferrer nofollow">Brave Origin 盲签名方案</a></h2>
         <p class="item-summary">Brave Origin 买断版靠盲签名激活，服务器不知道是谁在用。用一组小学算术把盲签名走一遍，看它怎么做到既验证付费又不留查表记录。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

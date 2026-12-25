@@ -7,9 +7,9 @@
 <title>2019年8月5日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2019年8月5日 周一</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2019年8月5日 周一</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-281/" data-title="创业笔记 281：一罐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="纯银发布了五篇连载《BYE BYE 一罐》，推荐阅读：https://www.notion.so/BYE-BYE-eeec764624d3432bb300b662d9d9bd2b，记录一些我有感触的内容： 一罐内测，运营组事先通过微博收集了" data-published="1565000091" data-date="2019-08-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-08-05T18:14:51+08:00">18:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-281/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 281：一罐</a></h2>
         <p class="item-summary">纯银发布了五篇连载《BYE BYE 一罐》，推荐阅读：https://www.notion.so/BYE-BYE-eeec764624d3432bb300b662d9d9bd2b，记录一些我有感触的内容： 一罐内测，运营组事先通过微博收集了</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-280/" data-title="创业笔记 280：Tumblr" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近突然好奇 Tumblr，翻阅了一些资料，做些笔记： Tumblr 里的内容有文字、图片、引用、链接、对话、音频、视频七种类型，但引用、对话似乎数据不好； 早期 Tumblr 汇聚的博主们，内容创作者较多，例如设计师、建筑师、手工艺者和有" data-published="1564996663" data-date="2019-08-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-08-05T17:17:43+08:00">17:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-280/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 280：Tumblr</a></h2>
         <p class="item-summary">最近突然好奇 Tumblr，翻阅了一些资料，做些笔记： Tumblr 里的内容有文字、图片、引用、链接、对话、音频、视频七种类型，但引用、对话似乎数据不好； 早期 Tumblr 汇聚的博主们，内容创作者较多，例如设计师、建筑师、手工艺者和有</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-279/" data-title="创业笔记 279：同心杆" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天做拓展，有个叫“同心杆”的小游戏还蛮出乎我意料的，游戏的预备如下： 10-15 人侧身成一行； 全员手臂侧伸，并伸出食指； 将一根很轻的长杆（PVC、教鞭、竹竿都可以）放置在大家的食指上。 目标： 大家配合，在所有人食指不离开长杆的情" data-published="1564987926" data-date="2019-08-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-08-05T14:52:06+08:00">14:52</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-279/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 279：同心杆</a></h2>
         <p class="item-summary">前几天做拓展，有个叫“同心杆”的小游戏还蛮出乎我意料的，游戏的预备如下： 10-15 人侧身成一行； 全员手臂侧伸，并伸出食指； 将一根很轻的长杆（PVC、教鞭、竹竿都可以）放置在大家的食指上。 目标： 大家配合，在所有人食指不离开长杆的情</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

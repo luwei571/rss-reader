@@ -7,9 +7,9 @@
 <title>2026年10月29日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年10月29日 周四</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年10月29日 周四</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/ai-lets-everyone-build-products/" data-title="当 AI 让人人都能做产品，怎么做出你的不一样" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="AI 让“做出来”不再稀缺，如何选对、做好、被看见、挣到钱，仍然需要判断。 这本书里的大多数事情，发生在 AI 还没有今天这么强的时候。如今，做产品的工具变了，有些问题依然在：什么值得做，用户为什么选择你，怎样让更多人知道，怎样让产品赚到钱。 欢迎你看看这本书： 以下是《夹缝生长》的前言，也可以算是对这本书的简介..." data-published="1793280756" data-date="2026-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-29T21:32:36+08:00">21:32</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-lets-everyone-build-products/" target="_blank" rel="noopener noreferrer nofollow">当 AI 让人人都能做产品，怎么做出你的不一样</a></h2>
         <p class="item-summary">AI 让“做出来”不再稀缺，如何选对、做好、被看见、挣到钱，仍然需要判断。 这本书里的大多数事情，发生在 AI 还没有今天这么强的时候。如今，做产品的工具变了，有些问题依然在：什么值得做，用户为什么选择你，怎样让更多人知道，怎样让产品赚到钱。 欢迎你看看这本书： 以下是《夹缝生长》的前言，也可以算是对这本书的简介...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20261029-blind-photography-exhibition/" data-title="盲人摄影展" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天在台北的摄影文化中心看了一个与视障人士有关的摄影展《黯像：看见看不见》，有些感受。 一、盲人拍下的照片 其中一个项目，把一些盲人拍下的照片组成了视频。我的理解是，创作者给他们相机，让他们拍想拍的东西。拍摄场景有些相似，我猜还是有指导和安排的痕迹，不够自由。 单张看，照片很不好：有的过曝，有的什么也看不出来，..." data-published="1793231287" data-date="2026-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-29T07:48:07+08:00">07:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20261029-blind-photography-exhibition/" target="_blank" rel="noopener noreferrer nofollow">盲人摄影展</a></h2>
         <p class="item-summary">前些天在台北的摄影文化中心看了一个与视障人士有关的摄影展《黯像：看见看不见》，有些感受。 一、盲人拍下的照片 其中一个项目，把一些盲人拍下的照片组成了视频。我的理解是，创作者给他们相机，让他们拍想拍的东西。拍摄场景有些相似，我猜还是有指导和安排的痕迹，不够自由。 单张看，照片很不好：有的过曝，有的什么也看不出来，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/singapore-haze-policy-ownership/" data-title="新加坡烟霾政策与棕榈油利益关系" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="截至 2026 年 10 月 29 日，核查新加坡烟霾执法、区域合作与棕榈油股权关系。" data-published="1793203200" data-date="2026-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/singapore-haze-policy-ownership/" target="_blank" rel="noopener noreferrer nofollow">新加坡烟霾政策与棕榈油利益关系</a></h2>
         <p class="item-summary">截至 2026 年 10 月 29 日，核查新加坡烟霾执法、区域合作与棕榈油股权关系。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/computer-history-museum/" data-title="计算机历史博物馆：技术脉络与展品研究" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="围绕博物馆展品解释计算机历史，包含技术机制、软件、网络与公开在线展览条目索引。 研究资料 · 2026 年 10 月 29 日 围绕展品解释计算机怎样从计算器发展为通用、联网与随身的工具。每个专题说明当时的问题、工作原理、后续变化与局限。 59 个详解专题31 幅高清照片资料核对：2026-10-29" data-published="1793203200" data-date="2026-10-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/computer-history-museum/" target="_blank" rel="noopener noreferrer nofollow">计算机历史博物馆：技术脉络与展品研究</a></h2>
         <p class="item-summary">围绕博物馆展品解释计算机历史，包含技术机制、软件、网络与公开在线展览条目索引。 研究资料 · 2026 年 10 月 29 日 围绕展品解释计算机怎样从计算器发展为通用、联网与随身的工具。每个专题说明当时的问题、工作原理、后续变化与局限。 59 个详解专题31 幅高清照片资料核对：2026-10-29</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2008年11月14日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2008年11月14日 周五</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2008年11月14日 周五</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E7%BD%91%E9%A1%B5%E6%B8%B8%E6%88%8F%E4%B8%8E%E7%BD%91%E7%BB%9C%E8%90%A5%E9%94%80%EF%BC%9Asns%E5%92%8Cwebgame%E5%A4%A7%E4%BC%9A%E6%BC%94%E8%AE%B2%E7%A8%BF/" data-title="网页游戏与网络营销：SNS和Webgame大会演讲稿" data-source="张智勇" data-category="资讯" data-summary="\u3000演讲PPT下载\n下午好；\n我是来自亿玛在线的张智勇，今天要与大家讨论的话题可能是大家也比较关心的，我把游戏开发好了，把服务器架起来了，然后，玩家在哪呢？今天讨论的就是到哪找玩家的问题，当然这个问题的一个思路，就像今天的主题，社区，当然社区包括SNS和BBS，社区有用户但缺赢利模式，webgame有盈利模式但是需要用户，所以干柴烈火，一拍即合；但社区之外，应该还有别的，比如说现在，百度也在做，17173也在做，4399也在做，起点也在做，有些全互联网全webgame的势头…\u00a0…这不，我们也来了！\n亿玛在网页游戏行业完全是新兵，所以有人会问，你谁啊？所以先简单介绍一下亿玛公司：\n亿玛成立于2004年，06年和08年分别获得2轮一共1500万美金的风险投资，公司主营业务是网络营销，主要分三块，第一块是广告平台业务亿告，第二块是搜索引擎营销业务，第三块是我们的起家业务亿起发网站联盟；下面我们说正题的时候，会穿插具体介绍一下；\nOK，那下面正式进入主题，今天的主题是网络营销与网页游戏，当然在大家面前谈网页游戏是班门弄斧，所以我们主要说网络营销；\n网络营销就是说基于对我们的现状，我们想要达成的目标，以及我们达成这个目标所希望的时间和所准备的预算，设定网络营销的方案，包括在不同的阶段选择哪些媒体，使用什么样的广告形式，不同媒体和广告形式的比重，广告活动策划、广告…" data-published="1226599226" data-date="2008-11-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-11-14T02:00:26+08:00">02:00</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%BD%91%E9%A1%B5%E6%B8%B8%E6%88%8F%E4%B8%8E%E7%BD%91%E7%BB%9C%E8%90%A5%E9%94%80%EF%BC%9Asns%E5%92%8Cwebgame%E5%A4%A7%E4%BC%9A%E6%BC%94%E8%AE%B2%E7%A8%BF/" target="_blank" rel="noopener noreferrer nofollow">网页游戏与网络营销：SNS和Webgame大会演讲稿</a></h2>
         <p class="item-summary">\u3000演讲PPT下载\n下午好；\n我是来自亿玛在线的张智勇，今天要与大家讨论的话题可能是大家也比较关心的，我把游戏开发好了，把服务器架起来了，然后，玩家在哪呢？今天讨论的就是到哪找玩家的问题，当然这个问题的一个思路，就像今天的主题，社区，当然社区包括SNS和BBS，社区有用户但缺赢利模式，webgame有盈利模式但是需要用户，所以干柴烈火，一拍即合；但社区之外，应该还有别的，比如说现在，百度也在做，17173也在做，4399也在做，起点也在做，有些全互联网全webgame的势头…\u00a0…这不，我们也来了！\n亿玛在网页游戏行业完全是新兵，所以有人会问，你谁啊？所以先简单介绍一下亿玛公司：\n亿玛成立于2004年，06年和08年分别获得2轮一共1500万美金的风险投资，公司主营业务是网络营销，主要分三块，第一块是广告平台业务亿告，第二块是搜索引擎营销业务，第三块是我们的起家业务亿起发网站联盟；下面我们说正题的时候，会穿插具体介绍一下；\nOK，那下面正式进入主题，今天的主题是网络营销与网页游戏，当然在大家面前谈网页游戏是班门弄斧，所以我们主要说网络营销；\n网络营销就是说基于对我们的现状，我们想要达成的目标，以及我们达成这个目标所希望的时间和所准备的预算，设定网络营销的方案，包括在不同的阶段选择哪些媒体，使用什么样的广告形式，不同媒体和广告形式的比重，广告活动策划、广告…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2005年6月13日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年6月13日 周一</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年6月13日 周一</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E7%9C%8B%E3%80%8A%E5%8D%8E%E4%B8%BA%E7%9C%9F%E7%9B%B8%E3%80%8B%E5%92%8C%E3%80%8A%E8%81%94%E6%83%B3%E9%A3%8E%E4%BA%91%E3%80%8B%E7%9A%84%E6%84%9F%E5%8F%97/" data-title="看《华为真相》和《联想风云》的感受" data-source="张智勇" data-category="资讯" data-summary="\u3000最大的感受是：在中国，要成就大事业，必须与政府搞好关系。这两家之外，最明显的例子是盛大，要不是政府公关做得好，陈天桥有100条命也不够死的。马云与政府的关系也很好，阿里巴巴能发展到现在这样，杭州市政府的支持是不可或缺的。\n" data-published="1118662293" data-date="2005-06-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-13T19:31:33+08:00">19:31</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%9C%8B%E3%80%8A%E5%8D%8E%E4%B8%BA%E7%9C%9F%E7%9B%B8%E3%80%8B%E5%92%8C%E3%80%8A%E8%81%94%E6%83%B3%E9%A3%8E%E4%BA%91%E3%80%8B%E7%9A%84%E6%84%9F%E5%8F%97/" target="_blank" rel="noopener noreferrer nofollow">看《华为真相》和《联想风云》的感受</a></h2>
         <p class="item-summary">\u3000最大的感受是：在中国，要成就大事业，必须与政府搞好关系。这两家之外，最明显的例子是盛大，要不是政府公关做得好，陈天桥有100条命也不够死的。马云与政府的关系也很好，阿里巴巴能发展到现在这样，杭州市政府的支持是不可或缺的。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/buyren%E6%AD%A3%E5%BC%8F%E5%BC%80%E9%80%9A24%E5%AE%B6%E8%B4%AD%E7%89%A9%E7%BD%91%E7%AB%99%E7%9A%84%E8%BF%94%E7%82%B9%EF%BC%88%E4%BB%A5%E5%8F%8A%E6%96%B0%E8%BF%94%E7%82%B9%E6%96%B9%E6%B3%95%EF%BC%89/" data-title="BuyRen正式开通24家购物网站的返点（以及新返点方法）" data-source="张智勇" data-category="资讯" data-summary="\u3000发表评论：http://www.buyren.net/read.php?tid=35133\n24家网站的列表：http://www.buyren.net/fd.php\u00a0（必须通过这个页面下的订单才可以得到返点），以后大家通过这个列表里的网址进入合作网站购物，均可获得一定比例的返点。\n" data-published="1118624021" data-date="2005-06-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-13T08:53:41+08:00">08:53</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/buyren%E6%AD%A3%E5%BC%8F%E5%BC%80%E9%80%9A24%E5%AE%B6%E8%B4%AD%E7%89%A9%E7%BD%91%E7%AB%99%E7%9A%84%E8%BF%94%E7%82%B9%EF%BC%88%E4%BB%A5%E5%8F%8A%E6%96%B0%E8%BF%94%E7%82%B9%E6%96%B9%E6%B3%95%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">BuyRen正式开通24家购物网站的返点（以及新返点方法）</a></h2>
         <p class="item-summary">\u3000发表评论：http://www.buyren.net/read.php?tid=35133\n24家网站的列表：http://www.buyren.net/fd.php\u00a0（必须通过这个页面下的订单才可以得到返点），以后大家通过这个列表里的网址进入合作网站购物，均可获得一定比例的返点。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%96%B0idea-2/" data-title="新Idea" data-source="张智勇" data-category="资讯" data-summary="\u3000为每个会员做一个页面，类似于http://www.pbuy.net\u00a0，但是后面的网址有会员的ID，这样，会员可以把这个网址发给别人，别人通过这个网址购物，会员可以得到一定比例的返利。\n" data-published="1118623630" data-date="2005-06-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-13T08:47:10+08:00">08:47</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%96%B0idea-2/" target="_blank" rel="noopener noreferrer nofollow">新Idea</a></h2>
         <p class="item-summary">\u3000为每个会员做一个页面，类似于http://www.pbuy.net\u00a0，但是后面的网址有会员的ID，这样，会员可以把这个网址发给别人，别人通过这个网址购物，会员可以得到一定比例的返利。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/lbs%E7%9A%84%E7%BC%BA%E9%99%B7/" data-title="LBS的缺陷" data-source="张智勇" data-category="资讯" data-summary="发现一个写一个吧：\n1、对网址的自动识别不好，常常会把网址后面的字也认为是网址的一部分，例如http://www.buyren.net/网上购物论坛。\n" data-published="1118622764" data-date="2005-06-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-13T08:32:44+08:00">08:32</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/lbs%E7%9A%84%E7%BC%BA%E9%99%B7/" target="_blank" rel="noopener noreferrer nofollow">LBS的缺陷</a></h2>
         <p class="item-summary">发现一个写一个吧：\n1、对网址的自动识别不好，常常会把网址后面的字也认为是网址的一部分，例如http://www.buyren.net/网上购物论坛。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%89%93%E7%AE%97%E5%88%B0%E4%B8%80%E5%AE%B6%E6%9C%89%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E5%85%AC%E5%8F%B8%E5%8E%BB%E5%B7%A5%E4%BD%9C/" data-title="打算到一家有足球队的公司去工作" data-source="张智勇" data-category="资讯" data-summary="\u3000刚刚看完中超杯鲁能和现代的比赛，结果是鲁能3:2赢了，郑智上演帽子戏法。\n不过我不关心足球很久了，读高中那时候足球简直是我的命，一有时间就往操场上跑。我现在最好的朋友，如馒头、田玮、姜春、李强、老彪他们，都是一起踢足球培养起来的感情。\n" data-published="1118615309" data-date="2005-06-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-13T06:28:29+08:00">06:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%89%93%E7%AE%97%E5%88%B0%E4%B8%80%E5%AE%B6%E6%9C%89%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E5%85%AC%E5%8F%B8%E5%8E%BB%E5%B7%A5%E4%BD%9C/" target="_blank" rel="noopener noreferrer nofollow">打算到一家有足球队的公司去工作</a></h2>
         <p class="item-summary">\u3000刚刚看完中超杯鲁能和现代的比赛，结果是鲁能3:2赢了，郑智上演帽子戏法。\n不过我不关心足球很久了，读高中那时候足球简直是我的命，一有时间就往操场上跑。我现在最好的朋友，如馒头、田玮、姜春、李强、老彪他们，都是一起踢足球培养起来的感情。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

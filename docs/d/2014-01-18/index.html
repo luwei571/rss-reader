@@ -7,9 +7,9 @@
 <title>2014年1月18日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2014年1月18日 周六</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2014年1月18日 周六</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/security-company-ciphercloud/" data-title="安全公司：CipherCloud" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="简介 CipherCloud成立于2010年，CipherCloud提供的是云网关，在客户数据被发送到云端前对其进行实时加密，数据在客户本地进行，然后才被传到云端。而密钥由客户管理，所以云供应商无法看到用户数据。 截至2012年底，CipherCloud已经累计了120万个用户和40个客户，其中包含了两个世界顶级..." data-published="1390045822" data-date="2014-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-18T19:50:22+08:00">19:50</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-ciphercloud/" target="_blank" rel="noopener noreferrer nofollow">安全公司：CipherCloud</a></h2>
         <p class="item-summary">简介 CipherCloud成立于2010年，CipherCloud提供的是云网关，在客户数据被发送到云端前对其进行实时加密，数据在客户本地进行，然后才被传到云端。而密钥由客户管理，所以云供应商无法看到用户数据。 截至2012年底，CipherCloud已经累计了120万个用户和40个客户，其中包含了两个世界顶级...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/security-company-halon/" data-title="安全公司：Halon" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在Four Cloud and Virtualization Security Startups to Watch in 2014中看到瑞典公司Halon，不过没怎么看懂。 Halon提供的产品有： 邮件安全网关 安全路由器 &amp; 负载均衡 最大的特色应该是所有产品都可以支持主流的虚拟化平台（VMware, KVM..." data-published="1390042222" data-date="2014-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-18T18:50:22+08:00">18:50</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-halon/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Halon</a></h2>
         <p class="item-summary">在Four Cloud and Virtualization Security Startups to Watch in 2014中看到瑞典公司Halon，不过没怎么看懂。 Halon提供的产品有： 邮件安全网关 安全路由器 &amp; 负载均衡 最大的特色应该是所有产品都可以支持主流的虚拟化平台（VMware, KVM...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/security-company-bromium/" data-title="安全公司：Bromium" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Bromium成立于2010年，使用虚拟化技术保护终端用户的安全。 简介 Bromium支持各种基于Intel CPU，可以运行在32/64位的Windows 7、苹果OSX上。能保护web、电子邮件（Outlook、Web-Mail及Lotus Notes）、USB、即时通信以及第三方或定制消息应用。 其创新技..." data-published="1390040362" data-date="2014-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-18T18:19:22+08:00">18:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/security-company-bromium/" target="_blank" rel="noopener noreferrer nofollow">安全公司：Bromium</a></h2>
         <p class="item-summary">Bromium成立于2010年，使用虚拟化技术保护终端用户的安全。 简介 Bromium支持各种基于Intel CPU，可以运行在32/64位的Windows 7、苹果OSX上。能保护web、电子邮件（Outlook、Web-Mail及Lotus Notes）、USB、即时通信以及第三方或定制消息应用。 其创新技...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/cloud-disk-encrypt/" data-title="云盘数据安全保障" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近几年，云盘大行其道。国外先行者Dropbox、微软Skydrive、Google Drive、Box都还是按G计算免费空间时，国内的百度网盘、腾讯微云、360云盘、金山快盘、华为网盘、新浪微盘、阿里酷盘都纷纷步入T时代，动辄送5T、10T的免费空间。而像同步盘、坚果云这些产品，则把目光投向了企业云盘。 国内网..." data-published="1390033162" data-date="2014-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-18T16:19:22+08:00">16:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cloud-disk-encrypt/" target="_blank" rel="noopener noreferrer nofollow">云盘数据安全保障</a></h2>
         <p class="item-summary">最近几年，云盘大行其道。国外先行者Dropbox、微软Skydrive、Google Drive、Box都还是按G计算免费空间时，国内的百度网盘、腾讯微云、360云盘、金山快盘、华为网盘、新浪微盘、阿里酷盘都纷纷步入T时代，动辄送5T、10T的免费空间。而像同步盘、坚果云这些产品，则把目光投向了企业云盘。 国内网...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/enterprise-cloud-disk-security/" data-title="企业云盘的安全特性" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Dropbox Dropbox可谓网盘中的王者，目前也推出了企业版。看起来，企业云盘逐步得到应用。他们企业版主页上的一句宣传很霸气：超过 200,000,000 用户和 4,000,000 家企业通过 Dropbox 实现智能工作。 企业相关的主要功能点有： 我所关心的部分安全功能/特性有： AES加密存储，保障..." data-published="1389979162" data-date="2014-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-18T01:19:22+08:00">01:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/enterprise-cloud-disk-security/" target="_blank" rel="noopener noreferrer nofollow">企业云盘的安全特性</a></h2>
         <p class="item-summary">Dropbox Dropbox可谓网盘中的王者，目前也推出了企业版。看起来，企业云盘逐步得到应用。他们企业版主页上的一句宣传很霸气：超过 200,000,000 用户和 4,000,000 家企业通过 Dropbox 实现智能工作。 企业相关的主要功能点有： 我所关心的部分安全功能/特性有： AES加密存储，保障...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

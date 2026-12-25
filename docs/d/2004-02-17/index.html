@@ -7,9 +7,9 @@
 <title>2004年2月17日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年2月17日 周二</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年2月17日 周二</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%BD%93%E9%80%89%E4%BB%8A%E6%97%A5%E5%8D%9A%E5%AE%A2%E4%B8%AD%E5%9B%BD%E7%83%AD%E9%97%A8%E5%8D%9A%E5%AE%A2/" data-title="当选今日博客中国热门博客" data-source="张智勇" data-category="资讯" data-summary="近两天虽说常常郁闷，好消息也还是有的，比如收到《电脑知识与技术》的样刊，比如今日打开博客中国网站，赫然发现热门博客专栏那里写着我的名字，呵呵，不过我的水平真对不起这个“热门博客”这个称号，何况还被人指责为“没有BLOG精神”\u00a0：）\n" data-published="1077030504" data-date="2004-02-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-17T23:08:24+08:00">23:08</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%BD%93%E9%80%89%E4%BB%8A%E6%97%A5%E5%8D%9A%E5%AE%A2%E4%B8%AD%E5%9B%BD%E7%83%AD%E9%97%A8%E5%8D%9A%E5%AE%A2/" target="_blank" rel="noopener noreferrer nofollow">当选今日博客中国热门博客</a></h2>
         <p class="item-summary">近两天虽说常常郁闷，好消息也还是有的，比如收到《电脑知识与技术》的样刊，比如今日打开博客中国网站，赫然发现热门博客专栏那里写着我的名字，呵呵，不过我的水平真对不起这个“热门博客”这个称号，何况还被人指责为“没有BLOG精神”\u00a0：）\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E7%A8%BF%E4%BB%B6%E5%9C%A8%E3%80%8A%E7%94%B5%E8%84%91%E7%9F%A5%E8%AF%86%E4%B8%8E%E6%8A%80%E6%9C%AF%E3%80%8B%E5%8F%91%E8%A1%A8/" data-title="稿件在《电脑知识与技术》发表" data-source="张智勇" data-category="资讯" data-summary="\u3000今天收到《电脑知识与技术》杂志社发来的样刊，是2月份的“认证考试”版，我发的文章是《怎样配置计算机等级考试三级上机环境》，正好一个版面。\n同期还发表了张翮的《浅谈CCNA考试准备》，本来编辑是向我约稿的，可惜我考过CCNA已经太久，没印象了，所以介绍给了张翮，约好稿费分我一半（他的稿子占两个版面），呵呵。\n" data-published="1077025249" data-date="2004-02-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-17T21:40:49+08:00">21:40</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%A8%BF%E4%BB%B6%E5%9C%A8%E3%80%8A%E7%94%B5%E8%84%91%E7%9F%A5%E8%AF%86%E4%B8%8E%E6%8A%80%E6%9C%AF%E3%80%8B%E5%8F%91%E8%A1%A8/" target="_blank" rel="noopener noreferrer nofollow">稿件在《电脑知识与技术》发表</a></h2>
         <p class="item-summary">\u3000今天收到《电脑知识与技术》杂志社发来的样刊，是2月份的“认证考试”版，我发的文章是《怎样配置计算机等级考试三级上机环境》，正好一个版面。\n同期还发表了张翮的《浅谈CCNA考试准备》，本来编辑是向我约稿的，可惜我考过CCNA已经太久，没印象了，所以介绍给了张翮，约好稿费分我一半（他的稿子占两个版面），呵呵。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%80%E4%B8%AA%E5%8F%AF%E4%BB%A5%E5%A4%A7%E5%A4%A7%E6%8F%90%E9%AB%98c2c%E6%8B%8D%E5%8D%96%E7%BD%91%E7%AB%99%E4%BA%A4%E6%98%93%E5%AE%89%E5%85%A8%E6%80%A7%E7%9A%84%E5%B0%8F%E5%8A%9E%E6%B3%95/" data-title="一个可以大大提高C2C拍卖网站交易安全性的小办法" data-source="张智勇" data-category="资讯" data-summary="\u3000C2C拍卖网站的交易安全性一直令人担心，这里说的安全与计算机技术（诸如加密）毫不相干，而是指交易中一方对另一方的欺骗（主要是卖家对买家的欺骗）——鲁迅说“不惮以最大的恶意来推测中国人”，这话有道理。\n" data-published="1077023803" data-date="2004-02-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-17T21:16:43+08:00">21:16</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%80%E4%B8%AA%E5%8F%AF%E4%BB%A5%E5%A4%A7%E5%A4%A7%E6%8F%90%E9%AB%98c2c%E6%8B%8D%E5%8D%96%E7%BD%91%E7%AB%99%E4%BA%A4%E6%98%93%E5%AE%89%E5%85%A8%E6%80%A7%E7%9A%84%E5%B0%8F%E5%8A%9E%E6%B3%95/" target="_blank" rel="noopener noreferrer nofollow">一个可以大大提高C2C拍卖网站交易安全性的小办法</a></h2>
         <p class="item-summary">\u3000C2C拍卖网站的交易安全性一直令人担心，这里说的安全与计算机技术（诸如加密）毫不相干，而是指交易中一方对另一方的欺骗（主要是卖家对买家的欺骗）——鲁迅说“不惮以最大的恶意来推测中国人”，这话有道理。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%9B%BD%E5%86%85%E8%91%97%E5%90%8D%E7%BD%91%E7%BB%9C%E5%85%AC%E5%8F%B8%E6%8B%9B%E8%81%98%E4%BF%A1%E6%81%AF/" data-title="国内著名网络公司招聘信息" data-source="张智勇" data-category="资讯" data-summary="电子商务类\n易趣\nhttp://pages.eachnet.com/st/page/about/job.htm\n淘宝\nhttp://www.taobao.com/invite_job.html\n卓越（北京）\nhttp://www.joyo.com/static/joyo_prohr.asp\n当当\nhttp://www.dangdang.com/static/zhaopin.htm\n阿里巴巴\nhttp://resume.alibaba-inc.com/\n6688\nhttp://www.6688.com/hd/zhaopin/zp.html\n8848\nhttp://www.8848.com/job.htm\n八佰拜\nhttp://www.800buy.com.cn/op/hd/zp_main.htm\n慧聪商务网\nhttp://www.sinobnet.com/media_info/jobneed/jobneed.asp\nＥ国\nhttp://www.eguo.com/zhuanji/zhaopin/zhaopin.htm\n门户类\n新浪\nhttp://www.sina.com.cn/intro/recruit.shtml\n搜狐\nhttp://hr.sohu.com/hrm.html\n网易\nhttp://hr.163.com/\nTOM\n…" data-published="1077021749" data-date="2004-02-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-17T20:42:29+08:00">20:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%9B%BD%E5%86%85%E8%91%97%E5%90%8D%E7%BD%91%E7%BB%9C%E5%85%AC%E5%8F%B8%E6%8B%9B%E8%81%98%E4%BF%A1%E6%81%AF/" target="_blank" rel="noopener noreferrer nofollow">国内著名网络公司招聘信息</a></h2>
         <p class="item-summary">电子商务类\n易趣\nhttp://pages.eachnet.com/st/page/about/job.htm\n淘宝\nhttp://www.taobao.com/invite_job.html\n卓越（北京）\nhttp://www.joyo.com/static/joyo_prohr.asp\n当当\nhttp://www.dangdang.com/static/zhaopin.htm\n阿里巴巴\nhttp://resume.alibaba-inc.com/\n6688\nhttp://www.6688.com/hd/zhaopin/zp.html\n8848\nhttp://www.8848.com/job.htm\n八佰拜\nhttp://www.800buy.com.cn/op/hd/zp_main.htm\n慧聪商务网\nhttp://www.sinobnet.com/media_info/jobneed/jobneed.asp\nＥ国\nhttp://www.eguo.com/zhuanji/zhaopin/zhaopin.htm\n门户类\n新浪\nhttp://www.sina.com.cn/intro/recruit.shtml\n搜狐\nhttp://hr.sohu.com/hrm.html\n网易\nhttp://hr.163.com/\nTOM\n…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

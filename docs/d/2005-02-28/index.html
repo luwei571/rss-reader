@@ -7,9 +7,9 @@
 <title>2005年2月28日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,88 +91,162 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年2月28日 周一</h1>
-      <p class="content-sub">共 8 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年2月28日 周一</h1>
+      <p class="content-sub" id="page-sub">共 8 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%8E%E4%B8%AD%E5%9B%BDe%E5%8A%A8%E7%BD%91%E8%B0%88%E6%B3%95%E5%BE%8B%E2%80%94%E2%80%94%E6%B3%95%E5%BE%8B%E6%98%AF%E4%BD%A0%E5%AE%B6%E8%AE%A2%E7%9A%84%E5%90%97%EF%BC%9F/" data-title="与中国E动网谈法律——法律是你家订的吗？" data-source="张智勇" data-category="资讯" data-summary="\u3000在事实面前，E动（及其代言人于震）所有的狡辩都是苍白无力的，所以我们看到于震不断地说“中国E动网是诚信.合法.规范的”。\n是的，中国的法律确实有很多不完善的地方（尤其是网络法），是的，我对E动的投诉确实被上海市消费者协会驳回了（理由是“消保委受理个人生活消费”）——正因为如此你才肆无忌惮对吧？\n" data-published="1109595214" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T20:53:34+08:00">20:53</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%8E%E4%B8%AD%E5%9B%BDe%E5%8A%A8%E7%BD%91%E8%B0%88%E6%B3%95%E5%BE%8B%E2%80%94%E2%80%94%E6%B3%95%E5%BE%8B%E6%98%AF%E4%BD%A0%E5%AE%B6%E8%AE%A2%E7%9A%84%E5%90%97%EF%BC%9F/" target="_blank" rel="noopener noreferrer nofollow">与中国E动网谈法律——法律是你家订的吗？</a></h2>
         <p class="item-summary">\u3000在事实面前，E动（及其代言人于震）所有的狡辩都是苍白无力的，所以我们看到于震不断地说“中国E动网是诚信.合法.规范的”。\n是的，中国的法律确实有很多不完善的地方（尤其是网络法），是的，我对E动的投诉确实被上海市消费者协会驳回了（理由是“消保委受理个人生活消费”）——正因为如此你才肆无忌惮对吧？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%9C%A8l-blog%E9%A6%96%E9%A1%B5%E7%82%B9%E5%87%BB%E4%BD%9C%E8%80%85%E5%90%8D%E7%A7%B0%E6%98%BE%E7%A4%BA%E2%80%9C%E6%97%A0%E6%AD%A4%E7%94%A8%E6%88%B7%E2%80%9D%E7%9A%84bug%E7%9A%84%E4%BF%AE%E6%AD%A3/" data-title="在L-blog首页点击作者名称显示“无此用户”的BUG的修正" data-source="张智勇" data-category="资讯" data-summary="\u3000表现是：如果BLOG作者用的是中文名（官方BLOG用的是英文名，因此一直没发现这个BUG），则点击文章下面的“作者：XXX”（见图）时，显示“无此用户”。\n" data-published="1109590927" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T19:42:07+08:00">19:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%9C%A8l-blog%E9%A6%96%E9%A1%B5%E7%82%B9%E5%87%BB%E4%BD%9C%E8%80%85%E5%90%8D%E7%A7%B0%E6%98%BE%E7%A4%BA%E2%80%9C%E6%97%A0%E6%AD%A4%E7%94%A8%E6%88%B7%E2%80%9D%E7%9A%84bug%E7%9A%84%E4%BF%AE%E6%AD%A3/" target="_blank" rel="noopener noreferrer nofollow">在L-blog首页点击作者名称显示“无此用户”的BUG的修正</a></h2>
         <p class="item-summary">\u3000表现是：如果BLOG作者用的是中文名（官方BLOG用的是英文名，因此一直没发现这个BUG），则点击文章下面的“作者：XXX”（见图）时，显示“无此用户”。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%9B%B4%E5%83%8F%E4%B8%80%E5%9C%BA%E9%97%B9%E5%89%A7%EF%BC%81/" data-title="更像一场闹剧！" data-source="张智勇" data-category="资讯" data-summary="\u3000现在，终于可以吐出胸中一口闷气了。\n05年初，BuyRen最大的竞争对手淘趣推出购物回馈活动，将它从卓越、搜狐所得的佣金分出一些来返还给会员。\n这个东西，勉强可以说是创意，我早想到了，但一直没有实施，不是自私，而是因为我想过：如果这么做，后果会怎样？\n" data-published="1109589382" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T19:16:22+08:00">19:16</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%9B%B4%E5%83%8F%E4%B8%80%E5%9C%BA%E9%97%B9%E5%89%A7%EF%BC%81/" target="_blank" rel="noopener noreferrer nofollow">更像一场闹剧！</a></h2>
         <p class="item-summary">\u3000现在，终于可以吐出胸中一口闷气了。\n05年初，BuyRen最大的竞争对手淘趣推出购物回馈活动，将它从卓越、搜狐所得的佣金分出一些来返还给会员。\n这个东西，勉强可以说是创意，我早想到了，但一直没有实施，不是自私，而是因为我想过：如果这么做，后果会怎样？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/buyren%E7%9A%84%E8%BF%90%E8%90%A5%E7%90%86%E5%BF%B5%EF%BC%88%E8%AE%A8%E8%AE%BA%E7%89%88%EF%BC%89/" data-title="BuyRen的运营理念（讨论版）" data-source="张智勇" data-category="资讯" data-summary="自由\u00a0自重\u00a0互谅\u00a0互助\u00a0共享\u00a0共赢\n自由：即论坛的讨论是自由的，你可以批评各个购物网站，甚至在站务区骂管理员；\n自重：绝对的自由等于没有自由，也希望一些会员能够自重，批评可以，不要恶意诽谤；\n" data-published="1109587178" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T18:39:38+08:00">18:39</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/buyren%E7%9A%84%E8%BF%90%E8%90%A5%E7%90%86%E5%BF%B5%EF%BC%88%E8%AE%A8%E8%AE%BA%E7%89%88%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">BuyRen的运营理念（讨论版）</a></h2>
         <p class="item-summary">自由\u00a0自重\u00a0互谅\u00a0互助\u00a0共享\u00a0共赢\n自由：即论坛的讨论是自由的，你可以批评各个购物网站，甚至在站务区骂管理员；\n自重：绝对的自由等于没有自由，也希望一些会员能够自重，批评可以，不要恶意诽谤；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%9E%83%E5%9C%BE%E5%B0%B1%E6%98%AF%E5%9E%83%E5%9C%BE%EF%BC%8C6688%E6%8E%92%E5%90%8D%E7%8B%82%E6%B3%BB/" data-title="垃圾就是垃圾，6688排名狂泻" data-source="张智勇" data-category="资讯" data-summary="\u3000前面写过一篇文章，关于“6688强奸ALEXA排名”也许我错了\u00a0（http://www.ddup.net/blogview.asp?logID=772）。\n" data-published="1109585398" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T18:09:58+08:00">18:09</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%9E%83%E5%9C%BE%E5%B0%B1%E6%98%AF%E5%9E%83%E5%9C%BE%EF%BC%8C6688%E6%8E%92%E5%90%8D%E7%8B%82%E6%B3%BB/" target="_blank" rel="noopener noreferrer nofollow">垃圾就是垃圾，6688排名狂泻</a></h2>
         <p class="item-summary">\u3000前面写过一篇文章，关于“6688强奸ALEXA排名”也许我错了\u00a0（http://www.ddup.net/blogview.asp?logID=772）。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%AE%BA%E5%9D%9B%E3%80%81%E4%BC%9A%E5%91%98%E5%88%B6%E7%BD%91%E7%AB%99seo%E7%9A%84%E4%B8%80%E4%B8%AA%E5%85%B3%E9%94%AE%E6%80%A7%E9%97%AE%E9%A2%98/" data-title="论坛、会员制网站SEO的一个关键性问题" data-source="张智勇" data-category="资讯" data-summary="\u3000所有搜索引擎放出来的搜索机器人都是游客（否则他就不是搜索机器人而是黑客了）；所以，如果论坛设定为不允许游客阅读帖子的话，那么搜索机器人就无法抓取帖子的内容，会员制网站与此相同。\n" data-published="1109584568" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T17:56:08+08:00">17:56</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%AE%BA%E5%9D%9B%E3%80%81%E4%BC%9A%E5%91%98%E5%88%B6%E7%BD%91%E7%AB%99seo%E7%9A%84%E4%B8%80%E4%B8%AA%E5%85%B3%E9%94%AE%E6%80%A7%E9%97%AE%E9%A2%98/" target="_blank" rel="noopener noreferrer nofollow">论坛、会员制网站SEO的一个关键性问题</a></h2>
         <p class="item-summary">\u3000所有搜索引擎放出来的搜索机器人都是游客（否则他就不是搜索机器人而是黑客了）；所以，如果论坛设定为不允许游客阅读帖子的话，那么搜索机器人就无法抓取帖子的内容，会员制网站与此相同。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%8A%8Abuyren%E7%9A%84google%E5%B9%BF%E5%91%8A%E6%8B%BF%E4%B8%8B%E6%9D%A5%E4%BA%86/" data-title="把BuyRen的Google广告拿下来了" data-source="张智勇" data-category="资讯" data-summary="\u3000赚不了几个钱，还导致论坛速度变慢，不能因小失大。\n 赚不了几个钱，还导致论坛速度变慢，不能因小失大。" data-published="1109535137" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T04:12:17+08:00">04:12</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%8A%8Abuyren%E7%9A%84google%E5%B9%BF%E5%91%8A%E6%8B%BF%E4%B8%8B%E6%9D%A5%E4%BA%86/" target="_blank" rel="noopener noreferrer nofollow">把BuyRen的Google广告拿下来了</a></h2>
         <p class="item-summary">\u3000赚不了几个钱，还导致论坛速度变慢，不能因小失大。\n 赚不了几个钱，还导致论坛速度变慢，不能因小失大。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%80%E6%B0%94%E4%B9%8B%E4%B8%8B%E5%88%A0%E9%99%A4%E4%BA%86echere%E7%9A%84%E4%B8%8B%E8%BD%BD%E7%B3%BB%E7%BB%9F/" data-title="一气之下删除了echere的下载系统" data-source="张智勇" data-category="资讯" data-summary="\u3000漏洞贼多，导致空间时不时被人放进去病毒！\n 漏洞贼多，导致空间时不时被人放进去病毒！" data-published="1109534995" data-date="2005-02-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-28T04:09:55+08:00">04:09</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%80%E6%B0%94%E4%B9%8B%E4%B8%8B%E5%88%A0%E9%99%A4%E4%BA%86echere%E7%9A%84%E4%B8%8B%E8%BD%BD%E7%B3%BB%E7%BB%9F/" target="_blank" rel="noopener noreferrer nofollow">一气之下删除了echere的下载系统</a></h2>
         <p class="item-summary">\u3000漏洞贼多，导致空间时不时被人放进去病毒！\n 漏洞贼多，导致空间时不时被人放进去病毒！</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

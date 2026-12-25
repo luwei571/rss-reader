@@ -7,9 +7,9 @@
 <title>第 89 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 89 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 89 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/enterprise-cloud-disk-security/" data-title="企业云盘的安全特性" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Dropbox Dropbox可谓网盘中的王者，目前也推出了企业版。看起来，企业云盘逐步得到应用。他们企业版主页上的一句宣传很霸气：超过 200,000,000 用户和 4,000,000 家企业通过 Dropbox 实现智能工作。 企业相关的主要功能点有： 我所关心的部分安全功能/特性有： AES加密存储，保障..." data-published="1389979162" data-date="2014-01-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-18T01:19:22+08:00">2014-01-18 01:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/enterprise-cloud-disk-security/" target="_blank" rel="noopener noreferrer nofollow">企业云盘的安全特性</a></h2>
         <p class="item-summary">Dropbox Dropbox可谓网盘中的王者，目前也推出了企业版。看起来，企业云盘逐步得到应用。他们企业版主页上的一句宣传很霸气：超过 200,000,000 用户和 4,000,000 家企业通过 Dropbox 实现智能工作。 企业相关的主要功能点有： 我所关心的部分安全功能/特性有： AES加密存储，保障...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/jekyll-github-blog/" data-title="用jekyll和github写博客" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这些年写博客，用过免费博客平台（有的被墙，有的倒闭，有的被产品经理反人类的更新逼走……），也自架服务器用开源软件Blosxom、LifeType、Movable Type、WordPress、fluxbb搭过。最近尝试用jekyll和github配合写博客，感觉不错，比较适合爱折腾人士和码农： 无需备份，无需维护..." data-published="1389791962" data-date="2014-01-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2014-01-15T21:19:22+08:00">2014-01-15 21:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/jekyll-github-blog/" target="_blank" rel="noopener noreferrer nofollow">用jekyll和github写博客</a></h2>
         <p class="item-summary">这些年写博客，用过免费博客平台（有的被墙，有的倒闭，有的被产品经理反人类的更新逼走……），也自架服务器用开源软件Blosxom、LifeType、Movable Type、WordPress、fluxbb搭过。最近尝试用jekyll和github配合写博客，感觉不错，比较适合爱折腾人士和码农： 无需备份，无需维护...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/data-leak-prevention-faq/" data-title="敏感信息防泄露常见问题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="更新历史 2013-11-06，v1.0，创建文档 DLP企业 国内有哪些防泄密DLP厂商，各家的优势是什么？ 国内的防泄密厂商很多，但良莠不齐，这里先列举部份主流厂商，欢迎朋友们补充： 大成天下：http://www.unnoo.com/ 亿赛通科技：http://www.esafenet.com/ 前沿科技：..." data-published="1383736762" data-date="2013-11-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2013-11-06T19:19:22+08:00">2013-11-06 19:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/data-leak-prevention-faq/" target="_blank" rel="noopener noreferrer nofollow">敏感信息防泄露常见问题</a></h2>
         <p class="item-summary">更新历史 2013-11-06，v1.0，创建文档 DLP企业 国内有哪些防泄密DLP厂商，各家的优势是什么？ 国内的防泄密厂商很多，但良莠不齐，这里先列举部份主流厂商，欢迎朋友们补充： 大成天下：http://www.unnoo.com/ 亿赛通科技：http://www.esafenet.com/ 前沿科技：...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/data-leak-prevention/" data-title="数据泄露的防范之道" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="十年前，数据泄露还只是少数人关注的话题，今天提起，却已成为路人皆知而且急需解决的大问题了。究其原因，还是外部环境的变化，主要体现在： 互联网发展，一方面让企业拥有了之前无法想像的海量用户数据，另一方面使数据存储、流动——甚至泄露更容易； 科技就是生产力，知识产权的重要性受到空前的重视，包括创造者和偷窃者的重视； ..." data-published="1383491962" data-date="2013-11-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2013-11-03T23:19:22+08:00">2013-11-03 23:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/data-leak-prevention/" target="_blank" rel="noopener noreferrer nofollow">数据泄露的防范之道</a></h2>
         <p class="item-summary">十年前，数据泄露还只是少数人关注的话题，今天提起，却已成为路人皆知而且急需解决的大问题了。究其原因，还是外部环境的变化，主要体现在： 互联网发展，一方面让企业拥有了之前无法想像的海量用户数据，另一方面使数据存储、流动——甚至泄露更容易； 科技就是生产力，知识产权的重要性受到空前的重视，包括创造者和偷窃者的重视； ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/silkroad-takedown/" data-title="莫伸手，伸手必被捉" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="观点 刻意隐瞒真实身份的『骇客』一样会被挖出真实身份，更何况没有安全意识的老百姓； 对『安全专家』而言，莫伸手，伸手必被捉（可能暂时没事，但人生路长，习惯了这种伸手方式，总会跌进某个坑里）。 新闻重放 『丝路』（Silk Road）是著名的比特币交易网站，也是最大的地下毒品交易市场； 2013年10月3日，丝路被..." data-published="1383477562" data-date="2013-11-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2013-11-03T19:19:22+08:00">2013-11-03 19:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/silkroad-takedown/" target="_blank" rel="noopener noreferrer nofollow">莫伸手，伸手必被捉</a></h2>
         <p class="item-summary">观点 刻意隐瞒真实身份的『骇客』一样会被挖出真实身份，更何况没有安全意识的老百姓； 对『安全专家』而言，莫伸手，伸手必被捉（可能暂时没事，但人生路长，习惯了这种伸手方式，总会跌进某个坑里）。 新闻重放 『丝路』（Silk Road）是著名的比特币交易网站，也是最大的地下毒品交易市场； 2013年10月3日，丝路被...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-c2630cf3293f/" data-title="源代码进行加密" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="查看原文：http://blog.unnoo.com/?p=1387 防泄密软件究竟能否真正做到对程序源代码进行加密？ 我们认为，在目前的技术实现中： 1、试图用常规的“透明加解密软件”对付有经验的程序员，是“不可能完成的任务”； 2、使用桌面虚拟化技术，代码全在远程，才有可能做到对程序源码的“完美加密”。 为什..." data-published="1329926400" data-date="2012-02-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2012-02-23T00:00:00+08:00">2012-02-23 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-c2630cf3293f/" target="_blank" rel="noopener noreferrer nofollow">源代码进行加密</a></h2>
         <p class="item-summary">查看原文：http://blog.unnoo.com/?p=1387 防泄密软件究竟能否真正做到对程序源代码进行加密？ 我们认为，在目前的技术实现中： 1、试图用常规的“透明加解密软件”对付有经验的程序员，是“不可能完成的任务”； 2、使用桌面虚拟化技术，代码全在远程，才有可能做到对程序源码的“完美加密”。 为什...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/osmocombb-guide/" data-title="OSMOCOMBB新手指南" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="很多人可能知道，GSM通讯是可以被监听的。不过，我猜测，知道下面这几点的可能不多： 廉价的监听设备只需要数十元成本； 所需要的技能只是懂英语，会编译Linux程序； 至少在2010年，技术已经成熟，2011年有开源实现。 基础 OSMOCOM-bb全称Open source mobile communicatio..." data-published="1325347200" data-date="2012-01-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2012-01-01T00:00:00+08:00">2012-01-01 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/osmocombb-guide/" target="_blank" rel="noopener noreferrer nofollow">OSMOCOMBB新手指南</a></h2>
         <p class="item-summary">很多人可能知道，GSM通讯是可以被监听的。不过，我猜测，知道下面这几点的可能不多： 廉价的监听设备只需要数十元成本； 所需要的技能只是懂英语，会编译Linux程序； 至少在2010年，技术已经成熟，2011年有开源实现。 基础 OSMOCOM-bb全称Open source mobile communicatio...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-f37b6d22/" data-title="中国信息安全相关法律法规汇编" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="花了一天整理了《中国信息安全相关法律法规汇编》，把能搜集到的中国信息安全相关所有公开的法律法规都放到一起了（类似27号文之类不允许公开的，没在里面），有需要的朋友自行取用吧。如有遗漏，欢迎提建议。 中国信息安全相关法律法规汇编下载：http://bbs.unnoo.com/forum.php?mod=viewth..." data-published="1309090920" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T20:22:00+08:00">2011-06-26 20:22</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-f37b6d22/" target="_blank" rel="noopener noreferrer nofollow">中国信息安全相关法律法规汇编</a></h2>
         <p class="item-summary">花了一天整理了《中国信息安全相关法律法规汇编》，把能搜集到的中国信息安全相关所有公开的法律法规都放到一起了（类似27号文之类不允许公开的，没在里面），有需要的朋友自行取用吧。如有遗漏，欢迎提建议。 中国信息安全相关法律法规汇编下载：http://bbs.unnoo.com/forum.php?mod=viewth...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-66e5d43f/" data-title="经济数据屡遭泄密的深层次原因及对策" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="当国外媒体自2008年以来累计七次早于官方精准“猜中”国家统计局随后正式公布的宏观经济数据时，宏观经济数据正在面临的“走 光风险”已经受到各方面的高度重视和持续关注。据国家统计局新闻发言人最新对外公布的消息，有关方面正在调查宏观经济数据泄密问题，相关工作人员也因涉嫌 宏观经济数据泄密正在接受司法调查。 宏观经济数..." data-published="1309089960" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T20:06:00+08:00">2011-06-26 20:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-66e5d43f/" target="_blank" rel="noopener noreferrer nofollow">经济数据屡遭泄密的深层次原因及对策</a></h2>
         <p class="item-summary">当国外媒体自2008年以来累计七次早于官方精准“猜中”国家统计局随后正式公布的宏观经济数据时，宏观经济数据正在面临的“走 光风险”已经受到各方面的高度重视和持续关注。据国家统计局新闻发言人最新对外公布的消息，有关方面正在调查宏观经济数据泄密问题，相关工作人员也因涉嫌 宏观经济数据泄密正在接受司法调查。 宏观经济数...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-cbe49e51/" data-title="高考考生信息再现网上 教育系统泄密隐忧" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="由933万考生参加的2011年全国高考刚刚结束不久，网上便出现了公开叫卖“2011高考考生名单”的信息，据相关媒体的记者调 查，一位网名为“高考资源”的卖家自称，手中有售价为500元的2011年全国高考武汉市的2.4万考生信息，并且随后还可能会弄到荆州高考考生的信息！ 而在这个卖家给暗访记者发过来的部分考生详细资..." data-published="1309089780" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T20:03:00+08:00">2011-06-26 20:03</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-cbe49e51/" target="_blank" rel="noopener noreferrer nofollow">高考考生信息再现网上 教育系统泄密隐忧</a></h2>
         <p class="item-summary">由933万考生参加的2011年全国高考刚刚结束不久，网上便出现了公开叫卖“2011高考考生名单”的信息，据相关媒体的记者调 查，一位网名为“高考资源”的卖家自称，手中有售价为500元的2011年全国高考武汉市的2.4万考生信息，并且随后还可能会弄到荆州高考考生的信息！ 而在这个卖家给暗访记者发过来的部分考生详细资...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-897fb31b/" data-title="离职员工泄密多发 企业需提升应对策略" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="原文链接：http://soft.yesky.com/info/174/30114174.shtml 根据今年4月份相关媒体的报道，某知名外企离职员工涉嫌在离职前窃取涉及该企业家电部门核心技术的信息，事件暴露后警方迅速进行了介入，但是由于核心技术 泄密给企业造成的重大损失已经无法挽回。据了解该离职员工可能是为了给..." data-published="1309089660" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T20:01:00+08:00">2011-06-26 20:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-897fb31b/" target="_blank" rel="noopener noreferrer nofollow">离职员工泄密多发 企业需提升应对策略</a></h2>
         <p class="item-summary">原文链接：http://soft.yesky.com/info/174/30114174.shtml 根据今年4月份相关媒体的报道，某知名外企离职员工涉嫌在离职前窃取涉及该企业家电部门核心技术的信息，事件暴露后警方迅速进行了介入，但是由于核心技术 泄密给企业造成的重大损失已经无法挽回。据了解该离职员工可能是为了给...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-42be572c/" data-title="经济数据泄密震动大 政府信息安全亟待加强" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="股市历来是经济发展的“晴雨表”，任意一个与经济领域相关的货币信息或金融数据都有可能引发股市的波动，进而影响到社会层面方方 面面的利益，但是近一个时期据相关权威媒体的报料：国内的部分券商和研究机构于今年的3月至5月分别在国家统计局正式公布宏观经济数据之前，成功“预测” 了当月的中国居民消费价格指数(CPI)，并且这..." data-published="1309089480" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T19:58:00+08:00">2011-06-26 19:58</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-42be572c/" target="_blank" rel="noopener noreferrer nofollow">经济数据泄密震动大 政府信息安全亟待加强</a></h2>
         <p class="item-summary">股市历来是经济发展的“晴雨表”，任意一个与经济领域相关的货币信息或金融数据都有可能引发股市的波动，进而影响到社会层面方方 面面的利益，但是近一个时期据相关权威媒体的报料：国内的部分券商和研究机构于今年的3月至5月分别在国家统计局正式公布宏观经济数据之前，成功“预测” 了当月的中国居民消费价格指数(CPI)，并且这...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-02964316/" data-title="铁卷防泄密网关部份压力测试数据" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="时间：2011-05-22 作者：anonymous@unnoo.com，大成天下 关键词：数据防泄露,加密,安全网关,压力测试 一、测试环境 由于铁卷防泄密网关近期要在大用户环境下部署，因此希望测试出其能承载的压力情况，测试环境如下： 后台web服务器：dell 2950双核，8G内存，千兆网卡 铁卷防泄密网关..." data-published="1309089420" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T19:57:00+08:00">2011-06-26 19:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-02964316/" target="_blank" rel="noopener noreferrer nofollow">铁卷防泄密网关部份压力测试数据</a></h2>
         <p class="item-summary">时间：2011-05-22 作者：anonymous@unnoo.com，大成天下 关键词：数据防泄露,加密,安全网关,压力测试 一、测试环境 由于铁卷防泄密网关近期要在大用户环境下部署，因此希望测试出其能承载的压力情况，测试环境如下： 后台web服务器：dell 2950双核，8G内存，千兆网卡 铁卷防泄密网关...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-607b0924/" data-title="企业电子文档防泄密系统选购应遵循的六原则" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="随着我国经济的快速发展和国际化进程的加速推进，企业在面对越来越复杂的市场环境以及同行间几乎白热化的激烈竞争的同时，也越来 越重视对企业自身包括核心知识产权、关键技术、重点策划和企业经营财务状况等领域机密电子信息的有效保护，这些机密电子信息各个事关企业的核心竞争力，既 关乎企业的发展空间又关乎企业的生死存亡。其实从..." data-published="1309089060" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T19:51:00+08:00">2011-06-26 19:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-607b0924/" target="_blank" rel="noopener noreferrer nofollow">企业电子文档防泄密系统选购应遵循的六原则</a></h2>
         <p class="item-summary">随着我国经济的快速发展和国际化进程的加速推进，企业在面对越来越复杂的市场环境以及同行间几乎白热化的激烈竞争的同时，也越来 越重视对企业自身包括核心知识产权、关键技术、重点策划和企业经营财务状况等领域机密电子信息的有效保护，这些机密电子信息各个事关企业的核心竞争力，既 关乎企业的发展空间又关乎企业的生死存亡。其实从...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-c2e64710/" data-title="索尼与黑客们的恩怨情仇" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="大成天下详细解析了为什么索尼会被黑客攻击。 如果您的企业遇到类似的安全事件，如果您是首席安全官，您会怎么做？ 且看大成天下为您做的分析：《索尼与黑客们的恩怨情仇》" data-published="1309088400" data-date="2011-06-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-06-26T19:40:00+08:00">2011-06-26 19:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-c2e64710/" target="_blank" rel="noopener noreferrer nofollow">索尼与黑客们的恩怨情仇</a></h2>
         <p class="item-summary">大成天下详细解析了为什么索尼会被黑客攻击。 如果您的企业遇到类似的安全事件，如果您是首席安全官，您会怎么做？ 且看大成天下为您做的分析：《索尼与黑客们的恩怨情仇》</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-2767304e/" data-title="用防泄密网关 保服务器数据" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="时间：2011-04-14 作者：anonymous@unnoo.com，大成天下 关键词：ERP/PDM/PLM防泄密,服务器数据安全 在与铁卷产品用户交流的过程中，我不止一次遇到过同类型“保护服务器数据安全”的需求，分析起来，用户的环境大致是： 1、服务器（可能是耗资千万的ERP/PDM，也可能是普通的VSS..." data-published="1303449240" data-date="2011-04-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-04-22T13:14:00+08:00">2011-04-22 13:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-2767304e/" target="_blank" rel="noopener noreferrer nofollow">用防泄密网关 保服务器数据</a></h2>
         <p class="item-summary">时间：2011-04-14 作者：anonymous@unnoo.com，大成天下 关键词：ERP/PDM/PLM防泄密,服务器数据安全 在与铁卷产品用户交流的过程中，我不止一次遇到过同类型“保护服务器数据安全”的需求，分析起来，用户的环境大致是： 1、服务器（可能是耗资千万的ERP/PDM，也可能是普通的VSS...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-2948bc31321f/" data-title="用TSP给你的文件加把锁" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="下面一些问题，或许从事脑力劳动的朋友会经常遇到——我最近陆续被几位朋友问了，所以索性写篇文章总结一下： 1、怎样给任意文件加密码——这个问题是位设计师，常用AutoCAD、3DMax之类的软件绘图，要发给合作伙伴时，总担心泄密； 2、文件能不能设置“保质期”，到某个期限自动失效——这位朋友做了个网站，专门提供文章..." data-published="1299166620" data-date="2011-03-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-03-03T23:37:00+08:00">2011-03-03 23:37</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-2948bc31321f/" target="_blank" rel="noopener noreferrer nofollow">用TSP给你的文件加把锁</a></h2>
         <p class="item-summary">下面一些问题，或许从事脑力劳动的朋友会经常遇到——我最近陆续被几位朋友问了，所以索性写篇文章总结一下： 1、怎样给任意文件加密码——这个问题是位设计师，常用AutoCAD、3DMax之类的软件绘图，要发给合作伙伴时，总担心泄密； 2、文件能不能设置“保质期”，到某个期限自动失效——这位朋友做了个网站，专门提供文章...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-3ddccb13/" data-title="个人的站点还是放回wulujia.com" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="做了个小论坛，供自己记录用。 禁止注册，禁止评论的，自娱自乐而已，欢迎访问 http://wulujia.com。 至于这里，就用来发软文了 :)" data-published="1298436780" data-date="2011-02-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2011-02-23T12:53:00+08:00">2011-02-23 12:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-3ddccb13/" target="_blank" rel="noopener noreferrer nofollow">个人的站点还是放回wulujia.com</a></h2>
         <p class="item-summary">做了个小论坛，供自己记录用。 禁止注册，禁止评论的，自娱自乐而已，欢迎访问 http://wulujia.com。 至于这里，就用来发软文了 :)</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-b3565bb5/" data-title="IDC预测：防泄密产品将会消失" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="3月中旬的时候，sowhat给我发了一段IDC的预测： Data loss prevention (DLP) will disappear into messaging, Web, and identity management security suites. It will only remain an in..." data-published="1270374780" data-date="2010-04-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2010-04-04T17:53:00+08:00">2010-04-04 17:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-b3565bb5/" target="_blank" rel="noopener noreferrer nofollow">IDC预测：防泄密产品将会消失</a></h2>
         <p class="item-summary">3月中旬的时候，sowhat给我发了一段IDC的预测： Data loss prevention (DLP) will disappear into messaging, Web, and identity management security suites. It will only remain an in...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-baiduhi-b7652838/" data-title="压力" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨晚拉了几位朋友在楼下的“二郎田鸡”晚餐，顺便把仅存的12易拉罐的“红娘酒”消灭了。 席间欧阳提到“抗压能力”，他认为，一个人能做多大的事，或能做多少事，主要看他能扛多大压力。 我补充了几句，包括： 1、不一定全靠扛，应该想办法释放； 2、释放的方法可以千奇百怪，骂骂人打打架是一种方法，想想身边有更大压力的朋友（..." data-published="1270360620" data-date="2010-04-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2010-04-04T13:57:00+08:00">2010-04-04 13:57</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-baiduhi-b7652838/" target="_blank" rel="noopener noreferrer nofollow">压力</a></h2>
         <p class="item-summary">昨晚拉了几位朋友在楼下的“二郎田鸡”晚餐，顺便把仅存的12易拉罐的“红娘酒”消灭了。 席间欧阳提到“抗压能力”，他认为，一个人能做多大的事，或能做多少事，主要看他能扛多大压力。 我补充了几句，包括： 1、不一定全靠扛，应该想办法释放； 2、释放的方法可以千奇百怪，骂骂人打打架是一种方法，想想身边有更大压力的朋友（...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

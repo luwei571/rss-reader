@@ -7,9 +7,9 @@
 <title>第 2 页 · 虎嗅 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,126 +91,227 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>虎嗅</h1>
-      <p class="content-sub">共 33 条 · 分类：商业科技 · 第 2 / 2 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">虎嗅</h1>
+      <p class="content-sub" id="page-sub">共 33 条 · 分类：商业科技 · 第 2 / 2 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.huxiu.com/article/4916868.html?f=rss" data-title="战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 商战最优解 ，作者：战魔田默，原文标题：《战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？》 有些企业做了十年生意，第十一年还在为寻找生意而发愁；有些企业做了十年生意，第十一年的生意却可能比第一年更容易做。 同样是做生意，为什么会产生如此不同的经营结果？ 从直播间的粉丝，到独立App的注册用户，再到购买商品的消费者和付费会员，东方甄选正在尝试改变自己与消费者之间的商业关系。 过去二十多年，中国企业越来越擅长寻找消费者、吸引消费者、促成消费者购买，却未必同样擅长把已经发生的交易转化为未来的经营优势。 一笔生意结束之后，除了收入和利润，企业究竟还留下了什么？ 01 企业最容易高估的，或许是自己拥有的客户 在许多企业的战略会议上，用户规模是一个令人兴奋的数字。 它可以成为品牌实力的证明，也可以被用来论证未来的发展空间。 但不同性质的商业关系，经常被装进同一个数字里。 关注过企业账号的人被称为用户，下载过App的人被称为用户，购买过商品的人也被称为用户。 当这些人被汇总在一张经营报表中，企业很容易产生一种拥有庞大市场基础的感觉。 一个下载零售App的人，可能只是为了领取新人优惠；一个购买过商品的人，可能只因为当天的价格比其他渠道便宜。 企业留下了这些人的信息，却未必在他们未来的消费选择中留下了什么。 东方甄选拥有千万级App注册用户，也在发展付费会员。…" data-published="1798169084" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T11:24:44+08:00">2026-12-25 11:24</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916868.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？</a></h2>
         <p class="item-summary">本文来自微信公众号： 商战最优解 ，作者：战魔田默，原文标题：《战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？》 有些企业做了十年生意，第十一年还在为寻找生意而发愁；有些企业做了十年生意，第十一年的生意却可能比第一年更容易做。 同样是做生意，为什么会产生如此不同的经营结果？ 从直播间的粉丝，到独立App的注册用户，再到购买商品的消费者和付费会员，东方甄选正在尝试改变自己与消费者之间的商业关系。 过去二十多年，中国企业越来越擅长寻找消费者、吸引消费者、促成消费者购买，却未必同样擅长把已经发生的交易转化为未来的经营优势。 一笔生意结束之后，除了收入和利润，企业究竟还留下了什么？ 01 企业最容易高估的，或许是自己拥有的客户 在许多企业的战略会议上，用户规模是一个令人兴奋的数字。 它可以成为品牌实力的证明，也可以被用来论证未来的发展空间。 但不同性质的商业关系，经常被装进同一个数字里。 关注过企业账号的人被称为用户，下载过App的人被称为用户，购买过商品的人也被称为用户。 当这些人被汇总在一张经营报表中，企业很容易产生一种拥有庞大市场基础的感觉。 一个下载零售App的人，可能只是为了领取新人优惠；一个购买过商品的人，可能只因为当天的价格比其他渠道便宜。 企业留下了这些人的信息，却未必在他们未来的消费选择中留下了什么。 东方甄选拥有千万级App注册用户，也在发展付费会员。…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916865.html?f=rss" data-title="以房养老，为何十年仍跑不通？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 长青研究社 ，编辑：苏锦华，作者：王室翱 2014年，原保监会正式启动老年人住房反向抵押养老保险试点。这个当时被寄予厚望的产品，逻辑并不复杂：老人把房子抵押给保险公司，继续住在自己的房子里，同时领取长期养老资金，身故后再由机构处置房产。它试图解决一个典型的中国式矛盾——老人“有房没现金”，年轻人“养不起老人”，金融机构则盯着巨大的存量住房资产。 但十余年过去，市场给出的答案几乎是冷酷的。截至2025年8月底，保险版“以房养老”累计只有149户家庭、218位老人参与，幸福人寿累计发放养老金超过1.2亿元。与此同时，中国60岁及以上人口在2025年末已经达到3.23亿，占总人口23.0%；65岁及以上人口达到2.24亿，人均预期寿命达79.25岁。用一个最直观的比例看：149户家庭相对于3.23亿老年人口，连万分之一的万分之一都不到。需求明明巨大，产品却几乎没有形成市场。 问题因此不能再被简单归结为“老人观念保守”。真正应该追问的是：为什么一套看起来同时满足老人、子女和金融机构利益的产品，最后变成了一个谁都不愿意承担核心风险的金融结构？ 答案是，这不是单纯的养老问题，而是一场风险定价失败。 以房养老最致命的地方，是把一个跨度二三十年的长期合同，压在了保险公司的资产负债表上。房价风险、长寿风险、利率风险，再叠加房产处置风险，几乎全部集中在同一张表上。 假设一位老人把…" data-published="1798168841" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T11:20:41+08:00">2026-12-25 11:20</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916865.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">以房养老，为何十年仍跑不通？</a></h2>
         <p class="item-summary">本文来自微信公众号： 长青研究社 ，编辑：苏锦华，作者：王室翱 2014年，原保监会正式启动老年人住房反向抵押养老保险试点。这个当时被寄予厚望的产品，逻辑并不复杂：老人把房子抵押给保险公司，继续住在自己的房子里，同时领取长期养老资金，身故后再由机构处置房产。它试图解决一个典型的中国式矛盾——老人“有房没现金”，年轻人“养不起老人”，金融机构则盯着巨大的存量住房资产。 但十余年过去，市场给出的答案几乎是冷酷的。截至2025年8月底，保险版“以房养老”累计只有149户家庭、218位老人参与，幸福人寿累计发放养老金超过1.2亿元。与此同时，中国60岁及以上人口在2025年末已经达到3.23亿，占总人口23.0%；65岁及以上人口达到2.24亿，人均预期寿命达79.25岁。用一个最直观的比例看：149户家庭相对于3.23亿老年人口，连万分之一的万分之一都不到。需求明明巨大，产品却几乎没有形成市场。 问题因此不能再被简单归结为“老人观念保守”。真正应该追问的是：为什么一套看起来同时满足老人、子女和金融机构利益的产品，最后变成了一个谁都不愿意承担核心风险的金融结构？ 答案是，这不是单纯的养老问题，而是一场风险定价失败。 以房养老最致命的地方，是把一个跨度二三十年的长期合同，压在了保险公司的资产负债表上。房价风险、长寿风险、利率风险，再叠加房产处置风险，几乎全部集中在同一张表上。 假设一位老人把…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916858.html?f=rss" data-title="内存越贵，端侧模型的生意越好做？" data-source="虎嗅" data-category="商业科技" data-summary="新机会" data-published="1798167864" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T11:04:24+08:00">2026-12-25 11:04</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916858.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">内存越贵，端侧模型的生意越好做？</a></h2>
         <p class="item-summary">新机会</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916844.html?f=rss" data-title="大厂病与流程之死" data-source="虎嗅" data-category="商业科技" data-summary="出了毛病，症状却几乎一模一样" data-published="1798167809" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T11:03:29+08:00">2026-12-25 11:03</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916844.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">大厂病与流程之死</a></h2>
         <p class="item-summary">出了毛病，症状却几乎一模一样</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916857.html?f=rss" data-title="12板大妖股，卷土重来" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 格隆汇APP ，作者：阿拉贡，原文标题：《12板大妖股，卷土重来！》 12月25日早盘，爱丽家居再度封上涨停，报18.77元，涨幅10.02%，走出12月23日以来的三连板。 截至发稿，该股成交额达4.99亿元，换手率11.35%，总市值45.47亿元，近5个交易日已录得4个涨停。 本轮拉升的核心催化，依然是始于今年7月的跨界并购叙事。 从最初的收购意向到12月23日正式协议落地，同一标的在四个月内掀起两轮行情，股价也随之经历了一轮冲高与深度回撤。 盘面交投已较前期明显活跃。 12月24日该股一字涨停报17.06元，换手率仅2.00%；今日以17.30元开盘，盘中下探17.06元后回封，换手率放大至11.35%，量比达17.24，资金分歧与承接同步升温。 回溯近期连板节奏，12月21日该股涨停收于15.51元，22日回调至14.10元，23日重新封板收报15.51元。 当晚正式收购协议披露后，24日一字涨停，今日再接再厉完成三连板。 交易方案显示，爱丽家居拟以现金5.997亿元收购武汉欧康诺92.27%股权，整体估值锁定6.5亿元，较合并口径归母净资产账面值增值535.54%。收购分两期推进，首期44.28%股权交割完成后即纳入合并报表。 标的基本面呈现高弹性与强波动并存的特征。 成立于2005年的欧康诺主营以系统级测试技术为核心的存储测试设备及测试服务，20…" data-published="1798167558" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:59:18+08:00">2026-12-25 10:59</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916857.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">12板大妖股，卷土重来</a></h2>
         <p class="item-summary">本文来自微信公众号： 格隆汇APP ，作者：阿拉贡，原文标题：《12板大妖股，卷土重来！》 12月25日早盘，爱丽家居再度封上涨停，报18.77元，涨幅10.02%，走出12月23日以来的三连板。 截至发稿，该股成交额达4.99亿元，换手率11.35%，总市值45.47亿元，近5个交易日已录得4个涨停。 本轮拉升的核心催化，依然是始于今年7月的跨界并购叙事。 从最初的收购意向到12月23日正式协议落地，同一标的在四个月内掀起两轮行情，股价也随之经历了一轮冲高与深度回撤。 盘面交投已较前期明显活跃。 12月24日该股一字涨停报17.06元，换手率仅2.00%；今日以17.30元开盘，盘中下探17.06元后回封，换手率放大至11.35%，量比达17.24，资金分歧与承接同步升温。 回溯近期连板节奏，12月21日该股涨停收于15.51元，22日回调至14.10元，23日重新封板收报15.51元。 当晚正式收购协议披露后，24日一字涨停，今日再接再厉完成三连板。 交易方案显示，爱丽家居拟以现金5.997亿元收购武汉欧康诺92.27%股权，整体估值锁定6.5亿元，较合并口径归母净资产账面值增值535.54%。收购分两期推进，首期44.28%股权交割完成后即纳入合并报表。 标的基本面呈现高弹性与强波动并存的特征。 成立于2005年的欧康诺主营以系统级测试技术为核心的存储测试设备及测试服务，20…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916645.html?f=rss" data-title="Seedance到了最危险的时刻" data-source="虎嗅" data-category="商业科技" data-summary="视频模型的全链路变局与暗线" data-published="1798167134" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:52:14+08:00">2026-12-25 10:52</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916645.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">Seedance到了最危险的时刻</a></h2>
         <p class="item-summary">视频模型的全链路变局与暗线</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916852.html?f=rss" data-title="不到10万，就能买奥迪了" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 超电实验室 ，作者：融溪 几年前，如果想买一台奥迪A3，你先要攒够二十多万，接受漫长的等车周期，以及在亲戚朋友面前，不动声色地展示一次车钥匙。 今天，同一个四个圈，9.86万，直接开走。 是的，奥迪A3有经销商的置换报价，已经跌破了10万，这款曾经年轻人心中的第一台梦中情车，就这么价格腰斩了。 表面上看，这是一出消费者喜闻乐见的爽剧，毕竟豪华品牌放下身段，捡漏的时机到了。 但对奥迪来说，降的不只是A3。 01 更轻易得到一辆奥迪 除了奥迪A3，Q3的指导价是25.18万，有经销商那边报13.13万，正好一半。 再往上，奥迪A6L的老款清库存，26万出头，指导价是42.79万，一辆车降掉16万。上汽奥迪Q6七座版，指导价46.76万，报27.98万。 最能说明问题的是A6L。2025年12月，这台车一个月卖了19138辆，一年之后的2026年11月，是4800辆，少了四分之三。 同一个月，一汽奥迪和上汽奥迪所有在售车型加起来，没有一款零售过5000辆。Q5L Sportback卖了4辆，Q4 e-tron卖了1辆。 一个展厅摆着七八款车，一个月卖不出五千台，销售顾问比客户多，这种场面，去过4S店的人都见过。 一个品牌偶尔降一款车，可能是营销手段。全线一起降，通常说明它正在失去别的东西。 对于豪华品牌的商业逻辑来说，贵从来不是问题，而是降价也无人接盘。如果一个商品…" data-published="1798166937" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:48:57+08:00">2026-12-25 10:48</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916852.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">不到10万，就能买奥迪了</a></h2>
         <p class="item-summary">本文来自微信公众号： 超电实验室 ，作者：融溪 几年前，如果想买一台奥迪A3，你先要攒够二十多万，接受漫长的等车周期，以及在亲戚朋友面前，不动声色地展示一次车钥匙。 今天，同一个四个圈，9.86万，直接开走。 是的，奥迪A3有经销商的置换报价，已经跌破了10万，这款曾经年轻人心中的第一台梦中情车，就这么价格腰斩了。 表面上看，这是一出消费者喜闻乐见的爽剧，毕竟豪华品牌放下身段，捡漏的时机到了。 但对奥迪来说，降的不只是A3。 01 更轻易得到一辆奥迪 除了奥迪A3，Q3的指导价是25.18万，有经销商那边报13.13万，正好一半。 再往上，奥迪A6L的老款清库存，26万出头，指导价是42.79万，一辆车降掉16万。上汽奥迪Q6七座版，指导价46.76万，报27.98万。 最能说明问题的是A6L。2025年12月，这台车一个月卖了19138辆，一年之后的2026年11月，是4800辆，少了四分之三。 同一个月，一汽奥迪和上汽奥迪所有在售车型加起来，没有一款零售过5000辆。Q5L Sportback卖了4辆，Q4 e-tron卖了1辆。 一个展厅摆着七八款车，一个月卖不出五千台，销售顾问比客户多，这种场面，去过4S店的人都见过。 一个品牌偶尔降一款车，可能是营销手段。全线一起降，通常说明它正在失去别的东西。 对于豪华品牌的商业逻辑来说，贵从来不是问题，而是降价也无人接盘。如果一个商品…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916842.html?f=rss" data-title="只靠一个限额数字难以达成高额彩礼治理" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 交叉验证 ，作者：参验 一个地方规定彩礼不超过六万元，另一个地方倡导“零彩礼”，村庄把低彩礼写进村规民约，干部入户劝导。接下来呢？ 如果家庭仍然担心儿子因彩礼不足而无法结婚，如果邻村、邻县乃至邻省的婚嫁标准没有同步变化，如果现金彩礼只是转为购车、购房或其他名目，那么一个限额数字很难独自改变婚姻市场。 2026年中央一号文件提出“持续整治农村高额彩礼”，并特别强调“加强省际毗邻地区联动治理”。“省际联动”值得注意，它意味着治理者已经看到，彩礼不是某个孤立村庄的风俗问题，婚姻流动也不会停在行政边界。 高额彩礼既有文化与攀比因素，也与婚姻市场中的供需、地区发展、家庭保障和性别角色相连。只批评当事人思想落后，容易解释情绪，却解释不了为什么许多家庭明知负担沉重，仍然不敢率先退出竞争。 彩礼为什么会在一些地方越涨越高 彩礼并不是单一市场价格，它至少混合了三种功能：建立婚姻关系的礼仪、两个家庭之间的资源转移，以及在婚姻竞争中展示诚意和能力的信号。 当本地适婚人口结构、女性外出就业与婚姻迁移、城乡收入差距共同作用时，部分地区男性面临的婚姻挤压会更为集中。彩礼于是成为家庭提高竞争力的一种方式。 2024年《Journal of Rural Studies》对黄土高原两个村庄58户家庭、70段婚姻的研究发现，1969年至2018年间，新郎家庭的婚姻支出及后续负担明显上升，而最近十…" data-published="1798165536" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:25:36+08:00">2026-12-25 10:25</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916842.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">只靠一个限额数字难以达成高额彩礼治理</a></h2>
         <p class="item-summary">本文来自微信公众号： 交叉验证 ，作者：参验 一个地方规定彩礼不超过六万元，另一个地方倡导“零彩礼”，村庄把低彩礼写进村规民约，干部入户劝导。接下来呢？ 如果家庭仍然担心儿子因彩礼不足而无法结婚，如果邻村、邻县乃至邻省的婚嫁标准没有同步变化，如果现金彩礼只是转为购车、购房或其他名目，那么一个限额数字很难独自改变婚姻市场。 2026年中央一号文件提出“持续整治农村高额彩礼”，并特别强调“加强省际毗邻地区联动治理”。“省际联动”值得注意，它意味着治理者已经看到，彩礼不是某个孤立村庄的风俗问题，婚姻流动也不会停在行政边界。 高额彩礼既有文化与攀比因素，也与婚姻市场中的供需、地区发展、家庭保障和性别角色相连。只批评当事人思想落后，容易解释情绪，却解释不了为什么许多家庭明知负担沉重，仍然不敢率先退出竞争。 彩礼为什么会在一些地方越涨越高 彩礼并不是单一市场价格，它至少混合了三种功能：建立婚姻关系的礼仪、两个家庭之间的资源转移，以及在婚姻竞争中展示诚意和能力的信号。 当本地适婚人口结构、女性外出就业与婚姻迁移、城乡收入差距共同作用时，部分地区男性面临的婚姻挤压会更为集中。彩礼于是成为家庭提高竞争力的一种方式。 2024年《Journal of Rural Studies》对黄土高原两个村庄58户家庭、70段婚姻的研究发现，1969年至2018年间，新郎家庭的婚姻支出及后续负担明显上升，而最近十…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916510.html?f=rss" data-title="豆包手机动了谁的蛋糕？" data-source="虎嗅" data-category="商业科技" data-summary="AI手机进入死局？" data-published="1798165438" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:23:58+08:00">2026-12-25 10:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916510.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">豆包手机动了谁的蛋糕？</a></h2>
         <p class="item-summary">AI手机进入死局？</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916840.html?f=rss" data-title="华清宫保洁阿姨姚多利站上舞台，烟火里长出的朴素热爱，为何总是如此动人？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 重农评 ，编辑：李克欣，作者：侯雅洁 网友@晓晓： 最近在短视频平台刷到华清宫景区的保洁员姚阿姨，身着工作服登上《长恨歌》演出的舞台，一曲唱罢，看得我鼻子一酸。这种朴素的热爱，为什么总能击中人心？ 保洁阿姨登台，看见新大众文艺生长的力量 最近，在陕西西安华清宫景区实景舞剧《长恨歌》年度收官演出中，景区保洁员姚多利身着工作服登上舞台，清脆透亮、韵味绵长的唱腔响彻骊山。 这段现场画面随后在网络迅速传播，打动了无数网友：“这种纯粹最动人心”“耀眼的光芒终于照到了认真生活的普通人”。 一个没有受过专业训练的人，一段谈不上完美的唱腔，为什么能直戳人心？ 从生活里长出的歌声，最有力量，也最感染人。文艺本就扎根大地，生于日日劳作的土地上，长在热气腾腾的生活里，千年文脉的传承，也不只在专业的舞台上，更在一个普通人几十年没有放下的爱好里。 姚多利是土生土长的西安临潼人，入职华清宫前，在家种地、放羊，管护石榴园，常年与土地为伴。十几岁时，她就喜欢唱戏，趴在村里大喇叭底下听《红灯记》《洪湖赤卫队》，秦腔早就刻进了骨子里。后来在景区做保洁，她就趁着清早没人的时候自己唱。 于她而言，秦腔是土地赋予她的精神底色，是辛劳日子里的一抹慰藉，而文艺，也在这样的代代相传中，生生不息。 这是“人民文艺为人民”的生动写照。曾经，农民更多是默默耕耘的主体，是被书写、被表现的对象；如今，随着精神文化生活…" data-published="1798165379" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:22:59+08:00">2026-12-25 10:22</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916840.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">华清宫保洁阿姨姚多利站上舞台，烟火里长出的朴素热爱，为何总是如此动人？</a></h2>
         <p class="item-summary">本文来自微信公众号： 重农评 ，编辑：李克欣，作者：侯雅洁 网友@晓晓： 最近在短视频平台刷到华清宫景区的保洁员姚阿姨，身着工作服登上《长恨歌》演出的舞台，一曲唱罢，看得我鼻子一酸。这种朴素的热爱，为什么总能击中人心？ 保洁阿姨登台，看见新大众文艺生长的力量 最近，在陕西西安华清宫景区实景舞剧《长恨歌》年度收官演出中，景区保洁员姚多利身着工作服登上舞台，清脆透亮、韵味绵长的唱腔响彻骊山。 这段现场画面随后在网络迅速传播，打动了无数网友：“这种纯粹最动人心”“耀眼的光芒终于照到了认真生活的普通人”。 一个没有受过专业训练的人，一段谈不上完美的唱腔，为什么能直戳人心？ 从生活里长出的歌声，最有力量，也最感染人。文艺本就扎根大地，生于日日劳作的土地上，长在热气腾腾的生活里，千年文脉的传承，也不只在专业的舞台上，更在一个普通人几十年没有放下的爱好里。 姚多利是土生土长的西安临潼人，入职华清宫前，在家种地、放羊，管护石榴园，常年与土地为伴。十几岁时，她就喜欢唱戏，趴在村里大喇叭底下听《红灯记》《洪湖赤卫队》，秦腔早就刻进了骨子里。后来在景区做保洁，她就趁着清早没人的时候自己唱。 于她而言，秦腔是土地赋予她的精神底色，是辛劳日子里的一抹慰藉，而文艺，也在这样的代代相传中，生生不息。 这是“人民文艺为人民”的生动写照。曾经，农民更多是默默耕耘的主体，是被书写、被表现的对象；如今，随着精神文化生活…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916836.html?f=rss" data-title="吴永辉离职，字节会迎来一场谷歌式逆袭吗？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 字母榜 ，作者：苗正 字节AI组织大调整还在继续，前1号位吴永辉传出离职消息。 12月24日，知情人士向字母榜（wujicaijing）证实，字节Seed负责人吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。 吴永辉挂冠离去，让人想起了四个多月前谷歌的那场人事地震。 8月5日，德米斯·哈萨比斯（Demis Hassabis）卸任Google DeepMind首席执行官，“高升”为董事长。爱看宫斗剧的中国用户一望而知，这显然是明升暗降。后来媒体也传出内幕，哈萨比斯本想和迪恩等元老一起辞职，只是被谷歌高层拼命挽留住了。 当时，字母榜就曾发文《哈萨比斯“高升”，让我为字节吴永辉捏了一把汗》，不看好吴永辉在字节AI的前景。现在看来，这属于一语成谶了。 之所以做出这样的判断，是因为当AI成为时代重心之后，吴永辉和哈萨比斯的职业轨迹，以及字节与谷歌两家公司的AI路线，呈现出相当程度的相似性。 哈萨比斯是DeepMind的联合创始人，吴永辉则曾任DeepMind研究副总裁。两人曾在谷歌共事，参与了Gemini的研发。 来到字节14个月后，吴永辉也和哈萨比斯一样，交出了负责人位置。 公司层面，谷歌和字节都拥有数以亿计的用户，都奉行全栈AI路线，都舍得在AI上花钱。然而在最受瞩目的大语言模型领域，两家也都曾陷入低谷。 不过，谷歌迅速进行了调整，创始人谢尔盖·布林亲自带队…" data-published="1798164802" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:13:22+08:00">2026-12-25 10:13</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916836.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">吴永辉离职，字节会迎来一场谷歌式逆袭吗？</a></h2>
         <p class="item-summary">本文来自微信公众号： 字母榜 ，作者：苗正 字节AI组织大调整还在继续，前1号位吴永辉传出离职消息。 12月24日，知情人士向字母榜（wujicaijing）证实，字节Seed负责人吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。 吴永辉挂冠离去，让人想起了四个多月前谷歌的那场人事地震。 8月5日，德米斯·哈萨比斯（Demis Hassabis）卸任Google DeepMind首席执行官，“高升”为董事长。爱看宫斗剧的中国用户一望而知，这显然是明升暗降。后来媒体也传出内幕，哈萨比斯本想和迪恩等元老一起辞职，只是被谷歌高层拼命挽留住了。 当时，字母榜就曾发文《哈萨比斯“高升”，让我为字节吴永辉捏了一把汗》，不看好吴永辉在字节AI的前景。现在看来，这属于一语成谶了。 之所以做出这样的判断，是因为当AI成为时代重心之后，吴永辉和哈萨比斯的职业轨迹，以及字节与谷歌两家公司的AI路线，呈现出相当程度的相似性。 哈萨比斯是DeepMind的联合创始人，吴永辉则曾任DeepMind研究副总裁。两人曾在谷歌共事，参与了Gemini的研发。 来到字节14个月后，吴永辉也和哈萨比斯一样，交出了负责人位置。 公司层面，谷歌和字节都拥有数以亿计的用户，都奉行全栈AI路线，都舍得在AI上花钱。然而在最受瞩目的大语言模型领域，两家也都曾陷入低谷。 不过，谷歌迅速进行了调整，创始人谢尔盖·布林亲自带队…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916834.html?f=rss" data-title="喊话瑷尔博士老板：代言人生日会变公关危机，品牌该如何收场？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 美妆研究所SHOWCASE ，作者：美妆研究所 花钱请来的全球代言人，转头就被自家工作人员在饭桌上辱骂？ 这次，瑷尔博士恐怕要好好解释一下了。 12月22日，演员于适生日见面会结束后，一则关于瑷尔博士工作人员不当言论的爆料在社交平台引发关注。 有网友发帖称，当晚，活动主办方、护肤品牌瑷尔博士的工作人员在餐厅包厢聚餐时，大声污蔑品牌全球代言人于适，并辱骂消费者。由于隔壁包厢恰好有粉丝，相关过程被录音，随后在网络上引发讨论。 消息传出后，不少粉丝涌入瑷尔博士官方社交平台评论区，要求品牌给出解释和道歉。 要知道，这并不是一次普通的品牌线下活动，而是瑷尔博士围绕全球代言人于适举办的生日见面会。粉丝跨越山海来到现场，本是品牌与消费者建立情感连接的机会，没想到活动结束后，品牌工作人员却被曝出这样的言行。 在此我们喊话瑷尔博士的管理层：既然愿意花钱请全球代言人，就应该拿出与这份合作相匹配的尊重和管理能力。不要把代言人当成营销工具，把消费者当成流量数字。 从活动执行到人员管理，这场争议暴露出的已经不只是一次活动翻车，而是品牌在明星合作、消费者关系和团队管理上的一系列问题。 12月22日，山东济南，瑷尔博士举办“瑷尔博士×于适年度见面会”。 品牌邀请全球代言人于适与粉丝见面，借助生日节点强化品牌与消费者之间的情感连接。 但据现场粉丝反馈，这场活动的执行情况并不理想。 首先是冷。…" data-published="1798164638" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:10:38+08:00">2026-12-25 10:10</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916834.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">喊话瑷尔博士老板：代言人生日会变公关危机，品牌该如何收场？</a></h2>
         <p class="item-summary">本文来自微信公众号： 美妆研究所SHOWCASE ，作者：美妆研究所 花钱请来的全球代言人，转头就被自家工作人员在饭桌上辱骂？ 这次，瑷尔博士恐怕要好好解释一下了。 12月22日，演员于适生日见面会结束后，一则关于瑷尔博士工作人员不当言论的爆料在社交平台引发关注。 有网友发帖称，当晚，活动主办方、护肤品牌瑷尔博士的工作人员在餐厅包厢聚餐时，大声污蔑品牌全球代言人于适，并辱骂消费者。由于隔壁包厢恰好有粉丝，相关过程被录音，随后在网络上引发讨论。 消息传出后，不少粉丝涌入瑷尔博士官方社交平台评论区，要求品牌给出解释和道歉。 要知道，这并不是一次普通的品牌线下活动，而是瑷尔博士围绕全球代言人于适举办的生日见面会。粉丝跨越山海来到现场，本是品牌与消费者建立情感连接的机会，没想到活动结束后，品牌工作人员却被曝出这样的言行。 在此我们喊话瑷尔博士的管理层：既然愿意花钱请全球代言人，就应该拿出与这份合作相匹配的尊重和管理能力。不要把代言人当成营销工具，把消费者当成流量数字。 从活动执行到人员管理，这场争议暴露出的已经不只是一次活动翻车，而是品牌在明星合作、消费者关系和团队管理上的一系列问题。 12月22日，山东济南，瑷尔博士举办“瑷尔博士×于适年度见面会”。 品牌邀请全球代言人于适与粉丝见面，借助生日节点强化品牌与消费者之间的情感连接。 但据现场粉丝反馈，这场活动的执行情况并不理想。 首先是冷。…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.huxiu.com/article/4916831.html?f=rss" data-title="爱丽家居卖楼给实控人：5.997亿元收购的零头" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 青眼商评 ，作者：啸清 一边要掏近6亿元现金跨界收购存储测试设备厂商欧康诺，同一天又把8处商服用房和一处厂房卖给实际控制人与控股股东。 两笔关联出售不含税合计3369.81万元，只占收购对价的5.62%。公司7月还说过要卖约2亿元至3亿元的闲置资产。 真正扛起收购款的不是卖楼卖厂，而是最高3.5亿元的并购贷款。 向实控人卖八处商服用房 交易标的在张家港市杨舍镇汇金商务中心A幢，8处商服用房加对应土地使用权，建筑面积合计2093.80平方米。接盘方是实际控制人之一、副董事长兼总经理宋锦程。 定价锚定评估值。中联资产评估咨询（上海）有限公司出报告，市场法给出2725.40万元不含税评估值。加245.29万元增值税，含税2970.69万元。 公告对评估增值的解释很短：这批房子建成于2019年，到评估基准日当地房价有较大程度上浮。公司同时说，房产目前出租或阶段性闲置，主营业务没有使用需求，卖它是为了盘活存量资产、筹集收购资金。 账面数字其实有两套。交易要素表里写账面成本1306.56万元，算出评估增值1418.84万元、增值率108.59%。后文财务信息表里，截至2026年6月30日账面净值是1314.36万元。 两套数差7.80万元，差在时间：评估基准日定在2026年7月31日，比6月末多提一个月折旧。 付款分两步。合同生效起10日内付90%，即2673.62万元。…" data-published="1798164603" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
           <time class="item-time" datetime="2026-12-25T10:10:03+08:00">2026-12-25 10:10</time>
         </div>
         <h2 class="item-title"><a href="https://www.huxiu.com/article/4916831.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">爱丽家居卖楼给实控人：5.997亿元收购的零头</a></h2>
         <p class="item-summary">本文来自微信公众号： 青眼商评 ，作者：啸清 一边要掏近6亿元现金跨界收购存储测试设备厂商欧康诺，同一天又把8处商服用房和一处厂房卖给实际控制人与控股股东。 两笔关联出售不含税合计3369.81万元，只占收购对价的5.62%。公司7月还说过要卖约2亿元至3亿元的闲置资产。 真正扛起收购款的不是卖楼卖厂，而是最高3.5亿元的并购贷款。 向实控人卖八处商服用房 交易标的在张家港市杨舍镇汇金商务中心A幢，8处商服用房加对应土地使用权，建筑面积合计2093.80平方米。接盘方是实际控制人之一、副董事长兼总经理宋锦程。 定价锚定评估值。中联资产评估咨询（上海）有限公司出报告，市场法给出2725.40万元不含税评估值。加245.29万元增值税，含税2970.69万元。 公告对评估增值的解释很短：这批房子建成于2019年，到评估基准日当地房价有较大程度上浮。公司同时说，房产目前出租或阶段性闲置，主营业务没有使用需求，卖它是为了盘活存量资产、筹集收购资金。 账面数字其实有两套。交易要素表里写账面成本1306.56万元，算出评估增值1418.84万元、增值率108.59%。后文财务信息表里，截至2026年6月30日账面净值是1314.36万元。 两套数差7.80万元，差在时间：评估基准日定在2026年7月31日，比6月末多提一个月折旧。 付款分两步。合同生效起10日内付90%，即2673.62万元。…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -242,11 +343,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

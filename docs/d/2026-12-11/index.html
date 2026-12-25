@@ -7,9 +7,9 @@
 <title>2026年12月11日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年12月11日 周五</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:16</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年12月11日 周五</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:16</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/47" data-title="工具分享 - WSL管理器 bulid 20261216" data-source="华立博客" data-category="资讯" data-summary="本文介绍了一款自研的WSL管理器工具，解决WSL在局域网中无法被访问的痛点。该工具基于C# WinForms开发，无需额外运行时，提供发行版管理、端口转发与新建发行版三大功能。通过netsh端口映射将WSL服务暴露给局域网，支持自动跟随IP变化、一键复制访问地址。还支持无网络环境下从本地镜像导入发行版，并自动完成用户配置。适合日常开发需跨设备访问WSL服务的用户，大幅简化配置流程。" data-published="1796972055" data-date="2026-12-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-11T14:54:15+08:00">14:54</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/47" target="_blank" rel="noopener noreferrer nofollow">工具分享 - WSL管理器 bulid 20261216</a></h2>
         <p class="item-summary">本文介绍了一款自研的WSL管理器工具，解决WSL在局域网中无法被访问的痛点。该工具基于C# WinForms开发，无需额外运行时，提供发行版管理、端口转发与新建发行版三大功能。通过netsh端口映射将WSL服务暴露给局域网，支持自动跟随IP变化、一键复制访问地址。还支持无网络环境下从本地镜像导入发行版，并自动完成用户配置。适合日常开发需跨设备访问WSL服务的用户，大幅简化配置流程。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/" data-title="为什么 AI 看得懂照片，却认不准一张户型图？" data-source="愆伏" data-category="资讯" data-summary="从户型蓝图到视觉 Token" data-published="1796967059" data-date="2026-12-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-11T13:30:59+08:00">13:30</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/" target="_blank" rel="noopener noreferrer nofollow">为什么 AI 看得懂照片，却认不准一张户型图？</a></h2>
         <p class="item-summary">从户型蓝图到视觉 Token</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261211-090238/" data-title="半年啃完权力经纪人" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="历时半年，终于看完了 The Power Broker，最后 1/4 其实主要看的 AI 翻译…实在不想把这本书拖到 2027。" data-published="1796950958" data-date="2026-12-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-11T09:02:38+08:00">09:02</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261211-090238/" target="_blank" rel="noopener noreferrer nofollow">半年啃完权力经纪人</a></h2>
         <p class="item-summary">历时半年，终于看完了 The Power Broker，最后 1/4 其实主要看的 AI 翻译…实在不想把这本书拖到 2027。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html" data-title="科技爱好者周刊（第 423 期）：密码学发生了什么事" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。 目前，唯一公开的、确定的文件是 NSA 发布的一份公告，明确要求互联网行业立即加快向后量子密码过渡。 这份公告的言下之意就是，当前主流的加密算法已经不安全了。发布当天，比特币为首的加密货币，就出现了大跌，毕竟它们建立在加密算法之上，一旦算法被破解，所有价值都会归零。 关于这件事，我看了不少文章，觉得还是美国数学家约翰·D·库克博士的 分析 比较靠谱，从中可以了解一些具体情况。 下面，根据他的文章，我用自己的语言梳理一下整个事件。 1、 目前，主流的密钥算法有两种：椭圆曲线加密和 RSA 加密。 本次事件，仅仅是发现椭圆曲线加密的一个漏洞，不涉及 RSA 加密。 2、 这个漏洞将…" data-published="1796946900" data-date="2026-12-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-11T07:55:00+08:00">07:55</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 423 期）：密码学发生了什么事</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（ via ） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。 目前，唯一公开的、确定的文件是 NSA 发布的一份公告，明确要求互联网行业立即加快向后量子密码过渡。 这份公告的言下之意就是，当前主流的加密算法已经不安全了。发布当天，比特币为首的加密货币，就出现了大跌，毕竟它们建立在加密算法之上，一旦算法被破解，所有价值都会归零。 关于这件事，我看了不少文章，觉得还是美国数学家约翰·D·库克博士的 分析 比较靠谱，从中可以了解一些具体情况。 下面，根据他的文章，我用自己的语言梳理一下整个事件。 1、 目前，主流的密钥算法有两种：椭圆曲线加密和 RSA 加密。 本次事件，仅仅是发现椭圆曲线加密的一个漏洞，不涉及 RSA 加密。 2、 这个漏洞将…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2019年11月10日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2019年11月10日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2019年11月10日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-304/" data-title="创业笔记 304：信息安全" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="虽然我之前做过一段时间的网络与信息安全工作，现在公司要做安全——这是考虑做起来的一些点——每个点看起来就几个字，背后需要的工作量还不小，有些甚至还是发生过事故——痛过才舍得花钱花精力做的。 安全架构 组建安全团队 通过安全培训提升全员安全能" data-published="1573401382" data-date="2019-11-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-11-10T23:56:22+08:00">23:56</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-304/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 304：信息安全</a></h2>
         <p class="item-summary">虽然我之前做过一段时间的网络与信息安全工作，现在公司要做安全——这是考虑做起来的一些点——每个点看起来就几个字，背后需要的工作量还不小，有些甚至还是发生过事故——痛过才舍得花钱花精力做的。 安全架构 组建安全团队 通过安全培训提升全员安全能</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-303/" data-title="创业笔记 303：留存还是新增" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天，有位老朋友吐槽知识星球最近做的“优惠券”功能，他的槽点是：“别只做新增，一定要做好留存。” 先说说对“做留存”的看法，我还是比较在意留存的——目前最在意的是“星主留存”，也就是我们怎么留住星主，因此今年有几件事： 优化付款预览页面漏" data-published="1573401120" data-date="2019-11-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2019-11-10T23:52:00+08:00">23:52</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-303/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 303：留存还是新增</a></h2>
         <p class="item-summary">前几天，有位老朋友吐槽知识星球最近做的“优惠券”功能，他的槽点是：“别只做新增，一定要做好留存。” 先说说对“做留存”的看法，我还是比较在意留存的——目前最在意的是“星主留存”，也就是我们怎么留住星主，因此今年有几件事： 优化付款预览页面漏</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

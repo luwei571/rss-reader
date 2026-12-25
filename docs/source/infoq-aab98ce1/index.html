@@ -7,9 +7,9 @@
 <title>InfoQ 中文 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>InfoQ 中文</h1>
-      <p class="content-sub">共 5 条 · 分类：开发者</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">InfoQ 中文</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 分类：开发者</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&amp;utm_medium=article" data-title="数据迁移的隐性成本与应对之道 ｜ 技术实践" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798207459" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T22:04:19+08:00">2026-12-25 22:04</time>
         </div>
         <h2 class="item-title"><a href="https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">数据迁移的隐性成本与应对之道 ｜ 技术实践</a></h2>
         <p class="item-summary">点击</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&amp;utm_medium=article" data-title="FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798207200" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T22:00:00+08:00">2026-12-25 22:00</time>
         </div>
         <h2 class="item-title"><a href="https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目</a></h2>
         <p class="item-summary">点击</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&amp;utm_medium=article" data-title="GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798207200" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T22:00:00+08:00">2026-12-25 22:00</time>
         </div>
         <h2 class="item-title"><a href="https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力</a></h2>
         <p class="item-summary">点击</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&amp;utm_medium=article" data-title="使用 Maestro 和 MCP 构建移动测试自动化框架" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798203600" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T21:00:00+08:00">2026-12-25 21:00</time>
         </div>
         <h2 class="item-title"><a href="https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">使用 Maestro 和 MCP 构建移动测试自动化框架</a></h2>
         <p class="item-summary">点击</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&amp;utm_medium=article" data-title="学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798203600" data-date="2026-12-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
           <time class="item-time" datetime="2026-12-25T21:00:00+08:00">2026-12-25 21:00</time>
         </div>
         <h2 class="item-title"><a href="https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台</a></h2>
         <p class="item-summary">点击</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

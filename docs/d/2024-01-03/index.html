@@ -7,9 +7,9 @@
 <title>2024年1月3日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年1月3日 周三</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年1月3日 周三</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-auto-renewal/" data-title="知识星球里的自动续期（连续季卡）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="同事今天告诉我，给我的星球创业笔记开通了自动续期（连续季卡）功能。我问：这是什么？ 同事说： 这是微信支付提供的能力，类似视频产品的“连续包季”功能。 我们现在只用于续费——你是我的星球用户，就能用这个功能续费。 用户可以提前一年就“预约续期”，到该续费时，会有微信消息提前提醒，之后扣费完成续期。 所以呢，如果你..." data-published="1704296701" data-date="2024-01-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-03T23:45:01+08:00">23:45</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-auto-renewal/" target="_blank" rel="noopener noreferrer nofollow">知识星球里的自动续期（连续季卡）</a></h2>
         <p class="item-summary">同事今天告诉我，给我的星球创业笔记开通了自动续期（连续季卡）功能。我问：这是什么？ 同事说： 这是微信支付提供的能力，类似视频产品的“连续包季”功能。 我们现在只用于续费——你是我的星球用户，就能用这个功能续费。 用户可以提前一年就“预约续期”，到该续费时，会有微信消息提前提醒，之后扣费完成续期。 所以呢，如果你...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%B0%B1%E7%BD%91%E6%98%93%E3%80%81%E7%8C%AB%E7%9C%BC%E5%A4%A7%E6%B6%A8%EF%BC%8C%E7%90%86%E4%B8%80%E4%B8%8B%E5%AF%B9%E8%83%9C%E7%8E%87%E8%B5%94%E7%8E%87%E5%92%8C%E6%8A%95%E6%9C%BA%E7%9A%84%E6%80%9D/" data-title="就网易、猫眼大涨，理一下对胜率赔率和投机的思考" data-source="张智勇" data-category="资讯" data-summary="提示：本文是梳理自己对胜率&amp;赔率、赢&amp;不输、模糊、投资&amp;投机等的思考。首先，投机是不对的；其次，因为是一个边写边思考的过程，写完后发现以为很简单的问题却写的很长，所以，太长不看的，可以直接拉到最后的总结。同时建议直接放弃此文，营养不大。\n" data-published="1704252767" data-date="2024-01-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-03T11:32:47+08:00">11:32</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%B0%B1%E7%BD%91%E6%98%93%E3%80%81%E7%8C%AB%E7%9C%BC%E5%A4%A7%E6%B6%A8%EF%BC%8C%E7%90%86%E4%B8%80%E4%B8%8B%E5%AF%B9%E8%83%9C%E7%8E%87%E8%B5%94%E7%8E%87%E5%92%8C%E6%8A%95%E6%9C%BA%E7%9A%84%E6%80%9D/" target="_blank" rel="noopener noreferrer nofollow">就网易、猫眼大涨，理一下对胜率赔率和投机的思考</a></h2>
         <p class="item-summary">提示：本文是梳理自己对胜率&amp;赔率、赢&amp;不输、模糊、投资&amp;投机等的思考。首先，投机是不对的；其次，因为是一个边写边思考的过程，写完后发现以为很简单的问题却写的很长，所以，太长不看的，可以直接拉到最后的总结。同时建议直接放弃此文，营养不大。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/my-2024-plan/" data-title="我的 2024 计划" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="年度老将军时刻，其实，刚刚过完元旦，脑子里还没有下一年的完整规划，但先通过一篇文章，做点粗糙的梳理，倒也不坏。 对 2022 的初步计划 回顾 2022：天地本宽，岁月本长 再见 2022 2023 年的目标 我的 2023：从头再来 用 AI 试着要生成个戏台上沧桑的老将军，背后插满了 Flag，来来回回生成了..." data-published="1704247552" data-date="2024-01-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-03T10:05:52+08:00">10:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/my-2024-plan/" target="_blank" rel="noopener noreferrer nofollow">我的 2024 计划</a></h2>
         <p class="item-summary">年度老将军时刻，其实，刚刚过完元旦，脑子里还没有下一年的完整规划，但先通过一篇文章，做点粗糙的梳理，倒也不坏。 对 2022 的初步计划 回顾 2022：天地本宽，岁月本长 再见 2022 2023 年的目标 我的 2023：从头再来 用 AI 试着要生成个戏台上沧桑的老将军，背后插满了 Flag，来来回回生成了...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-701/" data-title="创业笔记 701：2024 计划" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2024 年，在工作上，我目前想到最想做好的几件事： 一、知识星球团队有更棒的创造力 业务数据平稳提升。在逆水行舟的大环境下，“守成”是守不住的，必须创新，才能稳住。 组织能力提升。希望团队更能打，依赖每位同事尤其是关键岗位同事们的能力提升" data-published="1704245019" data-date="2024-01-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-01-03T09:23:39+08:00">09:23</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-701/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 701：2024 计划</a></h2>
         <p class="item-summary">2024 年，在工作上，我目前想到最想做好的几件事： 一、知识星球团队有更棒的创造力 业务数据平稳提升。在逆水行舟的大环境下，“守成”是守不住的，必须创新，才能稳住。 组织能力提升。希望团队更能打，依赖每位同事尤其是关键岗位同事们的能力提升</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>第 10 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 10 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 10 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/singapore-government-revenue/" data-title="新加坡政府的钱从哪来" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="个人所得税、企业所得税税率都不算高，政府却看起来很有钱。把 2025 财年修订账拆开看： 经常收入 1,309 亿新元。GST 已经超过个税。 投资回报 NIRC 275 亿，单独一项比个人所得税大。 卖地约 203 亿不进当年开支，进储备，再花回报的一半。 打开" data-published="1788686719" data-date="2026-09-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-06T17:25:19+08:00">2026-09-06 17:25</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/singapore-government-revenue/" target="_blank" rel="noopener noreferrer nofollow">新加坡政府的钱从哪来</a></h2>
         <p class="item-summary">个人所得税、企业所得税税率都不算高，政府却看起来很有钱。把 2025 财年修订账拆开看： 经常收入 1,309 亿新元。GST 已经超过个税。 投资回报 NIRC 275 亿，单独一项比个人所得税大。 卖地约 203 亿不进当年开支，进储备，再花回报的一半。 打开</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/what-is-cla/" data-title="什么是贡献者许可协议（CLA）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近我让 AI 给 Slax Reader 加了书签导入功能。代码提交成 PR 后，CLA Assistant 要求我先签一份协议，检查才会通过。我自己也签了一次，顺便弄清楚了 CLA 是什么。 CLA 的全称是 Contributor License Agreement，中文一般叫“贡献者许可协议”。它是代码贡..." data-published="1788666419" data-date="2026-09-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-06T11:46:59+08:00">2026-09-06 11:46</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/what-is-cla/" target="_blank" rel="noopener noreferrer nofollow">什么是贡献者许可协议（CLA）</a></h2>
         <p class="item-summary">最近我让 AI 给 Slax Reader 加了书签导入功能。代码提交成 PR 后，CLA Assistant 要求我先签一份协议，检查才会通过。我自己也签了一次，顺便弄清楚了 CLA 是什么。 CLA 的全称是 Contributor License Agreement，中文一般叫“贡献者许可协议”。它是代码贡...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/startupblink-index/" data-title="新加坡创业生态全球第四？看看这个排名怎么算的" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几天在读新加坡刚发布的《经济战略检讨》报告（ESR）。里面有一句：新加坡的创业生态在 StartupBlink 指数上排全球第四，只在美国、英国、以色列后面，2019 年以来升了 17 位。 我的第一反应是：StartupBlink 是谁？政府报告为什么引它？于是让 AI 帮我查了一遍，整理如下。 一、它是什么..." data-published="1788665607" data-date="2026-09-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-06T11:33:27+08:00">2026-09-06 11:33</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/startupblink-index/" target="_blank" rel="noopener noreferrer nofollow">新加坡创业生态全球第四？看看这个排名怎么算的</a></h2>
         <p class="item-summary">这几天在读新加坡刚发布的《经济战略检讨》报告（ESR）。里面有一句：新加坡的创业生态在 StartupBlink 指数上排全球第四，只在美国、英国、以色列后面，2019 年以来升了 17 位。 我的第一反应是：StartupBlink 是谁？政府报告为什么引它？于是让 AI 帮我查了一遍，整理如下。 一、它是什么...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/omarchy-screenshot-remote-herdr/" data-title="从 Omarchy 截图，贴进远程 Mac 上的 herdr" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="问题 我的日常是：坐在 Linux（Omarchy）前面，ssh 到 Mac，在 Mac 上跑 herdr，里面开 Claude Code / Codex。 在 Linux 上截图，想贴给 agent 看，贴不过去。没有报错，没有 [Image #1]，什么都没发生。 原因 SSH 只传文字。截图在 Linux ..." data-published="1788607525" data-date="2026-09-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-05T19:25:25+08:00">2026-09-05 19:25</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/omarchy-screenshot-remote-herdr/" target="_blank" rel="noopener noreferrer nofollow">从 Omarchy 截图，贴进远程 Mac 上的 herdr</a></h2>
         <p class="item-summary">问题 我的日常是：坐在 Linux（Omarchy）前面，ssh 到 Mac，在 Mac 上跑 herdr，里面开 Claude Code / Codex。 在 Linux 上截图，想贴给 agent 看，贴不过去。没有报错，没有 [Image #1]，什么都没发生。 原因 SSH 只传文字。截图在 Linux ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/omarchy-touchpad-scroll-acceleration/" data-title="Omarchy 触摸板滚动加速" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在 ThinkPad 上跑 Omarchy，触摸板滚动一直比 Mac 慢而平：手指快慢不同，页面走的距离都差不多。今天让 AI 查了一下，原因和改法都很短。 原因 Hyprland 把触摸板交给 libinput 处理。libinput 默认只给鼠标指针做加速，双指滚动是线性的，手指走多少页面走多少。Omarch..." data-published="1788597698" data-date="2026-09-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-05T16:41:38+08:00">2026-09-05 16:41</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/omarchy-touchpad-scroll-acceleration/" target="_blank" rel="noopener noreferrer nofollow">Omarchy 触摸板滚动加速</a></h2>
         <p class="item-summary">在 ThinkPad 上跑 Omarchy，触摸板滚动一直比 Mac 慢而平：手指快慢不同，页面走的距离都差不多。今天让 AI 查了一下，原因和改法都很短。 原因 Hyprland 把触摸板交给 libinput 处理。libinput 默认只给鼠标指针做加速，双指滚动是线性的，手指走多少页面走多少。Omarch...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/crunchbase/" data-title="Crunchbase 深度调研" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Crunchbase 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。累计融资 $106.5M，收入约 $40M，2025 年转向预测型公司情报，2026 年推出 MCP。资料截至 2026 年 9 月。" data-published="1788537600" data-date="2026-09-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-05T00:00:00+08:00">2026-09-05 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/crunchbase/" target="_blank" rel="noopener noreferrer nofollow">Crunchbase 深度调研</a></h2>
         <p class="item-summary">Crunchbase 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。累计融资 $106.5M，收入约 $40M，2025 年转向预测型公司情报，2026 年推出 MCP。资料截至 2026 年 9 月。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/product-hunt/" data-title="Product Hunt 深度调研" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Product Hunt 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。2016 年约 2000 万美元卖给 AngelList，2023 年裁员六成，现在从发布日投票榜转向产品评价与发现。资料截至 2026 年 9 月。" data-published="1788537600" data-date="2026-09-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-05T00:00:00+08:00">2026-09-05 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/product-hunt/" target="_blank" rel="noopener noreferrer nofollow">Product Hunt 深度调研</a></h2>
         <p class="item-summary">Product Hunt 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。2016 年约 2000 万美元卖给 AngelList，2023 年裁员六成，现在从发布日投票榜转向产品评价与发现。资料截至 2026 年 9 月。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/techcrunch/" data-title="TechCrunch 深度调研" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="TechCrunch 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。2005 年创办，2010 年约 2500 万美元卖给 AOL，2025 年 Yahoo 转手给私募 Regent，关订阅、裁欧洲团队、加码 Disrupt 活动。资料截至 2026 年 9 月。" data-published="1788537600" data-date="2026-09-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-05T00:00:00+08:00">2026-09-05 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/techcrunch/" target="_blank" rel="noopener noreferrer nofollow">TechCrunch 深度调研</a></h2>
         <p class="item-summary">TechCrunch 深度调研：产品、业务、财务、发展历程、护城河和竞争对手。2005 年创办，2010 年约 2500 万美元卖给 AOL，2025 年 Yahoo 转手给私募 Regent，关订阅、裁欧洲团队、加码 Disrupt 活动。资料截至 2026 年 9 月。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/slow-skills-in-a-fast-era/" data-title="快时代需要慢技能" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="最近一时兴起，开始学画画。这其实是我多年来很眼馋的一个技能，却总也鼓不起勇气开始——会画画的朋友们，包括我闺女都告诉我，画画这事，画就是了，画多了就像了。 所以我开始了每天花一点点时间，画特别丑的画，并且时不时脸皮贼厚地往朋友圈发——我想掌握的是速写的能力，快速观察、记录下事物的形貌。 而这个“一时兴起”的背后，..." data-published="1788531231" data-date="2026-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-04T22:13:51+08:00">2026-09-04 22:13</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/slow-skills-in-a-fast-era/" target="_blank" rel="noopener noreferrer nofollow">快时代需要慢技能</a></h2>
         <p class="item-summary">最近一时兴起，开始学画画。这其实是我多年来很眼馋的一个技能，却总也鼓不起勇气开始——会画画的朋友们，包括我闺女都告诉我，画画这事，画就是了，画多了就像了。 所以我开始了每天花一点点时间，画特别丑的画，并且时不时脸皮贼厚地往朋友圈发——我想掌握的是速写的能力，快速观察、记录下事物的形貌。 而这个“一时兴起”的背后，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-960/" data-title="创业笔记 960：速度与对齐上下文" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天跟 glacier 聊起，看起来现在同事们在探索、玩儿的事情，重叠有点高——虽然在探索的时候，有一定的重叠很正常甚至是鼓励的。但我隐约觉得，现在的重叠来自于信息不对称。 例如：公司里至少有 4 个“自己的 Agent”。例如：在做知识星" data-published="1788439040" data-date="2026-09-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-03T20:37:20+08:00">2026-09-03 20:37</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-960/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 960：速度与对齐上下文</a></h2>
         <p class="item-summary">昨天跟 glacier 聊起，看起来现在同事们在探索、玩儿的事情，重叠有点高——虽然在探索的时候，有一定的重叠很正常甚至是鼓励的。但我隐约觉得，现在的重叠来自于信息不对称。 例如：公司里至少有 4 个“自己的 Agent”。例如：在做知识星</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-961/" data-title="创业笔记 961：霰弹" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="此前讨论过，在目标没那么看得准的时候，应该先打子弹，再发炮弹。前两天跟 glacier 和 boxcounter 讨论的时候提到，其实应该可以有霰弹。 比如 Slax Reader，我们已经花了不少精力，将它做得颇为优雅、稳定了，但是仍然不" data-published="1788439040" data-date="2026-09-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-03T20:37:20+08:00">2026-09-03 20:37</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-961/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 961：霰弹</a></h2>
         <p class="item-summary">此前讨论过，在目标没那么看得准的时候，应该先打子弹，再发炮弹。前两天跟 glacier 和 boxcounter 讨论的时候提到，其实应该可以有霰弹。 比如 Slax Reader，我们已经花了不少精力，将它做得颇为优雅、稳定了，但是仍然不</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/slax-reader-project-guide/" data-title="先看懂，再动手。" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Slax Reader 的项目地图与开发指南：仓库边界、环境、提交路径和测试命令。" data-published="1788364800" data-date="2026-09-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-03T00:00:00+08:00">2026-09-03 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/slax-reader-project-guide/" target="_blank" rel="noopener noreferrer nofollow">先看懂，再动手。</a></h2>
         <p class="item-summary">Slax Reader 的项目地图与开发指南：仓库边界、环境、提交路径和测试命令。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/zhangxiaojun-zengming-industry-history-2026-09/" data-title="张小珺 · 曾鸣 · 产业史观" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="《张小珺商业访谈录》第 153 期问答整理：曾鸣谈 AI 三阶段、模型公司定位、公司制度消亡与战略生成。" data-published="1788364800" data-date="2026-09-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-03T00:00:00+08:00">2026-09-03 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/zhangxiaojun-zengming-industry-history-2026-09/" target="_blank" rel="noopener noreferrer nofollow">张小珺 · 曾鸣 · 产业史观</a></h2>
         <p class="item-summary">《张小珺商业访谈录》第 153 期问答整理：曾鸣谈 AI 三阶段、模型公司定位、公司制度消亡与战略生成。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/my-take-on-omarchy/" data-title="我理解的 Omarchy" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天下决心，把日常工作的电脑从 Mac 切换到了 Linux。 想这么做其实已经有些日子了，手边也有几台设备分别装着 Debian（喜欢了很多年）、NixOS（去年接触到之后，非常喜欢这个发行版的理念），但始终觉得还是有些许不方便。这次的“临门一脚”，是 Omarchy 推动的。 我大概半年多前第一次用 Omar..." data-published="1788357518" data-date="2026-09-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-02T21:58:38+08:00">2026-09-02 21:58</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/my-take-on-omarchy/" target="_blank" rel="noopener noreferrer nofollow">我理解的 Omarchy</a></h2>
         <p class="item-summary">今天下决心，把日常工作的电脑从 Mac 切换到了 Linux。 想这么做其实已经有些日子了，手边也有几台设备分别装着 Debian（喜欢了很多年）、NixOS（去年接触到之后，非常喜欢这个发行版的理念），但始终觉得还是有些许不方便。这次的“临门一脚”，是 Omarchy 推动的。 我大概半年多前第一次用 Omar...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/contribute-to-omarchy/" data-title="怎么给 Omarchy 提 PR" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="太长不看 Omarchy 装机自带一份给 AI 助手看的贡献指南，在仓库的 default/agents/skills/omarchy/contributing.md。跟 Claude 说&quot;帮我给 Omarchy 报个 bug&quot;，或者&quot;把这个修法提成 PR&quot;，它会读这份文件，自己走完收日志、截图、fork、跑测试..." data-published="1788353728" data-date="2026-09-02" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-02T20:55:28+08:00">2026-09-02 20:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/contribute-to-omarchy/" target="_blank" rel="noopener noreferrer nofollow">怎么给 Omarchy 提 PR</a></h2>
         <p class="item-summary">太长不看 Omarchy 装机自带一份给 AI 助手看的贡献指南，在仓库的 default/agents/skills/omarchy/contributing.md。跟 Claude 说&quot;帮我给 Omarchy 报个 bug&quot;，或者&quot;把这个修法提成 PR&quot;，它会读这份文件，自己走完收日志、截图、fork、跑测试...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-958/" data-title="AI First" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天跑步的时候听 Lex Fridman 采访 DHH 的最新一期 Podcast，里面聊到了 DHH 认为 AI Agent 对编程、产品、开源、Linux、社区的影响，还是很值得一听的。 套回到我们自己的产品——知识星球不是很敢一下 A" data-published="1788230689" data-date="2026-09-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-01T10:44:49+08:00">2026-09-01 10:44</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-958/" target="_blank" rel="noopener noreferrer nofollow">AI First</a></h2>
         <p class="item-summary">今天跑步的时候听 Lex Fridman 采访 DHH 的最新一期 Podcast，里面聊到了 DHH 认为 AI Agent 对编程、产品、开源、Linux、社区的影响，还是很值得一听的。 套回到我们自己的产品——知识星球不是很敢一下 A</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-959/" data-title="Reader Feishu Data Bot 的想法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="对 Slax Reader 的数据，我每天关注的主要有这么几个： 用户的活跃情况：DAU（每日的登录用户数）、PV（页面的浏览数）、UV（这些浏览是多少用户带来的），这是我们“占到的地盘”的信息。 新增用户：这部分是个漏斗，分别是 UV（访" data-published="1788230689" data-date="2026-09-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-01T10:44:49+08:00">2026-09-01 10:44</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-959/" target="_blank" rel="noopener noreferrer nofollow">Reader Feishu Data Bot 的想法</a></h2>
         <p class="item-summary">对 Slax Reader 的数据，我每天关注的主要有这么几个： 用户的活跃情况：DAU（每日的登录用户数）、PV（页面的浏览数）、UV（这些浏览是多少用户带来的），这是我们“占到的地盘”的信息。 新增用户：这部分是个漏斗，分别是 UV（访</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/quickshell/" data-title="Quickshell 是什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Linux 上做桌面部件的工具箱，官网 quickshell.org。状态栏、通知弹窗、锁屏、音量面板、壁纸切换器，这些东西用它来写。 它解决什么 上一篇讲 Hyprland 时提过，那种窗口管理器只管窗口怎么摆，状态栏、通知、锁屏都要另外找程序拼。常见的拼法是 Waybar 加 mako 加 hyprlock，..." data-published="1787737426" data-date="2026-08-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-26T17:43:46+08:00">2026-08-26 17:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/quickshell/" target="_blank" rel="noopener noreferrer nofollow">Quickshell 是什么</a></h2>
         <p class="item-summary">Linux 上做桌面部件的工具箱，官网 quickshell.org。状态栏、通知弹窗、锁屏、音量面板、壁纸切换器，这些东西用它来写。 它解决什么 上一篇讲 Hyprland 时提过，那种窗口管理器只管窗口怎么摆，状态栏、通知、锁屏都要另外找程序拼。常见的拼法是 Waybar 加 mako 加 hyprlock，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/hyprland/" data-title="Hyprland 是什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Linux 上的一个窗口管理器，官网 hypr.land。它决定窗口怎么摆、怎么切换、动画长什么样。 平铺 一般桌面上窗口是叠在一起的，像桌上摊开的一堆纸，你拖来拖去调整位置和大小。平铺是另一种摆法：窗口不重叠，自动铺满整个屏幕。开第一个窗口占满屏，开第二个屏幕自动一分为二，开第三个再分。 好处是不用手动拖窗口，..." data-published="1787735909" data-date="2026-08-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-26T17:18:29+08:00">2026-08-26 17:18</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/hyprland/" target="_blank" rel="noopener noreferrer nofollow">Hyprland 是什么</a></h2>
         <p class="item-summary">Linux 上的一个窗口管理器，官网 hypr.land。它决定窗口怎么摆、怎么切换、动画长什么样。 平铺 一般桌面上窗口是叠在一起的，像桌上摊开的一堆纸，你拖来拖去调整位置和大小。平铺是另一种摆法：窗口不重叠，自动铺满整个屏幕。开第一个窗口占满屏，开第二个屏幕自动一分为二，开第三个再分。 好处是不用手动拖窗口，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/backup-work-email/" data-title="备份公司邮箱的三种办法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="企业微信邮箱、腾讯企业邮箱没有批量导出，备份要走 IMAP。三条路：Mac 邮件 App 导出 mbox、imapsync 搬到 Gmail、自己写脚本存本地，各自的好处和坑。" data-published="1787735363" data-date="2026-08-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-26T17:09:23+08:00">2026-08-26 17:09</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/backup-work-email/" target="_blank" rel="noopener noreferrer nofollow">备份公司邮箱的三种办法</a></h2>
         <p class="item-summary">企业微信邮箱、腾讯企业邮箱没有批量导出，备份要走 IMAP。三条路：Mac 邮件 App 导出 mbox、imapsync 搬到 Gmail、自己写脚本存本地，各自的好处和坑。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2005年6月29日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年6月29日 周三</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年6月29日 周三</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%80%E5%91%A8%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E8%A6%81%E9%97%BB%E7%BB%BC%E8%BF%B0%EF%BC%886-20-6-26%EF%BC%89/" data-title="一周电子商务要闻综述（6.20-6.26）" data-source="张智勇" data-category="资讯" data-summary="\u30006月23日，ebay过10岁生日了，数千“CEO”到场祝贺，面子够大的；不过也有些不和谐的声音，据说有用户抱怨ebay态度傲慢，不断压低经销商利润；甚至更有竞争对手把宣传车开进了“eBay\u00a0Live!”会场；至于取消阿里巴巴参与大会的的资格，实在是预料之中的。\n" data-published="1120036596" data-date="2005-06-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-29T17:16:36+08:00">17:16</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%80%E5%91%A8%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E8%A6%81%E9%97%BB%E7%BB%BC%E8%BF%B0%EF%BC%886-20-6-26%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">一周电子商务要闻综述（6.20-6.26）</a></h2>
         <p class="item-summary">\u30006月23日，ebay过10岁生日了，数千“CEO”到场祝贺，面子够大的；不过也有些不和谐的声音，据说有用户抱怨ebay态度傲慢，不断压低经销商利润；甚至更有竞争对手把宣传车开进了“eBay\u00a0Live!”会场；至于取消阿里巴巴参与大会的的资格，实在是预料之中的。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%87%AA%E6%AC%BA%E6%AC%BA%E4%BA%BA%E8%BF%98%E6%98%AF%E6%B3%95%E5%BE%8B%E6%BC%8F%E6%B4%9E%EF%BC%9F/" data-title="自欺欺人还是法律漏洞？" data-source="张智勇" data-category="资讯" data-summary="下面这个选自一个论文网站的“郑重声明”\n本站推出论文资源目的在于搭建一个论文展示与交流的平台，部份论文资源来源于网络，如作者不同意在我站展示，请及时通知，我们会立即取下您的作品。同时浏览论文的朋友，不允许抄袭或摘抄论文内容。如确有需要，请您与作者联系，在作者同意的基础上再进行您的行为！向辛勤写论文的作者至敬！\u00a0" data-published="1120000042" data-date="2005-06-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-29T07:07:22+08:00">07:07</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%87%AA%E6%AC%BA%E6%AC%BA%E4%BA%BA%E8%BF%98%E6%98%AF%E6%B3%95%E5%BE%8B%E6%BC%8F%E6%B4%9E%EF%BC%9F/" target="_blank" rel="noopener noreferrer nofollow">自欺欺人还是法律漏洞？</a></h2>
         <p class="item-summary">下面这个选自一个论文网站的“郑重声明”\n本站推出论文资源目的在于搭建一个论文展示与交流的平台，部份论文资源来源于网络，如作者不同意在我站展示，请及时通知，我们会立即取下您的作品。同时浏览论文的朋友，不允许抄袭或摘抄论文内容。如确有需要，请您与作者联系，在作者同意的基础上再进行您的行为！向辛勤写论文的作者至敬！\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1012/" data-title="三人博弈" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前天晚上和Jordan、董博士在一家小茶馆聊了会儿天。 茶馆颇雅，设了些棋牌什么的，本来是和Jordan下了盘五子棋，但因为是三人，一人在边上闲坐也不是个事儿。Jordan提议董博士以瓜子代棋子下三人五子棋。 尝试了几局之后，规则制订如下： 1、三方各执一色，各下十子； 2、十子后，取一副扑克摸牌，摸到11、12..." data-published="1119974400" data-date="2005-06-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-06-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1012/" target="_blank" rel="noopener noreferrer nofollow">三人博弈</a></h2>
         <p class="item-summary">前天晚上和Jordan、董博士在一家小茶馆聊了会儿天。 茶馆颇雅，设了些棋牌什么的，本来是和Jordan下了盘五子棋，但因为是三人，一人在边上闲坐也不是个事儿。Jordan提议董博士以瓜子代棋子下三人五子棋。 尝试了几局之后，规则制订如下： 1、三方各执一色，各下十子； 2、十子后，取一副扑克摸牌，摸到11、12...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

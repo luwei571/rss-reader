@@ -7,9 +7,9 @@
 <title>2004年8月29日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年8月29日 周日</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年8月29日 周日</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-428/" data-title="Apache控制连接请求的模块" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1、mod_limitpconn http://dominia.org/djao/limitipconn2.html 减轻客户端通过webzip，teleport之类的抓网页工具对Web Server造成的繁重压力。 2、mod_dosevasive http://www.nuclearelephant.com/..." data-published="1093708800" data-date="2004-08-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-08-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-428/" target="_blank" rel="noopener noreferrer nofollow">Apache控制连接请求的模块</a></h2>
         <p class="item-summary">1、mod_limitpconn http://dominia.org/djao/limitipconn2.html 减轻客户端通过webzip，teleport之类的抓网页工具对Web Server造成的繁重压力。 2、mod_dosevasive http://www.nuclearelephant.com/...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-426/" data-title="更新了一下p2p、社会性软件那篇文档" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="主要是看到了几个东西还不错。 1、阿里巴巴的贸易通 2、网易部落 3、可以把你的blog加入MSN Alerts，所有MSN的使用者都可以订阅你的blog，只要你的blog有更新，订阅用户就马上能在他们的MSN上收到提醒。提供这项免费服务的是LiveMessage。 内容详见：http://risker.org/..." data-published="1093708800" data-date="2004-08-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-08-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-426/" target="_blank" rel="noopener noreferrer nofollow">更新了一下p2p、社会性软件那篇文档</a></h2>
         <p class="item-summary">主要是看到了几个东西还不错。 1、阿里巴巴的贸易通 2、网易部落 3、可以把你的blog加入MSN Alerts，所有MSN的使用者都可以订阅你的blog，只要你的blog有更新，订阅用户就马上能在他们的MSN上收到提醒。提供这项免费服务的是LiveMessage。 内容详见：http://risker.org/...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/social-software-im-p2p/" data-title="关系万千重——关于社会性软件、IM和P2P等的随想" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="吴鲁加 个人主页：http://risker.org 网络日志：http://blog.xfocus.net/wlj/ 版本控制 v0.8 07/30/2004 文档创建 v0.9 08/10/2004 增加部份社会性软件内容，并借黄仁宇的《关系万千重》来命名 v1.0 08/29/2004 增加贸易通、网易部落..." data-published="1093708800" data-date="2004-08-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-08-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/social-software-im-p2p/" target="_blank" rel="noopener noreferrer nofollow">关系万千重——关于社会性软件、IM和P2P等的随想</a></h2>
         <p class="item-summary">吴鲁加 个人主页：http://risker.org 网络日志：http://blog.xfocus.net/wlj/ 版本控制 v0.8 07/30/2004 文档创建 v0.9 08/10/2004 增加部份社会性软件内容，并借黄仁宇的《关系万千重》来命名 v1.0 08/29/2004 增加贸易通、网易部落...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-427/" data-title="Google冲击华尔街规则" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="互联网周刊 2004年05月25日 薛兆丰 Google正在左右开弓。在技术层面，Google不仅已经占据了Yahoo!几年前的大哥大地位，更把微软的搜索引擎远远抛离。根据Nielsen/NetRating的统计，今年三月Google的用户数量已经达到6500万人，而Yahoo!只有4800万人。 Google雄..." data-published="1093708800" data-date="2004-08-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-08-29T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-427/" target="_blank" rel="noopener noreferrer nofollow">Google冲击华尔街规则</a></h2>
         <p class="item-summary">互联网周刊 2004年05月25日 薛兆丰 Google正在左右开弓。在技术层面，Google不仅已经占据了Yahoo!几年前的大哥大地位，更把微软的搜索引擎远远抛离。根据Nielsen/NetRating的统计，今年三月Google的用户数量已经达到6500万人，而Yahoo!只有4800万人。 Google雄...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

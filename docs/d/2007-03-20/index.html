@@ -7,9 +7,9 @@
 <title>2007年3月20日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年3月20日 周二</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年3月20日 周二</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2518/" data-title="瞧QQ这安全做的……" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这回，对QQ的安全，可是不敢恭维到了极点：最近因为工作时间，经常出差。QQ号称有个贴心的功能，为了防止被人盗号，一旦QQ在异地登陆，就需要输入验证码…… 可是问题是：这验证码从此就没完没了……我回深圳快一周了，每次QQ登陆，都还跳出这烦心的对话框。 那天跟chair发了狠话，说要是隔天还得这么登陆，就一个月不用这..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2518/" target="_blank" rel="noopener noreferrer nofollow">瞧QQ这安全做的……</a></h2>
         <p class="item-summary">这回，对QQ的安全，可是不敢恭维到了极点：最近因为工作时间，经常出差。QQ号称有个贴心的功能，为了防止被人盗号，一旦QQ在异地登陆，就需要输入验证码…… 可是问题是：这验证码从此就没完没了……我回深圳快一周了，每次QQ登陆，都还跳出这烦心的对话框。 那天跟chair发了狠话，说要是隔天还得这么登陆，就一个月不用这...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2520/" data-title="祝mrcool生日快乐" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这小子才22岁，真是一个让人羡慕，尽可以随意折腾的年纪。 他到大成天下还不到一年，主要工作是销售，可是实际上售前、售后、服务都做，甚至X浏览器现在都是他在维护，扎扎实实地减轻了我极大的工作量。 这个生日本来该是和朋友们一起喝点小酒，疯一把的，不过，他下午和kuya一起，被发配到广州了，而且，晚上说不定得通宵达旦地..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2520/" target="_blank" rel="noopener noreferrer nofollow">祝mrcool生日快乐</a></h2>
         <p class="item-summary">这小子才22岁，真是一个让人羡慕，尽可以随意折腾的年纪。 他到大成天下还不到一年，主要工作是销售，可是实际上售前、售后、服务都做，甚至X浏览器现在都是他在维护，扎扎实实地减轻了我极大的工作量。 这个生日本来该是和朋友们一起喝点小酒，疯一把的，不过，他下午和kuya一起，被发配到广州了，而且，晚上说不定得通宵达旦地...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2519/" data-title="用watchdog保证服务器程序运行稳定" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1、重新编译内核，加入watchdog Device Drivers -&gt; Character Devices -&gt; Watchdog Cards -&gt; [*] Watchdog Timer Support [ ] Disable watchdog shutdown on close --- Watchdog D..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2519/" target="_blank" rel="noopener noreferrer nofollow">用watchdog保证服务器程序运行稳定</a></h2>
         <p class="item-summary">1、重新编译内核，加入watchdog Device Drivers -&gt; Character Devices -&gt; Watchdog Cards -&gt; [*] Watchdog Timer Support [ ] Disable watchdog shutdown on close --- Watchdog D...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2517/" data-title="昨晚的那些鸡翅那场酒" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="三天前，小鼻涕 曾经给我烤了回鸡翅，再拿star和xiaoxing两口子送我的那套酒杯，温点儿小酒，吃得俺浑身上下那叫一个舒坦。所以，催着她再给我做回鸡翅，恰好 昨天中午出门，见到一种八年的绍兴花雕，酒虫上来，马上给glacier打了个电话，约他晚上来对饮（star送的这套杯，最适合的，其实应该是两人无 事，闲坐..." data-published="1174320000" data-date="2007-03-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-03-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2517/" target="_blank" rel="noopener noreferrer nofollow">昨晚的那些鸡翅那场酒</a></h2>
         <p class="item-summary">三天前，小鼻涕 曾经给我烤了回鸡翅，再拿star和xiaoxing两口子送我的那套酒杯，温点儿小酒，吃得俺浑身上下那叫一个舒坦。所以，催着她再给我做回鸡翅，恰好 昨天中午出门，见到一种八年的绍兴花雕，酒虫上来，马上给glacier打了个电话，约他晚上来对饮（star送的这套杯，最适合的，其实应该是两人无 事，闲坐...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

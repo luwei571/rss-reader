@@ -7,9 +7,9 @@
 <title>2026年12月1日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年12月1日 周二</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年12月1日 周二</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://lzh1.cn/wo-li-yong-xian-zhi-de-xu-ni-zhu-ji-zuo-liao-yi-ge-bo-ke-chuan-suo-ping-tai/" data-title="我利用闲置的虚拟主机做了一个博客穿梭平台" data-source="林子浩的日记本" data-category="资讯" data-summary="不知道下一个会看到谁，才是开门的乐趣。 我手里还有一台28年到期的虚拟主机，我利用以前开发的emlog的随机访问博客插件修改增加了一些功能做了一个网站起名为开门。 我也不知道网站能不能做下去就注册了一个纯数字的xyz才5块多一年，域名是36023601.xyz，之所以用这个域名是因为域名本身跟门有很大的关系。 域名拆分开是3602和3601，这两个数字是爱情公寓里面主角们住的房间门牌号，就算最后网站难做下去域名还可以保留毕竟便宜。" data-published="1796116260" data-date="2026-12-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-01T17:11:00+08:00">17:11</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-li-yong-xian-zhi-de-xu-ni-zhu-ji-zuo-liao-yi-ge-bo-ke-chuan-suo-ping-tai/" target="_blank" rel="noopener noreferrer nofollow">我利用闲置的虚拟主机做了一个博客穿梭平台</a></h2>
         <p class="item-summary">不知道下一个会看到谁，才是开门的乐趣。 我手里还有一台28年到期的虚拟主机，我利用以前开发的emlog的随机访问博客插件修改增加了一些功能做了一个网站起名为开门。 我也不知道网站能不能做下去就注册了一个纯数字的xyz才5块多一年，域名是36023601.xyz，之所以用这个域名是因为域名本身跟门有很大的关系。 域名拆分开是3602和3601，这两个数字是爱情公寓里面主角们住的房间门牌号，就算最后网站难做下去域名还可以保留毕竟便宜。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/dont-know-what-you-dont-know/" data-title="不知道" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一直以来，我都有个问题： 很多事情，我自以为自己知道，实际上不知道——或者忘记了。 很多事情，我不知道自己不知道。 前者，例如我明明学的是文，看过、学过很多如何写作的方法论，但实际上动手写东西的时候，往往会忘记这些方法。 还比如，我昨天在 NUS 听决策课，课堂的一个练习，让我颇有感触。这个练习有个“预习材料”，内容大致是： 赛车队，在赛季里前期成绩不错，但有个问题：24 次比赛里有 7 次引擎爆缸 工程师认为气温越低，越容易爆缸，下一场比赛气温极低 总工程师认为工程师的判断没道理 CEO 总结了爆缸的 7 场的数据，发现七次爆缸时，气温不一致，高低都有 参赛、退赛各自有些后果 最终要求我们决策是否参加下一场比赛。 基于 1 2 3 4，我觉得爆缸率没那么高，且 4 的数据也很有道理，所以，我力主应该参赛。 老师最后说：他手里有更多信息——早期的信息是不能支撑决策的，可惜，大家都没找他要更多信息。 瞧，这就是“我不知道我不知道”。 用两道防线： 引入外部视角。 找不同领域的人，或利益立场相反的同事，专门攻击你的方案。你的盲区，外人常常一眼就能看出。 做小实验。 把一个不可逆的大赌注，拆…" data-published="1796093587" data-date="2026-12-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-01T10:53:07+08:00">10:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/dont-know-what-you-dont-know/" target="_blank" rel="noopener noreferrer nofollow">不知道</a></h2>
         <p class="item-summary">一直以来，我都有个问题： 很多事情，我自以为自己知道，实际上不知道——或者忘记了。 很多事情，我不知道自己不知道。 前者，例如我明明学的是文，看过、学过很多如何写作的方法论，但实际上动手写东西的时候，往往会忘记这些方法。 还比如，我昨天在 NUS 听决策课，课堂的一个练习，让我颇有感触。这个练习有个“预习材料”，内容大致是： 赛车队，在赛季里前期成绩不错，但有个问题：24 次比赛里有 7 次引擎爆缸 工程师认为气温越低，越容易爆缸，下一场比赛气温极低 总工程师认为工程师的判断没道理 CEO 总结了爆缸的 7 场的数据，发现七次爆缸时，气温不一致，高低都有 参赛、退赛各自有些后果 最终要求我们决策是否参加下一场比赛。 基于 1 2 3 4，我觉得爆缸率没那么高，且 4 的数据也很有道理，所以，我力主应该参赛。 老师最后说：他手里有更多信息——早期的信息是不能支撑决策的，可惜，大家都没找他要更多信息。 瞧，这就是“我不知道我不知道”。 用两道防线： 引入外部视角。 找不同领域的人，或利益立场相反的同事，专门攻击你的方案。你的盲区，外人常常一眼就能看出。 做小实验。 把一个不可逆的大赌注，拆…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/lissy93-personal-security-checklist/" data-title="Lissy93 个人安全清单中文版" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Lissy93 Personal Security Checklist 全部 258 条的中文整理，按原文顺序和等级排列，每条写做什么、为什么。" data-published="1796054400" data-date="2026-12-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/lissy93-personal-security-checklist/" target="_blank" rel="noopener noreferrer nofollow">Lissy93 个人安全清单中文版</a></h2>
         <p class="item-summary">Lissy93 Personal Security Checklist 全部 258 条的中文整理，按原文顺序和等级排列，每条写做什么、为什么。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2026年11月29日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年11月29日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年11月29日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://lzh1.cn/gei-wo-de-wei-xiang-zhuang-shi-liao-yi-xia/" data-title="给我的尾箱装饰了一下" data-source="林子浩的日记本" data-category="资讯" data-summary="公益广告收到了立马就给尾箱贴上了。 公益广告收到了立马就给尾箱贴上了。" data-published="1795948740" data-date="2026-11-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-29T18:39:00+08:00">18:39</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/gei-wo-de-wei-xiang-zhuang-shi-liao-yi-xia/" target="_blank" rel="noopener noreferrer nofollow">给我的尾箱装饰了一下</a></h2>
         <p class="item-summary">公益广告收到了立马就给尾箱贴上了。 公益广告收到了立马就给尾箱贴上了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/p/%E7%94%A8%E4%BA%86%E4%B8%80%E9%98%B5-WorkBuddy%E8%AF%B4%E7%82%B9%E5%AE%9E%E5%9C%A8%E7%9A%84/" data-title="用了一阵 WorkBuddy，说点实在的" data-source="张智勇" data-category="资讯" data-summary="本来没打算写这个。是这两天让它读我 23 年的博客、蒸馏写作风格，读完之后觉得，这东西到底算怎么回事，可以理一下。 我是不太相信&quot;AI 帮你写作&quot;这种话的。写作这事，写下来才算想明白（这个观点我在 2010 年就说过），让别人替你想，想明白的是它，不是你。 但工具我不拒绝。我这个人从 2003 年开始折腾博客，Wordpress 换了 Hugo，翻译服务换了一圈，RSS 订阅一度到 2781 个源。折腾工具是乐趣，指望工具替我思考是另一回事。 WorkBuddy 用了几个月，说点实在的。 不是聊天 第一次用，我是当聊天机器人使的，问一句答一句，觉得也就那样。后来发现区别不在&quot;回答得像不像人&quot;，在有没有手。 它能在机器上读写文件、跑命令、改代码。这个差别比模型聪不聪明重要得多。 举个具体的。我有个订阅邮件日报的自动化任务，从今年 7 月 1 日开始，到今天跑了 66 期。中间 10 月 29 日，原来用的命令行工具授权失效，退出码 3，跑不动了。这种事以前我多半就放着了，现在它自己换了个方案，改用邮箱接口接着跑，还把这件事记进了运行档案——不是记在对话里，是写在硬盘上，下次新开一个对话还能接着用。 类似的活还有几个：RSS 财经情报的处理流水线，抓取、增量落盘、结构化、去重；一套 PHP 投资管理系统的开发约定；我那个股票操作记录页面拿它做交易诊断。 这些不是聊天能解决的。聊天给建议…" data-published="1795910400" data-date="2026-11-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-29T08:00:00+08:00">08:00</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/p/%E7%94%A8%E4%BA%86%E4%B8%80%E9%98%B5-WorkBuddy%E8%AF%B4%E7%82%B9%E5%AE%9E%E5%9C%A8%E7%9A%84/" target="_blank" rel="noopener noreferrer nofollow">用了一阵 WorkBuddy，说点实在的</a></h2>
         <p class="item-summary">本来没打算写这个。是这两天让它读我 23 年的博客、蒸馏写作风格，读完之后觉得，这东西到底算怎么回事，可以理一下。 我是不太相信&quot;AI 帮你写作&quot;这种话的。写作这事，写下来才算想明白（这个观点我在 2010 年就说过），让别人替你想，想明白的是它，不是你。 但工具我不拒绝。我这个人从 2003 年开始折腾博客，Wordpress 换了 Hugo，翻译服务换了一圈，RSS 订阅一度到 2781 个源。折腾工具是乐趣，指望工具替我思考是另一回事。 WorkBuddy 用了几个月，说点实在的。 不是聊天 第一次用，我是当聊天机器人使的，问一句答一句，觉得也就那样。后来发现区别不在&quot;回答得像不像人&quot;，在有没有手。 它能在机器上读写文件、跑命令、改代码。这个差别比模型聪不聪明重要得多。 举个具体的。我有个订阅邮件日报的自动化任务，从今年 7 月 1 日开始，到今天跑了 66 期。中间 10 月 29 日，原来用的命令行工具授权失效，退出码 3，跑不动了。这种事以前我多半就放着了，现在它自己换了个方案，改用邮箱接口接着跑，还把这件事记进了运行档案——不是记在对话里，是写在硬盘上，下次新开一个对话还能接着用。 类似的活还有几个：RSS 财经情报的处理流水线，抓取、增量落盘、结构化、去重；一套 PHP 投资管理系统的开发约定；我那个股票操作记录页面拿它做交易诊断。 这些不是聊天能解决的。聊天给建议…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

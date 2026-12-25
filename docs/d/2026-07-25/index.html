@@ -7,9 +7,9 @@
 <title>2026年7月25日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年7月25日 周六</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年7月25日 周六</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/so-called-financial-freedom/" data-title="所谓财务自由" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几天在社交媒体上刷到了几个财务自由主题相关的内容。这个方向我的思考很少，脑子里能想到的观点只有一个 4% 规则： 1994 年加州独立理财顾问 Bengen 想解决一个实务问题：客户退休时，顾问该告诉他们每年能取多少钱才不会活得比钱久。规则是：退休第一年取出本金的 4%，之后每年只按通胀调整这个金额。他认为这样..." data-published="1784968853" data-date="2026-07-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-07-25T16:40:53+08:00">16:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/so-called-financial-freedom/" target="_blank" rel="noopener noreferrer nofollow">所谓财务自由</a></h2>
         <p class="item-summary">这几天在社交媒体上刷到了几个财务自由主题相关的内容。这个方向我的思考很少，脑子里能想到的观点只有一个 4% 规则： 1994 年加州独立理财顾问 Bengen 想解决一个实务问题：客户退休时，顾问该告诉他们每年能取多少钱才不会活得比钱久。规则是：退休第一年取出本金的 4%，之后每年只按通胀调整这个金额。他认为这样...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/34" data-title="自从有了AI看片都自由了 使用tvbox源搞了tvbox播放器" data-source="华立博客" data-category="资讯" data-summary="作者因追剧时资源常被和谐，借助TVBox解决看片难题。首先搭建TVBox资源站，可将市面影视资源数据采集到本地存储，但小VPS难以承受海量数据。随后开发TVBox播放器，支持对接苹果CMS接口、采集源、直播源及VIP解析，实现在线播放、VIP解析、直播观看，并提供聚合接口供影视盒子使用，内置丰富视频源，开箱即用，彻底解决视频源不稳定的问题，实现看片自由。" data-published="1784942589" data-date="2026-07-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-07-25T09:23:09+08:00">09:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/34" target="_blank" rel="noopener noreferrer nofollow">自从有了AI看片都自由了 使用tvbox源搞了tvbox播放器</a></h2>
         <p class="item-summary">作者因追剧时资源常被和谐，借助TVBox解决看片难题。首先搭建TVBox资源站，可将市面影视资源数据采集到本地存储，但小VPS难以承受海量数据。随后开发TVBox播放器，支持对接苹果CMS接口、采集源、直播源及VIP解析，实现在线播放、VIP解析、直播观看，并提供聚合接口供影视盒子使用，内置丰富视频源，开箱即用，彻底解决视频源不稳定的问题，实现看片自由。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/dsh-plugin-philosophy/" data-title="DSH 的插件理念：架构、开发经验与应用场景" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="基于 DeepSeek 官方文档、Cordis 论文、插件作者与企业工程经验，理解 dsh「一切都是插件」的价值与边界，以及优势成立的条件与代价。" data-published="1784908800" data-date="2026-07-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-07-25T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/dsh-plugin-philosophy/" target="_blank" rel="noopener noreferrer nofollow">DSH 的插件理念：架构、开发经验与应用场景</a></h2>
         <p class="item-summary">基于 DeepSeek 官方文档、Cordis 论文、插件作者与企业工程经验，理解 dsh「一切都是插件」的价值与边界，以及优势成立的条件与代价。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

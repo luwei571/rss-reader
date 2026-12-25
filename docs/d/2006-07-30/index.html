@@ -7,9 +7,9 @@
 <title>2006年7月30日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年7月30日 周日</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年7月30日 周日</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1965/" data-title="X影音 V1.0.1 Beta 2" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="发布了，在GUI方面做了些微调，从Beta 2到正式版，关心X影音的朋友们可能要等至少一个月以上了。 因为目前开发团队正在计划将GUI重写，以实现播放能力上的突破。 希望到时候能不负重望 :) 软件名称：X影音 软件版本：V1.0.1 Beta 2 软件作者：XPower Lab 作者邮件：secyou@gmai..." data-published="1154188800" data-date="2006-07-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-30T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1965/" target="_blank" rel="noopener noreferrer nofollow">X影音 V1.0.1 Beta 2</a></h2>
         <p class="item-summary">发布了，在GUI方面做了些微调，从Beta 2到正式版，关心X影音的朋友们可能要等至少一个月以上了。 因为目前开发团队正在计划将GUI重写，以实现播放能力上的突破。 希望到时候能不负重望 :) 软件名称：X影音 软件版本：V1.0.1 Beta 2 软件作者：XPower Lab 作者邮件：secyou@gmai...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1963/" data-title="冬行西域之西安" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="西安是我们那次旅游的最后一站，glacier在这里生活了四年，我们在这里呆了四天。按理这里值得大书特书，可很多东西都是“感觉”，以后得空了再慢慢写吧。这里只贴图了 :) 秦始皇陵和兵马俑 碑林、钟楼…… 从敦煌到西安路上拍下的部份图片，点击可以看大图。 喜欢历史的朋友，西安绝对不能不来。" data-published="1154188800" data-date="2006-07-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-30T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1963/" target="_blank" rel="noopener noreferrer nofollow">冬行西域之西安</a></h2>
         <p class="item-summary">西安是我们那次旅游的最后一站，glacier在这里生活了四年，我们在这里呆了四天。按理这里值得大书特书，可很多东西都是“感觉”，以后得空了再慢慢写吧。这里只贴图了 :) 秦始皇陵和兵马俑 碑林、钟楼…… 从敦煌到西安路上拍下的部份图片，点击可以看大图。 喜欢历史的朋友，西安绝对不能不来。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1964/" data-title="复活的军团" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="刚贴完“冬行西域之西安”，西安给我的感觉的确很复杂，多少朝代的国都，埋了七十几位皇帝……据glacier说，到处都有奇人，嘿，我和小鼻涕包车时，还遇到一位曾是盗墓贼的司机呢，关于盗墓的故事日后再表。西安不能不提的是兵马俑，因为提到了兵马俑，我想起找benjurry借了好几个月，但一直没看的DVD纪实片《复活的军团..." data-published="1154188800" data-date="2006-07-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-30T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1964/" target="_blank" rel="noopener noreferrer nofollow">复活的军团</a></h2>
         <p class="item-summary">刚贴完“冬行西域之西安”，西安给我的感觉的确很复杂，多少朝代的国都，埋了七十几位皇帝……据glacier说，到处都有奇人，嘿，我和小鼻涕包车时，还遇到一位曾是盗墓贼的司机呢，关于盗墓的故事日后再表。西安不能不提的是兵马俑，因为提到了兵马俑，我想起找benjurry借了好几个月，但一直没看的DVD纪实片《复活的军团...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-1966/" data-title="为什么铁卷还不提供权限分级分组功能" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="已经有至少两位客户问过我：你们的铁卷电子文档保护确实很不错，可我老觉得美中不足，就是我没办法设置权限。比如一个文档，张三能看李四能打印王五能编辑，你们能实现吗？ 其实实现这个功能的难度并没有那么大，只是glacier和我讨论过以后，考虑以下几个问题我们还没想明白，所以暂时没放进去： 1、企业的电子文档管理水平是否..." data-published="1154188800" data-date="2006-07-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-07-30T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-1966/" target="_blank" rel="noopener noreferrer nofollow">为什么铁卷还不提供权限分级分组功能</a></h2>
         <p class="item-summary">已经有至少两位客户问过我：你们的铁卷电子文档保护确实很不错，可我老觉得美中不足，就是我没办法设置权限。比如一个文档，张三能看李四能打印王五能编辑，你们能实现吗？ 其实实现这个功能的难度并没有那么大，只是glacier和我讨论过以后，考虑以下几个问题我们还没想明白，所以暂时没放进去： 1、企业的电子文档管理水平是否...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

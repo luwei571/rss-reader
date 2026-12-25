@@ -7,9 +7,9 @@
 <title>2007年2月20日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年2月20日 周二</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年2月20日 周二</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2482/" data-title="瞧这些漂亮的孩子 :)" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="俺家可爱的小外甥女可欣。 俺兄弟康盾家的康拓和康硕这对才一岁半，但爬上爬下一会拿开水乱倒，一会翻到茶几上跺脚乱跳，一会为了抢个汽球还能打成一团的双胞胎。" data-published="1171900800" data-date="2007-02-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-02-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2482/" target="_blank" rel="noopener noreferrer nofollow">瞧这些漂亮的孩子 :)</a></h2>
         <p class="item-summary">俺家可爱的小外甥女可欣。 俺兄弟康盾家的康拓和康硕这对才一岁半，但爬上爬下一会拿开水乱倒，一会翻到茶几上跺脚乱跳，一会为了抢个汽球还能打成一团的双胞胎。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2484/" data-title="人生惟有常是第一美德" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="翻看书架上的旧书，97年8月9日，在厦门阳光书坊（97年，我还在阳光书坊站过柜台，编过小报）的松柏店买的《曾国藩教子书》里，有一段： 尔累月奔驰酬应，犹能不失常课，当可日进无已。人生惟有常是第一美德。余早年于作字一道，亦尝苦思力索，终无所成，近日朝朝摹写，久不间断，遂觉月异而岁不同。可见年无分老少，事无分难易，但..." data-published="1171900800" data-date="2007-02-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-02-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2484/" target="_blank" rel="noopener noreferrer nofollow">人生惟有常是第一美德</a></h2>
         <p class="item-summary">翻看书架上的旧书，97年8月9日，在厦门阳光书坊（97年，我还在阳光书坊站过柜台，编过小报）的松柏店买的《曾国藩教子书》里，有一段： 尔累月奔驰酬应，犹能不失常课，当可日进无已。人生惟有常是第一美德。余早年于作字一道，亦尝苦思力索，终无所成，近日朝朝摹写，久不间断，遂觉月异而岁不同。可见年无分老少，事无分难易，但...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2483/" data-title="又装了个debian和nessus" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="还是年后要用，很久没有折腾过这些东西，居然在配置X的时候卡了一下，花了将近一小时才全部搞好。顺手记录一下： 1、修改/etc/apt/sources.list deb http://debian.cn99.com/debian sarge main non-free contrib deb http://debi..." data-published="1171900800" data-date="2007-02-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-02-20T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2483/" target="_blank" rel="noopener noreferrer nofollow">又装了个debian和nessus</a></h2>
         <p class="item-summary">还是年后要用，很久没有折腾过这些东西，居然在配置X的时候卡了一下，花了将近一小时才全部搞好。顺手记录一下： 1、修改/etc/apt/sources.list deb http://debian.cn99.com/debian sarge main non-free contrib deb http://debi...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

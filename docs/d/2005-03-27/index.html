@@ -7,9 +7,9 @@
 <title>2005年3月27日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年3月27日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年3月27日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%85%B3%E4%BA%8E%E7%AA%84%E5%91%8A%E5%92%8Cgoogla-ad%E5%92%8C%E7%AA%84%E5%91%8A%E7%9A%84%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3%EF%BC%88%E4%B8%80%EF%BC%89/" data-title="关于窄告和Googla AD和窄告的胡思乱想（一）" data-source="张智勇" data-category="资讯" data-summary="\u3000本来没打算写这个的，一个朋友与我谈起Google\u00a0AD和窄告的区别，胡乱想了想，觉得里面真是有学问。\n打个比方说吧：为什么Google\u00a0AD里会经常出现“Google提供的公益广告”而窄告就没有“窄告提供的公益广告”呢？\n" data-published="1111888348" data-date="2005-03-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-03-27T09:52:28+08:00">09:52</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%85%B3%E4%BA%8E%E7%AA%84%E5%91%8A%E5%92%8Cgoogla-ad%E5%92%8C%E7%AA%84%E5%91%8A%E7%9A%84%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3%EF%BC%88%E4%B8%80%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">关于窄告和Googla AD和窄告的胡思乱想（一）</a></h2>
         <p class="item-summary">\u3000本来没打算写这个的，一个朋友与我谈起Google\u00a0AD和窄告的区别，胡乱想了想，觉得里面真是有学问。\n打个比方说吧：为什么Google\u00a0AD里会经常出现“Google提供的公益广告”而窄告就没有“窄告提供的公益广告”呢？\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%8E%E8%90%BD%E4%BC%8D%E6%9C%89%E5%85%B3%E7%9A%84%E7%AC%91%E8%AF%9D/" data-title="与落伍有关的笑话" data-source="张智勇" data-category="资讯" data-summary="\u3000某日，一个古巴人，一个苏联人，两个美国人和一群落伍人共同坐在一辆火车上。\n古巴人拿出一根大雪茄，友好的对另外三人说：“谁想试试？”三人笑着婉拒。古巴人甚感没有面子。古巴人点燃雪茄，吸了两口，随手将雪茄扔出窗外，不屑的说：“雪茄－我们古巴多的是。”\n" data-published="1111861179" data-date="2005-03-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-03-27T02:19:39+08:00">02:19</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%8E%E8%90%BD%E4%BC%8D%E6%9C%89%E5%85%B3%E7%9A%84%E7%AC%91%E8%AF%9D/" target="_blank" rel="noopener noreferrer nofollow">与落伍有关的笑话</a></h2>
         <p class="item-summary">\u3000某日，一个古巴人，一个苏联人，两个美国人和一群落伍人共同坐在一辆火车上。\n古巴人拿出一根大雪茄，友好的对另外三人说：“谁想试试？”三人笑着婉拒。古巴人甚感没有面子。古巴人点燃雪茄，吸了两口，随手将雪茄扔出窗外，不屑的说：“雪茄－我们古巴多的是。”\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

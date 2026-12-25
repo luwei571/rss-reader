@@ -7,9 +7,9 @@
 <title>第 16 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 16 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 16 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/gbrain-multi-device/" data-title="GBrain 双机部署实录" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="两台 Mac 共用一个 GBrain 知识库的部署实录：markdown 放 Dropbox 做源头，GitHub 做版本备份，每台机器独立 PGLite 索引。包括踩过的坑。" data-published="1776515400" data-date="2026-04-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-18T20:30:00+08:00">2026-04-18 20:30</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/gbrain-multi-device/" target="_blank" rel="noopener noreferrer nofollow">GBrain 双机部署实录</a></h2>
         <p class="item-summary">两台 Mac 共用一个 GBrain 知识库的部署实录：markdown 放 Dropbox 做源头，GitHub 做版本备份，每台机器独立 PGLite 索引。包括踩过的坑。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/letters-to-a-young-creator-kelley/" data-title="给年轻创造者的三件事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="IDEO 和斯坦福 d.school 创始人 David Kelley 2024 年 9 月写给年轻创造者的一封信。摘自 Letters to a young creator。 大卫·凯利 加州·帕洛阿尔托 2024 年 9 月 13 日 致年轻的创造者们： 有三件事，只要做到了，就能走向一份有意义的事业——进而..." data-published="1776492000" data-date="2026-04-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-18T14:00:00+08:00">2026-04-18 14:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/letters-to-a-young-creator-kelley/" target="_blank" rel="noopener noreferrer nofollow">给年轻创造者的三件事</a></h2>
         <p class="item-summary">IDEO 和斯坦福 d.school 创始人 David Kelley 2024 年 9 月写给年轻创造者的一封信。摘自 Letters to a young creator。 大卫·凯利 加州·帕洛阿尔托 2024 年 9 月 13 日 致年轻的创造者们： 有三件事，只要做到了，就能走向一份有意义的事业——进而...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/gbrain-intro/" data-title="GBrain 入门：给 AI agent 一个长期记忆" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="跟 AI 聊天有个长期的问题。每次新对话它都从零开始。聊过的想法、见过的人、读过的文章，下次对话完全空白。 GBrain 解决的就是这件事。 它是什么 AI agent 是大脑，GBrain 是它的记忆。 更准确一点：GBrain 是一堆 markdown 文件加一个搜索引擎。跟 AI 聊天时，它自己决定把什么存..." data-published="1776402070" data-date="2026-04-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-17T13:01:10+08:00">2026-04-17 13:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/gbrain-intro/" target="_blank" rel="noopener noreferrer nofollow">GBrain 入门：给 AI agent 一个长期记忆</a></h2>
         <p class="item-summary">跟 AI 聊天有个长期的问题。每次新对话它都从零开始。聊过的想法、见过的人、读过的文章，下次对话完全空白。 GBrain 解决的就是这件事。 它是什么 AI agent 是大脑，GBrain 是它的记忆。 更准确一点：GBrain 是一堆 markdown 文件加一个搜索引擎。跟 AI 聊天时，它自己决定把什么存...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-932/" data-title="创业笔记 932：Slax Reader 的网络效应路径" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Slax Reader 作为个人稍后阅读和 URL 收藏工具已经做得不错了。下一步的关键是网络效应。一个纯工具产品天花板有限，但如果能让用户之间产生连接，价值会指数级增长。 把分享做好。分享是最自然的增长引擎。用户读到好文章，分享到社交媒体" data-published="1776323966" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T15:19:26+08:00">2026-04-16 15:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-932/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 932：Slax Reader 的网络效应路径</a></h2>
         <p class="item-summary">Slax Reader 作为个人稍后阅读和 URL 收藏工具已经做得不错了。下一步的关键是网络效应。一个纯工具产品天花板有限，但如果能让用户之间产生连接，价值会指数级增长。 把分享做好。分享是最自然的增长引擎。用户读到好文章，分享到社交媒体</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-931/" data-title="创业笔记 931：停更星球的风控改造" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="目前对停更星球的风控机制太生硬了，不少星主反馈过这个问题。 现状是：无论星主因为什么原因停更，一段时间不更新，我们就把星球标记为高风险。等星主想回来继续更新，要走一套很复杂的重新激活流程。这个流程的初衷是保护付费用户，但一刀切的代价是——把" data-published="1776323947" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T15:19:07+08:00">2026-04-16 15:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-931/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 931：停更星球的风控改造</a></h2>
         <p class="item-summary">目前对停更星球的风控机制太生硬了，不少星主反馈过这个问题。 现状是：无论星主因为什么原因停更，一段时间不更新，我们就把星球标记为高风险。等星主想回来继续更新，要走一套很复杂的重新激活流程。这个流程的初衷是保护付费用户，但一刀切的代价是——把</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-930/" data-title="创业笔记 930：分销的门槛设计" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="“必须加入才能分销”，就是用门槛换信任。 为什么这么设计 分销最怕变成纯流量生意。如果任何人都能拿到分销链接，会出现大量没看过内容的人纯粹为佣金推广，推荐质量不可控。要求先加入，等于把&quot;体验过产品&quot;作为分销资格的前置条件。推荐者说&quot;这个星球" data-published="1776316544" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T13:15:44+08:00">2026-04-16 13:15</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-930/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 930：分销的门槛设计</a></h2>
         <p class="item-summary">“必须加入才能分销”，就是用门槛换信任。 为什么这么设计 分销最怕变成纯流量生意。如果任何人都能拿到分销链接，会出现大量没看过内容的人纯粹为佣金推广，推荐质量不可控。要求先加入，等于把&quot;体验过产品&quot;作为分销资格的前置条件。推荐者说&quot;这个星球</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ai-era-customer-acquisition/" data-title="AI 时代的 7 种获客方法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="原视频：https://www.youtube.com/watch?v=YeoGehNsrLc 刚看了一个视频，讲 AI 时代的 7 种获客方法。整理一下，去掉水分。 1. 把产品做成 MCP Server MCP 是 AI 的插件协议。你的产品如果能回答某类问题，就把它封装成 MCP Server，发布到 re..." data-published="1776314119" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T12:35:19+08:00">2026-04-16 12:35</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-era-customer-acquisition/" target="_blank" rel="noopener noreferrer nofollow">AI 时代的 7 种获客方法</a></h2>
         <p class="item-summary">原视频：https://www.youtube.com/watch?v=YeoGehNsrLc 刚看了一个视频，讲 AI 时代的 7 种获客方法。整理一下，去掉水分。 1. 把产品做成 MCP Server MCP 是 AI 的插件协议。你的产品如果能回答某类问题，就把它封装成 MCP Server，发布到 re...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/20260416-beli-add-your-school/" data-title="Beli &quot;Add Your School&quot; 功能分析" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Beli 是什么 餐厅评分社交 App，2021 年创立，“餐厅版 Letterboxd”。核心差异化：不打 1-5 星，而是比较排序（A 和 B 哪个更好），算法据此生成你和朋友各自的偏好分数。 截至 2025 年 9 月，7500 万条评价，3 万个城市，80% 用户 35 岁以下。融资 1200 万美元，团..." data-published="1776310151" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T11:29:11+08:00">2026-04-16 11:29</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260416-beli-add-your-school/" target="_blank" rel="noopener noreferrer nofollow">Beli &quot;Add Your School&quot; 功能分析</a></h2>
         <p class="item-summary">Beli 是什么 餐厅评分社交 App，2021 年创立，“餐厅版 Letterboxd”。核心差异化：不打 1-5 星，而是比较排序（A 和 B 哪个更好），算法据此生成你和朋友各自的偏好分数。 截至 2025 年 9 月，7500 万条评价，3 万个城市，80% 用户 35 岁以下。融资 1200 万美元，团...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/forecastbench/" data-title="ForecastBench：AI 预测能力的标尺" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="本文由 AI 撰写。 最近在看 AI 预测赛道的几家公司，绕不开一个 benchmark：ForecastBench。简单梳理一下它是什么、解决什么问题、有什么局限、以及应该怎么发展。 是什么 Forecasting Research Institute（FRI）做的动态 benchmark，ICLR 2025 ..." data-published="1776309670" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T11:21:10+08:00">2026-04-16 11:21</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/forecastbench/" target="_blank" rel="noopener noreferrer nofollow">ForecastBench：AI 预测能力的标尺</a></h2>
         <p class="item-summary">本文由 AI 撰写。 最近在看 AI 预测赛道的几家公司，绕不开一个 benchmark：ForecastBench。简单梳理一下它是什么、解决什么问题、有什么局限、以及应该怎么发展。 是什么 Forecasting Research Institute（FRI）做的动态 benchmark，ICLR 2025 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ai-agent-slimming/" data-title="给 AI Agent 瘦身" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="OpenClaw 跑了几个月 token 账单越来越肥，一小时瘦身做了四件事：降心跳频率、把纯 shell 任务迁出 AI、加通用 wrapper 脚本，效果和数字都记下来。" data-published="1776295198" data-date="2026-04-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-16T07:19:58+08:00">2026-04-16 07:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-agent-slimming/" target="_blank" rel="noopener noreferrer nofollow">给 AI Agent 瘦身</a></h2>
         <p class="item-summary">OpenClaw 跑了几个月 token 账单越来越肥，一小时瘦身做了四件事：降心跳频率、把纯 shell 任务迁出 AI、加通用 wrapper 脚本，效果和数字都记下来。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/world-after-coding-is-solved/" data-title="编程已被“解决”之后的世界" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Lenny 采访 Claude Code 创建者 Boris Cherny 的要点：他 2025 年 11 月起 100% 代码由 Claude Code 生成，瓶颈从写代码转到 code review，再转到决定做什么。" data-published="1776265404" data-date="2026-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-15T23:03:24+08:00">2026-04-15 23:03</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/world-after-coding-is-solved/" target="_blank" rel="noopener noreferrer nofollow">编程已被“解决”之后的世界</a></h2>
         <p class="item-summary">Lenny 采访 Claude Code 创建者 Boris Cherny 的要点：他 2025 年 11 月起 100% 代码由 Claude Code 生成，瓶颈从写代码转到 code review，再转到决定做什么。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-929/" data-title="创业笔记 929：Claude 的增长" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="还是转 Lenny 的邮件列表——时不时这么转一下，看起来他的订阅不能退——要不然不厚道了，文章是： https://r.slax.com/s/dBX213420d 这个访谈的原文在 YouTube 上也有，可以参考： https://ww" data-published="1776264798" data-date="2026-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-15T22:53:18+08:00">2026-04-15 22:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-929/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 929：Claude 的增长</a></h2>
         <p class="item-summary">还是转 Lenny 的邮件列表——时不时这么转一下，看起来他的订阅不能退——要不然不厚道了，文章是： https://r.slax.com/s/dBX213420d 这个访谈的原文在 YouTube 上也有，可以参考： https://ww</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/pixar-cco-creative-method/" data-title="皮克斯首席创意官的创作方法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上午在地铁上看 Letters to a Young Creator，读到里面的一篇，觉得很实用，分享给大家。 亲爱的年轻创作者： 我花了三十年，才真正意识到自己是如何拍电影的——而且这个过程一直在变。但有一件事始终不变，我深信不疑：创作本身就是一种发现。我试图从某个地方——也许是内心深处，也许是更远的某处——把..." data-published="1776224604" data-date="2026-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-15T11:43:24+08:00">2026-04-15 11:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/pixar-cco-creative-method/" target="_blank" rel="noopener noreferrer nofollow">皮克斯首席创意官的创作方法</a></h2>
         <p class="item-summary">上午在地铁上看 Letters to a Young Creator，读到里面的一篇，觉得很实用，分享给大家。 亲爱的年轻创作者： 我花了三十年，才真正意识到自己是如何拍电影的——而且这个过程一直在变。但有一件事始终不变，我深信不疑：创作本身就是一种发现。我试图从某个地方——也许是内心深处，也许是更远的某处——把...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ai-writing-workflow/" data-title="AI 写文章" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我自己用 AI 辅助写作，实操上一直是分几步走的。 第一步，有所感。看书、翻文章，或者和同事朋友聊天，只要有感触，就第一时间记下来。 第二步，和 AI 讨论。拿着这些感触，把自己的观点丢给 AI，看它怎么说。AI 的知识比我丰富，思考也比我深，经常给我一些新名词、新想法，能刺激更多灵感。 第三步，基于和 AI 的..." data-published="1776179845" data-date="2026-04-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-14T23:17:25+08:00">2026-04-14 23:17</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-writing-workflow/" target="_blank" rel="noopener noreferrer nofollow">AI 写文章</a></h2>
         <p class="item-summary">我自己用 AI 辅助写作，实操上一直是分几步走的。 第一步，有所感。看书、翻文章，或者和同事朋友聊天，只要有感触，就第一时间记下来。 第二步，和 AI 讨论。拿着这些感触，把自己的观点丢给 AI，看它怎么说。AI 的知识比我丰富，思考也比我深，经常给我一些新名词、新想法，能刺激更多灵感。 第三步，基于和 AI 的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/wuwufu-wordpress-to-hugo/" data-title="把父亲的 WordPress.com 博客迁到 Hugo + Cloudflare Pages" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="父亲从 2005 年开始在 WordPress.com 写博客，到 2025 年一共 786 篇文章、591 条评论、78 段视频。这几天把它整站搬到了 Hugo + Cloudflare Pages，托管在 wuwufu.com。 记录一下工具链和几个要留意的地方。 整体方案 内容：wp2hugo 从 Word..." data-published="1776170650" data-date="2026-04-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-14T20:44:10+08:00">2026-04-14 20:44</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/wuwufu-wordpress-to-hugo/" target="_blank" rel="noopener noreferrer nofollow">把父亲的 WordPress.com 博客迁到 Hugo + Cloudflare Pages</a></h2>
         <p class="item-summary">父亲从 2005 年开始在 WordPress.com 写博客，到 2025 年一共 786 篇文章、591 条评论、78 段视频。这几天把它整站搬到了 Hugo + Cloudflare Pages，托管在 wuwufu.com。 记录一下工具链和几个要留意的地方。 整体方案 内容：wp2hugo 从 Word...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/hugo-github-pages-to-cloudflare/" data-title="把 Hugo 博客从 GitHub Pages 迁移到 Cloudflare Pages" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个博客之前用 GitHub Pages 托管，通过 GitHub Actions 构建 Hugo，推到 main 分支就自动部署。用了一段时间，没什么大问题，但 Cloudflare Pages 有几个吸引我的地方：构建速度更快，自带 CDN 和 DDoS 防护，DNS 和托管在同一个面板管理。 迁移很简单，整..." data-published="1776056400" data-date="2026-04-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-13T13:00:00+08:00">2026-04-13 13:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/hugo-github-pages-to-cloudflare/" target="_blank" rel="noopener noreferrer nofollow">把 Hugo 博客从 GitHub Pages 迁移到 Cloudflare Pages</a></h2>
         <p class="item-summary">这个博客之前用 GitHub Pages 托管，通过 GitHub Actions 构建 Hugo，推到 main 分支就自动部署。用了一段时间，没什么大问题，但 Cloudflare Pages 有几个吸引我的地方：构建速度更快，自带 CDN 和 DDoS 防护，DNS 和托管在同一个面板管理。 迁移很简单，整...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-928/" data-title="创业笔记 928：AI 辅助学习" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="此前想要了解一个开源项目，需要下载代码，阅读文档，运行测试，如果确实有兴趣，再尝试理解每个文件是干嘛的，找出自己最感兴趣的部分…… 最近仍然保持了看新东西的兴趣，流程也基本不变，只是效率变高了——因为有了 AI。我现在通常是 clone 代" data-published="1776035644" data-date="2026-04-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-13T07:14:04+08:00">2026-04-13 07:14</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-928/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 928：AI 辅助学习</a></h2>
         <p class="item-summary">此前想要了解一个开源项目，需要下载代码，阅读文档，运行测试，如果确实有兴趣，再尝试理解每个文件是干嘛的，找出自己最感兴趣的部分…… 最近仍然保持了看新东西的兴趣，流程也基本不变，只是效率变高了——因为有了 AI。我现在通常是 clone 代</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-927/" data-title="创业笔记 927：Andrej Karpathy：LLM 知识库" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我看到这个第一感受是：这个项目可能对知识星球、Slax Reader 和 Slax Note 都会有思路启发。 原文发布于 2026 年 4 月 2 日（X/Twitter 推文），随后于 4 月 4 日发布了配套的 GitHub Gist" data-published="1776035617" data-date="2026-04-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-13T07:13:37+08:00">2026-04-13 07:13</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-927/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 927：Andrej Karpathy：LLM 知识库</a></h2>
         <p class="item-summary">我看到这个第一感受是：这个项目可能对知识星球、Slax Reader 和 Slax Note 都会有思路启发。 原文发布于 2026 年 4 月 2 日（X/Twitter 推文），随后于 4 月 4 日发布了配套的 GitHub Gist</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ai-education/" data-title="AI 时代，我们为什么还要学习？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="智能变便宜之后，人为什么还要学习？从古埃及书吏、雅典的完整的人、中世纪大学到现代教育，看教育每一次因为什么而改变，再回答 AI 时代该学什么。" data-published="1775995200" data-date="2026-04-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-12T20:00:00+08:00">2026-04-12 20:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-education/" target="_blank" rel="noopener noreferrer nofollow">AI 时代，我们为什么还要学习？</a></h2>
         <p class="item-summary">智能变便宜之后，人为什么还要学习？从古埃及书吏、雅典的完整的人、中世纪大学到现代教育，看教育每一次因为什么而改变，再回答 AI 时代该学什么。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-926/" data-title="创业笔记 926：小鹅通上市进展" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="之前笔记里认真读过小鹅通的招股说明书。虽然和他们已经基本不能算是同行——小鹅通的发展很快，迅速从早期的知识付费拓展到跟有赞、微盟一样的赛道，GMV 和收入也比我们高了一个数量级，是很厉害的。 知识星球还是持着&quot;夹缝生存&quot;的想法，做小，做深，" data-published="1775894094" data-date="2026-04-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-04-11T15:54:54+08:00">2026-04-11 15:54</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-926/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 926：小鹅通上市进展</a></h2>
         <p class="item-summary">之前笔记里认真读过小鹅通的招股说明书。虽然和他们已经基本不能算是同行——小鹅通的发展很快，迅速从早期的知识付费拓展到跟有赞、微盟一样的赛道，GMV 和收入也比我们高了一个数量级，是很厉害的。 知识星球还是持着&quot;夹缝生存&quot;的想法，做小，做深，</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

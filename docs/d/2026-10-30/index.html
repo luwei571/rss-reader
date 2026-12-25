@@ -7,9 +7,9 @@
 <title>2026年10月30日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年10月30日 周五</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年10月30日 周五</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/where-next-gen-companies-come-from/" data-title="下一代公司会从哪里诞生？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天在硅谷，参加了 NUS 组织的论坛。现场挺热闹，基本上问题都围着 AI。 现在所有公司都跟互联网脱不开关系，未来所有公司也都会跟 AI 脱不开关系。到那时候，可能就没有什么“AI 公司”了——可能也就除了那几个模型厂商。 主持人的几个问题，我记录一下我的想法。 AI 时代，什么才是护城河？ 用户规模、产品特..." data-published="1793351192" data-date="2026-10-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-30T17:06:32+08:00">17:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/where-next-gen-companies-come-from/" target="_blank" rel="noopener noreferrer nofollow">下一代公司会从哪里诞生？</a></h2>
         <p class="item-summary">前些天在硅谷，参加了 NUS 组织的论坛。现场挺热闹，基本上问题都围着 AI。 现在所有公司都跟互联网脱不开关系，未来所有公司也都会跟 AI 脱不开关系。到那时候，可能就没有什么“AI 公司”了——可能也就除了那几个模型厂商。 主持人的几个问题，我记录一下我的想法。 AI 时代，什么才是护城河？ 用户规模、产品特...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/developer-social-engineering/" data-title="诱骗研发人员安装恶意软件的公开案例" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="按四类动作整理 35 种公开诱骗场景，含 28 张逐图复核的原报告配图和 31 个来源。" data-published="1793289600" data-date="2026-10-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-30T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/developer-social-engineering/" target="_blank" rel="noopener noreferrer nofollow">诱骗研发人员安装恶意软件的公开案例</a></h2>
         <p class="item-summary">按四类动作整理 35 种公开诱骗场景，含 28 张逐图复核的原报告配图和 31 个来源。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/events-offline-connections/" data-title="活动平台、会务软件与线下连接行业研究" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="活动行、Luma 等活动平台与线下连接公司的业务、融资、收入及网页流量研究。结合 Articuler 案例，评估知识星球的产品机会与试验方案。资料截至 2026 年 10 月 30 日。" data-published="1793289600" data-date="2026-10-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-30T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/events-offline-connections/" target="_blank" rel="noopener noreferrer nofollow">活动平台、会务软件与线下连接行业研究</a></h2>
         <p class="item-summary">活动行、Luma 等活动平台与线下连接公司的业务、融资、收入及网页流量研究。结合 Articuler 案例，评估知识星球的产品机会与试验方案。资料截至 2026 年 10 月 30 日。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

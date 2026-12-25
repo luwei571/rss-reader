@@ -7,9 +7,9 @@
 <title>2020年5月3日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2020年5月3日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2020年5月3日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-347/" data-title="创业笔记 347：向腾讯安平 Coolc 请教安全" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="之前我曾经做过一段时间信息安全工作，也因此更加清楚，信息安全，瞬息万变，绝不能自以为曾经了解安全，反而忽视了。 趁着 Coolc 有点时间，跟他请教了，针对我们这样的创业团队，应该怎么做安全（多谢 Coolc 啦）。我们的基本情况是： 小团" data-published="1588501492" data-date="2020-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-05-03T18:24:52+08:00">18:24</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-347/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 347：向腾讯安平 Coolc 请教安全</a></h2>
         <p class="item-summary">之前我曾经做过一段时间信息安全工作，也因此更加清楚，信息安全，瞬息万变，绝不能自以为曾经了解安全，反而忽视了。 趁着 Coolc 有点时间，跟他请教了，针对我们这样的创业团队，应该怎么做安全（多谢 Coolc 啦）。我们的基本情况是： 小团</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-346/" data-title="创业笔记 346：关掉盗版网站的方法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天，生财有术星球的小伙伴找我们，说有人建了个网站，直接盗版生财有术星球的内容——发出一部分精华内容做“诱饵”，要看更多，需要加盗版者的微信付费。 此前遇到的盗版知识星球内容的贩子们，主要的活动地盘有这么些： 在闲鱼、淘宝售卖。这种是规模" data-published="1588496398" data-date="2020-05-03" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-05-03T16:59:58+08:00">16:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-346/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 346：关掉盗版网站的方法</a></h2>
         <p class="item-summary">前几天，生财有术星球的小伙伴找我们，说有人建了个网站，直接盗版生财有术星球的内容——发出一部分精华内容做“诱饵”，要看更多，需要加盗版者的微信付费。 此前遇到的盗版知识星球内容的贩子们，主要的活动地盘有这么些： 在闲鱼、淘宝售卖。这种是规模</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

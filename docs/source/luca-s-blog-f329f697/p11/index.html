@@ -7,9 +7,9 @@
 <title>第 11 页 · Luca&#x27;s Blog · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>Luca&#x27;s Blog</h1>
-      <p class="content-sub">共 2532 条 · 分类：资讯 · 第 11 / 127 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">Luca&#x27;s Blog</h1>
+      <p class="content-sub" id="page-sub">共 2532 条 · 分类：资讯 · 第 11 / 127 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/research/openai-huggingface-incident-2026-09/" data-title="OpenAI–Hugging Face 事件主题" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="智能体越权事件专题：技术报告、METR 调查、Black Hat 演讲、JFrog 零日笔记、HF 交互回放收集，以及「像人与失控」解读。" data-published="1787673600" data-date="2026-08-26" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-26T00:00:00+08:00">2026-08-26 00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/openai-huggingface-incident-2026-09/" target="_blank" rel="noopener noreferrer nofollow">OpenAI–Hugging Face 事件主题</a></h2>
         <p class="item-summary">智能体越权事件专题：技术报告、METR 调查、Black Hat 演讲、JFrog 零日笔记、HF 交互回放收集，以及「像人与失控」解读。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/nixos-anywhere/" data-title="nixos-anywhere：一条命令把远程 Linux 装成 NixOS" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="nixos-anywhere 用 kexec 把任何能 SSH 登录的 Linux 机器远程装成 NixOS，不用 U 盘，不用厂商镜像。原理、要准备什么、一个完整的例子。" data-published="1787649524" data-date="2026-08-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-25T17:18:44+08:00">2026-08-25 17:18</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/nixos-anywhere/" target="_blank" rel="noopener noreferrer nofollow">nixos-anywhere：一条命令把远程 Linux 装成 NixOS</a></h2>
         <p class="item-summary">nixos-anywhere 用 kexec 把任何能 SSH 登录的 Linux 机器远程装成 NixOS，不用 U 盘，不用厂商镜像。原理、要准备什么、一个完整的例子。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/brave-origin-blind-token/" data-title="Brave Origin 盲签名方案" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Brave Origin 买断版靠盲签名激活，服务器不知道是谁在用。用一组小学算术把盲签名走一遍，看它怎么做到既验证付费又不留查表记录。" data-published="1787559964" data-date="2026-08-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-24T16:26:04+08:00">2026-08-24 16:26</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/brave-origin-blind-token/" target="_blank" rel="noopener noreferrer nofollow">Brave Origin 盲签名方案</a></h2>
         <p class="item-summary">Brave Origin 买断版靠盲签名激活，服务器不知道是谁在用。用一组小学算术把盲签名走一遍，看它怎么做到既验证付费又不留查表记录。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/helpfeel-kyoto/" data-title="Helpfeel：做 Gyazo 和 Scrapbox 的那家京都公司" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="株式会社 Helpfeel 总部在京都上京区，东京有办公室，资本金 1 亿日元，员工 213 人（2025 年 8 月）。全远程、全弹性工时。 前身是 Nota, Inc.，2007 年 12 月 21 日在美国加州创立。2020 年 12 月设立日本法人，2022 年 10 月 1 日把公司名改成了主力产品的名..." data-published="1787204116" data-date="2026-08-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-20T13:35:16+08:00">2026-08-20 13:35</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/helpfeel-kyoto/" target="_blank" rel="noopener noreferrer nofollow">Helpfeel：做 Gyazo 和 Scrapbox 的那家京都公司</a></h2>
         <p class="item-summary">株式会社 Helpfeel 总部在京都上京区，东京有办公室，资本金 1 亿日元，员工 213 人（2025 年 8 月）。全远程、全弹性工时。 前身是 Nota, Inc.，2007 年 12 月 21 日在美国加州创立。2020 年 12 月设立日本法人，2022 年 10 月 1 日把公司名改成了主力产品的名...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/shiguredo-company-docs/" data-title="时雨堂：一家 5 个人的日本软件公司，把经营手册全部公开了" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="时雨堂（Shiguredo）是一家做 WebRTC 中间件 Sora 的日本公司，员工上限 5 人，创始人 100% 持股。他们把雇佣条件、薪资、奖金、评价制度、产品战略全部公开在 GitHub。这是其中七份文档的中文压缩版。" data-published="1787196238" data-date="2026-08-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-20T11:23:58+08:00">2026-08-20 11:23</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/shiguredo-company-docs/" target="_blank" rel="noopener noreferrer nofollow">时雨堂：一家 5 个人的日本软件公司，把经营手册全部公开了</a></h2>
         <p class="item-summary">时雨堂（Shiguredo）是一家做 WebRTC 中间件 Sora 的日本公司，员工上限 5 人，创始人 100% 持股。他们把雇佣条件、薪资、奖金、评价制度、产品战略全部公开在 GitHub。这是其中七份文档的中文压缩版。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/google-tag-manager-and-alternatives/" data-title="Google Tag Manager 是什么，有哪些替代品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Google Tag Manager（GTM）是个标签管理工具。 以前网站要接 Google Analytics、广告转化统计、在线客服挂件、A/B 测试脚本，每接一个就得改一次代码、发一次版。GTM 的做法是网站里只埋一段代码，之后要加什么第三方脚本，都在网页后台里配好再发布。 四个概念： 容器：埋在网站里的那..." data-published="1787193646" data-date="2026-08-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-20T10:40:46+08:00">2026-08-20 10:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/google-tag-manager-and-alternatives/" target="_blank" rel="noopener noreferrer nofollow">Google Tag Manager 是什么，有哪些替代品</a></h2>
         <p class="item-summary">Google Tag Manager（GTM）是个标签管理工具。 以前网站要接 Google Analytics、广告转化统计、在线客服挂件、A/B 测试脚本，每接一个就得改一次代码、发一次版。GTM 的做法是网站里只埋一段代码，之后要加什么第三方脚本，都在网页后台里配好再发布。 四个概念： 容器：埋在网站里的那...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-cli-agent-skill/" data-title="让 AI Agent 帮你运营知识星球：官方 CLI 新版发布" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="经营一个知识星球，每天都有一串小事。 新主题要看，评论要回复，提问不能漏掉。内容积累多了，还要整理精华、标签和专栏。到了周末，可能还要做周报、挑选好内容、制作海报，提醒即将到期的成员续费。 每件事都不复杂，加在一起很占时间。 知识星球开放平台最近发布了新版本： zsxq-cli：0.5.0 zsxq-skill：..." data-published="1787101871" data-date="2026-08-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-19T09:11:11+08:00">2026-08-19 09:11</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-cli-agent-skill/" target="_blank" rel="noopener noreferrer nofollow">让 AI Agent 帮你运营知识星球：官方 CLI 新版发布</a></h2>
         <p class="item-summary">经营一个知识星球，每天都有一串小事。 新主题要看，评论要回复，提问不能漏掉。内容积累多了，还要整理精华、标签和专栏。到了周末，可能还要做周报、挑选好内容、制作海报，提醒即将到期的成员续费。 每件事都不复杂，加在一起很占时间。 知识星球开放平台最近发布了新版本： zsxq-cli：0.5.0 zsxq-skill：...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/singapore-oneservice/" data-title="新加坡的 OneService 是什么？" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="OneService 是新加坡国家发展部旗下 Municipal Services Office（MSO）提供的市政服务平台。 居民在社区里看到公共区域不清洁、道路或人行道损坏、路灯故障、树木、虫害等问题，不需要先判断该找 NEA、LTA、NParks、HDB 还是 Town Council。拍照、选择地点、描述..." data-published="1787014763" data-date="2026-08-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-18T08:59:23+08:00">2026-08-18 08:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/singapore-oneservice/" target="_blank" rel="noopener noreferrer nofollow">新加坡的 OneService 是什么？</a></h2>
         <p class="item-summary">OneService 是新加坡国家发展部旗下 Municipal Services Office（MSO）提供的市政服务平台。 居民在社区里看到公共区域不清洁、道路或人行道损坏、路灯故障、树木、虫害等问题，不需要先判断该找 NEA、LTA、NParks、HDB 还是 Town Council。拍照、选择地点、描述...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/the-up-series/" data-title="人生七年：拍了五十五年的纪录片" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1964 年，英国 Granada 电视台为时政栏目 World in Action 做了一期特别节目 Seven Up!，找来 14 个七岁的孩子，问他们怎么看学校、钱、婚姻和阶级。节目想验证一句耶稣会格言——「把一个孩子交给我到七岁，我还你一个成年人」：英国的阶级结构是否强大到人生道路在出生时就已注定。 原本..." data-published="1786950310" data-date="2026-08-17" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-17T15:05:10+08:00">2026-08-17 15:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/the-up-series/" target="_blank" rel="noopener noreferrer nofollow">人生七年：拍了五十五年的纪录片</a></h2>
         <p class="item-summary">1964 年，英国 Granada 电视台为时政栏目 World in Action 做了一期特别节目 Seven Up!，找来 14 个七岁的孩子，问他们怎么看学校、钱、婚姻和阶级。节目想验证一句耶稣会格言——「把一个孩子交给我到七岁，我还你一个成年人」：英国的阶级结构是否强大到人生道路在出生时就已注定。 原本...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-957/" data-title="创业笔记 957：知识星球里的上下文" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="笔记 955 下，国杰评论： 除了将 Agent 的能力融入产品，另一个可能还需要将知识星球按 Agent 产品重新设计。 我说的重新设计，不是简单给知识星球增加一个 Agent 功能，也不是把首页换成聊天框、换一套 Agent 的皮肤，而" data-published="1786848692" data-date="2026-08-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-16T10:51:32+08:00">2026-08-16 10:51</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-957/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 957：知识星球里的上下文</a></h2>
         <p class="item-summary">笔记 955 下，国杰评论： 除了将 Agent 的能力融入产品，另一个可能还需要将知识星球按 Agent 产品重新设计。 我说的重新设计，不是简单给知识星球增加一个 Agent 功能，也不是把首页换成聊天框、换一套 Agent 的皮肤，而</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/phone-access-local-ai-agent-tailscale/" data-title="在手机上用自己电脑里的 AI Agent" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="DeepSeek 的 agent harness dsh 只绑本地端口，故意不开放局域网。用 Tailscale 反代之后，手机上也能安全地用自己电脑里的 AI agent。" data-published="1786678800" data-date="2026-08-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-14T11:40:00+08:00">2026-08-14 11:40</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/phone-access-local-ai-agent-tailscale/" target="_blank" rel="noopener noreferrer nofollow">在手机上用自己电脑里的 AI Agent</a></h2>
         <p class="item-summary">DeepSeek 的 agent harness dsh 只绑本地端口，故意不开放局域网。用 Tailscale 反代之后，手机上也能安全地用自己电脑里的 AI agent。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/minimalism/" data-title="极简主义" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天刷视频看到 minimalist，我开始想，极简主义到底在追求什么。围绕极简主义的很多做法在追求少：少买东西、少留几件衣服、少装几个 App，把家里清理得空空荡荡。 原因是：加任何东西，都要空间、精力、整理……它们不断提出细小的要求，抢占注意力，也把时间切成碎片。等到想做自己喜欢的事，时间和心力已经耗掉了。..." data-published="1786628613" data-date="2026-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-13T21:43:33+08:00">2026-08-13 21:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/minimalism/" target="_blank" rel="noopener noreferrer nofollow">极简主义</a></h2>
         <p class="item-summary">前几天刷视频看到 minimalist，我开始想，极简主义到底在追求什么。围绕极简主义的很多做法在追求少：少买东西、少留几件衣服、少装几个 App，把家里清理得空空荡荡。 原因是：加任何东西，都要空间、精力、整理……它们不断提出细小的要求，抢占注意力，也把时间切成碎片。等到想做自己喜欢的事，时间和心力已经耗掉了。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-956/" data-title="创业笔记 956：温暖的话" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天在 Eatventure 的 Claude Tag 群里，跟 Claude 提了个需求：从我的 Eatventure 帖子里，挑出一些有故事，有情感的内容，从不同角度写几段？记得文字洗炼但有趣。试试看能不能打动人。 几分钟后，Claud" data-published="1786604372" data-date="2026-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-13T14:59:32+08:00">2026-08-13 14:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-956/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 956：温暖的话</a></h2>
         <p class="item-summary">昨天在 Eatventure 的 Claude Tag 群里，跟 Claude 提了个需求：从我的 Eatventure 帖子里，挑出一些有故事，有情感的内容，从不同角度写几段？记得文字洗炼但有趣。试试看能不能打动人。 几分钟后，Claud</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-955/" data-title="创业笔记 955：飞书 aily" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="早上试了试飞书 aily（https://aily.feishu.cn/）——主要是在飞书里看到了未读消息点开了。 激活的时候直接给了个显性的数字，引导用户点击，点击后引导用户给 Agent 取名——就聊起来了 可以把这个 Agent 拉进" data-published="1786604360" data-date="2026-08-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-13T14:59:20+08:00">2026-08-13 14:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-955/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 955：飞书 aily</a></h2>
         <p class="item-summary">早上试了试飞书 aily（https://aily.feishu.cn/）——主要是在飞书里看到了未读消息点开了。 激活的时候直接给了个显性的数字，引导用户点击，点击后引导用户给 Agent 取名——就聊起来了 可以把这个 Agent 拉进</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-954/" data-title="创业笔记 954：Claude Tag 和知识星球" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天在 Slack 里配置了 Claude Tag——此前我对 Claude Tag 的想法是：和 OpenClaw 那样的 Agent 放进群聊里一样，并不太新鲜。 测试了几天——Yuanda 给 Claude Tag 接上了 Figm" data-published="1786460110" data-date="2026-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-11T22:55:10+08:00">2026-08-11 22:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-954/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 954：Claude Tag 和知识星球</a></h2>
         <p class="item-summary">前些天在 Slack 里配置了 Claude Tag——此前我对 Claude Tag 的想法是：和 OpenClaw 那样的 Agent 放进群聊里一样，并不太新鲜。 测试了几天——Yuanda 给 Claude Tag 接上了 Figm</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-product-evolution-ai/" data-title="AI 抹平信息差之后，知识星球怎么改产品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="AI 让信息不值钱了。星球上靠「我知道你不知道」收费的模式会塌，靠「你信我这个人」的模式会更强。产品怎么改，还是往人靠、往社区靠、往工具靠这三个方向。 往人靠，核心是让创作者更真。现在打开一个星球，只看到一堆帖子和一个头像。这个人靠不靠谱、什么风格、能跟多久，没有答案。可以在主页上展示他在这里几年了、回答过多少问..." data-published="1786266357" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T17:05:57+08:00">2026-08-09 17:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-product-evolution-ai/" target="_blank" rel="noopener noreferrer nofollow">AI 抹平信息差之后，知识星球怎么改产品</a></h2>
         <p class="item-summary">AI 让信息不值钱了。星球上靠「我知道你不知道」收费的模式会塌，靠「你信我这个人」的模式会更强。产品怎么改，还是往人靠、往社区靠、往工具靠这三个方向。 往人靠，核心是让创作者更真。现在打开一个星球，只看到一堆帖子和一个头像。这个人靠不靠谱、什么风格、能跟多久，没有答案。可以在主页上展示他在这里几年了、回答过多少问...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-good-community/" data-title="AI 时代，知识星球还提供什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天脑子里冒出一句话：「人类的美好社区」。 越想越觉得它对。AI 写文章、做视频、画图，成本在快速降低。内容会越来越不值钱，真人、关系和社区反而越来越贵。知识星球做了十年，一直希望用户因信息和资源而来，最后因人和社区留下。 但「美好社区」到底是什么意思？试着往下想。 知识星球上的「美好」，我更愿意理解成信任。创..." data-published="1786265289" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T16:48:09+08:00">2026-08-09 16:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-good-community/" target="_blank" rel="noopener noreferrer nofollow">AI 时代，知识星球还提供什么</a></h2>
         <p class="item-summary">前些天脑子里冒出一句话：「人类的美好社区」。 越想越觉得它对。AI 写文章、做视频、画图，成本在快速降低。内容会越来越不值钱，真人、关系和社区反而越来越贵。知识星球做了十年，一直希望用户因信息和资源而来，最后因人和社区留下。 但「美好社区」到底是什么意思？试着往下想。 知识星球上的「美好」，我更愿意理解成信任。创...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/minimalist-joy-not-less/" data-title="极简主义：把注意力留给真正愉悦的事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看到 minimalist 这个词，我开始想极简主义到底在追求什么。围绕极简主义的很多做法都在追求「少」：少买东西、少留几件衣服、少装几个 App，把家里清理得空空荡荡。 但多出来的东西不会安静待着。物品要整理，信息要判断，App 要查看，各种事情都需要回应。它们不断提出细小的要求，抢占注意力，也把时间切成碎片。..." data-published="1786256771" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T14:26:11+08:00">2026-08-09 14:26</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/minimalist-joy-not-less/" target="_blank" rel="noopener noreferrer nofollow">极简主义：把注意力留给真正愉悦的事</a></h2>
         <p class="item-summary">看到 minimalist 这个词，我开始想极简主义到底在追求什么。围绕极简主义的很多做法都在追求「少」：少买东西、少留几件衣服、少装几个 App，把家里清理得空空荡荡。 但多出来的东西不会安静待着。物品要整理，信息要判断，App 要查看，各种事情都需要回应。它们不断提出细小的要求，抢占注意力，也把时间切成碎片。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/cyber-reports-reading-aids/" data-title="四份网络安全报告的中文阅读辅助" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="四份和网络安全相关的英文研究报告，各自有各自的切口，放在一起读更有意思： 《Before Vegas》（Eugenio Benincasa, ETH Zürich CSS, 2025）追踪了 1990 年代末八个中国红客组织的约 200 名核心成员——他们怎么从论坛少年变成网络安全产业创始人，以及部分人怎么进入 ..." data-published="1786250380" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:40+08:00">2026-08-09 12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/cyber-reports-reading-aids/" target="_blank" rel="noopener noreferrer nofollow">四份网络安全报告的中文阅读辅助</a></h2>
         <p class="item-summary">四份和网络安全相关的英文研究报告，各自有各自的切口，放在一起读更有意思： 《Before Vegas》（Eugenio Benincasa, ETH Zürich CSS, 2025）追踪了 1990 年代末八个中国红客组织的约 200 名核心成员——他们怎么从论坛少年变成网络安全产业创始人，以及部分人怎么进入 ...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/temasek-review-2026-reading-aid/" data-title="淡马锡 2026 年报速读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="淡马锡的年度报告《Temasek Review 2026》，财年截至 2026 年 3 月 31 日。几个重点： 净投资组合 S$518b，一年回报 10.5%（新元口径）。 今年做了三个结构性变化：估值口径全面转向市值计价、组织一拆三（新加坡 / 全球直投 / 伙伴基金分开管）、第五任主席张志贤上任。 组合结构..." data-published="1786250377" data-date="2026-08-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-09T12:39:37+08:00">2026-08-09 12:39</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/temasek-review-2026-reading-aid/" target="_blank" rel="noopener noreferrer nofollow">淡马锡 2026 年报速读</a></h2>
         <p class="item-summary">淡马锡的年度报告《Temasek Review 2026》，财年截至 2026 年 3 月 31 日。几个重点： 净投资组合 S$518b，一年回报 10.5%（新元口径）。 今年做了三个结构性变化：估值口径全面转向市值计价、组织一拆三（新加坡 / 全球直投 / 伙伴基金分开管）、第五任主席张志贤上任。 组合结构...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

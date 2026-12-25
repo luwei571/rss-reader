@@ -7,9 +7,9 @@
 <title>2026年5月27日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年5月27日 周三</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年5月27日 周三</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/ai-analyze-apple-watch-data/" data-title="Apple Watch 九年数据让我盯上三件事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="把 Apple Watch 九年健康数据导出来让 Claude 跑脚本分析，盯上三件事：阻塞性睡眠呼吸暂停要重新用 CPAP、HRV 偏低、VO2max 在跌。数据怎么导、怎么切。" data-published="1779864833" data-date="2026-05-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-27T14:53:53+08:00">14:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ai-analyze-apple-watch-data/" target="_blank" rel="noopener noreferrer nofollow">Apple Watch 九年数据让我盯上三件事</a></h2>
         <p class="item-summary">把 Apple Watch 九年健康数据导出来让 Claude 跑脚本分析，盯上三件事：阻塞性睡眠呼吸暂停要重新用 CPAP、HRV 偏低、VO2max 在跌。数据怎么导、怎么切。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/8" data-title="Windows下自动备份MYSQL脚本" data-source="华立博客" data-category="资讯" data-summary="针对宝塔面板自动备份数据库无法恢复的问题，本文提供了一套Windows环境下的MySQL自动备份方案。作者编写批处理脚本并配合计划任务，实现定时备份。脚本支持自定义数据库账号、备份路径及保留天数，通过mysqldump导出SQL后自动压缩为ZIP并删除原文件，同时按设定天数自动清理过期备份，兼顾数据安全与存储空间优化。" data-published="1779850500" data-date="2026-05-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-27T10:55:00+08:00">10:55</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/8" target="_blank" rel="noopener noreferrer nofollow">Windows下自动备份MYSQL脚本</a></h2>
         <p class="item-summary">针对宝塔面板自动备份数据库无法恢复的问题，本文提供了一套Windows环境下的MySQL自动备份方案。作者编写批处理脚本并配合计划任务，实现定时备份。脚本支持自定义数据库账号、备份路径及保留天数，通过mysqldump导出SQL后自动压缩为ZIP并删除原文件，同时按设定天数自动清理过期备份，兼顾数据安全与存储空间优化。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-943/" data-title="创业笔记 943：小鹅通重启上市" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="小鹅通重启上市，我看到的一些信息： IFRS 口径继续亏损，但经调整净利润 1.07 亿，还是挺不错的。不过 2023 转正，2024 高点，2025 不错但质量变差。 他们拆了 VIE，效率很高。也感慨一下，创业者不容易，环境变，就得花成" data-published="1779843006" data-date="2026-05-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-27T08:50:06+08:00">08:50</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-943/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 943：小鹅通重启上市</a></h2>
         <p class="item-summary">小鹅通重启上市，我看到的一些信息： IFRS 口径继续亏损，但经调整净利润 1.07 亿，还是挺不错的。不过 2023 转正，2024 高点，2025 不错但质量变差。 他们拆了 VIE，效率很高。也感慨一下，创业者不容易，环境变，就得花成</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

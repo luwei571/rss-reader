@@ -7,9 +7,9 @@
 <title>2026年6月25日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年6月25日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年6月25日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.tortorse.com/archives/hong-kong-taiwan-travel-impressions/" data-title="香港和台湾给我的两种感觉" data-source="愆伏" data-category="资讯" data-summary="今天听机核的节目，里面聊出差，也聊到了香港和台湾。" data-published="1782394370" data-date="2026-06-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-06-25T21:32:50+08:00">21:32</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/hong-kong-taiwan-travel-impressions/" target="_blank" rel="noopener noreferrer nofollow">香港和台湾给我的两种感觉</a></h2>
         <p class="item-summary">今天听机核的节目，里面聊出差，也聊到了香港和台湾。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-944/" data-title="创业笔记 944：Slax Reader SEO 的一些信息积累" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上个月听了第一节 SEO 的培训，将怎么做关键词研究。我试着对 Slax Reader 做思考，目前初步的结论（不一定对，因为我花的时间太少太零碎）是： Read Later 产品在 SEO 上并没有做太多事情，反而每个产品都是品牌词最强，" data-published="1782345993" data-date="2026-06-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-06-25T08:06:33+08:00">08:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-944/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 944：Slax Reader SEO 的一些信息积累</a></h2>
         <p class="item-summary">上个月听了第一节 SEO 的培训，将怎么做关键词研究。我试着对 Slax Reader 做思考，目前初步的结论（不一定对，因为我花的时间太少太零碎）是： Read Later 产品在 SEO 上并没有做太多事情，反而每个产品都是品牌词最强，</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

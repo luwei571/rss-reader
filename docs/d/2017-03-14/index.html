@@ -7,9 +7,9 @@
 <title>2017年3月14日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2017年3月14日 周二</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2017年3月14日 周二</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-042/" data-title="创业笔记 42：用户总是选择最简单易用的产品" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前段时间向一些媒体推荐小密圈，我认为小密圈是个小工具，用于连接一千位铁杆粉丝的社区工具。但他们都不是很接受，认为小密圈在做社交。 这篇文章（https://boagworld.com/marketing/users-will-always-" data-published="1489476705" data-date="2017-03-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-14T15:31:45+08:00">15:31</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-042/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 42：用户总是选择最简单易用的产品</a></h2>
         <p class="item-summary">前段时间向一些媒体推荐小密圈，我认为小密圈是个小工具，用于连接一千位铁杆粉丝的社区工具。但他们都不是很接受，认为小密圈在做社交。 这篇文章（https://boagworld.com/marketing/users-will-always-</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-041/" data-title="创业笔记 41：争取前500个用户的可行办法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Medium 上看到一篇文章，写的是得到你的前 500 个种子用户（https://medium.com/swlh/your-first-500-users-dd61e4e5c9a2），比起各种增长黑客们动辄百万千万地刷用户来，这里说的很不" data-published="1489465832" data-date="2017-03-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-14T12:30:32+08:00">12:30</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-041/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 41：争取前500个用户的可行办法</a></h2>
         <p class="item-summary">Medium 上看到一篇文章，写的是得到你的前 500 个种子用户（https://medium.com/swlh/your-first-500-users-dd61e4e5c9a2），比起各种增长黑客们动辄百万千万地刷用户来，这里说的很不</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-040/" data-title="创业笔记 40：社区的「审核机制」" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="要遵守法律法规，同时也为了良好氛围，社区还是需要一定的审核机制。 知乎在他们的帮助文档（https://www.zhihu.com/question/20133162）里面写到了： 知乎的社区基本原则是社区规范的核心原则，一共有两条： 创造" data-published="1489460463" data-date="2017-03-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-14T11:01:03+08:00">11:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-040/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 40：社区的「审核机制」</a></h2>
         <p class="item-summary">要遵守法律法规，同时也为了良好氛围，社区还是需要一定的审核机制。 知乎在他们的帮助文档（https://www.zhihu.com/question/20133162）里面写到了： 知乎的社区基本原则是社区规范的核心原则，一共有两条： 创造</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-039/" data-title="创业笔记 39：来自刘未鹏的反馈建议" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="很感动，刘未鹏（参见 https://www.zhihu.com/question/19616722 和 http://mindhacks.cn/）给了我他对小密圈非常细致的建议。我记录了，会仔细思考并判断是否加入产品。 「动态」部分不能筛" data-published="1489421106" data-date="2017-03-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2017-03-14T00:05:06+08:00">00:05</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-039/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 39：来自刘未鹏的反馈建议</a></h2>
         <p class="item-summary">很感动，刘未鹏（参见 https://www.zhihu.com/question/19616722 和 http://mindhacks.cn/）给了我他对小密圈非常细致的建议。我记录了，会仔细思考并判断是否加入产品。 「动态」部分不能筛</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

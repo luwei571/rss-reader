@@ -7,9 +7,9 @@
 <title>2004年7月1日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年7月1日 周四</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年7月1日 周四</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-49/" data-title="曾经想当个记者" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在博客中国上看到一篇《央视被“摆平”的一个不应忽略的“细节”》，详见：http://www.blogchina.com/new/display/37025.html，唤起了某些回忆。 六七年前，大学还没毕业的时候，我到市里的晚报社实习，该报是那里最主要的纸介质媒体。 实习生，自然到最没有记者愿意呆的类似“市民热线..." data-published="1088611200" data-date="2004-07-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-07-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-49/" target="_blank" rel="noopener noreferrer nofollow">曾经想当个记者</a></h2>
         <p class="item-summary">在博客中国上看到一篇《央视被“摆平”的一个不应忽略的“细节”》，详见：http://www.blogchina.com/new/display/37025.html，唤起了某些回忆。 六七年前，大学还没毕业的时候，我到市里的晚报社实习，该报是那里最主要的纸介质媒体。 实习生，自然到最没有记者愿意呆的类似“市民热线...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-50/" data-title="读书万卷或是只取一瓢饮" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="在某个blog上看到： 李克东教授说，我们很多人都读了很多书，但是存在这样的一个问题：读书很多，理解不深，概括不了，表达混乱。 为此，他提出如何精读一本书的十点要求： 1、把经典论述的句子找出来 2、对书中的名词、概念加以界定（特别是一些关键的词） 3、对该书形成的背景（或理论产生的背景）应有所了解 4、归纳出基..." data-published="1088611200" data-date="2004-07-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-07-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-50/" target="_blank" rel="noopener noreferrer nofollow">读书万卷或是只取一瓢饮</a></h2>
         <p class="item-summary">在某个blog上看到： 李克东教授说，我们很多人都读了很多书，但是存在这样的一个问题：读书很多，理解不深，概括不了，表达混乱。 为此，他提出如何精读一本书的十点要求： 1、把经典论述的句子找出来 2、对书中的名词、概念加以界定（特别是一些关键的词） 3、对该书形成的背景（或理论产生的背景）应有所了解 4、归纳出基...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

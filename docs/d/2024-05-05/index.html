@@ -7,9 +7,9 @@
 <title>2024年5月5日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年5月5日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年5月5日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8A%E5%B1%A5%E5%8D%95-%E6%97%A0%E6%89%80%E4%B8%8D%E6%9C%89%E4%B8%8E%E4%B8%80%E6%97%A0%E6%89%80%E6%9C%89%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/" data-title="《履单 无所不有与一无所有》读书笔记" data-source="张智勇" data-category="资讯" data-summary="原书名《Fulfillment: Winning and Losing in One-Click America》，一是「Fulfillment」行业里一般会译为「履约」，反正我看着这个翻译很难受，此外，我也没太理解这本书为什么要叫《Fulfillment》？可能是说Fulfillment（主要是分拣商品和送货）对工作的影响，可能以前很多是工厂工人，现在很多是拣货员；二是「Winning and Losing」翻译为「无所不有与一无所有」不能说不对，感觉有些绝对化了。 这本书主要是以亚马逊为例（但不仅是亚马逊，例如也提到Meta等摧毁了媒体业，可能以前每个城市都有自己的报纸，而现在媒体业集中在几个大城市），描述新的科技公司给美国带来的变化：人与人、地区与地区的贫富差距拉大，大企业如何影响政治，如何冷血，美国小镇的普通人如何流离失所（结合电影《无依之地》）。 几个感受是： 世界不一定会变得更好（当然好的定义在不同人眼里也不同，这里主要是说：有体面的工作、有成就、有尊严），即使是美国； 上段说的「好」，我的实际感受是：现在对很多底层人（无贬义）来说，例如送个快递间歇刷个视频，抖音就是他们的奶头乐，他们也许挺快乐的，也许会觉得挺好的，也许确实挺好的。 或者说，我们可以描述现在的世界是这样的，好不好不做评论。 但不以人的意志为转移，所以我们只能去适应世界的变化； 我国的一些做法未必是错的，…" data-published="1714892781" data-date="2024-05-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-05T15:06:21+08:00">15:06</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8A%E5%B1%A5%E5%8D%95-%E6%97%A0%E6%89%80%E4%B8%8D%E6%9C%89%E4%B8%8E%E4%B8%80%E6%97%A0%E6%89%80%E6%9C%89%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/" target="_blank" rel="noopener noreferrer nofollow">《履单 无所不有与一无所有》读书笔记</a></h2>
         <p class="item-summary">原书名《Fulfillment: Winning and Losing in One-Click America》，一是「Fulfillment」行业里一般会译为「履约」，反正我看着这个翻译很难受，此外，我也没太理解这本书为什么要叫《Fulfillment》？可能是说Fulfillment（主要是分拣商品和送货）对工作的影响，可能以前很多是工厂工人，现在很多是拣货员；二是「Winning and Losing」翻译为「无所不有与一无所有」不能说不对，感觉有些绝对化了。 这本书主要是以亚马逊为例（但不仅是亚马逊，例如也提到Meta等摧毁了媒体业，可能以前每个城市都有自己的报纸，而现在媒体业集中在几个大城市），描述新的科技公司给美国带来的变化：人与人、地区与地区的贫富差距拉大，大企业如何影响政治，如何冷血，美国小镇的普通人如何流离失所（结合电影《无依之地》）。 几个感受是： 世界不一定会变得更好（当然好的定义在不同人眼里也不同，这里主要是说：有体面的工作、有成就、有尊严），即使是美国； 上段说的「好」，我的实际感受是：现在对很多底层人（无贬义）来说，例如送个快递间歇刷个视频，抖音就是他们的奶头乐，他们也许挺快乐的，也许会觉得挺好的，也许确实挺好的。 或者说，我们可以描述现在的世界是这样的，好不好不做评论。 但不以人的意志为转移，所以我们只能去适应世界的变化； 我国的一些做法未必是错的，…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/lingoace/" data-title="LingoACE" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天 LingoACE 的创始人到公司讨论，过程中我印象最深的有两点： 1、他们 2022 年到 2023 年利润率的变化——这个过程中做的&quot;降本增效&quot;，以及执行后 NPS 数据更好。 2、他很关心一个业务的 LTV，LTV 不够高的产品尽量不做——他提到，比如钢琴课，他们的中文课 LTV 都很高。 过山车的故事..." data-published="1714880820" data-date="2024-05-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-05T11:47:00+08:00">11:47</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/lingoace/" target="_blank" rel="noopener noreferrer nofollow">LingoACE</a></h2>
         <p class="item-summary">今天 LingoACE 的创始人到公司讨论，过程中我印象最深的有两点： 1、他们 2022 年到 2023 年利润率的变化——这个过程中做的&quot;降本增效&quot;，以及执行后 NPS 数据更好。 2、他很关心一个业务的 LTV，LTV 不够高的产品尽量不做——他提到，比如钢琴课，他们的中文课 LTV 都很高。 过山车的故事...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

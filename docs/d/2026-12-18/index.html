@@ -7,9 +7,9 @@
 <title>2026年12月18日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年12月18日 周五</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年12月18日 周五</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.tortorse.com/archives/when-you-become-ais-boss/" data-title="当你成为 AI 的老板" data-source="愆伏" data-category="资讯" data-summary="书桌前与五个各忙各的 AI 助手" data-published="1797605463" data-date="2026-12-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-18T22:51:03+08:00">22:51</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/when-you-become-ais-boss/" target="_blank" rel="noopener noreferrer nofollow">当你成为 AI 的老板</a></h2>
         <p class="item-summary">书桌前与五个各忙各的 AI 助手</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://mianao.info/sidedroid-turn-android-into-a-windows-extended-display/" data-title="Fork了一个把Android变成Windows扩展屏幕的软件：SideDroid" data-source="不吐不快" data-category="资讯" data-summary="前言 我有一台十几年前的台式机，不想给它配显示器，只想让他在角落里安静的跑 agent。 现在使用的是 Windows 自带的局域网远程控制" data-published="1797589980" data-date="2026-12-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">不吐不快</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-18T18:33:00+08:00">18:33</time>
         </div>
         <h2 class="item-title"><a href="https://mianao.info/sidedroid-turn-android-into-a-windows-extended-display/" target="_blank" rel="noopener noreferrer nofollow">Fork了一个把Android变成Windows扩展屏幕的软件：SideDroid</a></h2>
         <p class="item-summary">前言 我有一台十几年前的台式机，不想给它配显示器，只想让他在角落里安静的跑 agent。 现在使用的是 Windows 自带的局域网远程控制</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html" data-title="科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome" data-source="阮一峰" data-category="资讯" data-summary="这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是&quot;精彩的、绝妙的&quot;。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）AI 取代了查阅功能。 这是更重要的原因。现在，你要了解某个领域的优秀项目，还有必要查看 Awesome 仓库吗，直接问 AI 就行了，它会向你更通俗透彻地解答。 这个周刊其实也是一种 Awesome…" data-published="1797552738" data-date="2026-12-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">阮一峰</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-18T08:12:18+08:00">08:12</time>
         </div>
         <h2 class="item-title"><a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html" target="_blank" rel="noopener noreferrer nofollow">科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome</a></h2>
         <p class="item-summary">这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做&quot;Awesome xxx&quot;，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是&quot;精彩的、绝妙的&quot;。 这类仓库包含了相关领域的精选知识和优秀资源。初学者和使用者想要了解该领域，只要看对应的 Awesome 仓库就行了。 它们一直很受欢迎，很短时间内就能得到许多小星星。 但是，我现在觉得， Awesome 仓库已经不重要了，可能也没用了 。 （1）更新不及时，很快过时。 现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。 （2）AI 取代了查阅功能。 这是更重要的原因。现在，你要了解某个领域的优秀项目，还有必要查看 Awesome 仓库吗，直接问 AI 就行了，它会向你更通俗透彻地解答。 这个周刊其实也是一种 Awesome…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

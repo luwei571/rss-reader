@@ -7,9 +7,9 @@
 <title>2025年10月19日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2025年10月19日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2025年10月19日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-875/" data-title="创业笔记 875：瑞幸的企业微信用法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="一早赶到动车站，记忆中的星巴克被瑞幸替代了——此前喝过几次瑞幸，懒得下载 App，都是请 Erin 帮我下单，当时的感受是：能齁死人的甜，因此后续一直没有再试。 今天直接在微信小程序里授权（应该同时也授权了手机号码）登录，马上就给我推了几张" data-published="1760847063" data-date="2025-10-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-10-19T12:11:03+08:00">12:11</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-875/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 875：瑞幸的企业微信用法</a></h2>
         <p class="item-summary">一早赶到动车站，记忆中的星巴克被瑞幸替代了——此前喝过几次瑞幸，懒得下载 App，都是请 Erin 帮我下单，当时的感受是：能齁死人的甜，因此后续一直没有再试。 今天直接在微信小程序里授权（应该同时也授权了手机号码）登录，马上就给我推了几张</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-874/" data-title="创业笔记 874：邮件" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="关于邮件的几个信息： 前些天在 ppchen 组织的《组织行为学》共读讨论中，Zhuoran 提到一个经验是，他们会提供一个“沟通邮箱”，让同事们如果有可能问题需要讨论，甚至是涉及隐私/不希望被其他人看见的内容/举报时，可以放心地发送。 之" data-published="1760845127" data-date="2025-10-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-10-19T11:38:47+08:00">11:38</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-874/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 874：邮件</a></h2>
         <p class="item-summary">关于邮件的几个信息： 前些天在 ppchen 组织的《组织行为学》共读讨论中，Zhuoran 提到一个经验是，他们会提供一个“沟通邮箱”，让同事们如果有可能问题需要讨论，甚至是涉及隐私/不希望被其他人看见的内容/举报时，可以放心地发送。 之</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

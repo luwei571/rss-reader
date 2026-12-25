@@ -7,9 +7,9 @@
 <title>2026年12月15日 周二 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,70 +91,132 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年12月15日 周二</h1>
-      <p class="content-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年12月15日 周二</h1>
+      <p class="content-sub" id="page-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/" data-title="我解决了博客评论实名认证问题" data-source="林子浩的日记本" data-category="资讯" data-summary="最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条&quot;基于移动电话号码&quot;的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。" data-published="1797337628" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T20:27:08+08:00">20:27</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/wo-jie-jue-liao-bo-ke-ping-lun-shi-ming-ren-zheng-wen-ti/" target="_blank" rel="noopener noreferrer nofollow">我解决了博客评论实名认证问题</a></h2>
         <p class="item-summary">最近出台了一个网站提供信息发布（发帖、评论、跟帖、社区）需要实名认证的要求，手机号注册/登录满足《网络安全法》第24条、《跟帖评论服务管理规定》第4条&quot;基于移动电话号码&quot;的真实身份信息认证要求。 我这个静态博客用的评论正好是需要手机号注册的，然后我开发了一个评论替换插件来替换我那个Typecho的博客，Typecho博客有双重备案就怕万一哪天真的严格执行实名认证。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/" data-title="给我爷爷老房子送灭火器进门我愣了" data-source="林子浩的日记本" data-category="资讯" data-summary="我爷爷的老房子一直租给一个外地人，最近派出所上门检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。" data-published="1797327503" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T17:38:23+08:00">17:38</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/gei-wo-ye-ye-lao-fang-zi-song-mie-huo-qi-jin-men-wo-leng-liao/" target="_blank" rel="noopener noreferrer nofollow">给我爷爷老房子送灭火器进门我愣了</a></h2>
         <p class="item-summary">我爷爷的老房子一直租给一个外地人，最近派出所上门检查说灭火器过期了，我在网上买了两个新的灭火器。 晚上我给老房子送灭火器钢踏进门的那一刻我愣了一下，因为我已经很久没有踏进这个房子了，虽然每年的对联都是我贴的但是只在大门口。 在我记忆中还是那个木质楼梯旁边是放碗筷的木柜子，当我踏进屋子的时候一切都变了木楼梯土灶还在但是那个放碗筷的木柜子已经没有了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261215-084254/" data-title="基础模型厂商也入场做Skydive" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="张小珺采访齐俊元的那个 podcast 还没听完，skydive 出来了，看起来，他们在训练的模型，基础模型厂商也并不放过呀" data-published="1797295374" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T08:42:54+08:00">08:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261215-084254/" target="_blank" rel="noopener noreferrer nofollow">基础模型厂商也入场做Skydive</a></h2>
         <p class="item-summary">张小珺采访齐俊元的那个 podcast 还没听完，skydive 出来了，看起来，他们在训练的模型，基础模型厂商也并不放过呀</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261215-080143/" data-title="无键盘超薄电脑的未来设想" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="有了 Skydive 这样的能力，应该多出一些长成平板这样的超轻超薄的电脑了吧？笔记本电脑不需要硬配上键盘和鼠标了。" data-published="1797292903" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T08:01:43+08:00">08:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261215-080143/" target="_blank" rel="noopener noreferrer nofollow">无键盘超薄电脑的未来设想</a></h2>
         <p class="item-summary">有了 Skydive 这样的能力，应该多出一些长成平板这样的超轻超薄的电脑了吧？笔记本电脑不需要硬配上键盘和鼠标了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/notes/sp-note-20261215-074235/" data-title="电脑操作个人代理重大突破" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="进一步被震惊到了，这下 computer use、personal agent 都有巨大突破了：https://www.youtube.com/watch?v=suIHOhNhgao" data-published="1797291755" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T07:42:35+08:00">07:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/notes/sp-note-20261215-074235/" target="_blank" rel="noopener noreferrer nofollow">电脑操作个人代理重大突破</a></h2>
         <p class="item-summary">进一步被震惊到了，这下 computer use、personal agent 都有巨大突破了：https://www.youtube.com/watch?v=suIHOhNhgao</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/duolingo-ai-strategy-2023-2026/" data-title="Duolingo AI 战略效果调研（2023—2026）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="基于 2023 至 2026 年第三季度财报、高管访谈、产品实验与社区反馈，分析 Duolingo 的 AI 战略成效、Max 停售与 2026 年增长转向。" data-published="1797264000" data-date="2026-12-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-12-15T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/duolingo-ai-strategy-2023-2026/" target="_blank" rel="noopener noreferrer nofollow">Duolingo AI 战略效果调研（2023—2026）</a></h2>
         <p class="item-summary">基于 2023 至 2026 年第三季度财报、高管访谈、产品实验与社区反馈，分析 Duolingo 的 AI 战略成效、Max 停售与 2026 年增长转向。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

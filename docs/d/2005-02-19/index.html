@@ -7,9 +7,9 @@
 <title>2005年2月19日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年2月19日 周六</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年2月19日 周六</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%80%E4%B8%AA%E8%99%9A%E6%8B%9F%E4%B8%BB%E6%9C%BA%E7%AB%99%E7%82%B9%E6%9F%A5%E8%AF%A2%E5%B7%A5%E5%85%B7/" data-title="一个虚拟主机站点查询工具" data-source="张智勇" data-category="资讯" data-summary="\u3000gxgldomain是一个虚拟主机站点查询工具，他的功能是查询一个网站所在服务器的IP和地理位置，以及所有寄存在这台服务器上的网站的网址。\ngxgldomain是个绿色软件，无需安装即可运行；软件使用很简单，在“输域名”后面的输入框里输入要查询的域名，例如buyren.net（笔者办的一个网上购物论坛），然后点击“&gt;”型按钮，即可知道服务器的IP；点击放大镜按钮，即可知道该服务器的地理位置；点击“域名数量”按钮，即可知道有多少网站寄存在该服务器上，以及这些网站的网址。\n" data-published="1108758026" data-date="2005-02-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-19T04:20:26+08:00">04:20</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%80%E4%B8%AA%E8%99%9A%E6%8B%9F%E4%B8%BB%E6%9C%BA%E7%AB%99%E7%82%B9%E6%9F%A5%E8%AF%A2%E5%B7%A5%E5%85%B7/" target="_blank" rel="noopener noreferrer nofollow">一个虚拟主机站点查询工具</a></h2>
         <p class="item-summary">\u3000gxgldomain是一个虚拟主机站点查询工具，他的功能是查询一个网站所在服务器的IP和地理位置，以及所有寄存在这台服务器上的网站的网址。\ngxgldomain是个绿色软件，无需安装即可运行；软件使用很简单，在“输域名”后面的输入框里输入要查询的域名，例如buyren.net（笔者办的一个网上购物论坛），然后点击“&gt;”型按钮，即可知道服务器的IP；点击放大镜按钮，即可知道该服务器的地理位置；点击“域名数量”按钮，即可知道有多少网站寄存在该服务器上，以及这些网站的网址。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-757/" data-title="推荐Hiweed-Debian GNU/Linux" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天下载回来试了试，感觉相当不错。如果有想用Linux，又懒得做前期复杂配置的，不妨可以用它试试。Hiweed-Debian GNU/Linux 做到了他们网站上声明的那句：免去新手的痛苦，节省老手的时间。" data-published="1108742400" data-date="2005-02-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-19T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-757/" target="_blank" rel="noopener noreferrer nofollow">推荐Hiweed-Debian GNU/Linux</a></h2>
         <p class="item-summary">昨天下载回来试了试，感觉相当不错。如果有想用Linux，又懒得做前期复杂配置的，不妨可以用它试试。Hiweed-Debian GNU/Linux 做到了他们网站上声明的那句：免去新手的痛苦，节省老手的时间。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

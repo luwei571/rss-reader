@@ -7,9 +7,9 @@
 <title>2024年3月18日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年3月18日 周一</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年3月18日 周一</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/skool/" data-title="Skool" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="朋友推荐我看看 https://www.skool.com/——又一个内容创作者工具。 算是个功能比较简洁的产品，功能有： Community Classroom Calendar Leaderboard 面向创作者收费，99 美金/月。 我的第一感觉是，很可能不容易找到突破口——这些能力，通过 YouTube、..." data-published="1710766740" data-date="2024-03-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-03-18T20:59:00+08:00">20:59</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/skool/" target="_blank" rel="noopener noreferrer nofollow">Skool</a></h2>
         <p class="item-summary">朋友推荐我看看 https://www.skool.com/——又一个内容创作者工具。 算是个功能比较简洁的产品，功能有： Community Classroom Calendar Leaderboard 面向创作者收费，99 美金/月。 我的第一感觉是，很可能不容易找到突破口——这些能力，通过 YouTube、...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-723/" data-title="创业笔记 723：知识星球产品的 SEO" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Problem 当前知识星球里有很多优质内容，但因为是私域付费内容，搜索引擎被挡在外，知识星球也得不到来自搜索引擎的流量。 希望能够通过合适的方式生成公开内容，并提交给搜索引擎 提高来自搜索引擎的访问 提高来自搜索引擎的付费 希望避免的问题" data-published="1710730111" data-date="2024-03-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-03-18T10:48:31+08:00">10:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-723/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 723：知识星球产品的 SEO</a></h2>
         <p class="item-summary">Problem 当前知识星球里有很多优质内容，但因为是私域付费内容，搜索引擎被挡在外，知识星球也得不到来自搜索引擎的流量。 希望能够通过合适的方式生成公开内容，并提交给搜索引擎 提高来自搜索引擎的访问 提高来自搜索引擎的付费 希望避免的问题</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

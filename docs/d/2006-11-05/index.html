@@ -7,9 +7,9 @@
 <title>2006年11月5日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2006年11月5日 周日</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2006年11月5日 周日</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2198/" data-title="几个不错的web工具" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="查询web服务器程序、uptime、历史IP等等：http://www.netcraft.com/ 查询域名相关信息的最佳工具：http://www.domaintools.com/ 域名、IP等相关信息查询工具：http://www.webhosting.info/ web页面缓存：http://www.arc..." data-published="1162656000" data-date="2006-11-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-11-05T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2198/" target="_blank" rel="noopener noreferrer nofollow">几个不错的web工具</a></h2>
         <p class="item-summary">查询web服务器程序、uptime、历史IP等等：http://www.netcraft.com/ 查询域名相关信息的最佳工具：http://www.domaintools.com/ 域名、IP等相关信息查询工具：http://www.webhosting.info/ web页面缓存：http://www.arc...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2200/" data-title="如家快捷酒店的经营细节" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="如家快捷酒店在北京时间2006年10月26日晚21时在美国纳斯达克成功登陆，融资超过1亿美元。只用4年的时间就将一个品牌做到行业老大，如家的成功无疑令人瞩目，各种分析也相当多。我就跟大家分享一下手里的几份表格，从管理细节看看吧 :) 1、看看这份《暗访报告》，酒店设计暗访制度，并且有详细的检查项目和情景设计，比如..." data-published="1162656000" data-date="2006-11-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-11-05T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2200/" target="_blank" rel="noopener noreferrer nofollow">如家快捷酒店的经营细节</a></h2>
         <p class="item-summary">如家快捷酒店在北京时间2006年10月26日晚21时在美国纳斯达克成功登陆，融资超过1亿美元。只用4年的时间就将一个品牌做到行业老大，如家的成功无疑令人瞩目，各种分析也相当多。我就跟大家分享一下手里的几份表格，从管理细节看看吧 :) 1、看看这份《暗访报告》，酒店设计暗访制度，并且有详细的检查项目和情景设计，比如...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2199/" data-title="有时候绕大弯是一种大智慧" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="昨天包子（此包子非彼包子）过来，跟黄鑫一块喝酒的时候谈到“第一桶金”的问题，包子认为，这桶金，合法与否并不重要，并列举了一些企业家作为案例。所以他觉得，在做生意的时候，类似回扣这样的事，在有利的情况下，当然要做。 正好前些时候，我就这个问题请教过汪总（一家具有涉密印刷资质，可以印制各种票证的印务公司），汪总说：有..." data-published="1162656000" data-date="2006-11-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2006-11-05T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2199/" target="_blank" rel="noopener noreferrer nofollow">有时候绕大弯是一种大智慧</a></h2>
         <p class="item-summary">昨天包子（此包子非彼包子）过来，跟黄鑫一块喝酒的时候谈到“第一桶金”的问题，包子认为，这桶金，合法与否并不重要，并列举了一些企业家作为案例。所以他觉得，在做生意的时候，类似回扣这样的事，在有利的情况下，当然要做。 正好前些时候，我就这个问题请教过汪总（一家具有涉密印刷资质，可以印制各种票证的印务公司），汪总说：有...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

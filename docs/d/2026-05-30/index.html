@@ -7,9 +7,9 @@
 <title>2026年5月30日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年5月30日 周六</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年5月30日 周六</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:53</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.tortorse.com/archives/wet-market-weekend-observation/" data-title="菜场到底是靠谁活下来的" data-source="愆伏" data-category="资讯" data-summary="周末孩子去上补习班，我正好在附近等他，就顺路去菜场买了一趟菜。" data-published="1780111428" data-date="2026-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-30T11:23:48+08:00">11:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/wet-market-weekend-observation/" target="_blank" rel="noopener noreferrer nofollow">菜场到底是靠谁活下来的</a></h2>
         <p class="item-summary">周末孩子去上补习班，我正好在附近等他，就顺路去菜场买了一趟菜。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.renhuali.cn/journals/12" data-title="分享一个中文小黑怪诞正文配图生成 Skill" data-source="华立博客" data-category="资讯" data-summary="本文分享了一个名为“ian-xiaohei-illustrations”的 Skill，旨在让 AI 根据中文文章的关键认知动作生成“小黑”怪诞风格配图。文章提供了 GitHub 仓库地址，详细介绍了在本地克隆仓库、将其复制到 Codex 的 skills 目录的安装步骤。安装完成后，用户可通过简单指令让 AI 为文章自动设计并生成 5 张风格独特的怪诞正文配图，提升文章视觉表达与内容契合度。" data-published="1780103880" data-date="2026-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-30T09:18:00+08:00">09:18</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/12" target="_blank" rel="noopener noreferrer nofollow">分享一个中文小黑怪诞正文配图生成 Skill</a></h2>
         <p class="item-summary">本文分享了一个名为“ian-xiaohei-illustrations”的 Skill，旨在让 AI 根据中文文章的关键认知动作生成“小黑”怪诞风格配图。文章提供了 GitHub 仓库地址，详细介绍了在本地克隆仓库、将其复制到 Codex 的 skills 目录的安装步骤。安装完成后，用户可通过简单指令让 AI 为文章自动设计并生成 5 张风格独特的怪诞正文配图，提升文章视觉表达与内容契合度。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/i-finally-made-my-bookshelf/" data-title="一个人做产品：我终于把那个产品做出来了" data-source="愆伏" data-category="资讯" data-summary="我之前写过一篇 《一个人做产品：提出想法》 ，里面说到一个很具体的问题：我买书买重了。" data-published="1780103050" data-date="2026-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-30T09:04:10+08:00">09:04</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/i-finally-made-my-bookshelf/" target="_blank" rel="noopener noreferrer nofollow">一个人做产品：我终于把那个产品做出来了</a></h2>
         <p class="item-summary">我之前写过一篇 《一个人做产品：提出想法》 ，里面说到一个很具体的问题：我买书买重了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

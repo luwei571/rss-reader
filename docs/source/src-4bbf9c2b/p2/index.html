@@ -7,9 +7,9 @@
 <title>第 2 页 · 愆伏 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>愆伏</h1>
-      <p class="content-sub">共 50 条 · 分类：资讯 · 第 2 / 3 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">愆伏</h1>
+      <p class="content-sub" id="page-sub">共 50 条 · 分类：资讯 · 第 2 / 3 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.tortorse.com/archives/everything-seemed-arranged-2004/" data-title="2004，一切都像是安排好了" data-source="愆伏" data-category="资讯" data-summary="黄昏里，一个年轻人站在已经关门的电脑培训中心门前" data-published="1789785752" data-date="2026-09-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-19T10:42:32+08:00">2026-09-19 10:42</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/everything-seemed-arranged-2004/" target="_blank" rel="noopener noreferrer nofollow">2004，一切都像是安排好了</a></h2>
         <p class="item-summary">黄昏里，一个年轻人站在已经关门的电脑培训中心门前</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/after-the-school-gate-closed-2003/" data-title="2003，校门关上以后" data-source="愆伏" data-category="资讯" data-summary="傍晚的校园里，学生从校门旁走过，宿舍窗口亮着电脑的光" data-published="1789303584" data-date="2026-09-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-13T20:46:24+08:00">2026-09-13 20:46</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/after-the-school-gate-closed-2003/" target="_blank" rel="noopener noreferrer nofollow">2003，校门关上以后</a></h2>
         <p class="item-summary">傍晚的校园里，学生从校门旁走过，宿舍窗口亮着电脑的光</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/dorm-room-ethernet-2002/" data-title="2002，宿舍里的网线" data-source="愆伏" data-category="资讯" data-summary="夏夜里，学生坐三蹦子去校外网吧" data-published="1789103602" data-date="2026-09-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-11T13:13:22+08:00">2026-09-11 13:13</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/dorm-room-ethernet-2002/" target="_blank" rel="noopener noreferrer nofollow">2002，宿舍里的网线</a></h2>
         <p class="item-summary">夏夜里，学生坐三蹦子去校外网吧</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/computer-came-home-2001/" data-title="2001，电脑进了家门" data-source="愆伏" data-category="资讯" data-summary="2001年的房间里，年轻人坐在电脑前" data-published="1788584636" data-date="2026-09-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-05T13:03:56+08:00">2026-09-05 13:03</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/computer-came-home-2001/" target="_blank" rel="noopener noreferrer nofollow">2001，电脑进了家门</a></h2>
         <p class="item-summary">2001年的房间里，年轻人坐在电脑前</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/old-daily-life-at-the-turn-of-the-century-2000/" data-title="2000，跨世纪的旧日常" data-source="愆伏" data-category="资讯" data-summary="校园公用电话旁，带着BP机的学生拿着电话卡" data-published="1788483462" data-date="2026-09-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-04T08:57:42+08:00">2026-09-04 08:57</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/old-daily-life-at-the-turn-of-the-century-2000/" target="_blank" rel="noopener noreferrer nofollow">2000，跨世纪的旧日常</a></h2>
         <p class="item-summary">校园公用电话旁，带着BP机的学生拿着电话卡</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/internet-outside-the-school-gate-1999/" data-title="1999，互联网到了校门外" data-source="愆伏" data-category="资讯" data-summary="冬日清晨，校门外的早点摊与游戏室" data-published="1788225212" data-date="2026-09-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-01T09:13:32+08:00">2026-09-01 09:13</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/internet-outside-the-school-gate-1999/" target="_blank" rel="noopener noreferrer nofollow">1999，互联网到了校门外</a></h2>
         <p class="item-summary">冬日清晨，校门外的早点摊与游戏室</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/zhejiang-university-1947-grandfather/" data-title="在浙大的走廊里，我看见了1947年的爷爷" data-source="愆伏" data-category="资讯" data-summary="浙江大学老校区求是碑" data-published="1787578740" data-date="2026-08-24" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-24T21:39:00+08:00">2026-08-24 21:39</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/zhejiang-university-1947-grandfather/" target="_blank" rel="noopener noreferrer nofollow">在浙大的走廊里，我看见了1947年的爷爷</a></h2>
         <p class="item-summary">浙江大学老校区求是碑</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/chatgpt-seventy-kilometers/" data-title="我和 ChatGPT 聊了七十公里" data-source="愆伏" data-category="资讯" data-summary="蓝天下的高速公路" data-published="1787448656" data-date="2026-08-23" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-23T09:30:56+08:00">2026-08-23 09:30</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/chatgpt-seventy-kilometers/" target="_blank" rel="noopener noreferrer nofollow">我和 ChatGPT 聊了七十公里</a></h2>
         <p class="item-summary">蓝天下的高速公路</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/the-world-outside-the-arcade-1998/" data-title="1998，游戏厅外的世界" data-source="愆伏" data-category="资讯" data-summary="九十年代的年轻人围坐在电视前玩格斗游戏" data-published="1786764544" data-date="2026-08-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-15T11:29:04+08:00">2026-08-15 11:29</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/the-world-outside-the-arcade-1998/" target="_blank" rel="noopener noreferrer nofollow">1998，游戏厅外的世界</a></h2>
         <p class="item-summary">九十年代的年轻人围坐在电视前玩格斗游戏</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/first-step-into-the-internet/" data-title="第一次走进互联网" data-source="愆伏" data-category="资讯" data-summary="上一篇的故事，停在那个没有从学校 286 屏幕里跑出来的马里奥上。" data-published="1786717003" data-date="2026-08-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-14T22:16:43+08:00">2026-08-14 22:16</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/first-step-into-the-internet/" target="_blank" rel="noopener noreferrer nofollow">第一次走进互联网</a></h2>
         <p class="item-summary">上一篇的故事，停在那个没有从学校 286 屏幕里跑出来的马里奥上。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/internet-before-it-came-to-me/" data-title="互联网来到我身边以前" data-source="愆伏" data-category="资讯" data-summary="九十年代的电脑、游戏机和游戏杂志" data-published="1786453835" data-date="2026-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-08-11T21:10:35+08:00">2026-08-11 21:10</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/internet-before-it-came-to-me/" target="_blank" rel="noopener noreferrer nofollow">互联网来到我身边以前</a></h2>
         <p class="item-summary">九十年代的电脑、游戏机和游戏杂志</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/hong-kong-taiwan-travel-impressions/" data-title="香港和台湾给我的两种感觉" data-source="愆伏" data-category="资讯" data-summary="今天听机核的节目，里面聊出差，也聊到了香港和台湾。" data-published="1782394370" data-date="2026-06-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-06-25T21:32:50+08:00">2026-06-25 21:32</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/hong-kong-taiwan-travel-impressions/" target="_blank" rel="noopener noreferrer nofollow">香港和台湾给我的两种感觉</a></h2>
         <p class="item-summary">今天听机核的节目，里面聊出差，也聊到了香港和台湾。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/leave-professional-work-to-professionals/" data-title="专业的事，还是让专业的人做吧" data-source="愆伏" data-category="资讯" data-summary="最近家里有两件小事，让我又一次意识到，我对自己的动手能力可能一直有点误会。" data-published="1781190603" data-date="2026-06-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-06-11T23:10:03+08:00">2026-06-11 23:10</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/leave-professional-work-to-professionals/" target="_blank" rel="noopener noreferrer nofollow">专业的事，还是让专业的人做吧</a></h2>
         <p class="item-summary">最近家里有两件小事，让我又一次意识到，我对自己的动手能力可能一直有点误会。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/tao-zhe-soul-power-ii-nanjing-concert/" data-title="第一次去看陶喆演唱会" data-source="愆伏" data-category="资讯" data-summary="2024 年 7 月，我终于去看了一场陶喆演唱会。" data-published="1781014452" data-date="2026-06-09" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-06-09T22:14:12+08:00">2026-06-09 22:14</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/tao-zhe-soul-power-ii-nanjing-concert/" target="_blank" rel="noopener noreferrer nofollow">第一次去看陶喆演唱会</a></h2>
         <p class="item-summary">2024 年 7 月，我终于去看了一场陶喆演唱会。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/vxna-rss-cloudflare-codex-debugging/" data-title="Codex 治好了我的博客不能被 VXNA 抓取的毛病" data-source="愆伏" data-category="资讯" data-summary="今年 3 月，我发现一件怪事：我的博客明明更新了，但 V2EX 的 VXNA 里一直没有新文章。" data-published="1780232215" data-date="2026-05-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-31T20:56:55+08:00">2026-05-31 20:56</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/vxna-rss-cloudflare-codex-debugging/" target="_blank" rel="noopener noreferrer nofollow">Codex 治好了我的博客不能被 VXNA 抓取的毛病</a></h2>
         <p class="item-summary">今年 3 月，我发现一件怪事：我的博客明明更新了，但 V2EX 的 VXNA 里一直没有新文章。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/wet-market-weekend-observation/" data-title="菜场到底是靠谁活下来的" data-source="愆伏" data-category="资讯" data-summary="周末孩子去上补习班，我正好在附近等他，就顺路去菜场买了一趟菜。" data-published="1780111428" data-date="2026-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-30T11:23:48+08:00">2026-05-30 11:23</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/wet-market-weekend-observation/" target="_blank" rel="noopener noreferrer nofollow">菜场到底是靠谁活下来的</a></h2>
         <p class="item-summary">周末孩子去上补习班，我正好在附近等他，就顺路去菜场买了一趟菜。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/i-finally-made-my-bookshelf/" data-title="一个人做产品：我终于把那个产品做出来了" data-source="愆伏" data-category="资讯" data-summary="我之前写过一篇 《一个人做产品：提出想法》 ，里面说到一个很具体的问题：我买书买重了。" data-published="1780103050" data-date="2026-05-30" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-30T09:04:10+08:00">2026-05-30 09:04</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/i-finally-made-my-bookshelf/" target="_blank" rel="noopener noreferrer nofollow">一个人做产品：我终于把那个产品做出来了</a></h2>
         <p class="item-summary">我之前写过一篇 《一个人做产品：提出想法》 ，里面说到一个很具体的问题：我买书买重了。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/bottle-cap-qr-lottery/" data-title="中奖到底藏在瓶盖里，还是藏在扫码那一下" data-source="愆伏" data-category="资讯" data-summary="最近喝可乐时，我又看到瓶盖里面那个扫码抽奖的二维码。" data-published="1780066385" data-date="2026-05-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-29T22:53:05+08:00">2026-05-29 22:53</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/bottle-cap-qr-lottery/" target="_blank" rel="noopener noreferrer nofollow">中奖到底藏在瓶盖里，还是藏在扫码那一下</a></h2>
         <p class="item-summary">最近喝可乐时，我又看到瓶盖里面那个扫码抽奖的二维码。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/control-ai-01/" data-title="你以为你在用 AI，其实你在被它带着走" data-source="愆伏" data-category="资讯" data-summary="最近三个月，我在产研团队内部推广 AI 的使用。越往前推我越觉得，主观上的判断与思辨，比使用哪个具体的 Skill 更重要，也比提示词应该怎么写更重要。很多人表面上是在用 AI，实际上总是被 AI 牵着鼻子走。" data-published="1774627129" data-date="2026-03-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-03-27T23:58:49+08:00">2026-03-27 23:58</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/control-ai-01/" target="_blank" rel="noopener noreferrer nofollow">你以为你在用 AI，其实你在被它带着走</a></h2>
         <p class="item-summary">最近三个月，我在产研团队内部推广 AI 的使用。越往前推我越觉得，主观上的判断与思辨，比使用哪个具体的 Skill 更重要，也比提示词应该怎么写更重要。很多人表面上是在用 AI，实际上总是被 AI 牵着鼻子走。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://www.tortorse.com/archives/city-has-not-shrunk-from-a-rushing-view/" data-title="城市没有变小，只是我们与它之间，多了一层赶路的视角" data-source="愆伏" data-category="资讯" data-summary="今天早晨七点多，我开车经过黄埔路。" data-published="1773329436" data-date="2026-03-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-03-12T23:30:36+08:00">2026-03-12 23:30</time>
         </div>
         <h2 class="item-title"><a href="https://www.tortorse.com/archives/city-has-not-shrunk-from-a-rushing-view/" target="_blank" rel="noopener noreferrer nofollow">城市没有变小，只是我们与它之间，多了一层赶路的视角</a></h2>
         <p class="item-summary">今天早晨七点多，我开车经过黄埔路。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

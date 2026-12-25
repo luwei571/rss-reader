@@ -7,9 +7,9 @@
 <title>2023年12月31日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2023年12月31日 周日</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2023年12月31日 周日</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-700/" data-title="创业笔记 700：2023 年读过的书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="1 月阅读清单 中文书籍 定西孤儿院纪事 by 杨显惠 01.19 甘南记事 by 杨显惠 01.21 绝对权力 by 周梅森 01.21 提问 by 杨澜 01.24 英文书籍 Lee Kuan Yew: Hard Truths To K" data-published="1704006176" data-date="2023-12-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-12-31T15:02:56+08:00">15:02</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-700/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 700：2023 年读过的书</a></h2>
         <p class="item-summary">1 月阅读清单 中文书籍 定西孤儿院纪事 by 杨显惠 01.19 甘南记事 by 杨显惠 01.21 绝对权力 by 周梅森 01.21 提问 by 杨澜 01.24 英文书籍 Lee Kuan Yew: Hard Truths To K</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/my-2023-start-over/" data-title="我的 2023：从头再来" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="2023 年，我的计划在 2023 年的目标。 我当时说的： 考虑做少一点，做慢一点，离心心念念的业务远一点，带着距离感，放松一点思考和执行。 工作上，为公司带来一个有价值的产品或者业务创新。 学习上，做到能流畅地听、说英文。 年底一看，发现一样都没做到。 先说第一点：减法。 几年疫情强管控时期，我是略带些颓废躺..." data-published="1704004596" data-date="2023-12-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-12-31T14:36:36+08:00">14:36</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/my-2023-start-over/" target="_blank" rel="noopener noreferrer nofollow">我的 2023：从头再来</a></h2>
         <p class="item-summary">2023 年，我的计划在 2023 年的目标。 我当时说的： 考虑做少一点，做慢一点，离心心念念的业务远一点，带着距离感，放松一点思考和执行。 工作上，为公司带来一个有价值的产品或者业务创新。 学习上，做到能流畅地听、说英文。 年底一看，发现一样都没做到。 先说第一点：减法。 几年疫情强管控时期，我是略带些颓废躺...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-699/" data-title="创业笔记 699：总结 2023" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这个账号此前销号，后来重建了，有看到的好朋友，求帮我转一转。好歹多加回些朋友，未来做海外项目，有个说话的地方。 趁着年底，辞旧迎新，在 Twitter/X 上发个自我介绍 &amp; 2023 总结。 介绍 wulujia，创业中，项目知识星球。曾" data-published="1704003621" data-date="2023-12-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-12-31T14:20:21+08:00">14:20</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-699/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 699：总结 2023</a></h2>
         <p class="item-summary">这个账号此前销号，后来重建了，有看到的好朋友，求帮我转一转。好歹多加回些朋友，未来做海外项目，有个说话的地方。 趁着年底，辞旧迎新，在 Twitter/X 上发个自我介绍 &amp; 2023 总结。 介绍 wulujia，创业中，项目知识星球。曾</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2023-12-reading/" data-title="2023 年 12 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="战略历程 基辛格论中国 海边的房子 爱上跑步的 13周 什么是战略 曾彦修访谈录 一日三秋 希区柯克：失踪的女人 太白金星有点烦 星巴克，一切与咖啡无关 好书推荐：" data-published="1703952000" data-date="2023-12-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-12-31T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2023-12-reading/" target="_blank" rel="noopener noreferrer nofollow">2023 年 12 月阅读</a></h2>
         <p class="item-summary">战略历程 基辛格论中国 海边的房子 爱上跑步的 13周 什么是战略 曾彦修访谈录 一日三秋 希区柯克：失踪的女人 太白金星有点烦 星巴克，一切与咖啡无关 好书推荐：</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

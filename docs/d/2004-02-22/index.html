@@ -7,9 +7,9 @@
 <title>2004年2月22日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,61 +91,117 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年2月22日 周日</h1>
-      <p class="content-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年2月22日 周日</h1>
+      <p class="content-sub" id="page-sub">共 5 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%AD%89%E7%BA%A7%E8%80%83%E8%AF%95%E4%B8%89%E7%BA%A7%E7%BD%91%E7%BB%9C%E8%B5%84%E6%96%99%E5%A4%A7%E5%85%A8%E5%A2%9E%E5%8A%A0%E6%96%B0%E5%86%85%E5%AE%B9/" data-title="计算机等级考试三级网络资料大全增加新内容" data-source="张智勇" data-category="资讯" data-summary="增加了我的两篇关于计算机等级考试的文章，包括：\n通过计算机等级考试只需要三本书；\n通过计算机等级考试三级网络的经验；\n另外转载了一篇《30天突破计算机三级》\n" data-published="1077446400" data-date="2004-02-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-22T18:40:00+08:00">18:40</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%AD%89%E7%BA%A7%E8%80%83%E8%AF%95%E4%B8%89%E7%BA%A7%E7%BD%91%E7%BB%9C%E8%B5%84%E6%96%99%E5%A4%A7%E5%85%A8%E5%A2%9E%E5%8A%A0%E6%96%B0%E5%86%85%E5%AE%B9/" target="_blank" rel="noopener noreferrer nofollow">计算机等级考试三级网络资料大全增加新内容</a></h2>
         <p class="item-summary">增加了我的两篇关于计算机等级考试的文章，包括：\n通过计算机等级考试只需要三本书；\n通过计算机等级考试三级网络的经验；\n另外转载了一篇《30天突破计算机三级》\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/top100%E7%9B%88%E5%88%A9%E6%A8%A1%E5%BC%8F%E4%B9%8B%E4%B8%89%E5%A4%A7%E9%97%A8%E6%88%B7/" data-title="TOP100盈利模式之三大门户" data-source="张智勇" data-category="资讯" data-summary="新浪\n1、广告\n2、短信\n3、商城\n4、搜索排名\n5、交友\n6、邮箱+新浪家园\n7、合作出版\n8、同学录\n网易\n1、网络游戏\n2、广告\n3、短信\n4、商城\n5、搜索排名\n6、交友+同城约会\n7、邮箱+个人主页+域名+虚拟主机\n" data-published="1077418446" data-date="2004-02-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-22T10:54:06+08:00">10:54</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/top100%E7%9B%88%E5%88%A9%E6%A8%A1%E5%BC%8F%E4%B9%8B%E4%B8%89%E5%A4%A7%E9%97%A8%E6%88%B7/" target="_blank" rel="noopener noreferrer nofollow">TOP100盈利模式之三大门户</a></h2>
         <p class="item-summary">新浪\n1、广告\n2、短信\n3、商城\n4、搜索排名\n5、交友\n6、邮箱+新浪家园\n7、合作出版\n8、同学录\n网易\n1、网络游戏\n2、广告\n3、短信\n4、商城\n5、搜索排名\n6、交友+同城约会\n7、邮箱+个人主页+域名+虚拟主机\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%85%B5%E9%A9%AC%E6%9C%AA%E5%8A%A8%E3%80%81%E7%AD%96%E5%88%92%E5%85%88%E8%A1%8C/" data-title="兵马未动、策划先行" data-source="张智勇" data-category="资讯" data-summary="\u3000前天晚上和馒头谈“考研参考书专卖店”（呵呵，商业机密）的后台程序设计，昨天晚上和zhanghe谈“中国IT认证咨询站”的界面设计，都不太愉快。\n馒头的意思是说要先写个规划书，否则他没法领会我的意图，或者领会到的和我想要表达的南辕北辙；那天我觉得他小题大做，有点不以为然，结果第二天晚上就遭了报应——当然，“报应”这个词，用在这里也许不太适合。\n" data-published="1077407708" data-date="2004-02-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-22T07:55:08+08:00">07:55</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%85%B5%E9%A9%AC%E6%9C%AA%E5%8A%A8%E3%80%81%E7%AD%96%E5%88%92%E5%85%88%E8%A1%8C/" target="_blank" rel="noopener noreferrer nofollow">兵马未动、策划先行</a></h2>
         <p class="item-summary">\u3000前天晚上和馒头谈“考研参考书专卖店”（呵呵，商业机密）的后台程序设计，昨天晚上和zhanghe谈“中国IT认证咨询站”的界面设计，都不太愉快。\n馒头的意思是说要先写个规划书，否则他没法领会我的意图，或者领会到的和我想要表达的南辕北辙；那天我觉得他小题大做，有点不以为然，结果第二天晚上就遭了报应——当然，“报应”这个词，用在这里也许不太适合。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%BB%A5%E5%89%8D%E6%95%B4%E7%90%86%E7%9A%84%E4%B8%80%E4%BA%9B%E8%B5%84%E6%96%99/" data-title="以前整理的一些资料" data-source="张智勇" data-category="资讯" data-summary="一篇很好的介绍网页表格设计的文章\nhttp://ddup.net/other/table.htm\n可以从你的手机里扣钱的公司（请配合站长写的两篇关于取消梦网服务的文章来读）\nhttp://ddup.net/other/mobile.htm\n网页代码加密\nhttp://ddup.net/other/jiami.htm\n网页代码解密\nhttp://ddup.net/other/jiemi.htm\n玩转WIN\u00a0XP\u00a0服务\nhttp://ddup.net/other/xps.htm\n社会学考研情况分析\nhttp://ddup.net/other/soc/soc_ky.htm\n给朋友做的哄MM的两个页面\nhttp://ddup.net/other/dhl/index.htm\nhttp://ddup.net/other/dhl/index.html\n" data-published="1077397803" data-date="2004-02-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-22T05:10:03+08:00">05:10</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%BB%A5%E5%89%8D%E6%95%B4%E7%90%86%E7%9A%84%E4%B8%80%E4%BA%9B%E8%B5%84%E6%96%99/" target="_blank" rel="noopener noreferrer nofollow">以前整理的一些资料</a></h2>
         <p class="item-summary">一篇很好的介绍网页表格设计的文章\nhttp://ddup.net/other/table.htm\n可以从你的手机里扣钱的公司（请配合站长写的两篇关于取消梦网服务的文章来读）\nhttp://ddup.net/other/mobile.htm\n网页代码加密\nhttp://ddup.net/other/jiami.htm\n网页代码解密\nhttp://ddup.net/other/jiemi.htm\n玩转WIN\u00a0XP\u00a0服务\nhttp://ddup.net/other/xps.htm\n社会学考研情况分析\nhttp://ddup.net/other/soc/soc_ky.htm\n给朋友做的哄MM的两个页面\nhttp://ddup.net/other/dhl/index.htm\nhttp://ddup.net/other/dhl/index.html\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E5%8A%A0%E6%B2%B9%E7%AB%99%E5%88%9D%E6%AD%A5%E6%94%B9%E7%89%88%E5%AE%8C%E6%88%90/" data-title="电子商务加油站初步改版完成" data-source="张智勇" data-category="资讯" data-summary="\u3000今天用了大半天的时间完成了电子商务加油站的初步改版工作——请直接通过http://www.echere.com/访问。\n电子商务加油站脱胎于本blog的“助理电子商务师考试资料大全”，主要是我收集整理的一些助理电子商务师考试试题，东西不多，但挺受欢迎的。\n" data-published="1077396868" data-date="2004-02-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-22T04:54:28+08:00">04:54</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E5%8A%A0%E6%B2%B9%E7%AB%99%E5%88%9D%E6%AD%A5%E6%94%B9%E7%89%88%E5%AE%8C%E6%88%90/" target="_blank" rel="noopener noreferrer nofollow">电子商务加油站初步改版完成</a></h2>
         <p class="item-summary">\u3000今天用了大半天的时间完成了电子商务加油站的初步改版工作——请直接通过http://www.echere.com/访问。\n电子商务加油站脱胎于本blog的“助理电子商务师考试资料大全”，主要是我收集整理的一些助理电子商务师考试试题，东西不多，但挺受欢迎的。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

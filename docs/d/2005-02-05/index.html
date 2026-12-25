@@ -7,9 +7,9 @@
 <title>2005年2月5日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2005年2月5日 周六</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2005年2月5日 周六</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E8%90%BD%E9%80%89%E9%9D%9E%E4%B8%BB%E6%B5%81100%E5%BC%BA/" data-title="落选非主流100强" data-source="张智勇" data-category="资讯" data-summary="\u3000我本来琢磨着这个非主流100强要流产呢，因为本来说是1月底选出的，结果到1月底，根本就没几个网站支持它这个活动，其实站长们都精明着呢，这个活动说白就是博客中国的做秀，他说自己给参选网站做宣传，其实就把88*31的logo放在首页一个100年都没人看到的地方（我的logo放了两天，一个流量都没带过来，倒是在博客中国写的文章每次都能带来几十个流量），却要求参选网站把博客中国的广告图放到醒目的地方，甚至要求弹出它的窗口（我看到后期绝大多数网站都取下了博客中国的广告），这笔账算得真精明\u00a0^.^\n" data-published="1107602139" data-date="2005-02-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-05T19:15:39+08:00">19:15</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%90%BD%E9%80%89%E9%9D%9E%E4%B8%BB%E6%B5%81100%E5%BC%BA/" target="_blank" rel="noopener noreferrer nofollow">落选非主流100强</a></h2>
         <p class="item-summary">\u3000我本来琢磨着这个非主流100强要流产呢，因为本来说是1月底选出的，结果到1月底，根本就没几个网站支持它这个活动，其实站长们都精明着呢，这个活动说白就是博客中国的做秀，他说自己给参选网站做宣传，其实就把88*31的logo放在首页一个100年都没人看到的地方（我的logo放了两天，一个流量都没带过来，倒是在博客中国写的文章每次都能带来几十个流量），却要求参选网站把博客中国的广告图放到醒目的地方，甚至要求弹出它的窗口（我看到后期绝大多数网站都取下了博客中国的广告），这笔账算得真精明\u00a0^.^\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%AF%B98848%E4%BA%8B%E4%BB%B6%EF%BC%8C%E8%A1%A8%E8%BE%BE%E4%B8%80%E4%B8%8B%E6%88%91%E7%9A%84%E7%AB%8B%E5%9C%BA/" data-title="对8848事件，表达一下我的立场" data-source="张智勇" data-category="资讯" data-summary="\u3000本来想专门写文的，zhanghe4说那没有意义，也就罢了；不过还是得在这里表达一下我的立场：我认为8848错了；至于百度，我认为是“正当防卫”，顶多是“防卫不当”。\n" data-published="1107567812" data-date="2005-02-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-05T09:43:32+08:00">09:43</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%AF%B98848%E4%BA%8B%E4%BB%B6%EF%BC%8C%E8%A1%A8%E8%BE%BE%E4%B8%80%E4%B8%8B%E6%88%91%E7%9A%84%E7%AB%8B%E5%9C%BA/" target="_blank" rel="noopener noreferrer nofollow">对8848事件，表达一下我的立场</a></h2>
         <p class="item-summary">\u3000本来想专门写文的，zhanghe4说那没有意义，也就罢了；不过还是得在这里表达一下我的立场：我认为8848错了；至于百度，我认为是“正当防卫”，顶多是“防卫不当”。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%85%BE%E8%AE%AF%E5%A4%AA%E4%B8%8D%E8%A6%81%E8%84%B8%E4%BA%86/" data-title="腾讯太不要脸了" data-source="张智勇" data-category="资讯" data-summary="\u3000尝试腾讯的网络杂志服务（尝试结果是：这是个垃圾！），交了1个Q币，竟然暗地里扣掉我6个Q币，真卑鄙！\n我发誓我绝没有购买过“QQHOME会员包月”这项服务，实际上从图中也可以看出来，以我的Q币数量，根本也购买不了该项服务（该项服务收费10元，我的余额是6元）。\n" data-published="1107566537" data-date="2005-02-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2005-02-05T09:22:17+08:00">09:22</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%85%BE%E8%AE%AF%E5%A4%AA%E4%B8%8D%E8%A6%81%E8%84%B8%E4%BA%86/" target="_blank" rel="noopener noreferrer nofollow">腾讯太不要脸了</a></h2>
         <p class="item-summary">\u3000尝试腾讯的网络杂志服务（尝试结果是：这是个垃圾！），交了1个Q币，竟然暗地里扣掉我6个Q币，真卑鄙！\n我发誓我绝没有购买过“QQHOME会员包月”这项服务，实际上从图中也可以看出来，以我的Q币数量，根本也购买不了该项服务（该项服务收费10元，我的余额是6元）。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

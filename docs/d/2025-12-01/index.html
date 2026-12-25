@@ -7,9 +7,9 @@
 <title>2025年12月1日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2025年12月1日 周一</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2025年12月1日 周一</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:48</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E7%BB%99%E5%B0%8F%E7%B1%B3%E9%9F%B3%E7%AE%B1%E6%B7%BB%E5%8A%A0%20AI%20%E5%BA%94%E7%AD%94%E5%8A%9F%E8%83%BD%EF%BC%8C%E5%8F%8A%E5%A6%82%E4%BD%95%E5%9C%A8%E5%91%BD%E4%BB%A4%E8%A1%8C%E8%8E%B7%E5%8F%96%E5%B0%8F%E7%B1%B3%20PassToken/" data-title="给小米音箱添加 AI 应答功能，及如何在命令行获取小米 PassToken" data-source="张智勇" data-category="资讯" data-summary="实际上不太建议尝试，属于一个极客思路，但不太好用。 本文主要是介绍在服务器获取 PassToken，这个目前全网找不到资料。 众所周知，但我完全无法理解的是：小米音响为什么一直没有 A 应答的功能，这么天然的场景。 而且，即使如此，他还好意思叫「AI 智能音箱」，我觉得应该叫「NOAI 智障音箱」。 还好网上有自行添加的方案，我尝试的是 MiGPT-Next 配置方法 直接参考官方，官方有的我就不说了； 官方没说，值得一提的是： 配置的电脑、服务器不需要和小爱音箱在同一个局域网。 但服务必须要一直运行才可以使用。 不一定必须是 ChatGPT，实际是随便什么符合 OpenAI 接口模型的都行，例如免费的 硅基流动 。 如何在服务器上获取小米 PassToken 容易遇到的问题是登录失败， 官方的方法是添加 PassToken 。如果是使用自己的电脑来配置，那很简单直接按照官方的方法就可以了，但问题是自己的电脑不一定一直开机，所以可能使用服务器或者 NAS 更好。 但如果用服务器，那么电脑获取的 PassToken 可能无法使用，还是会遇到登录失败的问题。而且，在服务器的命令行模式下，也没有办法获取服务器的 PassToken。 解决方法是在本机通过 SSH 动态代理，让浏览器走服务器 IP 再登录小米账号获取，具体如下： 做法是：在 本机上上执行 ssh -D 1080 youru…" data-published="1764571920" data-date="2025-12-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-12-01T14:52:00+08:00">14:52</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%BB%99%E5%B0%8F%E7%B1%B3%E9%9F%B3%E7%AE%B1%E6%B7%BB%E5%8A%A0%20AI%20%E5%BA%94%E7%AD%94%E5%8A%9F%E8%83%BD%EF%BC%8C%E5%8F%8A%E5%A6%82%E4%BD%95%E5%9C%A8%E5%91%BD%E4%BB%A4%E8%A1%8C%E8%8E%B7%E5%8F%96%E5%B0%8F%E7%B1%B3%20PassToken/" target="_blank" rel="noopener noreferrer nofollow">给小米音箱添加 AI 应答功能，及如何在命令行获取小米 PassToken</a></h2>
         <p class="item-summary">实际上不太建议尝试，属于一个极客思路，但不太好用。 本文主要是介绍在服务器获取 PassToken，这个目前全网找不到资料。 众所周知，但我完全无法理解的是：小米音响为什么一直没有 A 应答的功能，这么天然的场景。 而且，即使如此，他还好意思叫「AI 智能音箱」，我觉得应该叫「NOAI 智障音箱」。 还好网上有自行添加的方案，我尝试的是 MiGPT-Next 配置方法 直接参考官方，官方有的我就不说了； 官方没说，值得一提的是： 配置的电脑、服务器不需要和小爱音箱在同一个局域网。 但服务必须要一直运行才可以使用。 不一定必须是 ChatGPT，实际是随便什么符合 OpenAI 接口模型的都行，例如免费的 硅基流动 。 如何在服务器上获取小米 PassToken 容易遇到的问题是登录失败， 官方的方法是添加 PassToken 。如果是使用自己的电脑来配置，那很简单直接按照官方的方法就可以了，但问题是自己的电脑不一定一直开机，所以可能使用服务器或者 NAS 更好。 但如果用服务器，那么电脑获取的 PassToken 可能无法使用，还是会遇到登录失败的问题。而且，在服务器的命令行模式下，也没有办法获取服务器的 PassToken。 解决方法是在本机通过 SSH 动态代理，让浏览器走服务器 IP 再登录小米账号获取，具体如下： 做法是：在 本机上上执行 ssh -D 1080 youru…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://mianao.info/kicad-tool-recommend/" data-title="KiCad常用插件推荐" data-source="不吐不快" data-category="资讯" data-summary="前言在上篇我写了 盘点 EDA/PCB 常用软件现状，重点推荐了 KiCad 这款开源的 PCB 设计软件。现在我推荐一些比较好用的插件，因为使用时间还比较短，试用数量不多，后续有好用的我会持续更新。 重点推荐我修改的插件库安装链接：https://github.com/harry10086/kicad-repository 目前有四个插件：ViaStitching: Automatic" data-published="1764518400" data-date="2025-12-01" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">不吐不快</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2025-12-01T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://mianao.info/kicad-tool-recommend/" target="_blank" rel="noopener noreferrer nofollow">KiCad常用插件推荐</a></h2>
         <p class="item-summary">前言在上篇我写了 盘点 EDA/PCB 常用软件现状，重点推荐了 KiCad 这款开源的 PCB 设计软件。现在我推荐一些比较好用的插件，因为使用时间还比较短，试用数量不多，后续有好用的我会持续更新。 重点推荐我修改的插件库安装链接：https://github.com/harry10086/kicad-repository 目前有四个插件：ViaStitching: Automatic</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

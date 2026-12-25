@@ -7,9 +7,9 @@
 <title>2010年3月13日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,25 +91,57 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2010年3月13日 周六</h1>
-      <p class="content-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2010年3月13日 周六</h1>
+      <p class="content-sub" id="page-sub">共 1 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%8C%97%E4%BA%AC-%E5%9B%9B%E6%83%A0-%E6%8B%9B%E8%81%98%E7%BE%8E%E5%B7%A5%E4%B8%80%E4%BA%BA%EF%BC%8C%E6%9C%88%E8%96%AA4000-6000%E5%85%83/" data-title="北京-四惠 招聘美工一人，月薪4000-6000元" data-source="张智勇" data-category="资讯" data-summary="从四惠地铁站步行到公司，即使慢慢的走，也只需要5分钟；\n是一个服饰类B2C电子商务公司，对于美工来说，主要是两个方面的工作内容\n1、在shopex和ecshop上进行设计（前期使用shopex做到“快”，后期在ecshop上做出一些自己的特色），使网站看起来专业、可信，以及促进转化；\n2、设计制作促销广告，提高广告的转化率；\n" data-published="1268445759" data-date="2010-03-13" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2010-03-13T10:02:39+08:00">10:02</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%8C%97%E4%BA%AC-%E5%9B%9B%E6%83%A0-%E6%8B%9B%E8%81%98%E7%BE%8E%E5%B7%A5%E4%B8%80%E4%BA%BA%EF%BC%8C%E6%9C%88%E8%96%AA4000-6000%E5%85%83/" target="_blank" rel="noopener noreferrer nofollow">北京-四惠 招聘美工一人，月薪4000-6000元</a></h2>
         <p class="item-summary">从四惠地铁站步行到公司，即使慢慢的走，也只需要5分钟；\n是一个服饰类B2C电子商务公司，对于美工来说，主要是两个方面的工作内容\n1、在shopex和ecshop上进行设计（前期使用shopex做到“快”，后期在ecshop上做出一些自己的特色），使网站看起来专业、可信，以及促进转化；\n2、设计制作促销广告，提高广告的转化率；\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

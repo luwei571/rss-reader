@@ -7,9 +7,9 @@
 <title>第 57 页 · 张智勇 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>张智勇</h1>
-      <p class="content-sub">共 1155 条 · 分类：资讯 · 第 57 / 58 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">张智勇</h1>
+      <p class="content-sub" id="page-sub">共 1155 条 · 分类：资讯 · 第 57 / 58 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/my-spoken-english-is-too-poor/" data-title="my spoken english is too poor" data-source="张智勇" data-category="资讯" data-summary="On\u00a0urban\u00a0sociology\u00a0lesson,\u00a0teacher\u00a0let\u00a0us\u00a0give\u00a0a\u00a0lecture\u00a0about\u00a0one\u00a0city\u00a0of\u00a0China\u00a0on\u00a0platform\u00a0one\u00a0by\u00a0one.\u00a0Fortunately,\u00a0I\u00a0prepare\u00a0well.\u00a0but\u00a0no\u00a0one\u00a0can\u00a0understand\u00a0me\u00a0as\u00a0my\u00a0spoken\u00a0english\u00a0is\u00a0too\u00a0poor.\nIn\u00a0the\u00a0afternoon,\u00a0organization\u00a0sociology\u00a0teacher\u00a0ask\u00a0us\u00a0discuss\u00a0the\u00a0““ke\u00a0ceng\u00a0zhi”\u00a0,and\u00a0I\u00a0made\u00a0a\u00a0speech.\nAfter\u00a0the\u00a0lesson,\u00…" data-published="1076388880" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:54:40+08:00">2004-02-10 12:54</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/my-spoken-english-is-too-poor/" target="_blank" rel="noopener noreferrer nofollow">my spoken english is too poor</a></h2>
         <p class="item-summary">On\u00a0urban\u00a0sociology\u00a0lesson,\u00a0teacher\u00a0let\u00a0us\u00a0give\u00a0a\u00a0lecture\u00a0about\u00a0one\u00a0city\u00a0of\u00a0China\u00a0on\u00a0platform\u00a0one\u00a0by\u00a0one.\u00a0Fortunately,\u00a0I\u00a0prepare\u00a0well.\u00a0but\u00a0no\u00a0one\u00a0can\u00a0understand\u00a0me\u00a0as\u00a0my\u00a0spoken\u00a0english\u00a0is\u00a0too\u00a0poor.\nIn\u00a0the\u00a0afternoon,\u00a0organization\u00a0sociology\u00a0teacher\u00a0ask\u00a0us\u00a0discuss\u00a0the\u00a0““ke\u00a0ceng\u00a0zhi”\u00a0,and\u00a0I\u00a0made\u00a0a\u00a0speech.\nAfter\u00a0the\u00a0lesson,\u00…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/general-situation-of-xian/" data-title="General situation of Xi’an" data-source="张智勇" data-category="资讯" data-summary="\u00a0Xi’an,with\u00a0the\u00a0meaning\u00a0of\u00a0“make\u00a0the\u00a0Northwest\u00a0stable\u00a0&quot;\u00a0,is\u00a0called\u00a0Chang\u00a0An\u00a0anciently,\u00a0It\u00a0is\u00a0one\u00a0of\u00a0six\u00a0major\u00a0ancient\u00a0capitals\u00a0of\u00a0China,\u00a0it\u00a0lies\u00a0in\u00a0the\u00a0west\u00a0of\u00a0the\u00a0central\u00a0Shaanxi\u00a0plain,\u00a0and\u00a0it\u00a0is\u00a0the\u00a0starting\u00a0point\u00a0of\u00a0Silk\u00a0Road\u00a0of\u00a0our\u00a0country\u00a0,one\u00a0of\u00a0the\u00a0important\u00a0birthplace\u00a0of\u00a0ancient\u00a0civilization\u00a0of\u00a0Yellow\u00a0Rive…" data-published="1076388840" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:54:00+08:00">2004-02-10 12:54</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/general-situation-of-xian/" target="_blank" rel="noopener noreferrer nofollow">General situation of Xi’an</a></h2>
         <p class="item-summary">\u00a0Xi’an,with\u00a0the\u00a0meaning\u00a0of\u00a0“make\u00a0the\u00a0Northwest\u00a0stable\u00a0&quot;\u00a0,is\u00a0called\u00a0Chang\u00a0An\u00a0anciently,\u00a0It\u00a0is\u00a0one\u00a0of\u00a0six\u00a0major\u00a0ancient\u00a0capitals\u00a0of\u00a0China,\u00a0it\u00a0lies\u00a0in\u00a0the\u00a0west\u00a0of\u00a0the\u00a0central\u00a0Shaanxi\u00a0plain,\u00a0and\u00a0it\u00a0is\u00a0the\u00a0starting\u00a0point\u00a0of\u00a0Silk\u00a0Road\u00a0of\u00a0our\u00a0country\u00a0,one\u00a0of\u00a0the\u00a0important\u00a0birthplace\u00a0of\u00a0ancient\u00a0civilization\u00a0of\u00a0Yellow\u00a0Rive…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/no-important-things/" data-title="no important things" data-source="张智勇" data-category="资讯" data-summary="There\u00a0are\u00a0some\u00a0days\u00a0I\u00a0did\u00a0not\u00a0write\u00a0my\u00a0diary.Because\u00a0no\u00a0important\u00a0things.Yesterday\u00a0the\u00a0girls\u00a0from\u00a0Jinan\u00a0university\u00a0came\u00a0to\u00a0here,but\u00a0her\u00a0memory\u00a0can\u00a0not\u00a0fit\u00a0my\u00a0computer,it\u00a0is\u00a0very\u00a0regret.\n" data-published="1076388811" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:53:31+08:00">2004-02-10 12:53</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/no-important-things/" target="_blank" rel="noopener noreferrer nofollow">no important things</a></h2>
         <p class="item-summary">There\u00a0are\u00a0some\u00a0days\u00a0I\u00a0did\u00a0not\u00a0write\u00a0my\u00a0diary.Because\u00a0no\u00a0important\u00a0things.Yesterday\u00a0the\u00a0girls\u00a0from\u00a0Jinan\u00a0university\u00a0came\u00a0to\u00a0here,but\u00a0her\u00a0memory\u00a0can\u00a0not\u00a0fit\u00a0my\u00a0computer,it\u00a0is\u00a0very\u00a0regret.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/had-a-cool-water-wash/" data-title="had a cool-water wash" data-source="张智勇" data-category="资讯" data-summary="Evening\u00a0I\u00a0scaned\u00a0some\u00a0photos\u00a0for\u00a0Baoli\u00a0ma,after\u00a0he\u00a0left,I\u00a0had\u00a0a\u00a0cool-water\u00a0wash.\nThe\u00a0dangdang\u00a0online\u00a0bookstore\u00a0mailed\u00a0my\u00a0goods\u00a0to\u00a0me.\n" data-published="1076388744" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:52:24+08:00">2004-02-10 12:52</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/had-a-cool-water-wash/" target="_blank" rel="noopener noreferrer nofollow">had a cool-water wash</a></h2>
         <p class="item-summary">Evening\u00a0I\u00a0scaned\u00a0some\u00a0photos\u00a0for\u00a0Baoli\u00a0ma,after\u00a0he\u00a0left,I\u00a0had\u00a0a\u00a0cool-water\u00a0wash.\nThe\u00a0dangdang\u00a0online\u00a0bookstore\u00a0mailed\u00a0my\u00a0goods\u00a0to\u00a0me.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/failed-the-cet4-again/" data-title="failed the CET4 again" data-source="张智勇" data-category="资讯" data-summary="There\u00a0were\u00a0six\u00a0days\u00a0I\u00a0did\u00a0not\u00a0write\u00a0my\u00a0diary\u00a0after\u00a0I\u00a0knew\u00a0I\u00a0failed\u00a0the\u00a0CET4\u00a0again.\nMy\u00a0friends\u00a0Wei\u00a0tian\u00a0and\u00a0Wenlin\u00a0liu\u00a0came\u00a0Ji’nan,Wei\u00a0tian\u00a0came\u00a0here\u00a0to\u00a0find\u00a0a\u00a0job\u00a0and\u00a0Wenlin\u00a0liu\u00a0passed\u00a0here\u00a0to\u00a0his\u00a0school.I\u00a0invite\u00a0them\u00a0to\u00a0eat\u00a0chafing\u00a0dish.\n" data-published="1076388694" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:51:34+08:00">2004-02-10 12:51</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/failed-the-cet4-again/" target="_blank" rel="noopener noreferrer nofollow">failed the CET4 again</a></h2>
         <p class="item-summary">There\u00a0were\u00a0six\u00a0days\u00a0I\u00a0did\u00a0not\u00a0write\u00a0my\u00a0diary\u00a0after\u00a0I\u00a0knew\u00a0I\u00a0failed\u00a0the\u00a0CET4\u00a0again.\nMy\u00a0friends\u00a0Wei\u00a0tian\u00a0and\u00a0Wenlin\u00a0liu\u00a0came\u00a0Ji’nan,Wei\u00a0tian\u00a0came\u00a0here\u00a0to\u00a0find\u00a0a\u00a0job\u00a0and\u00a0Wenlin\u00a0liu\u00a0passed\u00a0here\u00a0to\u00a0his\u00a0school.I\u00a0invite\u00a0them\u00a0to\u00a0eat\u00a0chafing\u00a0dish.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/the-first-day-of-this-term/" data-title="the first day of this term" data-source="张智勇" data-category="资讯" data-summary="Today\u00a0is\u00a0the\u00a0first\u00a0day\u00a0of\u00a0this\u00a0term.I\u00a0wake\u00a0up\u00a0early\u00a0to\u00a0go\u00a0to\u00a0class,the\u00a0course\u00a0is\u00a0URBAN\u00a0SOCOOLOGY,and\u00a0the\u00a0textbook\u00a0is\u00a0written\u00a0by\u00a0english,nay\u00a0the\u00a0professor\u00a0teach\u00a0in\u00a0english.As\u00a0my\u00a0english\u00a0is\u00a0so\u00a0poor,the\u00a0great\u00a0mass\u00a0of\u00a0time\u00a0I\u00a0can’t\u00a0catch\u00a0him.\nMy\u00a0degree\u00a0of\u00a0active\u00a0has\u00a0reached\u00a020\u00a0tonight,when\u00a0it\u00a0reach\u00a021,I\u00a0can\u00a0get\u00a0the\u00a0vip\u00…" data-published="1076388661" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:51:01+08:00">2004-02-10 12:51</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/the-first-day-of-this-term/" target="_blank" rel="noopener noreferrer nofollow">the first day of this term</a></h2>
         <p class="item-summary">Today\u00a0is\u00a0the\u00a0first\u00a0day\u00a0of\u00a0this\u00a0term.I\u00a0wake\u00a0up\u00a0early\u00a0to\u00a0go\u00a0to\u00a0class,the\u00a0course\u00a0is\u00a0URBAN\u00a0SOCOOLOGY,and\u00a0the\u00a0textbook\u00a0is\u00a0written\u00a0by\u00a0english,nay\u00a0the\u00a0professor\u00a0teach\u00a0in\u00a0english.As\u00a0my\u00a0english\u00a0is\u00a0so\u00a0poor,the\u00a0great\u00a0mass\u00a0of\u00a0time\u00a0I\u00a0can’t\u00a0catch\u00a0him.\nMy\u00a0degree\u00a0of\u00a0active\u00a0has\u00a0reached\u00a020\u00a0tonight,when\u00a0it\u00a0reach\u00a021,I\u00a0can\u00a0get\u00a0the\u00a0vip\u00…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/new-term-will-begin/" data-title="new term will begin" data-source="张智勇" data-category="资讯" data-summary="Tomorrow\u00a0the\u00a0new\u00a0term\u00a0will\u00a0begin,now\u00a0I\u00a0must\u00a0call\u00a0back\u00a0my\u00a0heart,and\u00a0prepare\u00a0to\u00a0study.\nEvening,Fang\u00a0zhou\u00a0came\u00a0back,and\u00a0she\u00a0took\u00a0along\u00a0a\u00a0baked\u00a0duck\u00a0to\u00a0me.\n" data-published="1076388601" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:50:01+08:00">2004-02-10 12:50</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/new-term-will-begin/" target="_blank" rel="noopener noreferrer nofollow">new term will begin</a></h2>
         <p class="item-summary">Tomorrow\u00a0the\u00a0new\u00a0term\u00a0will\u00a0begin,now\u00a0I\u00a0must\u00a0call\u00a0back\u00a0my\u00a0heart,and\u00a0prepare\u00a0to\u00a0study.\nEvening,Fang\u00a0zhou\u00a0came\u00a0back,and\u00a0she\u00a0took\u00a0along\u00a0a\u00a0baked\u00a0duck\u00a0to\u00a0me.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/todays-life/" data-title="today’s life" data-source="张智勇" data-category="资讯" data-summary="Festival\u00a0of\u00a0lanterns\u00a0follows\u00a0valentine’s\u00a0day.\nForenoon,I\u00a0bought\u00a0some\u00a0books\u00a0whice\u00a0we\u00a0need\u00a0on\u00a0the\u00a0“dangdang”\u00a0online\u00a0bookshop.\nAfternoon,Jia\u00a0jia\u00a0transacted\u00a0a\u00a0china-mobile\u00a0campus\u00a0card.\nEvening,we\u00a0go\u00a0to\u00a0quancheng\u00a0plaza\u00a0to\u00a0see\u00a0the\u00a0light,but\u00a0in\u00a0fact\u00a0we\u00a0saw\u00a0only\u00a0heads.\n" data-published="1076388570" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:49:30+08:00">2004-02-10 12:49</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/todays-life/" target="_blank" rel="noopener noreferrer nofollow">today’s life</a></h2>
         <p class="item-summary">Festival\u00a0of\u00a0lanterns\u00a0follows\u00a0valentine’s\u00a0day.\nForenoon,I\u00a0bought\u00a0some\u00a0books\u00a0whice\u00a0we\u00a0need\u00a0on\u00a0the\u00a0“dangdang”\u00a0online\u00a0bookshop.\nAfternoon,Jia\u00a0jia\u00a0transacted\u00a0a\u00a0china-mobile\u00a0campus\u00a0card.\nEvening,we\u00a0go\u00a0to\u00a0quancheng\u00a0plaza\u00a0to\u00a0see\u00a0the\u00a0light,but\u00a0in\u00a0fact\u00a0we\u00a0saw\u00a0only\u00a0heads.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/my-darling-came-back/" data-title="My darling came back" data-source="张智勇" data-category="资讯" data-summary="My\u00a0darling\u00a0came\u00a0back\u00a0school\u00a0today,evening\u00a0we\u00a0saw\u00a0the\u00a0movies\u00a0“mouse\u00a0fall\u00a0in\u00a0love\u00a0with\u00a0cat”\u00a0and\u00a0“a\u00a0century’s\u00a0love”\u00a0together.\nMy\u00a0point\u00a0in\u00a0the\u00a0chinaitlab\u00a0bbs\u00a0had\u00a0reached\u00a020000,it\u00a0meant\u00a0I\u00a0can\u00a0have\u00a0the\u00a0chance\u00a0to\u00a0make\u00a020\u00a0hours\u00a0experiment.\n" data-published="1076388530" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:48:50+08:00">2004-02-10 12:48</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/my-darling-came-back/" target="_blank" rel="noopener noreferrer nofollow">My darling came back</a></h2>
         <p class="item-summary">My\u00a0darling\u00a0came\u00a0back\u00a0school\u00a0today,evening\u00a0we\u00a0saw\u00a0the\u00a0movies\u00a0“mouse\u00a0fall\u00a0in\u00a0love\u00a0with\u00a0cat”\u00a0and\u00a0“a\u00a0century’s\u00a0love”\u00a0together.\nMy\u00a0point\u00a0in\u00a0the\u00a0chinaitlab\u00a0bbs\u00a0had\u00a0reached\u00a020000,it\u00a0meant\u00a0I\u00a0can\u00a0have\u00a0the\u00a0chance\u00a0to\u00a0make\u00a020\u00a0hours\u00a0experiment.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/give-my-darling-a-pleasantly-surprised/" data-title="give my darling a pleasantly surprised" data-source="张智勇" data-category="资讯" data-summary="I\u00a0want\u00a0to\u00a0give\u00a0my\u00a0darling\u00a0a\u00a0pleasantly\u00a0surprised,I\u00a0decided\u00a0to\u00a0make\u00a0a\u00a0pdf\u00a0document\u00a0which\u00a0include\u00a0very\u00a0much\u00a0pictures.But\u00a0when\u00a0I\u00a0only\u00a0scaned\u00a045\u00a0pieces\u00a0of\u00a0picture,\u00a0the\u00a0file\u00a0had\u00a0already\u00a0reached\u00a0145M.\n" data-published="1076388492" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:48:12+08:00">2004-02-10 12:48</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/give-my-darling-a-pleasantly-surprised/" target="_blank" rel="noopener noreferrer nofollow">give my darling a pleasantly surprised</a></h2>
         <p class="item-summary">I\u00a0want\u00a0to\u00a0give\u00a0my\u00a0darling\u00a0a\u00a0pleasantly\u00a0surprised,I\u00a0decided\u00a0to\u00a0make\u00a0a\u00a0pdf\u00a0document\u00a0which\u00a0include\u00a0very\u00a0much\u00a0pictures.But\u00a0when\u00a0I\u00a0only\u00a0scaned\u00a045\u00a0pieces\u00a0of\u00a0picture,\u00a0the\u00a0file\u00a0had\u00a0already\u00a0reached\u00a0145M.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/if-i-knew/" data-title="If I knew" data-source="张智勇" data-category="资讯" data-summary="If\u00a0I\u00a0knew\u00a0the\u00a0life\u00a0in\u00a0school\u00a0was\u00a0so\u00a0prosy,perhaps\u00a0I\u00a0would\u00a0not\u00a0come\u00a0back\u00a0school\u00a0so\u00a0early.Today\u00a0I\u00a0had\u00a0nothing\u00a0to\u00a0do,and\u00a0want\u00a0not\u00a0to\u00a0study.Last\u00a0I\u00a0decided\u00a0to\u00a0wash\u00a0my\u00a0clothing.Because\u00a0I\u00a0had\u00a0no\u00a0experience,I\u00a0used\u00a0the\u00a0boiling\u00a0water,so\u00a0my\u00a0wine\u00a0shirt\u00a0changed\u00a0into\u00a0black,and\u00a0the\u00a0white\u00a0shirt\u00a0changed\u00a0into\u00a0baby\u00a0pink.\nNightfall,my\u00a0QQ\u00a0rang…" data-published="1076388450" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:47:30+08:00">2004-02-10 12:47</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/if-i-knew/" target="_blank" rel="noopener noreferrer nofollow">If I knew</a></h2>
         <p class="item-summary">If\u00a0I\u00a0knew\u00a0the\u00a0life\u00a0in\u00a0school\u00a0was\u00a0so\u00a0prosy,perhaps\u00a0I\u00a0would\u00a0not\u00a0come\u00a0back\u00a0school\u00a0so\u00a0early.Today\u00a0I\u00a0had\u00a0nothing\u00a0to\u00a0do,and\u00a0want\u00a0not\u00a0to\u00a0study.Last\u00a0I\u00a0decided\u00a0to\u00a0wash\u00a0my\u00a0clothing.Because\u00a0I\u00a0had\u00a0no\u00a0experience,I\u00a0used\u00a0the\u00a0boiling\u00a0water,so\u00a0my\u00a0wine\u00a0shirt\u00a0changed\u00a0into\u00a0black,and\u00a0the\u00a0white\u00a0shirt\u00a0changed\u00a0into\u00a0baby\u00a0pink.\nNightfall,my\u00a0QQ\u00a0rang…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/offered-some-of-my-blood/" data-title="offered some of my blood" data-source="张智勇" data-category="资讯" data-summary="Afternoon\u00a0I\u00a0offered\u00a0some\u00a0of\u00a0my\u00a0blood,they\u00a0gave\u00a0me\u00a0a\u00a0bag\u00a0and\u00a0a\u00a0cup.\nAs\u00a0the\u00a0valentine’s\u00a0day\u00a0is\u00a0coming.I\u00a0booked\u00a0a\u00a0posies(including\u00a0nine\u00a0red\u00a0roses,one\u00a0lily\u00a0and\u00a0two\u00a0starriness)for\u00a0my\u00a0darling,it\u00a0cost\u00a0me\u00a065\u00a0yuans.\nEvening\u00a0I\u00a0read\u00a0a\u00a0new\u00a0novel\u00a0named\u00a0“the\u00a0youth\u00a0here”.\n" data-published="1076388408" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:46:48+08:00">2004-02-10 12:46</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/offered-some-of-my-blood/" target="_blank" rel="noopener noreferrer nofollow">offered some of my blood</a></h2>
         <p class="item-summary">Afternoon\u00a0I\u00a0offered\u00a0some\u00a0of\u00a0my\u00a0blood,they\u00a0gave\u00a0me\u00a0a\u00a0bag\u00a0and\u00a0a\u00a0cup.\nAs\u00a0the\u00a0valentine’s\u00a0day\u00a0is\u00a0coming.I\u00a0booked\u00a0a\u00a0posies(including\u00a0nine\u00a0red\u00a0roses,one\u00a0lily\u00a0and\u00a0two\u00a0starriness)for\u00a0my\u00a0darling,it\u00a0cost\u00a0me\u00a065\u00a0yuans.\nEvening\u00a0I\u00a0read\u00a0a\u00a0new\u00a0novel\u00a0named\u00a0“the\u00a0youth\u00a0here”.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/read-two-books/" data-title="read two books" data-source="张智勇" data-category="资讯" data-summary="These\u00a0two\u00a0days,I\u00a0read\u00a0two\u00a0books,their\u00a0names\u00a0are\u00a0“Chendu,please\u00a0forget\u00a0me\u00a0tonight&quot;and&quot;Lose\u00a0we\u00a0love\u00a0together\u00a0after\u00a0graduated”.And\u00a0I\u00a0spent\u00a0some\u00a0time\u00a0in\u00a0the\u00a0“sun\u00a0chatroom”\u00a0(in\u00a0where\u00a0I\u00a0maked\u00a0some\u00a0friends)and\u00a0QQ.\nToday\u00a0I\u00a0posted\u00a0my\u00a0printer\u00a0to\u00a0the\u00a0client,the\u00a0charge\u00a0of\u00a0the\u00a0mailing\u00a0is\u00a07\u00a0yuans.\n" data-published="1076388353" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:45:53+08:00">2004-02-10 12:45</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/read-two-books/" target="_blank" rel="noopener noreferrer nofollow">read two books</a></h2>
         <p class="item-summary">These\u00a0two\u00a0days,I\u00a0read\u00a0two\u00a0books,their\u00a0names\u00a0are\u00a0“Chendu,please\u00a0forget\u00a0me\u00a0tonight&quot;and&quot;Lose\u00a0we\u00a0love\u00a0together\u00a0after\u00a0graduated”.And\u00a0I\u00a0spent\u00a0some\u00a0time\u00a0in\u00a0the\u00a0“sun\u00a0chatroom”\u00a0(in\u00a0where\u00a0I\u00a0maked\u00a0some\u00a0friends)and\u00a0QQ.\nToday\u00a0I\u00a0posted\u00a0my\u00a0printer\u00a0to\u00a0the\u00a0client,the\u00a0charge\u00a0of\u00a0the\u00a0mailing\u00a0is\u00a07\u00a0yuans.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/went-back-home/" data-title="went back home" data-source="张智勇" data-category="资讯" data-summary="Now\u00a0I\u00a0am\u00a0in\u00a0my\u00a0hostel.\nThe\u00a0day\u00a0I\u00a0went\u00a0back\u00a0home,on\u00a0the\u00a0way\u00a0to\u00a0bus-stop,I\u00a0saw\u00a0a\u00a0beggar\u00a0on\u00a0the\u00a0side\u00a0of\u00a0road,perhaps\u00a0she\u00a0could\u00a0cadged\u00a0enough\u00a0money,then\u00a0she\u00a0could\u00a0enjoy\u00a0her\u00a0new\u00a0year,or\u00a0she\u00a0could\u00a0not\u00a0cadged\u00a0enough\u00a0money,I\u00a0did\u00a0not\u00a0know\u00a0what\u00a0would\u00a0happen.\nI\u00a0thought\u00a0I\u00a0spent\u00a0a\u00a0happy\u00a0holiday,and\u00a0I\u00a0spent\u00a0two\u00a0days\u00a0playing\u00a0w…" data-published="1076388298" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:44:58+08:00">2004-02-10 12:44</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/went-back-home/" target="_blank" rel="noopener noreferrer nofollow">went back home</a></h2>
         <p class="item-summary">Now\u00a0I\u00a0am\u00a0in\u00a0my\u00a0hostel.\nThe\u00a0day\u00a0I\u00a0went\u00a0back\u00a0home,on\u00a0the\u00a0way\u00a0to\u00a0bus-stop,I\u00a0saw\u00a0a\u00a0beggar\u00a0on\u00a0the\u00a0side\u00a0of\u00a0road,perhaps\u00a0she\u00a0could\u00a0cadged\u00a0enough\u00a0money,then\u00a0she\u00a0could\u00a0enjoy\u00a0her\u00a0new\u00a0year,or\u00a0she\u00a0could\u00a0not\u00a0cadged\u00a0enough\u00a0money,I\u00a0did\u00a0not\u00a0know\u00a0what\u00a0would\u00a0happen.\nI\u00a0thought\u00a0I\u00a0spent\u00a0a\u00a0happy\u00a0holiday,and\u00a0I\u00a0spent\u00a0two\u00a0days\u00a0playing\u00a0w…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/see-the-sacred-fighter/" data-title="see the “sacred fighter”." data-source="张智勇" data-category="资讯" data-summary="Today\u00a0I\u00a0continued\u00a0to\u00a0see\u00a0the\u00a0“sacred\u00a0fighter”.\nAfternoon\u00a0I\u00a0met\u00a0Zhidong\u00a0Shi\u00a0at\u00a0the\u00a0refectory,he\u00a0let\u00a0me\u00a0character\u00a0two\u00a0disks\u00a0for\u00a0him,and\u00a0when\u00a0we\u00a0finished\u00a0it,it\u00a0was\u00a03:30,the\u00a0car\u00a0had\u00a0drived\u00a0away,so\u00a0we\u00a0had\u00a0to\u00a0go\u00a0back\u00a0home\u00a0tomorrow.\nMy\u00a0darling\u00a0took\u00a0my\u00a0bank\u00a0card\u00a0so\u00a0I\u00a0could\u00a0not\u00a0get\u00a0enough\u00a0money\u00a0to\u00a0buy\u00a0ticket,but\u00a0fortunately,I\u00a0borr…" data-published="1076388160" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:42:40+08:00">2004-02-10 12:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/see-the-sacred-fighter/" target="_blank" rel="noopener noreferrer nofollow">see the “sacred fighter”.</a></h2>
         <p class="item-summary">Today\u00a0I\u00a0continued\u00a0to\u00a0see\u00a0the\u00a0“sacred\u00a0fighter”.\nAfternoon\u00a0I\u00a0met\u00a0Zhidong\u00a0Shi\u00a0at\u00a0the\u00a0refectory,he\u00a0let\u00a0me\u00a0character\u00a0two\u00a0disks\u00a0for\u00a0him,and\u00a0when\u00a0we\u00a0finished\u00a0it,it\u00a0was\u00a03:30,the\u00a0car\u00a0had\u00a0drived\u00a0away,so\u00a0we\u00a0had\u00a0to\u00a0go\u00a0back\u00a0home\u00a0tomorrow.\nMy\u00a0darling\u00a0took\u00a0my\u00a0bank\u00a0card\u00a0so\u00a0I\u00a0could\u00a0not\u00a0get\u00a0enough\u00a0money\u00a0to\u00a0buy\u00a0ticket,but\u00a0fortunately,I\u00a0borr…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/succeeded-in-installing-the-linux/" data-title="succeeded in installing the linux" data-source="张智勇" data-category="资讯" data-summary="There\u00a0seemed\u00a0to\u00a0be\u00a0some\u00a0fault\u00a0in\u00a0the\u00a0online-diary\u00a0system\u00a0a\u00a0moment\u00a0ago,so\u00a0I\u00a0could\u00a0not\u00a0wrote\u00a0my\u00a0diary.\nShanqian\u00a0wu\u00a0had\u00a0gone\u00a0back\u00a0home\u00a0this\u00a0evening,and\u00a0now\u00a0he\u00a0must\u00a0on\u00a0his\u00a0way.At\u00a0the\u00a0moment\u00a0only\u00a0myself\u00a0in\u00a0the\u00a0hostel.\nI\u00a0saw\u00a0a\u00a0movie\u00a0named&quot;the\u00a0king\u00a0of\u00a0gambling&quot;\u00a0just\u00a0now\u00a0.At\u00a0the\u00a0final\u00a0dehua\u00a0liu\u00a0said&quot;Admit\u00a0defeat\u00a0is\u00a0very\u00a…" data-published="1076387939" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:38:59+08:00">2004-02-10 12:38</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/succeeded-in-installing-the-linux/" target="_blank" rel="noopener noreferrer nofollow">succeeded in installing the linux</a></h2>
         <p class="item-summary">There\u00a0seemed\u00a0to\u00a0be\u00a0some\u00a0fault\u00a0in\u00a0the\u00a0online-diary\u00a0system\u00a0a\u00a0moment\u00a0ago,so\u00a0I\u00a0could\u00a0not\u00a0wrote\u00a0my\u00a0diary.\nShanqian\u00a0wu\u00a0had\u00a0gone\u00a0back\u00a0home\u00a0this\u00a0evening,and\u00a0now\u00a0he\u00a0must\u00a0on\u00a0his\u00a0way.At\u00a0the\u00a0moment\u00a0only\u00a0myself\u00a0in\u00a0the\u00a0hostel.\nI\u00a0saw\u00a0a\u00a0movie\u00a0named&quot;the\u00a0king\u00a0of\u00a0gambling&quot;\u00a0just\u00a0now\u00a0.At\u00a0the\u00a0final\u00a0dehua\u00a0liu\u00a0said&quot;Admit\u00a0defeat\u00a0is\u00a0very\u00a…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/jia-jias-brother-reached-jinan/" data-title="jia jia’s brother reached jinan" data-source="张智勇" data-category="资讯" data-summary="Today\u00a0jia\u00a0jia’s\u00a0brother\u00a0reached\u00a0jinan,she\u00a0had\u00a0to\u00a0guide\u00a0him,so\u00a0could\u00a0not\u00a0played\u00a0with\u00a0me.\nAfternoon,i\u00a0decided\u00a0to\u00a0buy\u00a0some\u00a0books,so\u00a0rided\u00a0my\u00a0bike\u00a0to\u00a0bookshop,including\u00a0fengrusong,zhinengren\u00a0zhibo\u00a0and\u00a0sanlian,at\u00a0last\u00a0i\u00a0bought\u00a0a\u00a0book\u00a0named\u00a0“the\u00a0gift\u00a0of\u00a0magi&quot;The\u00a0book\u00a0is\u00a0english\u00a0edition,i\u00a0thought\u00a0it\u00a0could\u00a0improve\u00a0my\u00a0level.\nAt\u00a018:00,the\u00a0netgame\u00a0“Gen…" data-published="1076387871" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:37:51+08:00">2004-02-10 12:37</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/jia-jias-brother-reached-jinan/" target="_blank" rel="noopener noreferrer nofollow">jia jia’s brother reached jinan</a></h2>
         <p class="item-summary">Today\u00a0jia\u00a0jia’s\u00a0brother\u00a0reached\u00a0jinan,she\u00a0had\u00a0to\u00a0guide\u00a0him,so\u00a0could\u00a0not\u00a0played\u00a0with\u00a0me.\nAfternoon,i\u00a0decided\u00a0to\u00a0buy\u00a0some\u00a0books,so\u00a0rided\u00a0my\u00a0bike\u00a0to\u00a0bookshop,including\u00a0fengrusong,zhinengren\u00a0zhibo\u00a0and\u00a0sanlian,at\u00a0last\u00a0i\u00a0bought\u00a0a\u00a0book\u00a0named\u00a0“the\u00a0gift\u00a0of\u00a0magi&quot;The\u00a0book\u00a0is\u00a0english\u00a0edition,i\u00a0thought\u00a0it\u00a0could\u00a0improve\u00a0my\u00a0level.\nAt\u00a018:00,the\u00a0netgame\u00a0“Gen…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/go-to-the-luokou-clothing-store/" data-title="go to the luokou clothing store" data-source="张智勇" data-category="资讯" data-summary="Morning,my\u00a0baby\u00a0waked\u00a0me\u00a0up\u00a0and\u00a0asked\u00a0me\u00a0to\u00a0go\u00a0to\u00a0the\u00a0luokou\u00a0clothing\u00a0store.\nAt\u00a03\u00a0clock,we\u00a0felt\u00a0too\u00a0tired,so\u00a0we\u00a0decided\u00a0to\u00a0go\u00a0back\u00a0school.\nEvening,we\u00a0eat\u00a0Dumpling\u00a0which\u00a0we\u00a0bought\u00a0in\u00a0the\u00a0darunfa\u00a0store.\n" data-published="1076387828" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:37:08+08:00">2004-02-10 12:37</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/go-to-the-luokou-clothing-store/" target="_blank" rel="noopener noreferrer nofollow">go to the luokou clothing store</a></h2>
         <p class="item-summary">Morning,my\u00a0baby\u00a0waked\u00a0me\u00a0up\u00a0and\u00a0asked\u00a0me\u00a0to\u00a0go\u00a0to\u00a0the\u00a0luokou\u00a0clothing\u00a0store.\nAt\u00a03\u00a0clock,we\u00a0felt\u00a0too\u00a0tired,so\u00a0we\u00a0decided\u00a0to\u00a0go\u00a0back\u00a0school.\nEvening,we\u00a0eat\u00a0Dumpling\u00a0which\u00a0we\u00a0bought\u00a0in\u00a0the\u00a0darunfa\u00a0store.\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/lost-myself-completely/" data-title="lost myself completely" data-source="张智勇" data-category="资讯" data-summary="Oh,dear,after\u00a0the\u00a0exam,i\u00a0lost\u00a0myself\u00a0completely\u00a0and\u00a0forgot\u00a0to\u00a0write\u00a0diary.\nTwo\u00a0days\u00a0ago’s\u00a0evening,i\u00a0met\u00a0xiaoying\u00a0chi\u00a0on\u00a0the\u00a0QQ,and\u00a0i\u00a0asked\u00a0her\u00a0to\u00a0help\u00a0me\u00a0to\u00a0correct\u00a0the\u00a0wrongs\u00a0in\u00a0my\u00a0diary,she\u00a0agreed\u00a0and\u00a0just\u00a0did\u00a0it.\nThis\u00a0afternoon\u00a0yubo\u00a0sun\u00a0came\u00a0to\u00a0see\u00a0me\u00a0and\u00a0borrow\u00a0my\u00a0moderm.Evening\u00a0we\u00a0had\u00a0supper\u00a0together,he\u00a0ate\u00a0two\u00a0bags\…" data-published="1076387778" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:36:18+08:00">2004-02-10 12:36</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/lost-myself-completely/" target="_blank" rel="noopener noreferrer nofollow">lost myself completely</a></h2>
         <p class="item-summary">Oh,dear,after\u00a0the\u00a0exam,i\u00a0lost\u00a0myself\u00a0completely\u00a0and\u00a0forgot\u00a0to\u00a0write\u00a0diary.\nTwo\u00a0days\u00a0ago’s\u00a0evening,i\u00a0met\u00a0xiaoying\u00a0chi\u00a0on\u00a0the\u00a0QQ,and\u00a0i\u00a0asked\u00a0her\u00a0to\u00a0help\u00a0me\u00a0to\u00a0correct\u00a0the\u00a0wrongs\u00a0in\u00a0my\u00a0diary,she\u00a0agreed\u00a0and\u00a0just\u00a0did\u00a0it.\nThis\u00a0afternoon\u00a0yubo\u00a0sun\u00a0came\u00a0to\u00a0see\u00a0me\u00a0and\u00a0borrow\u00a0my\u00a0moderm.Evening\u00a0we\u00a0had\u00a0supper\u00a0together,he\u00a0ate\u00a0two\u00a0bags\…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/could-not-interview-the-web/" data-title="could not interview the web" data-source="张智勇" data-category="资讯" data-summary="This\u00a0two\u00a0days\u00a0i\u00a0could\u00a0not\u00a0interview\u00a0the\u00a0web\u00a0because\u00a0my\u00a0account\u00a0had\u00a0no\u00a0enough\u00a0money.The\u00a0netstu\u00a0had\u00a0said\u00a0that\u00a0it\u00a0was\u00a0no\u00a0need\u00a0money\u00a0to\u00a0interview\u00a0the\u00a0web\u00a0at\u00a0holiday.\u00a0So\u00a0i\u00a0only\u00a0paid\u00a0two\u00a0months.\nI\u00a0felt\u00a0very\u00a0angry\u00a0when\u00a0the\u00a0thing\u00a0happened,so\u00a0i\u00a0required\u00a0the\u00a0netstu\u00a0to\u00a0settle\u00a0the\u00a0problem.Fortunately,at\u00a0last\u00a0they\u00a0decided\u00a0to\u00a0overt…" data-published="1076387729" data-date="2004-02-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-02-10T12:35:29+08:00">2004-02-10 12:35</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/could-not-interview-the-web/" target="_blank" rel="noopener noreferrer nofollow">could not interview the web</a></h2>
         <p class="item-summary">This\u00a0two\u00a0days\u00a0i\u00a0could\u00a0not\u00a0interview\u00a0the\u00a0web\u00a0because\u00a0my\u00a0account\u00a0had\u00a0no\u00a0enough\u00a0money.The\u00a0netstu\u00a0had\u00a0said\u00a0that\u00a0it\u00a0was\u00a0no\u00a0need\u00a0money\u00a0to\u00a0interview\u00a0the\u00a0web\u00a0at\u00a0holiday.\u00a0So\u00a0i\u00a0only\u00a0paid\u00a0two\u00a0months.\nI\u00a0felt\u00a0very\u00a0angry\u00a0when\u00a0the\u00a0thing\u00a0happened,so\u00a0i\u00a0required\u00a0the\u00a0netstu\u00a0to\u00a0settle\u00a0the\u00a0problem.Fortunately,at\u00a0last\u00a0they\u00a0decided\u00a0to\u00a0overt…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2026年5月4日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,70 +91,132 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年5月4日 周一</h1>
-      <p class="content-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年5月4日 周一</h1>
+      <p class="content-sub" id="page-sub">共 6 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/where-smoke-test-name-comes-from/" data-title="冒烟测试这个名字是怎么来的" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="写代码的人都听过冒烟测试（smoke test）：部署完之后跑一组最基础的用例，看核心功能能不能开机，主接口返不返回 200。挡掉最低级的爆炸，过了再谈别的。 但&quot;冒烟&quot;这个词从哪儿来的？ 最早的版本来自水管工。管道装完之后往里灌烟，看哪里漏。漏烟的地方就是漏水的地方。先堵漏，再谈通水。 第二个版本来自电子电路。..." data-published="1777898621" data-date="2026-05-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-04T20:43:41+08:00">20:43</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/where-smoke-test-name-comes-from/" target="_blank" rel="noopener noreferrer nofollow">冒烟测试这个名字是怎么来的</a></h2>
         <p class="item-summary">写代码的人都听过冒烟测试（smoke test）：部署完之后跑一组最基础的用例，看核心功能能不能开机，主接口返不返回 200。挡掉最低级的爆炸，过了再谈别的。 但&quot;冒烟&quot;这个词从哪儿来的？ 最早的版本来自水管工。管道装完之后往里灌烟，看哪里漏。漏烟的地方就是漏水的地方。先堵漏，再谈通水。 第二个版本来自电子电路。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/colleague-vibe-coded-a-mini-program/" data-title="我们一位研发同事，自己 vibe 了个小程序" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="我们一位研发同事，没等谁催，自己 vibe 了个小程序出来——敲敲打卡小程序在微信上线了。 前阵子团队讨论过敲敲要不要做小程序。结论是：不做全功能版本，产品核心是「长期陪伴」，小程序的基因是「即用即走」，硬做两头都委屈。但做一个极简的打卡落地页——让大家在微信群里组队打卡时能直接点进来——是值得的。 事情就这么搁..." data-published="1777886698" data-date="2026-05-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-04T17:24:58+08:00">17:24</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/colleague-vibe-coded-a-mini-program/" target="_blank" rel="noopener noreferrer nofollow">我们一位研发同事，自己 vibe 了个小程序</a></h2>
         <p class="item-summary">我们一位研发同事，没等谁催，自己 vibe 了个小程序出来——敲敲打卡小程序在微信上线了。 前阵子团队讨论过敲敲要不要做小程序。结论是：不做全功能版本，产品核心是「长期陪伴」，小程序的基因是「即用即走」，硬做两头都委屈。但做一个极简的打卡落地页——让大家在微信群里组队打卡时能直接点进来——是值得的。 事情就这么搁...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/ahaslides-friend-talk/" data-title="AhaSlides：朋友在线分享时用到的互动工具" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天听一位朋友做在线分享，她用 AhaSlides 跟听众互动——投票、问答都走这个平台。第一次见，顺手查了一下。 AhaSlides 是越南团队 2019 年做的互动演示工具。讲者放幻灯片，观众用手机扫码进来参与投票、测验、词云、问答、抽奖。同类产品有 Mentimeter 和 Slido。 和 ClassPo..." data-published="1777880544" data-date="2026-05-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-04T15:42:24+08:00">15:42</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/ahaslides-friend-talk/" target="_blank" rel="noopener noreferrer nofollow">AhaSlides：朋友在线分享时用到的互动工具</a></h2>
         <p class="item-summary">今天听一位朋友做在线分享，她用 AhaSlides 跟听众互动——投票、问答都走这个平台。第一次见，顺手查了一下。 AhaSlides 是越南团队 2019 年做的互动演示工具。讲者放幻灯片，观众用手机扫码进来参与投票、测验、词云、问答、抽奖。同类产品有 Mentimeter 和 Slido。 和 ClassPo...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-937/" data-title="创业笔记 937：产品文档站维护" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天买了个 zsxq.md 域名，我当时的脑洞是可以做： 开知识星球能赚多少钱的评估工具 用那个 SaaS 产品更划算的计算工具（https://meltflake.com/creatorcut/) 快速获取知识星球分销链接的工具 获得知" data-published="1777866813" data-date="2026-05-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-04T11:53:33+08:00">11:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-937/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 937：产品文档站维护</a></h2>
         <p class="item-summary">前些天买了个 zsxq.md 域名，我当时的脑洞是可以做： 开知识星球能赚多少钱的评估工具 用那个 SaaS 产品更划算的计算工具（https://meltflake.com/creatorcut/) 快速获取知识星球分销链接的工具 获得知</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-935/" data-title="创业笔记 935：2026 年想做的事" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="工作上，包括知识星球，也包括了新业务： 知识星球组织进化。团队成长了，给产品带来更多创造力，更多新增用户。 Slax Reader / Slax Note 或者一个新的小工具做到 1000 DAU。 TealSeed 团队里孵化出一个能站住" data-published="1777863875" data-date="2026-05-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-04T11:04:35+08:00">11:04</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-935/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 935：2026 年想做的事</a></h2>
         <p class="item-summary">工作上，包括知识星球，也包括了新业务： 知识星球组织进化。团队成长了，给产品带来更多创造力，更多新增用户。 Slax Reader / Slax Note 或者一个新的小工具做到 1000 DAU。 TealSeed 团队里孵化出一个能站住</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-936/" data-title="创业笔记 936：一种问题的多种解法" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前几天，老朋友孟岩在一个小群里说：最近沉迷编程，做了一个我自己用的 Agent 客户端哈哈，昨天推荐给了池老师，大辉和吴老有空可以试试。 然后发了个链接：https://github.com/dreamwords/hammer-releas" data-published="1777863863" data-date="2026-05-04" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-05-04T11:04:23+08:00">11:04</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-936/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 936：一种问题的多种解法</a></h2>
         <p class="item-summary">前几天，老朋友孟岩在一个小群里说：最近沉迷编程，做了一个我自己用的 Agent 客户端哈哈，昨天推荐给了池老师，大辉和吴老有空可以试试。 然后发了个链接：https://github.com/dreamwords/hammer-releas</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

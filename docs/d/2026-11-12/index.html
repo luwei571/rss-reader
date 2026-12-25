@@ -7,9 +7,9 @@
 <title>2026年11月12日 周四 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年11月12日 周四</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年11月12日 周四</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://lzh1.cn/yi-wai-zhong-jiang-liao/" data-title="意外中奖了" data-source="林子浩的日记本" data-category="资讯" data-summary="之前电动车品牌方推出了一个二手跳蚤市场，我以为就是个二手交易的平台。 我闲着无聊把一个客服照片挂了上去还引起不小反响。 周二的时候客服发了一张中奖图上面有我的名字中了一个骑行眼镜，我才知道跳蚤市场不只是跳蚤市场还关联了一个小活动。" data-published="1794475260" data-date="2026-11-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">林子浩的日记本</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-12T17:21:00+08:00">17:21</time>
         </div>
         <h2 class="item-title"><a href="https://lzh1.cn/yi-wai-zhong-jiang-liao/" target="_blank" rel="noopener noreferrer nofollow">意外中奖了</a></h2>
         <p class="item-summary">之前电动车品牌方推出了一个二手跳蚤市场，我以为就是个二手交易的平台。 我闲着无聊把一个客服照片挂了上去还引起不小反响。 周二的时候客服发了一张中奖图上面有我的名字中了一个骑行眼镜，我才知道跳蚤市场不只是跳蚤市场还关联了一个小活动。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/why-i-like-cindy/" data-title="我为什么喜欢用 Cindy" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这篇是自来水，确实用 Cindy 客户端之后，我居然不怎么用 Claude 和 Codex 客户端了，觉得必须夸一下 dash 老板哈哈。 Cindy 是心动做的 AI Agent 客户端，开源，客户端免费。 我 8 月 3 日第一次装上它，试了几天。9 月 17 日起到现在，天天用，一天都没断。到今天三个多月，..." data-published="1794448411" data-date="2026-11-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-12T09:53:31+08:00">09:53</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/why-i-like-cindy/" target="_blank" rel="noopener noreferrer nofollow">我为什么喜欢用 Cindy</a></h2>
         <p class="item-summary">这篇是自来水，确实用 Cindy 客户端之后，我居然不怎么用 Claude 和 Codex 客户端了，觉得必须夸一下 dash 老板哈哈。 Cindy 是心动做的 AI Agent 客户端，开源，客户端免费。 我 8 月 3 日第一次装上它，试了几天。9 月 17 日起到现在，天天用，一天都没断。到今天三个多月，...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/meitu-product-history/" data-title="美图公司产品发展调研（2008–2026）" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="美图公司 2008–2026 年做过的产品、上线时间和现状，AI 时代赚钱的产品和失败的项目，以及年报里的收获和教训。" data-published="1794412800" data-date="2026-11-12" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-11-12T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/meitu-product-history/" target="_blank" rel="noopener noreferrer nofollow">美图公司产品发展调研（2008–2026）</a></h2>
         <p class="item-summary">美图公司 2008–2026 年做过的产品、上线时间和现状，AI 时代赚钱的产品和失败的项目，以及年报里的收获和教训。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

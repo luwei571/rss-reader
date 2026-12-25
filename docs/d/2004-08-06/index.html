@@ -7,9 +7,9 @@
 <title>2004年8月6日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2004年8月6日 周五</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2004年8月6日 周五</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E9%9B%A8%E4%B8%80%E7%9B%B4%E4%B8%8B%EF%BC%88%E5%AE%9D%E9%A9%AC%E7%89%88%EF%BC%89/" data-title="雨一直下（宝马版）" data-source="张智勇" data-category="资讯" data-summary="今天无意中和家人谈起宝马案，想起自己改编过一首歌词，凭记忆写下来，立此存照\n雨一直下\n气氛不算融洽\n你开着桑塔纳\n不如宝马潇洒\n没钱郁闷吧？\n买不起宝马\n就差那一万八\n再怎么焦急都白搭\n" data-published="1091748199" data-date="2004-08-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-08-06T07:23:19+08:00">07:23</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%9B%A8%E4%B8%80%E7%9B%B4%E4%B8%8B%EF%BC%88%E5%AE%9D%E9%A9%AC%E7%89%88%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">雨一直下（宝马版）</a></h2>
         <p class="item-summary">今天无意中和家人谈起宝马案，想起自己改编过一首歌词，凭记忆写下来，立此存照\n雨一直下\n气氛不算融洽\n你开着桑塔纳\n不如宝马潇洒\n没钱郁闷吧？\n买不起宝马\n就差那一万八\n再怎么焦急都白搭\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-89/" data-title="成本" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天公司组织到广西阳朔旅游了一把，运营管理部的同事挺厉害，把旅行社的价格砍得很低。 玩起来感觉相当不错，行程安排得很紧凑，活动也颇丰富，阳朔虽小，却是风光秀丽。 唯一的缺憾，或者说，最终导致大家对这些活动颇有微词的是，来回坐的是“卧铺豪华大巴”。 坐上去了，我才明白现在的“豪华”是什么概念，总之，去时一夜无眠。..." data-published="1091721600" data-date="2004-08-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2004-08-06T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-89/" target="_blank" rel="noopener noreferrer nofollow">成本</a></h2>
         <p class="item-summary">前些天公司组织到广西阳朔旅游了一把，运营管理部的同事挺厉害，把旅行社的价格砍得很低。 玩起来感觉相当不错，行程安排得很紧凑，活动也颇丰富，阳朔虽小，却是风光秀丽。 唯一的缺憾，或者说，最终导致大家对这些活动颇有微词的是，来回坐的是“卧铺豪华大巴”。 坐上去了，我才明白现在的“豪华”是什么概念，总之，去时一夜无眠。...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

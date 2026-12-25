@@ -7,9 +7,9 @@
 <title>2024年5月18日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2024年5月18日 周六</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2024年5月18日 周六</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/talknotes/" data-title="TalkNotes" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="看 TalkNotes.io。 Plus 收费 $10.98/月。免费版限制 10 条笔记 &amp; 1 分钟的语音。 只有网页版（在我理解中，这类产品应该要有 App 才能促进使用）。 交互设计第一感觉有点一般，但因为功能简单，也不难使用。 识别出语音后，会 UI 做些简化、优化。 初步测试，产品能识别中英文，但识别..." data-published="1716037200" data-date="2024-05-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-18T21:00:00+08:00">21:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/talknotes/" target="_blank" rel="noopener noreferrer nofollow">TalkNotes</a></h2>
         <p class="item-summary">看 TalkNotes.io。 Plus 收费 $10.98/月。免费版限制 10 条笔记 &amp; 1 分钟的语音。 只有网页版（在我理解中，这类产品应该要有 App 才能促进使用）。 交互设计第一感觉有点一般，但因为功能简单，也不难使用。 识别出语音后，会 UI 做些简化、优化。 初步测试，产品能识别中英文，但识别...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/tools-for-reading-long-articles/" data-title="辅助阅读长文章的学习工具" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="同事们做了个小工具，可以辅助阅读长文章。 对我有用的场景是两个： 一是，我时常在电脑上打开一篇文章，从上往下读一部分后，会意识到文章值得看，但太长，想挑着看，又担心错过重要内容。于是希望有个纲要，可以帮我跳着读重要部分。 二是，文章很好，我认真看完了，但觉得有些乱——信息量一大，没能把握结构，回忆的时候，只能想起..." data-published="1716004536" data-date="2024-05-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2024-05-18T11:55:36+08:00">11:55</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/tools-for-reading-long-articles/" target="_blank" rel="noopener noreferrer nofollow">辅助阅读长文章的学习工具</a></h2>
         <p class="item-summary">同事们做了个小工具，可以辅助阅读长文章。 对我有用的场景是两个： 一是，我时常在电脑上打开一篇文章，从上往下读一部分后，会意识到文章值得看，但太长，想挑着看，又担心错过重要内容。于是希望有个纲要，可以帮我跳着读重要部分。 二是，文章很好，我认真看完了，但觉得有些乱——信息量一大，没能把握结构，回忆的时候，只能想起...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

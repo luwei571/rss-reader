@@ -7,9 +7,9 @@
 <title>第 6 页 · 张智勇 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../../index.html">Reader</a>
@@ -91,189 +91,332 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>张智勇</h1>
-      <p class="content-sub">共 1155 条 · 分类：资讯 · 第 6 / 58 页</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">张智勇</h1>
+      <p class="content-sub" id="page-sub">共 1155 条 · 分类：资讯 · 第 6 / 58 页</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E7%BA%A2%E7%B1%B3k50%E5%88%B7%E6%AC%A7%E7%89%88miui%E6%95%99%E7%A8%8B/" data-title="红米K50刷欧版Miui教程" data-source="张智勇" data-category="资讯" data-summary="买了个红米K50，经过一番折腾，成功刷到欧版系统。记录一下步骤，主要是网络上的方案都不OK，这个方案是实操的，但老规矩，懒得上图，适合有点折腾经验的。 首先是解锁，分三步 打开开发者模式，方法网上找吧。 在http://www.miui.com/unlock/index.html下载解锁工具，在Bootloader模式(按住 声音down + 开机按扭)下，连接到解锁工具。 点解锁会提示等待168小时(7天)，7天后再点击解锁就可以了。 找到K50的欧版系统 1、既不需要Miflash，也不需要TWRP，前者是刷国内版本，后者是刷旧版手机。 2、确保要刷入的手机没有登陆小米账户，没有开启「找回手机」功能，然后拔下手机卡。 3、在https://sourceforge.net/projects/xiaomi-eu-multilang-miui-roms/files/xiaomi.eu/MIUI-STABLE-RELEASES/MIUIv13/，搜索「rub」，找到对应的版本下载。 4、解压缩之后，在Bootloader模式下，点击压缩包里的windows_fastboot_first_install_with_data_format.bat\n既可，我特别使用Windows系统来执行，但貌似Mac和Linux也可以，但我没试过就不知道了。 激活手机需要连接能翻墙的Wifi。" data-published="1671636523" data-date="2022-12-21" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-12-21T23:28:43+08:00">2022-12-21 23:28</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%BA%A2%E7%B1%B3k50%E5%88%B7%E6%AC%A7%E7%89%88miui%E6%95%99%E7%A8%8B/" target="_blank" rel="noopener noreferrer nofollow">红米K50刷欧版Miui教程</a></h2>
         <p class="item-summary">买了个红米K50，经过一番折腾，成功刷到欧版系统。记录一下步骤，主要是网络上的方案都不OK，这个方案是实操的，但老规矩，懒得上图，适合有点折腾经验的。 首先是解锁，分三步 打开开发者模式，方法网上找吧。 在http://www.miui.com/unlock/index.html下载解锁工具，在Bootloader模式(按住 声音down + 开机按扭)下，连接到解锁工具。 点解锁会提示等待168小时(7天)，7天后再点击解锁就可以了。 找到K50的欧版系统 1、既不需要Miflash，也不需要TWRP，前者是刷国内版本，后者是刷旧版手机。 2、确保要刷入的手机没有登陆小米账户，没有开启「找回手机」功能，然后拔下手机卡。 3、在https://sourceforge.net/projects/xiaomi-eu-multilang-miui-roms/files/xiaomi.eu/MIUI-STABLE-RELEASES/MIUIv13/，搜索「rub」，找到对应的版本下载。 4、解压缩之后，在Bootloader模式下，点击压缩包里的windows_fastboot_first_install_with_data_format.bat\n既可，我特别使用Windows系统来执行，但貌似Mac和Linux也可以，但我没试过就不知道了。 激活手机需要连接能翻墙的Wifi。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%96%B0%E5%86%A0%E8%8D%AF%E7%89%A9%E7%B2%BE%E7%AE%80%E6%8C%87%E5%8D%97/" data-title="新冠买药用药极简指南" data-source="张智勇" data-category="资讯" data-summary="我看到，一些被广泛认为是安慰剂的例如某花被哄抢，一些药价格涨几倍还买不到但同样有用的却无人问津，一些早就下好的订单无良卖家囤积居奇坚持不发货。。。请注意，本文是作者基于网络信息归纳的重点并有索取舍，一切信息请以官方为准。\n" data-published="1670685802" data-date="2022-12-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-12-10T23:23:22+08:00">2022-12-10 23:23</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%96%B0%E5%86%A0%E8%8D%AF%E7%89%A9%E7%B2%BE%E7%AE%80%E6%8C%87%E5%8D%97/" target="_blank" rel="noopener noreferrer nofollow">新冠买药用药极简指南</a></h2>
         <p class="item-summary">我看到，一些被广泛认为是安慰剂的例如某花被哄抢，一些药价格涨几倍还买不到但同样有用的却无人问津，一些早就下好的订单无良卖家囤积居奇坚持不发货。。。请注意，本文是作者基于网络信息归纳的重点并有索取舍，一切信息请以官方为准。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%20AI%20%E5%AF%BC%E8%88%AA%E7%BD%91%E7%AB%99%EF%BC%9AAnAI.fun/" data-title="做了一个 AI 导航网站：AnAI.fun" data-source="张智勇" data-category="资讯" data-summary="一个 AI 练手小项目，主要是看一个只懂点 html，php只会写「hello,world」的人，能不能借助 AI，写个小项目，结论是可以。\n域名是：anai.fun，名字是「极简必备AI导航」。\n" data-published="1655348400" data-date="2022-06-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-06-16T11:00:00+08:00">2022-06-16 11:00</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%20AI%20%E5%AF%BC%E8%88%AA%E7%BD%91%E7%AB%99%EF%BC%9AAnAI.fun/" target="_blank" rel="noopener noreferrer nofollow">做了一个 AI 导航网站：AnAI.fun</a></h2>
         <p class="item-summary">一个 AI 练手小项目，主要是看一个只懂点 html，php只会写「hello,world」的人，能不能借助 AI，写个小项目，结论是可以。\n域名是：anai.fun，名字是「极简必备AI导航」。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%9C%A8%E9%9B%86%E4%B8%AD%E9%9A%94%E7%A6%BB%E7%82%B9%E7%9A%84%E7%A4%BE%E4%BC%9A%E5%AD%A6%E8%A7%82%E5%AF%9F%E5%8F%8A%E9%9A%94%E7%A6%BB%E6%97%A5%E8%AE%B0/" data-title="在集中隔离点的社会学观察及隔离日记" data-source="张智勇" data-category="资讯" data-summary="\u00a022年1月，TT市突发疫情，鉴于即将春节，决定携子提前回YY市过年。回家后第4天突然通知要去集中隔离，期间颇多魔幻，并有一些感触，终究懒得多谈。但这次上海疫情后，发现不少进行社会观察的文章（还是知识分子多啊），想到自己毕竟大学读的社会学专业，还是应该记录一下。\n" data-published="1651161920" data-date="2022-04-29" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-04-29T00:05:20+08:00">2022-04-29 00:05</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%9C%A8%E9%9B%86%E4%B8%AD%E9%9A%94%E7%A6%BB%E7%82%B9%E7%9A%84%E7%A4%BE%E4%BC%9A%E5%AD%A6%E8%A7%82%E5%AF%9F%E5%8F%8A%E9%9A%94%E7%A6%BB%E6%97%A5%E8%AE%B0/" target="_blank" rel="noopener noreferrer nofollow">在集中隔离点的社会学观察及隔离日记</a></h2>
         <p class="item-summary">\u00a022年1月，TT市突发疫情，鉴于即将春节，决定携子提前回YY市过年。回家后第4天突然通知要去集中隔离，期间颇多魔幻，并有一些感触，终究懒得多谈。但这次上海疫情后，发现不少进行社会观察的文章（还是知识分子多啊），想到自己毕竟大学读的社会学专业，还是应该记录一下。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%B6%88%E8%B4%B9%E5%93%81%E6%8A%95%E8%B5%84%E7%9A%84%E5%9F%BA%E6%9C%AC%E9%80%BB%E8%BE%91/" data-title="消费品投资的基本逻辑" data-source="张智勇" data-category="资讯" data-summary="消费品，从品类角度，销售的增长，有两个基本分类，一是「从无到有」，二是「从有到再有」。 对于任何个体来说，首次消费某个品类，是「从无到有」，其核心是「渗透率」。 再次消费某个品类，是「从有到再有」，其核心是「再有周期」，再有按照原物品的存在状态又可以分为三类，「消灭」「废弃」「保留」，三者区别是 「消灭」指原物品效能消失，通常是快消品，例如猪肉、饮料、剃须刀–片。 「废弃」指原物品效能存在，但对权属人失去价值。例如手机。 一种是「效能」需求的「废弃」，例如新手机比旧手机性能好，不得不换。 一种是「新效能」，例如折叠屏，怕的是伪需求。 一种是「效能提升」，害怕两种情况 效能无感，例如手机的网络、运算、拍照可能都快到无感了。 效能到瓶颈，就是客户有需求而厂商做不到，例如电池。 一种是「心理」需求的「废弃」。 一种是「悦己」，比如颜色、造型自己更喜欢。 一种是「悦它」，例如装逼，本质也是「悦己」，手机上可能只有苹果。 「保留」指原物品效能存在，且对权属人仍有价值。 一种是「心理」需求的「复用」，例如服装。 一种是「心理」需求的「收藏」，例如手办，这个角度，泡泡玛特确实是个好生意。 一种是「投资」目的的「收藏」，例如茅台，茅台YYDS。 「废弃」与「保留」的品类都可能会产生「再流转」。 不管是渗透还是再有，都涉及消费能力和消费意愿，最好是双击、最差是双杀。 「必选」「可选」与「低价」「高价…" data-published="1651142615" data-date="2022-04-28" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-04-28T18:43:35+08:00">2022-04-28 18:43</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%B6%88%E8%B4%B9%E5%93%81%E6%8A%95%E8%B5%84%E7%9A%84%E5%9F%BA%E6%9C%AC%E9%80%BB%E8%BE%91/" target="_blank" rel="noopener noreferrer nofollow">消费品投资的基本逻辑</a></h2>
         <p class="item-summary">消费品，从品类角度，销售的增长，有两个基本分类，一是「从无到有」，二是「从有到再有」。 对于任何个体来说，首次消费某个品类，是「从无到有」，其核心是「渗透率」。 再次消费某个品类，是「从有到再有」，其核心是「再有周期」，再有按照原物品的存在状态又可以分为三类，「消灭」「废弃」「保留」，三者区别是 「消灭」指原物品效能消失，通常是快消品，例如猪肉、饮料、剃须刀–片。 「废弃」指原物品效能存在，但对权属人失去价值。例如手机。 一种是「效能」需求的「废弃」，例如新手机比旧手机性能好，不得不换。 一种是「新效能」，例如折叠屏，怕的是伪需求。 一种是「效能提升」，害怕两种情况 效能无感，例如手机的网络、运算、拍照可能都快到无感了。 效能到瓶颈，就是客户有需求而厂商做不到，例如电池。 一种是「心理」需求的「废弃」。 一种是「悦己」，比如颜色、造型自己更喜欢。 一种是「悦它」，例如装逼，本质也是「悦己」，手机上可能只有苹果。 「保留」指原物品效能存在，且对权属人仍有价值。 一种是「心理」需求的「复用」，例如服装。 一种是「心理」需求的「收藏」，例如手办，这个角度，泡泡玛特确实是个好生意。 一种是「投资」目的的「收藏」，例如茅台，茅台YYDS。 「废弃」与「保留」的品类都可能会产生「再流转」。 不管是渗透还是再有，都涉及消费能力和消费意愿，最好是双击、最差是双杀。 「必选」「可选」与「低价」「高价…</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%B6%8A%E5%8D%97etf%E6%88%90%E5%88%86%E8%82%A1%E7%AE%80%E4%BB%8B%E5%8F%8A%E6%8A%95%E8%B5%84%E6%80%9D%E8%B7%AF/" data-title="越南ETF成分股简介及投资思路" data-source="张智勇" data-category="资讯" data-summary="背景\n最近流行一句话，大意是「感谢中国，以香港成就新加坡，以沪深成就越南、印度」——怀念特朗普的第462天。\n我的一个投资观是「看到哪个层次，就买到哪个层次」，例如我比较熟悉互联网，可以决定买美团还是阿里，中概ETF对我毫无价值；看好医疗行业，但不了解恒瑞、药明、凯莱英这些分别是干啥的，可以买医疗ETF。\n" data-published="1651045620" data-date="2022-04-27" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-04-27T15:47:00+08:00">2022-04-27 15:47</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%B6%8A%E5%8D%97etf%E6%88%90%E5%88%86%E8%82%A1%E7%AE%80%E4%BB%8B%E5%8F%8A%E6%8A%95%E8%B5%84%E6%80%9D%E8%B7%AF/" target="_blank" rel="noopener noreferrer nofollow">越南ETF成分股简介及投资思路</a></h2>
         <p class="item-summary">背景\n最近流行一句话，大意是「感谢中国，以香港成就新加坡，以沪深成就越南、印度」——怀念特朗普的第462天。\n我的一个投资观是「看到哪个层次，就买到哪个层次」，例如我比较熟悉互联网，可以决定买美团还是阿里，中概ETF对我毫无价值；看好医疗行业，但不了解恒瑞、药明、凯莱英这些分别是干啥的，可以买医疗ETF。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8C%E8%AF%91%E6%96%87%E3%80%8D%E4%B8%80%E4%B8%AA%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E7%9A%84%E9%94%99%E8%AF%AF/" data-title="「译文」一个职业生涯的错误" data-source="张智勇" data-category="资讯" data-summary="原文链接：https://bitfieldconsulting.com/golang/career，本文是翻译，未获得原作者的授权，如涉及侵权会删除。\n之所以决定翻译，一是此文内容虽然大都是我经常叨逼叨的，但还是有一些启发或者提醒；二是此文比较匹配我的英文能力。。\n" data-published="1650865091" data-date="2022-04-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-04-25T13:38:11+08:00">2022-04-25 13:38</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8C%E8%AF%91%E6%96%87%E3%80%8D%E4%B8%80%E4%B8%AA%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E7%9A%84%E9%94%99%E8%AF%AF/" target="_blank" rel="noopener noreferrer nofollow">「译文」一个职业生涯的错误</a></h2>
         <p class="item-summary">原文链接：https://bitfieldconsulting.com/golang/career，本文是翻译，未获得原作者的授权，如涉及侵权会删除。\n之所以决定翻译，一是此文内容虽然大都是我经常叨逼叨的，但还是有一些启发或者提醒；二是此文比较匹配我的英文能力。。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%BD%BF%E7%94%A8php%E8%B0%83%E5%8F%96mysql%E6%95%B0%E6%8D%AE%E7%94%9F%E6%88%90sitemap%E7%BD%91%E7%AB%99%E5%9C%B0%E5%9B%BE/" data-title="使用PHP调取MySql数据生成Sitemap网站地图" data-source="张智勇" data-category="资讯" data-summary="之前一直想自己做Sitemap网站地图但是不会，查了很多攻略都不能用，直到最近终于找到一个可用的（技术问题还是得靠Google啊），翻译并记录如下。\n" data-published="1650598438" data-date="2022-04-22" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-04-22T11:33:58+08:00">2022-04-22 11:33</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%BD%BF%E7%94%A8php%E8%B0%83%E5%8F%96mysql%E6%95%B0%E6%8D%AE%E7%94%9F%E6%88%90sitemap%E7%BD%91%E7%AB%99%E5%9C%B0%E5%9B%BE/" target="_blank" rel="noopener noreferrer nofollow">使用PHP调取MySql数据生成Sitemap网站地图</a></h2>
         <p class="item-summary">之前一直想自己做Sitemap网站地图但是不会，查了很多攻略都不能用，直到最近终于找到一个可用的（技术问题还是得靠Google啊），翻译并记录如下。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%8B%B1%E6%96%87%E9%98%85%E8%AF%BB%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90%EF%BC%9A%E8%92%99%E5%93%A5%E9%98%85%E8%AF%BB%E5%99%A8%E3%80%81%E5%BD%A9%E4%BA%91%E5%B0%8F%E8%AF%91%E3%80%81bob%E5%92%8Cinoreade/" data-title="英文阅读软件推荐：蒙哥阅读器、彩云小译、BOB和Inoreader" data-source="张智勇" data-category="资讯" data-summary="年初在烟台被集中隔离的时候，深感自己英文太差，决定好好学学英文，先从阅读开始，定的两个目标是：\n今年完整读完一本英文书。 建立自己的英文信息源。 之后到现在，持续在用的和英文相关的主要是4个软件，逐一介绍下，先来个表。\n" data-published="1650032346" data-date="2022-04-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-04-15T22:19:06+08:00">2022-04-15 22:19</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%8B%B1%E6%96%87%E9%98%85%E8%AF%BB%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90%EF%BC%9A%E8%92%99%E5%93%A5%E9%98%85%E8%AF%BB%E5%99%A8%E3%80%81%E5%BD%A9%E4%BA%91%E5%B0%8F%E8%AF%91%E3%80%81bob%E5%92%8Cinoreade/" target="_blank" rel="noopener noreferrer nofollow">英文阅读软件推荐：蒙哥阅读器、彩云小译、BOB和Inoreader</a></h2>
         <p class="item-summary">年初在烟台被集中隔离的时候，深感自己英文太差，决定好好学学英文，先从阅读开始，定的两个目标是：\n今年完整读完一本英文书。 建立自己的英文信息源。 之后到现在，持续在用的和英文相关的主要是4个软件，逐一介绍下，先来个表。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8A%E5%8D%88%E5%A4%9C%E9%99%8D%E4%B8%B4%E5%89%8D%E6%8A%B5%E8%BE%BE%E3%80%8B-%E4%B8%AD%E6%AC%A7%E6%B8%B8%E8%AE%B0%E6%96%87%E5%AD%A6/" data-title="《午夜降临前抵达》-中欧游记文学" data-source="张智勇" data-category="资讯" data-summary="《午夜降临前抵达》，大致到海南的去、返程各自看了夏、冬两部分。其实本来应该先看《失落的卫星》的，我目前貌似还是对亚洲感兴趣一些，但好巧的是被隔离的时候就带着这本，恰巧要去三亚，就想着旅行路上看旅行文学。\n" data-published="1644918611" data-date="2022-02-15" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-02-15T17:50:11+08:00">2022-02-15 17:50</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8A%E5%8D%88%E5%A4%9C%E9%99%8D%E4%B8%B4%E5%89%8D%E6%8A%B5%E8%BE%BE%E3%80%8B-%E4%B8%AD%E6%AC%A7%E6%B8%B8%E8%AE%B0%E6%96%87%E5%AD%A6/" target="_blank" rel="noopener noreferrer nofollow">《午夜降临前抵达》-中欧游记文学</a></h2>
         <p class="item-summary">《午夜降临前抵达》，大致到海南的去、返程各自看了夏、冬两部分。其实本来应该先看《失落的卫星》的，我目前貌似还是对亚洲感兴趣一些，但好巧的是被隔离的时候就带着这本，恰巧要去三亚，就想着旅行路上看旅行文学。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E4%B8%AD%E5%9B%BD%E4%BA%BA%EF%BC%88%E5%86%85%E5%9C%B0%E4%BA%BA%EF%BC%89%E8%BF%9B%E8%A1%8C%E7%BE%8E%E8%82%A1%E3%80%81%E6%B8%AF%E8%82%A1%E4%BA%A4%E6%98%93%E7%9A%84%E6%9C%80%E7%AE%80%E5%8D%95%E6%96%B9/" data-title="中国人（内地人）进行美股、港股交易的最简单方法" data-source="张智勇" data-category="资讯" data-summary="有朋友咨询港美股交易的问题，整理一下目前的最佳实践。\n一个方式是直接在内地券商交易，具体又有两个方法，一是可以直接购买「港股通」的标的，截至2022年1月14日，共腾讯、美团、小米等530支股票，点击查看具体列表，基本门槛是股市资产50万元人民币；二是购买相关的基金，例如中概股相关基金，不赘述。\n另一个方式是直接在境外开通港美股账户，则可以自由的购买港股和美股，前置条件是开通境外账户以入资交易。\n" data-published="1642135363" data-date="2022-01-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-01-14T12:42:43+08:00">2022-01-14 12:42</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E4%B8%AD%E5%9B%BD%E4%BA%BA%EF%BC%88%E5%86%85%E5%9C%B0%E4%BA%BA%EF%BC%89%E8%BF%9B%E8%A1%8C%E7%BE%8E%E8%82%A1%E3%80%81%E6%B8%AF%E8%82%A1%E4%BA%A4%E6%98%93%E7%9A%84%E6%9C%80%E7%AE%80%E5%8D%95%E6%96%B9/" target="_blank" rel="noopener noreferrer nofollow">中国人（内地人）进行美股、港股交易的最简单方法</a></h2>
         <p class="item-summary">有朋友咨询港美股交易的问题，整理一下目前的最佳实践。\n一个方式是直接在内地券商交易，具体又有两个方法，一是可以直接购买「港股通」的标的，截至2022年1月14日，共腾讯、美团、小米等530支股票，点击查看具体列表，基本门槛是股市资产50万元人民币；二是购买相关的基金，例如中概股相关基金，不赘述。\n另一个方式是直接在境外开通港美股账户，则可以自由的购买港股和美股，前置条件是开通境外账户以入资交易。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/macbook-air-m1%E4%B8%8B%E4%BD%BF%E7%94%A8vmware-fusion%E5%AE%89%E8%A3%85windows-11%E6%95%99%E7%A8%8B/" data-title="MacBook Air M1下使用Vmware fusion安装Windows 11教程" data-source="张智勇" data-category="资讯" data-summary="更新：看到有不少人搜过来，为了方便大家，把我转换的vmdk文件直接传上来，大家下载的话就可以直接使用了，也就是省掉了最复杂的第3、4步。我真是好人。\n" data-published="1636291538" data-date="2021-11-07" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-11-07T21:25:38+08:00">2021-11-07 21:25</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/macbook-air-m1%E4%B8%8B%E4%BD%BF%E7%94%A8vmware-fusion%E5%AE%89%E8%A3%85windows-11%E6%95%99%E7%A8%8B/" target="_blank" rel="noopener noreferrer nofollow">MacBook Air M1下使用Vmware fusion安装Windows 11教程</a></h2>
         <p class="item-summary">更新：看到有不少人搜过来，为了方便大家，把我转换的vmdk文件直接传上来，大家下载的话就可以直接使用了，也就是省掉了最复杂的第3、4步。我真是好人。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%9A%84%E3%80%8A%E6%B0%94%E5%80%99%E7%BB%8F%E6%B5%8E%E4%B8%8E%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E3%80%8B%E8%AE%B2%E4%BA%86%E4%BB%80%E4%B9%88/" data-title="比尔盖茨的《气候经济与人类未来》讲了什么" data-source="张智勇" data-category="资讯" data-summary="上周看完了比尔盖茨的《气候经济与人类未来》，还是有一些帮助的。\n一是了解了不同人类活动产生的温室气体比例，二是更好的理解了「绿色溢价」的概念，三是对政府的作用有更好的理解，四是更贯通的理解了「新能源」的构成和一些新的技术，例如之前没想过人造肉也是新能源，新技术比如碳捕获、核聚变。\n碳达峰、碳中和的的本质是两点：1、绿色溢价越来越低，核心是技术；其中最关键的一个点是更多以及更有效的使用「清洁电」作为能源；2、在还没那么低的时候，政府起到「调控」的作用，包含补贴（供给特别是研发和需求）、碳交易所等。\n我觉得可以再整理下我的「新能源」脑图。\n" data-published="1630934216" data-date="2021-09-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-09-06T21:16:56+08:00">2021-09-06 21:16</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%9A%84%E3%80%8A%E6%B0%94%E5%80%99%E7%BB%8F%E6%B5%8E%E4%B8%8E%E4%BA%BA%E7%B1%BB%E6%9C%AA%E6%9D%A5%E3%80%8B%E8%AE%B2%E4%BA%86%E4%BB%80%E4%B9%88/" target="_blank" rel="noopener noreferrer nofollow">比尔盖茨的《气候经济与人类未来》讲了什么</a></h2>
         <p class="item-summary">上周看完了比尔盖茨的《气候经济与人类未来》，还是有一些帮助的。\n一是了解了不同人类活动产生的温室气体比例，二是更好的理解了「绿色溢价」的概念，三是对政府的作用有更好的理解，四是更贯通的理解了「新能源」的构成和一些新的技术，例如之前没想过人造肉也是新能源，新技术比如碳捕获、核聚变。\n碳达峰、碳中和的的本质是两点：1、绿色溢价越来越低，核心是技术；其中最关键的一个点是更多以及更有效的使用「清洁电」作为能源；2、在还没那么低的时候，政府起到「调控」的作用，包含补贴（供给特别是研发和需求）、碳交易所等。\n我觉得可以再整理下我的「新能源」脑图。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8Adefi%E5%AE%9E%E6%88%98%E6%8A%95%E8%B5%84%E6%96%B9%E6%B3%95%E8%AE%BA%E3%80%8B%E7%9A%84%E4%B8%80%E7%82%B9%E6%96%B0%E4%B8%9C%E8%A5%BF/" data-title="《Defi实战投资方法论》的一点新东西" data-source="张智勇" data-category="资讯" data-summary="接着《how to defi》又翻了翻这本，内容比较贴近，只是对历史说得多一些，特别是提到了我在上偏离自己猜测的：Defi火起来可能是因为送通证。\n一、基本历史\n1、首先是比特币（2009年1月3日）。\n2、然后是以太坊（约2013-2014），创造了一个开放的【平台】。\n3、2014年，丹麦人发起了基于以太坊的MakerDAO项目（发行稳定币），被认为是区块链领域第一个Defi项目。再之后，持续出现ETHlend、Compound等项目，主打【借贷】。但都没没能引爆。\n4、2020年6月，Compound Finance开启了通证奖励模式，使用服务就能获得通证奖励，通证即可投票也能交易，一下子引爆。这种激励方式被称为【yield farming】，中文翻译为【流动性挖矿】。\n" data-published="1618842398" data-date="2021-04-19" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-04-19T22:26:38+08:00">2021-04-19 22:26</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8Adefi%E5%AE%9E%E6%88%98%E6%8A%95%E8%B5%84%E6%96%B9%E6%B3%95%E8%AE%BA%E3%80%8B%E7%9A%84%E4%B8%80%E7%82%B9%E6%96%B0%E4%B8%9C%E8%A5%BF/" target="_blank" rel="noopener noreferrer nofollow">《Defi实战投资方法论》的一点新东西</a></h2>
         <p class="item-summary">接着《how to defi》又翻了翻这本，内容比较贴近，只是对历史说得多一些，特别是提到了我在上偏离自己猜测的：Defi火起来可能是因为送通证。\n一、基本历史\n1、首先是比特币（2009年1月3日）。\n2、然后是以太坊（约2013-2014），创造了一个开放的【平台】。\n3、2014年，丹麦人发起了基于以太坊的MakerDAO项目（发行稳定币），被认为是区块链领域第一个Defi项目。再之后，持续出现ETHlend、Compound等项目，主打【借贷】。但都没没能引爆。\n4、2020年6月，Compound Finance开启了通证奖励模式，使用服务就能获得通证奖励，通证即可投票也能交易，一下子引爆。这种激励方式被称为【yield farming】，中文翻译为【流动性挖矿】。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E8%AF%BB%E3%80%8Ahow-to-defi%E3%80%8B%E5%8F%8A%E7%B2%97%E6%B5%85%E7%9A%84%E7%90%86%E8%A7%A3/" data-title="读《how to defi》及粗浅的理解" data-source="张智勇" data-category="资讯" data-summary="聊到defi，被推荐《how to defi》，看了一下，对defi确实有了基本的了解，但还有不少迷茫的地方。\n一、几个基本概念\ndefi=去中心化金融\ngas=交易和合约执行需要支付的费用\napn=按年的百分比收益\n以太坊=defi的底层，当然现在火币推出了heco，币安推出了bsc，据说bsc比heco做得好。他们把以太坊、heco、bsc这些叫生态链。\n智能合约=一种可编程合约，允许交易对手间设定交易条件，交易的执行无需信任第三方。——尚不理解。\ndapp=去中心化应用，多个智能合约组合到一起就是dapp——尚不理解。dapp部署在类似于以太坊上，有不变性（轻易不能改）、防篡改（必须其他参与者同意才能改）、透明性（公开可审计）和可用性几个特点。缺点一是不能改有错就很麻烦，二是代码透明容易被黑客攻击。\n" data-published="1618681053" data-date="2021-04-18" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2021-04-18T01:37:33+08:00">2021-04-18 01:37</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E8%AF%BB%E3%80%8Ahow-to-defi%E3%80%8B%E5%8F%8A%E7%B2%97%E6%B5%85%E7%9A%84%E7%90%86%E8%A7%A3/" target="_blank" rel="noopener noreferrer nofollow">读《how to defi》及粗浅的理解</a></h2>
         <p class="item-summary">聊到defi，被推荐《how to defi》，看了一下，对defi确实有了基本的了解，但还有不少迷茫的地方。\n一、几个基本概念\ndefi=去中心化金融\ngas=交易和合约执行需要支付的费用\napn=按年的百分比收益\n以太坊=defi的底层，当然现在火币推出了heco，币安推出了bsc，据说bsc比heco做得好。他们把以太坊、heco、bsc这些叫生态链。\n智能合约=一种可编程合约，允许交易对手间设定交易条件，交易的执行无需信任第三方。——尚不理解。\ndapp=去中心化应用，多个智能合约组合到一起就是dapp——尚不理解。dapp部署在类似于以太坊上，有不变性（轻易不能改）、防篡改（必须其他参与者同意才能改）、透明性（公开可审计）和可用性几个特点。缺点一是不能改有错就很麻烦，二是代码透明容易被黑客攻击。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8A%E4%BB%B7%E5%80%BC-%E9%AB%98%E7%93%B4%E8%B5%84%E6%9C%AC%E5%BC%A0%E7%A3%8A%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/" data-title="《价值-高瓴资本张磊》读后感" data-source="张智勇" data-category="资讯" data-summary="趁着国庆的时间，看完了张磊的《价值》。最后附摘录，着重说几个点。\n全书大概分4部分，第一部分是在张磊创建高瓴前的履历，解释为何成为现在自己。第二部分是对投资的理解。第三部分是对于 创业者、企业、投资理念等的看法，第4部分是一些演讲。精华是第2部分，以及演讲中和高毅的邱国鹭对话。\n" data-published="1601978751" data-date="2020-10-06" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-10-06T18:05:51+08:00">2020-10-06 18:05</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8A%E4%BB%B7%E5%80%BC-%E9%AB%98%E7%93%B4%E8%B5%84%E6%9C%AC%E5%BC%A0%E7%A3%8A%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/" target="_blank" rel="noopener noreferrer nofollow">《价值-高瓴资本张磊》读后感</a></h2>
         <p class="item-summary">趁着国庆的时间，看完了张磊的《价值》。最后附摘录，着重说几个点。\n全书大概分4部分，第一部分是在张磊创建高瓴前的履历，解释为何成为现在自己。第二部分是对投资的理解。第三部分是对于 创业者、企业、投资理念等的看法，第4部分是一些演讲。精华是第2部分，以及演讲中和高毅的邱国鹭对话。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E5%90%8E%E6%9D%A5%E7%9F%A5%E9%81%93%E7%9A%84%E5%87%A0%E4%B8%AA%E5%9C%B0%E7%90%86%E5%B8%B8%E8%AF%86%E5%92%8C%E7%90%86%E8%A7%A3/" data-title="后来知道的几个地理常识和理解" data-source="张智勇" data-category="资讯" data-summary="1、莫斯科在俄罗斯的最西边，直线距离离德国边境1500公里，离中国边境（新疆）3000公里，离北京6000公里。我潜意识里一直以为是在北京的正北，离中国很近。所以俄罗斯虽然大部分领土在亚洲，但实际属于欧洲。\n" data-published="1597113820" data-date="2020-08-11" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-08-11T10:43:40+08:00">2020-08-11 10:43</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%90%8E%E6%9D%A5%E7%9F%A5%E9%81%93%E7%9A%84%E5%87%A0%E4%B8%AA%E5%9C%B0%E7%90%86%E5%B8%B8%E8%AF%86%E5%92%8C%E7%90%86%E8%A7%A3/" target="_blank" rel="noopener noreferrer nofollow">后来知道的几个地理常识和理解</a></h2>
         <p class="item-summary">1、莫斯科在俄罗斯的最西边，直线距离离德国边境1500公里，离中国边境（新疆）3000公里，离北京6000公里。我潜意识里一直以为是在北京的正北，离中国很近。所以俄罗斯虽然大部分领土在亚洲，但实际属于欧洲。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8A%E6%8A%95%E8%B5%84%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E4%BA%8B%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/" data-title="《投资最重要的事》读后感" data-source="张智勇" data-category="资讯" data-summary="这些天断断续续看完了《投资最重要的事》，作者是霍华德·马克斯，橡树资本的创始人，橡树资本1995年成立。管理资产超过1200亿美元，2020年2月，橡树资本注册成立了中国首家外资控股的资产管理公司（AMC）。\n" data-published="1593955157" data-date="2020-07-05" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-07-05T21:19:17+08:00">2020-07-05 21:19</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8A%E6%8A%95%E8%B5%84%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E4%BA%8B%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/" target="_blank" rel="noopener noreferrer nofollow">《投资最重要的事》读后感</a></h2>
         <p class="item-summary">这些天断断续续看完了《投资最重要的事》，作者是霍华德·马克斯，橡树资本的创始人，橡树资本1995年成立。管理资产超过1200亿美元，2020年2月，橡树资本注册成立了中国首家外资控股的资产管理公司（AMC）。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E3%80%8A%E5%9B%BE%E6%96%87%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98%E5%8F%B2%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%88%E9%99%84%E6%97%B6%E9%97%B4%E7%BA%BF%EF%BC%89/" data-title="《图文第二次世界大战史》读书笔记（附时间线）" data-source="张智勇" data-category="资讯" data-summary="之前许晓辉在公众号推荐了几本书，照着买了几本，其中有一本《图文第二次世界大战史》，想着对二战了解少，就优先看了这本，大概了解到这么一些点：\n一、晓辉推崇此书，着重说“战争史应该地图画全面、场景照片选清楚”，我也非常认同，这让我想起我在台湾买的书，都是结构和图文化做得很好的（很多是翻译自日本），这方面国内确实做得不好，这也屡次让我想做个出版社。但就此书来说，我觉得还是做得不够，特别是色块来代表各方时，可能是彩色转变成黑灰，导致很难清晰分辨。这条是关于书。\n另外，这本书有些过于追求戏剧性和冲突，例如强调了很多玄学（例如希特勒说谁会死罗斯福就死了，例如隆美尔被空袭受伤的地方名字叫蒙哥马利），对一般的读者来说可能感觉有意思，但对我来说，会导致我怀疑整体的真实性。\n" data-published="1587803953" data-date="2020-04-25" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-04-25T16:39:13+08:00">2020-04-25 16:39</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E3%80%8A%E5%9B%BE%E6%96%87%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98%E5%8F%B2%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0%EF%BC%88%E9%99%84%E6%97%B6%E9%97%B4%E7%BA%BF%EF%BC%89/" target="_blank" rel="noopener noreferrer nofollow">《图文第二次世界大战史》读书笔记（附时间线）</a></h2>
         <p class="item-summary">之前许晓辉在公众号推荐了几本书，照着买了几本，其中有一本《图文第二次世界大战史》，想着对二战了解少，就优先看了这本，大概了解到这么一些点：\n一、晓辉推崇此书，着重说“战争史应该地图画全面、场景照片选清楚”，我也非常认同，这让我想起我在台湾买的书，都是结构和图文化做得很好的（很多是翻译自日本），这方面国内确实做得不好，这也屡次让我想做个出版社。但就此书来说，我觉得还是做得不够，特别是色块来代表各方时，可能是彩色转变成黑灰，导致很难清晰分辨。这条是关于书。\n另外，这本书有些过于追求戏剧性和冲突，例如强调了很多玄学（例如希特勒说谁会死罗斯福就死了，例如隆美尔被空袭受伤的地方名字叫蒙哥马利），对一般的读者来说可能感觉有意思，但对我来说，会导致我怀疑整体的真实性。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E7%94%B1%E5%85%A8%E7%90%83%E5%8C%96%E5%BC%95%E5%8F%91%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" data-title="由全球化引发的一些思考" data-source="张智勇" data-category="资讯" data-summary="今天看了一篇很好的文章《全球化的重构》，呼应了我很多隐约的想法，也解决了很多疑惑。有以下思考\n1、财富来源于资本、科技、资源、劳动力。\n2、人们的生活越来越好的本质推动力是科技&amp;分工，科技包含农业、医学、能源等等；分工提高了能力&amp;效率。\n" data-published="1586875938" data-date="2020-04-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2020-04-14T22:52:18+08:00">2020-04-14 22:52</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E7%94%B1%E5%85%A8%E7%90%83%E5%8C%96%E5%BC%95%E5%8F%91%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" target="_blank" rel="noopener noreferrer nofollow">由全球化引发的一些思考</a></h2>
         <p class="item-summary">今天看了一篇很好的文章《全球化的重构》，呼应了我很多隐约的想法，也解决了很多疑惑。有以下思考\n1、财富来源于资本、科技、资源、劳动力。\n2、人们的生活越来越好的本质推动力是科技&amp;分工，科技包含农业、医学、能源等等；分工提高了能力&amp;效率。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
@@ -305,11 +448,14 @@
   });
 })();
 </script>
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

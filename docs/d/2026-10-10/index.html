@@ -7,9 +7,9 @@
 <title>2026年10月10日 周六 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年10月10日 周六</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年10月10日 周六</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://www.renhuali.cn/journals/39" data-title="DeepSeek Harness 会话删除插件" data-source="华立博客" data-category="资讯" data-summary="本文针对 DeepSeek Harness 默认仅支持归档且归档后仍显示在会话列表中影响观感的问题，指出官方会话删除插件暂不支持最新版本。为此，作者自行开发了一款会话删除插件，解决了无法彻底删除会话的痛点。文中还提供了该插件在 Gitee 与 GitHub 平台的开源仓库地址，方便有同样需求的用户直接获取并部署使用，有效提升了会话管理的便捷性与界面整洁度。" data-published="1791598568" data-date="2026-10-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">华立博客</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-10T10:16:08+08:00">10:16</time>
         </div>
         <h2 class="item-title"><a href="https://www.renhuali.cn/journals/39" target="_blank" rel="noopener noreferrer nofollow">DeepSeek Harness 会话删除插件</a></h2>
         <p class="item-summary">本文针对 DeepSeek Harness 默认仅支持归档且归档后仍显示在会话列表中影响观感的问题，指出官方会话删除插件暂不支持最新版本。为此，作者自行开发了一款会话删除插件，解决了无法彻底删除会话的痛点。文中还提供了该插件在 Gitee 与 GitHub 平台的开源仓库地址，方便有同样需求的用户直接获取并部署使用，有效提升了会话管理的便捷性与界面整洁度。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/research/nist-mac-security-mscp-2026-10/" data-title="Mac 安全：NIST 的建议" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="NIST 对 Mac 安全的建议：mSCP 与 SP 800-219 的版本状态、用法、基线要求的设置，以及它不覆盖的风险。" data-published="1791561600" data-date="2026-10-10" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-10-10T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/research/nist-mac-security-mscp-2026-10/" target="_blank" rel="noopener noreferrer nofollow">Mac 安全：NIST 的建议</a></h2>
         <p class="item-summary">NIST 对 Mac 安全的建议：mSCP 与 SP 800-219 的版本状态、用法、基线要求的设置，以及它不覆盖的风险。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

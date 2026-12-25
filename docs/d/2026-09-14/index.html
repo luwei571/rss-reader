@@ -7,9 +7,9 @@
 <title>2026年9月14日 周一 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,43 +91,87 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2026年9月14日 周一</h1>
-      <p class="content-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2026年9月14日 周一</h1>
+      <p class="content-sub" id="page-sub">共 3 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/20260914-artifactory/" data-title="Artifactory 是什么" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="Artifactory 是 JFrog 做的软件包仓库，可以把它理解成开发团队的软件仓库。Python 包、npm 包、Docker 镜像、编译好的程序，都可以放进去，供其他项目或服务器下载。 Git 保存源代码和修改记录。Artifactory 保存开发时用到的软件包，以及代码打包后的成品。 拿一个 Pytho..." data-published="1789398571" data-date="2026-09-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-14T23:09:31+08:00">23:09</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/20260914-artifactory/" target="_blank" rel="noopener noreferrer nofollow">Artifactory 是什么</a></h2>
         <p class="item-summary">Artifactory 是 JFrog 做的软件包仓库，可以把它理解成开发团队的软件仓库。Python 包、npm 包、Docker 镜像、编译好的程序，都可以放进去，供其他项目或服务器下载。 Git 保存源代码和修改记录。Artifactory 保存开发时用到的软件包，以及代码打包后的成品。 拿一个 Pytho...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/metr-nonprofit-funding-team/" data-title="METR：经费、团队与非营利研究机构是什么意思" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="METR（Model Evaluation &amp; Threat Research，读作 meter）是一家评估前沿 AI 模型能力与灾难性风险的美国非营利研究机构。本页回答三件事：它说的 “nonprofit research institute” 在法律上是什么意思、钱从哪来、谁在做。 取样截至 2026-09-..." data-published="1789373189" data-date="2026-09-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-14T16:06:29+08:00">16:06</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/metr-nonprofit-funding-team/" target="_blank" rel="noopener noreferrer nofollow">METR：经费、团队与非营利研究机构是什么意思</a></h2>
         <p class="item-summary">METR（Model Evaluation &amp; Threat Research，读作 meter）是一家评估前沿 AI 模型能力与灾难性风险的美国非营利研究机构。本页回答三件事：它说的 “nonprofit research institute” 在法律上是什么意思、钱从哪来、谁在做。 取样截至 2026-09-...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/amodei-altman-ai-risk/" data-title="Dario Amodei 与 Sam Altman 的 AI 风险观点" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="来源 达里奥·阿莫代公开信与访谈: https://wulujia.com/research/dario-amodei-pace-the-frontier-2026-09/ Fortune × 萨姆·奥特曼访谈: https://wulujia.com/research/sam-altman-fortune-ti..." data-published="1789369303" data-date="2026-09-14" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2026-09-14T15:01:43+08:00">15:01</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/amodei-altman-ai-risk/" target="_blank" rel="noopener noreferrer nofollow">Dario Amodei 与 Sam Altman 的 AI 风险观点</a></h2>
         <p class="item-summary">来源 达里奥·阿莫代公开信与访谈: https://wulujia.com/research/dario-amodei-pace-the-frontier-2026-09/ Fortune × 萨姆·奥特曼访谈: https://wulujia.com/research/sam-altman-fortune-ti...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

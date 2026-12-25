@@ -7,9 +7,9 @@
 <title>2022年8月31日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,52 +91,102 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2022年8月31日 周三</h1>
-      <p class="content-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2022年8月31日 周三</h1>
+      <p class="content-sub" id="page-sub">共 4 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/laziness-as-productivity/" data-title="懒惰才是生产力" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="这几天看 Andrew Wilkinson 的一些文字、访谈，颇有收获。比如有一篇Lazy Leadership（https://medium.com/flow/lazy-leadership-8ba19e34f959），我记录一些觉得有点意思的内容。 懒惰其实是退后一步，依靠你的团队。成为一个观察者，而非业务的..." data-published="1661941758" data-date="2022-08-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-08-31T18:29:18+08:00">18:29</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/laziness-as-productivity/" target="_blank" rel="noopener noreferrer nofollow">懒惰才是生产力</a></h2>
         <p class="item-summary">这几天看 Andrew Wilkinson 的一些文字、访谈，颇有收获。比如有一篇Lazy Leadership（https://medium.com/flow/lazy-leadership-8ba19e34f959），我记录一些觉得有点意思的内容。 懒惰其实是退后一步，依靠你的团队。成为一个观察者，而非业务的...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-554/" data-title="创业笔记 554：上次的培训" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="笔记 552 里简单写了几句上周末的培训，杜辉建议明天可以搞个小分享会，我于是也报名想分享些我的收获。 蒙眼拼图项目 大家都蒙上眼后，教练宣布开始，但没有说要做什么。而后场地中间一声巨响（以为是气球爆了，猜测是不是要找出并扎破气球），有同事" data-published="1661916083" data-date="2022-08-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-08-31T11:21:23+08:00">11:21</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-554/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 554：上次的培训</a></h2>
         <p class="item-summary">笔记 552 里简单写了几句上周末的培训，杜辉建议明天可以搞个小分享会，我于是也报名想分享些我的收获。 蒙眼拼图项目 大家都蒙上眼后，教练宣布开始，但没有说要做什么。而后场地中间一声巨响（以为是气球爆了，猜测是不是要找出并扎破气球），有同事</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-555/" data-title="创业笔记 555：QQ 早期的数据统计" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="听 Tony 提了一嘴早期 QQ 的数据统计方式： 关注的最核心的数据就是在线人数。 一位后端同事大概几个小时的时间，实现了每分钟打点记录在线人数，连成曲线。 发展的最初几年，基本上主要盯这个数据——数据掉为 0，可能是服务器当机了。数据下" data-published="1661915941" data-date="2022-08-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-08-31T11:19:01+08:00">11:19</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-555/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 555：QQ 早期的数据统计</a></h2>
         <p class="item-summary">听 Tony 提了一嘴早期 QQ 的数据统计方式： 关注的最核心的数据就是在线人数。 一位后端同事大概几个小时的时间，实现了每分钟打点记录在线人数，连成曲线。 发展的最初几年，基本上主要盯这个数据——数据掉为 0，可能是服务器当机了。数据下</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/2022-08-reading/" data-title="2022 年 8 月阅读" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="火星救援 08.09 简单法则：设计、商业、生活的完美融合 08.10 简约至上：交互式设计四策略 08.15 三双鞋 08.21 沃伦.巴菲特的 CEO 们 08.28 8 月好书推荐： 火星救援 - 多次绝境又找到出路的峰回路转，虽然是本“爽文”式的科幻小说，但还是尽量认真地给出科学依据。" data-published="1661875200" data-date="2022-08-31" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2022-08-31T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/2022-08-reading/" target="_blank" rel="noopener noreferrer nofollow">2022 年 8 月阅读</a></h2>
         <p class="item-summary">火星救援 08.09 简单法则：设计、商业、生活的完美融合 08.10 简约至上：交互式设计四策略 08.15 三双鞋 08.21 沃伦.巴菲特的 CEO 们 08.28 8 月好书推荐： 火星救援 - 多次绝境又找到出路的峰回路转，虽然是本“爽文”式的科幻小说，但还是尽量认真地给出科学依据。</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

@@ -7,9 +7,9 @@
 <title>2007年2月16日 周五 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2007年2月16日 周五</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2007年2月16日 周五</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E6%88%AA%E8%87%B32007-2-16-%E5%8D%93%E8%B6%8A%E5%95%86%E5%93%81%E6%80%BB%E6%95%B0584583%E4%BB%B6/" data-title="截至2007-2-16 卓越商品总数584583件" data-source="张智勇" data-category="资讯" data-summary="方法是在卓越以全文方式搜索“商品”；截图如下：\n[img]attachments/200702/16_015519_070216.jpg[/img]\n" data-published="1171590846" data-date="2007-02-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-02-16T09:54:06+08:00">09:54</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E6%88%AA%E8%87%B32007-2-16-%E5%8D%93%E8%B6%8A%E5%95%86%E5%93%81%E6%80%BB%E6%95%B0584583%E4%BB%B6/" target="_blank" rel="noopener noreferrer nofollow">截至2007-2-16 卓越商品总数584583件</a></h2>
         <p class="item-summary">方法是在卓越以全文方式搜索“商品”；截图如下：\n[img]attachments/200702/16_015519_070216.jpg[/img]\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/posts/blog-xfocus-2478/" data-title="当骇客成为一种职业" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="今天收到一封邮件，印象中好象baoz前些天提到，他也收到过类似的“黑客项目邀请”，都是许以颇为诱人的薪酬（每周500美金）。连我都能收到，看样子，他们是大规模群发，估计总会有些人心动。 邮件的内容如下： Hi guys. I found your email’s looking for the best chin..." data-published="1171555200" data-date="2007-02-16" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2007-02-16T00:00:00+08:00">00:00</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/blog-xfocus-2478/" target="_blank" rel="noopener noreferrer nofollow">当骇客成为一种职业</a></h2>
         <p class="item-summary">今天收到一封邮件，印象中好象baoz前些天提到，他也收到过类似的“黑客项目邀请”，都是许以颇为诱人的薪酬（每周500美金）。连我都能收到，看样子，他们是大规模群发，估计总会有些人心动。 邮件的内容如下： Hi guys. I found your email’s looking for the best chin...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

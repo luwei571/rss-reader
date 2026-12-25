@@ -7,9 +7,9 @@
 <title>2008年2月20日 周三 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2008年2月20日 周三</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2008年2月20日 周三</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 14:31</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://zyzhang.com/%E5%B7%A5%E4%BD%9C%E4%B8%AD%E7%9A%84%E5%8A%A3%E5%8A%BF%E5%92%8C%E5%8F%AF%E8%83%BD%E7%9A%84%E7%9B%B2%E7%82%B9/" data-title="工作中的劣势和可能的盲点" data-source="张智勇" data-category="资讯" data-summary="\u3000参加那个MBTI测试，我觉得不是非常准确吧，关键是很多选项却是我自己都不知道该怎么选，可能我现在还没确立自己的风格，或者干脆就是混乱的风格；\n结论就不贴出来了，只关心我的不足，列举出来，一一对照，有责改制，无则加勉。\n" data-published="1203506048" data-date="2008-02-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-02-20T19:14:08+08:00">19:14</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E5%B7%A5%E4%BD%9C%E4%B8%AD%E7%9A%84%E5%8A%A3%E5%8A%BF%E5%92%8C%E5%8F%AF%E8%83%BD%E7%9A%84%E7%9B%B2%E7%82%B9/" target="_blank" rel="noopener noreferrer nofollow">工作中的劣势和可能的盲点</a></h2>
         <p class="item-summary">\u3000参加那个MBTI测试，我觉得不是非常准确吧，关键是很多选项却是我自己都不知道该怎么选，可能我现在还没确立自己的风格，或者干脆就是混乱的风格；\n结论就不贴出来了，只关心我的不足，列举出来，一一对照，有责改制，无则加勉。\n</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://zyzhang.com/%E9%95%BF%E6%B1%9F7%E5%8F%B7-%E8%B5%A2%E5%9C%A8%E4%B8%AD%E5%9B%BD-%E5%BC%A0%E6%9F%8F%E8%8A%9D%E5%85%AC%E5%BC%80%E4%BF%A1/" data-title="长江7号 赢在中国 张柏芝公开信" data-source="张智勇" data-category="资讯" data-summary="\u3000晚上7点10分在长虹影院看《长江7号》，星爷没令人失望，长江7号据说长得和屈臣氏的什么包子一样，估计会大卖，但不知道哪个B2C网站有卖；长虹影院效果不错，而且对我来说交通很方便，以后作为首选；不好意思的是，因为赶7点10分的场子，下班立刻就跑了，没跟大家在一起的，我的基本原则是不能让一个下属比我更晚离开公司的\u00a0[redface]\u00a0" data-published="1203462903" data-date="2008-02-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">张智勇</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2008-02-20T07:15:03+08:00">07:15</time>
         </div>
         <h2 class="item-title"><a href="https://zyzhang.com/%E9%95%BF%E6%B1%9F7%E5%8F%B7-%E8%B5%A2%E5%9C%A8%E4%B8%AD%E5%9B%BD-%E5%BC%A0%E6%9F%8F%E8%8A%9D%E5%85%AC%E5%BC%80%E4%BF%A1/" target="_blank" rel="noopener noreferrer nofollow">长江7号 赢在中国 张柏芝公开信</a></h2>
         <p class="item-summary">\u3000晚上7点10分在长虹影院看《长江7号》，星爷没令人失望，长江7号据说长得和屈臣氏的什么包子一样，估计会大卖，但不知道哪个B2C网站有卖；长虹影院效果不错，而且对我来说交通很方便，以后作为首选；不好意思的是，因为赶7点10分的场子，下班立刻就跑了，没跟大家在一起的，我的基本原则是不能让一个下属比我更晚离开公司的\u00a0[redface]\u00a0</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>

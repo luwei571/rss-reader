@@ -7,9 +7,9 @@
 <title>2023年8月20日 周日 · RSS 读报</title>
 <link rel="alternate" type="application/rss+xml" title="RSS 读报" href="../../feed.xml">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../static/style.css?v=4f0048fbcc">
+<link rel="stylesheet" href="../../static/style.css?v=55d05ad45a">
 </head>
-<body>
+<body data-root="../../" data-search-ver="d198f0f673">
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="../../index.html">Reader</a>
@@ -91,34 +91,72 @@
   </aside>
 
   <section class="content">
-    <div class="content-head">
-      <h1>2023年8月20日 周日</h1>
-      <p class="content-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
+    <div class="content-head" id="content-head">
+      <h1 id="page-heading">2023年8月20日 周日</h1>
+      <p class="content-sub" id="page-sub">共 2 条 · 订阅 22 个源 · 更新于 12-25 13:27</p>
     </div>
-      <article class="item">
+    <div class="reader-tools" id="reader-tools">
+      <form class="reader-search" id="reader-search" role="search">
+        <label class="sr-only" for="reader-q">搜索全站文章</label>
+        <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+        <button type="submit" class="reader-btn primary">搜索</button>
+        <button type="button" id="reader-clear" class="reader-btn" hidden>清空</button>
+      </form>
+      <div class="reader-filter-row">
+        <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+          <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+          <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+          <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+          <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+        </div>
+        <div class="keyword-filters">
+          <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+          <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/posts/zsxq-2023-h1-features/" data-title="知识星球 2023 年上半年新功能" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="上周说，我们没有做交付，可能浪费了同事们长时间的努力。然后就看到了产品同事整理的，2023 年上半年，知识星球的新功能。 这样一张图片，不太容易了解细节，不能被搜索，不方便传播，但——有总比没有好，或许后面几周，我可以展开一篇篇在公众号上“做广告”了——就写写这些功能的事。 从有知识星球以来，我们基本按照两周一个..." data-published="1692541626" data-date="2023-08-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-08-20T22:27:06+08:00">22:27</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/posts/zsxq-2023-h1-features/" target="_blank" rel="noopener noreferrer nofollow">知识星球 2023 年上半年新功能</a></h2>
         <p class="item-summary">上周说，我们没有做交付，可能浪费了同事们长时间的努力。然后就看到了产品同事整理的，2023 年上半年，知识星球的新功能。 这样一张图片，不太容易了解细节，不能被搜索，不方便传播，但——有总比没有好，或许后面几周，我可以展开一篇篇在公众号上“做广告”了——就写写这些功能的事。 从有知识星球以来，我们基本按照两周一个...</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
-      <article class="item">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-657/" data-title="创业笔记 657" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="创业笔记 657.简单的事情长期做 傍晚在播客里听到一个观点，认为现在谈“长期”是站着说话不腰疼，或者甚至根本是只懂得讲大道理但毫无实践的人的漂亮话。 我还蛮希望能从事简单但需要长期做，才看得到复利的事的。 在生活中，我目前坚持在做，收获很" data-published="1692539286" data-date="2023-08-20" data-also="">
         <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
           <time class="item-time" datetime="2023-08-20T21:48:06+08:00">21:48</time>
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-657/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 657</a></h2>
         <p class="item-summary">创业笔记 657.简单的事情长期做 傍晚在播客里听到一个观点，认为现在谈“长期”是站着说话不腰疼，或者甚至根本是只懂得讲大道理但毫无实践的人的漂亮话。 我还蛮希望能从事简单但需要长期做，才看得到复利的事的。 在生活中，我目前坚持在做，收获很</p>
 
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
       </article>
 
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
   <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
 </footer>
+<script src="../../static/reader.js?v=0c2c482d82" defer></script>
 </body>
 </html>
