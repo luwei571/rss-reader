@@ -1,0 +1,15 @@
+{
+ "date": "2026-05-27",
+ "items": [
+  {
+   "title": "Windows下自动备份MYSQL脚本",
+   "url": "https://www.renhuali.cn/journals/8",
+   "source": "华立博客",
+   "category": "资讯",
+   "summary": "针对宝塔面板自动备份数据库无法恢复的问题，本文提供了一套Windows环境下的MySQL自动备份方案。作者编写批处理脚本并配合计划任务，实现定时备份。脚本支持自定义数据库账号、备份路径及保留天数，通过mysqldump导出SQL后自动压缩为ZIP并删除原文件，同时按设定天数自动清理过期备份，兼顾数据安全与存储空间优化。",
+   "published": 1779850500,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-25T13:17:53+08:00"
+}
