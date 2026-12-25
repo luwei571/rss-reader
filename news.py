@@ -2171,6 +2171,33 @@ def build_search_index(days: list) -> str:
     return version
 
 
+def build_category_tabs(config, days: list) -> str:
+    """生成分类筛选按钮：来源配置里的分类优先，其余历史分类补在后面。"""
+    categories = []
+
+    def add(value) -> None:
+        name = (value or "").strip()
+        if name and name not in categories:
+            categories.append(name)
+
+    for src in config.get("sources", []):
+        add(src.get("category") or "资讯")
+    for day in reversed(days):
+        for it in day.get("items", []):
+            add(it.get("category"))
+
+    tabs = [
+        '<button type="button" class="category-tab is-active" data-category="" '
+        'aria-pressed="true">全部</button>'
+    ]
+    for name in categories:
+        tabs.append(
+            f'<button type="button" class="category-tab" data-category="{esc(name)}" '
+            f'aria-pressed="false">{esc(name)}</button>'
+        )
+    return "".join(tabs)
+
+
 def render_site(config) -> None:
     page_tpl = (TEMPLATES / "page.html").read_text(encoding="utf-8")
     style = (TEMPLATES / "style.css").read_text(encoding="utf-8")
@@ -2210,6 +2237,7 @@ def render_site(config) -> None:
     days = load_days()
     ensure_source_health(config)
     search_ver = build_search_index(days)
+    category_tabs = build_category_tabs(config, days)
     site = config.get("site", {})
     site_title = site.get("title", "RSS 读报")
     site_sub = site.get("subtitle", "每日科技新闻 · 自动抓取去重")
@@ -2359,6 +2387,7 @@ def render_site(config) -> None:
             "STYLE_VER": style_ver,
             "APP_VER": app_ver,
             "SEARCH_VER": search_ver,
+            "CATEGORY_TABS": category_tabs,
             "PAGE_HEADING": esc(heading),
             "PAGE_SUB": esc(" · ".join(sub_parts)),
             "SIDEBAR": render_sidebar(config, day, days, root, d),
@@ -2445,6 +2474,7 @@ def render_site(config) -> None:
         "STYLE_VER": style_ver,
         "APP_VER": app_ver,
         "SEARCH_VER": search_ver,
+        "CATEGORY_TABS": category_tabs,
         "PAGE_HEADING": "全部归档",
         "PAGE_SUB": esc(f"共 {len(days)} 天 · {total_items} 条"),
         "SIDEBAR": render_sidebar(config, sidebar_day, days, "../", ""),
@@ -2519,6 +2549,7 @@ def render_site(config) -> None:
                 "STYLE_VER": style_ver,
                 "APP_VER": app_ver,
                 "SEARCH_VER": search_ver,
+                "CATEGORY_TABS": category_tabs,
                 "PAGE_HEADING": esc(name),
                 "PAGE_SUB": esc(" · ".join(sub_parts)),
                 "SIDEBAR": render_sidebar(config, sidebar_day, days, page_root, "", active_source=name),

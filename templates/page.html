@@ -51,6 +51,12 @@
           <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
         </div>
       </div>
+      <div class="reader-category-row">
+        <span class="filter-label">分类</span>
+        <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
+          {{CATEGORY_TABS}}
+        </div>
+      </div>
       <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
     </div>
     <div id="reader-results" class="reader-results" hidden></div>

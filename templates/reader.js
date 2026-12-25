@@ -23,6 +23,7 @@
   var pageItems = Array.prototype.slice.call(document.querySelectorAll("#digest-items .item"));
 
   var currentFilter = "all";
+  var currentCategory = "";
   var currentMode = "page"; // page | search | saved
   var query = "";
   var kwInclude = "";
@@ -152,6 +153,10 @@
   }
 
   function isOn(kind, url) { return !!(state[kind] && state[kind][url]); }
+
+  function categoryMatches(item) {
+    return !currentCategory || String(item.category || "") === currentCategory;
+  }
 
   function toggleMap(kind, url) {
     if (!state[kind] || typeof state[kind] !== "object") state[kind] = {};
@@ -290,10 +295,15 @@
   function updateToolsUi() {
     if (clearBtn) {
       var hasInput = searchInput && searchInput.value.trim() !== "";
-      clearBtn.hidden = !(query || kwInclude || kwExclude || currentFilter !== "all" || hasInput);
+      clearBtn.hidden = !(query || kwInclude || kwExclude || currentCategory || currentFilter !== "all" || hasInput);
     }
     Array.prototype.forEach.call(document.querySelectorAll(".filter-tab"), function (tab) {
       var on = tab.getAttribute("data-filter") === currentFilter;
+      tab.classList.toggle("is-active", on);
+      tab.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".category-tab"), function (tab) {
+      var on = (tab.getAttribute("data-category") || "") === currentCategory;
       tab.classList.toggle("is-active", on);
       tab.setAttribute("aria-pressed", on ? "true" : "false");
     });
@@ -318,12 +328,12 @@
 
     var incTerms = parseTerms(kwInclude);
     var excTerms = parseTerms(kwExclude);
-    var filtering = currentFilter === "unread" || incTerms.length > 0 || excTerms.length > 0;
+    var filtering = currentFilter === "unread" || currentCategory !== "" || incTerms.length > 0 || excTerms.length > 0;
     var visible = 0;
 
     pageItems.forEach(function (el) {
       var item = metaFromEl(el);
-      var ok = itemMatches(item, [], incTerms, excTerms);
+      var ok = categoryMatches(item) && itemMatches(item, [], incTerms, excTerms);
       if (currentFilter === "unread" && isOn("read", item.url)) ok = false;
       el.hidden = !ok;
       if (ok) visible++;
@@ -336,7 +346,9 @@
     if (empty) empty.hidden = !(filtering && pageItems.length > 0 && visible === 0);
 
     if (filtering && pageItems.length > 0) {
-      setStatus("当前页筛选：显示 " + visible + " / " + pageItems.length + " 条；输入关键词搜索可查全部历史文章。");
+      setStatus("当前页筛选：显示 " + visible + " / " + pageItems.length + " 条" +
+        (currentCategory ? " · 分类：" + currentCategory : "") +
+        "；输入关键词搜索可查全部历史文章。");
     } else if (pageItems.length > 0) {
       setStatus("已读、收藏与稍后读保存在本机浏览器；输入关键词可搜索全部历史文章。");
     } else {
@@ -354,7 +366,9 @@
     });
     var incTerms = parseTerms(kwInclude);
     var excTerms = parseTerms(kwExclude);
-    result = result.filter(function (it) { return itemMatches(it, [], incTerms, excTerms); });
+    result = result.filter(function (it) {
+      return categoryMatches(it) && itemMatches(it, [], incTerms, excTerms);
+    });
     result.sort(function (a, b) {
       return (b.published || 0) - (a.published || 0);
     });
@@ -490,6 +504,7 @@
     var parts = [total + " 条"];
     if (total > PAGE_SIZE) parts.push("第 " + currentPage + " / " + totalPages + " 页");
     if (isSearch && query) parts.push("关键词：" + query);
+    if (currentCategory) parts.push("分类：" + currentCategory);
     if (kwInclude) parts.push("包含：" + kwInclude);
     if (kwExclude) parts.push("屏蔽：" + kwExclude);
     setHeading(title, parts.join(" · "));
@@ -510,6 +525,7 @@
     var excTerms = parseTerms(kwExclude);
     var list = allSearchItems || [];
     return list.filter(function (item) {
+      if (!categoryMatches(item)) return false;
       if (!itemMatches(item, qTerms, incTerms, excTerms)) return false;
       if (currentFilter === "unread" && isOn("read", item.url)) return false;
       if (currentFilter === "fav" && !isOn("fav", item.url)) return false;
@@ -519,6 +535,7 @@
   }
 
   function refreshSearchResults(resetPage) {
+    currentMode = "search";
     if (resetPage) currentPage = 1;
     currentResults = searchResultsNow();
     currentEmptyText = "没有找到匹配的文章，试试更短的关键词或清空筛选。";
@@ -526,6 +543,7 @@
   }
 
   function refreshSaved(resetPage) {
+    currentMode = "saved";
     if (resetPage) currentPage = 1;
     currentResults = savedItems(currentFilter);
     currentEmptyText = currentFilter === "fav"
@@ -628,6 +646,23 @@
     showPageView();
   }
 
+  function setCategory(category) {
+    currentCategory = category || "";
+    currentPage = 1;
+    updateToolsUi();
+    if (query) {
+      if (allSearchItems) refreshSearchResults(true);
+      else runSearch(true);
+      return;
+    }
+    if (currentFilter === "fav" || currentFilter === "later") {
+      currentMode = "saved";
+      refreshSaved(true);
+      return;
+    }
+    showPageView();
+  }
+
   function refreshCurrentView(resetPage) {
     if (query) {
       if (allSearchItems) refreshSearchResults(resetPage);
@@ -647,6 +682,7 @@
     kwInclude = "";
     kwExclude = "";
     currentFilter = "all";
+    currentCategory = "";
     currentPage = 1;
     if (searchInput) searchInput.value = "";
     if (includeInput) includeInput.value = "";
@@ -766,6 +802,12 @@
   Array.prototype.forEach.call(document.querySelectorAll(".filter-tab"), function (tab) {
     tab.addEventListener("click", function () {
       setFilter(tab.getAttribute("data-filter") || "all");
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".category-tab"), function (tab) {
+    tab.addEventListener("click", function () {
+      setCategory(tab.getAttribute("data-category") || "");
     });
   });
 
