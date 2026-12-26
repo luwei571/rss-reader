@@ -24,6 +24,23 @@
       ]
     },
     {
+      "id": "https://rustcc.cn/article?id=03f691ff-814c-497f-b509-b486607c6b10",
+      "url": "https://rustcc.cn/article?id=03f691ff-814c-497f-b509-b486607c6b10",
+      "title": "rpi 、原生 Pi 、Claude、Codex 四款编程 Agent 同题实测，表现到底怎么样？",
+      "summary": "rpi、原生 Pi、Claude Code 和 Codex CLI 都用同一个 DeepSeek 跑了同一套五道题。四端实测沿用各自的工具和权限配置，两端配对复测则给 rpi 和原生 Pi 统一了工具。 四客户端实测，原生 Pi 的用量和耗时中位数最低 四端各跑 15 次，共 60 次。每端按各自的协议、工具和权限设置运行。 客户端 完成 响应次数 总 token 耗时（秒） rpi 1.5.0 15/15 7 13,578 29.03 原生 Pi 1.11.0 15/15 6 11,892 27.50 Claude Code 2.1.337 14/15 12 41,093 61.25 Codex CLI 0.172.0 15/15 6 53,484 47.64 后三列取每端 15 次尝试的中位数，包含未完成的尝试。四端以 medium 档位并发使用同一网关。 表里的 rpi 1.5.0 是用 Git 提交 6bf116eb3 的源码编译出来的。两端复测用了三份不同的 rpi 程序，版本号都显示 1.5.0，所以用 Git 提交号标明每一批用的源码。 每端 15 次的中位数。四端协议、工具和权限不同，这组数据不能直接当作官方默认配置的排名。 这张表最直观的结论有三个： rpi 和 Pi 的总 token 中位数都在 1 万多，Claude Code 和 Codex CLI 都在 4…",
+      "content_text": "rpi、原生 Pi、Claude Code 和 Codex CLI 都用同一个 DeepSeek 跑了同一套五道题。四端实测沿用各自的工具和权限配置，两端配对复测则给 rpi 和原生 Pi 统一了工具。 四客户端实测，原生 Pi 的用量和耗时中位数最低 四端各跑 15 次，共 60 次。每端按各自的协议、工具和权限设置运行。 客户端 完成 响应次数 总 token 耗时（秒） rpi 1.5.0 15/15 7 13,578 29.03 原生 Pi 1.11.0 15/15 6 11,892 27.50 Claude Code 2.1.337 14/15 12 41,093 61.25 Codex CLI 0.172.0 15/15 6 53,484 47.64 后三列取每端 15 次尝试的中位数，包含未完成的尝试。四端以 medium 档位并发使用同一网关。 表里的 rpi 1.5.0 是用 Git 提交 6bf116eb3 的源码编译出来的。两端复测用了三份不同的 rpi 程序，版本号都显示 1.5.0，所以用 Git 提交号标明每一批用的源码。 每端 15 次的中位数。四端协议、工具和权限不同，这组数据不能直接当作官方默认配置的排名。 这张表最直观的结论有三个： rpi 和 Pi 的总 token 中位数都在 1 万多，Claude Code 和 Codex CLI 都在 4…",
+      "date_published": "2026-12-27T00:12:47+08:00",
+      "authors": [
+        {
+          "name": "Rustcc"
+        }
+      ],
+      "tags": [
+        "开发者",
+        "Rustcc"
+      ]
+    },
+    {
       "id": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
       "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
       "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
@@ -1007,23 +1024,6 @@
       "tags": [
         "开发者",
         "Rustcc"
-      ]
-    },
-    {
-      "id": "https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/",
-      "url": "https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/",
-      "title": "在亚马逊云科技上训练与部署 Jev 式决策模型",
-      "summary": "决策模型读入一段状态和一道或多选择题（多选、是/否、打分），输出每个题目的答案及每个选项的校准概率。本文介绍如何在 Amazon SageMaker上通过LoRA微调开源大模型得到决策模型，以及如何用 SageMaker 实时端点或 AWS Trainium2（Amazon EC2 trn2.3xlarge + vLLM Neuron）部署它。我们基于Gemma-4-31B-it训练的决策模型在 OpenDecisions 上 Capability 为 88.9，在该排行榜上排名第二，仅比排名第一的 Jeff-1.1-Large（89.0）低0.1。此外，我们对模型在 H100、H200、RTX Pro 6000 和 Trainium2芯片上的推理速度和成本进行了对比：512 个 token 的输入下单次决策分别为 57、56、103 和 134 ms（两颗 Trainium2 为 82 ms）；按 EC2 价格折算，每百万次决策三种 GPU 按需为 $76–85，Trainium2 为 $63–80（Capacity Block），每次决策的成本Trainium2芯片与GPU相当。",
-      "content_text": "决策模型读入一段状态和一道或多选择题（多选、是/否、打分），输出每个题目的答案及每个选项的校准概率。本文介绍如何在 Amazon SageMaker上通过LoRA微调开源大模型得到决策模型，以及如何用 SageMaker 实时端点或 AWS Trainium2（Amazon EC2 trn2.3xlarge + vLLM Neuron）部署它。我们基于Gemma-4-31B-it训练的决策模型在 OpenDecisions 上 Capability 为 88.9，在该排行榜上排名第二，仅比排名第一的 Jeff-1.1-Large（89.0）低0.1。此外，我们对模型在 H100、H200、RTX Pro 6000 和 Trainium2芯片上的推理速度和成本进行了对比：512 个 token 的输入下单次决策分别为 57、56、103 和 134 ms（两颗 Trainium2 为 82 ms）；按 EC2 价格折算，每百万次决策三种 GPU 按需为 $76–85，Trainium2 为 $63–80（Capacity Block），每次决策的成本Trainium2芯片与GPU相当。",
-      "date_published": "2026-12-24T15:16:13+08:00",
-      "authors": [
-        {
-          "name": "AWS 中国博客"
-        }
-      ],
-      "tags": [
-        "开发者",
-        "AWS 中国博客"
       ]
     }
   ]

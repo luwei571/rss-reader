@@ -18,6 +18,16 @@
     <author><name>InfoQ 中文</name></author>
   </entry>
   <entry>
+    <id>https://rustcc.cn/article?id=03f691ff-814c-497f-b509-b486607c6b10</id>
+    <title>rpi 、原生 Pi 、Claude、Codex 四款编程 Agent 同题实测，表现到底怎么样？</title>
+    <link href="https://rustcc.cn/article?id=03f691ff-814c-497f-b509-b486607c6b10"/>
+    <updated>2026-12-27T00:12:47+08:00</updated>
+    <published>2026-12-27T00:12:47+08:00</published>
+    <summary>rpi、原生 Pi、Claude Code 和 Codex CLI 都用同一个 DeepSeek 跑了同一套五道题。四端实测沿用各自的工具和权限配置，两端配对复测则给 rpi 和原生 Pi 统一了工具。 四客户端实测，原生 Pi 的用量和耗时中位数最低 四端各跑 15 次，共 60 次。每端按各自的协议、工具和权限设置运行。 客户端 完成 响应次数 总 token 耗时（秒） rpi 1.5.0 15/15 7 13,578 29.03 原生 Pi 1.11.0 15/15 6 11,892 27.50 Claude Code 2.1.337 14/15 12 41,093 61.25 Codex CLI 0.172.0 15/15 6 53,484 47.64 后三列取每端 15 次尝试的中位数，包含未完成的尝试。四端以 medium 档位并发使用同一网关。 表里的 rpi 1.5.0 是用 Git 提交 6bf116eb3 的源码编译出来的。两端复测用了三份不同的 rpi 程序，版本号都显示 1.5.0，所以用 Git 提交号标明每一批用的源码。 每端 15 次的中位数。四端协议、工具和权限不同，这组数据不能直接当作官方默认配置的排名。 这张表最直观的结论有三个： rpi 和 Pi 的总 token 中位数都在 1 万多，Claude Code 和 Codex CLI 都在 4…</summary>
+    <category term="开发者"/>
+    <author><name>Rustcc</name></author>
+  </entry>
+  <entry>
     <id>https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article</id>
     <title>AI 搜索的基础设施之争，元宝搜索做到了什么水平？</title>
     <link href="https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article"/>
@@ -596,15 +606,5 @@
     <summary>大家好，分享一下我最近一直在做的一个项目 StateVec，目前已经发布 RC.2 版本。 过去多年一直从事金融后台系统的研发，包括账户、交易、风控、支付和账务系统。在实际开发过程中，我发现很多业务系统在对性能、一致性和可靠性提出较高要求之后，基础设施相关的复杂度往往会远远超过业务逻辑本身。 于是开始思考，能否通过改变编程模型，将更多的复杂度下沉到运行时，让业务开发者专注于业务逻辑本身？ StateVec 就是基于这个想法开发的，底层使用 Rust 实现。 核心设计 Deterministic Execution：基于确定性状态机的事务执行模型。 Single-threaded Execution：单线程执行业务逻辑，简化并发控制。 In-memory State：以内存作为主要的业务状态存储。 Raft Replication：基于 Raft 的多副本复制与高可用。 Verified Execution：在集群中对多副本的执行结果进行一致性校验。 Snapshot &amp; Replay：支持快照、事务日志及确定性重放。 Read-only Projector：将查询、数据投影与核心事务处理解耦。 性能表现 目前在内部特定测试场景下： 单机银行转账模型约 150 万 TPS。 三节点 Raft 集群可稳定运行在 50 万 TPS 以上。 具体性能取决于业务逻辑、硬件配置及持久化策略。…</summary>
     <category term="开发者"/>
     <author><name>Rustcc</name></author>
-  </entry>
-  <entry>
-    <id>https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/</id>
-    <title>在亚马逊云科技上训练与部署 Jev 式决策模型</title>
-    <link href="https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/"/>
-    <updated>2026-12-24T15:16:13+08:00</updated>
-    <published>2026-12-24T15:16:13+08:00</published>
-    <summary>决策模型读入一段状态和一道或多选择题（多选、是/否、打分），输出每个题目的答案及每个选项的校准概率。本文介绍如何在 Amazon SageMaker上通过LoRA微调开源大模型得到决策模型，以及如何用 SageMaker 实时端点或 AWS Trainium2（Amazon EC2 trn2.3xlarge + vLLM Neuron）部署它。我们基于Gemma-4-31B-it训练的决策模型在 OpenDecisions 上 Capability 为 88.9，在该排行榜上排名第二，仅比排名第一的 Jeff-1.1-Large（89.0）低0.1。此外，我们对模型在 H100、H200、RTX Pro 6000 和 Trainium2芯片上的推理速度和成本进行了对比：512 个 token 的输入下单次决策分别为 57、56、103 和 134 ms（两颗 Trainium2 为 82 ms）；按 EC2 价格折算，每百万次决策三种 GPU 按需为 $76–85，Trainium2 为 $63–80（Capacity Block），每次决策的成本Trainium2芯片与GPU相当。</summary>
-    <category term="开发者"/>
-    <author><name>AWS 中国博客</name></author>
   </entry>
 </feed>
