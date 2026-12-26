@@ -2,12 +2,282 @@
  "date": "2026-12-26",
  "items": [
   {
+   "title": "九年前的神卡拒绝退役！GTX 1080 Ti借助AI开发Mod突破光追限制：原生1080P跑出64帧",
+   "url": "https://news.mydrivers.com/1/1176/1176290.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月26日消息，据Wccftech报道， 玩家MrKrut0y借助生成式AI开发了一款名为DoomPascal的实验性Mod，成功绕过《毁灭战士：黑暗时代》的强制硬件光追限制，让发布近十年的GTX 1080 Ti在原生1080P分辨率下跑出约64帧。 《毁灭战士：黑暗时代》于2025年5月15日发售，采用id Tech 8游戏引擎，官方最低显卡配置要求为RTX 2060 SUPER或RX 6600，且必须支持硬件光线追踪。 而GTX 1080 Ti于2017年3月发布，基于Pascal架构，配备11GB GDDR5X显存， 由于缺少专用光追核心，并不满足游戏的官方硬件要求。 测试平台搭载锐龙5 5600处理器，运行64位Windows 10系统，采用最低画质预设及TAA抗锯齿，在未开启超分辨率和帧生成的情况下，实现了约64帧的游戏表现。 技术方面，DoomPascal通过自定义Vulkan代理层和SPIR-V着色器转换机制，绕过硬件兼容性检查，并对旧显卡无法执行的部分着色器指令进行转换。 开发者表示，生成式AI参与了整个项目的开发过程，包括Vulkan技术研究、代码生成、故障分析及测试等环节。 不过，该方案并非完整的传统光栅化渲染模式，可能出现光照、反射、阴影异常以及过场动画闪烁等问题。 目前，DoomPascal 0.2.0版本已在GitHub免费开放下载，其他不具备专用…",
+   "published": 1798327491,
+   "also": []
+  },
+  {
+   "title": "一款软件搞定600多种文件格式！NurOmni新版发布：免费阅读",
+   "url": "https://news.mydrivers.com/1/1176/1176289.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月26日消息， 全能文档阅读器NurOmni（原NurViewer）正式推出1.1.4版本，支持Windows和Android平台，集文档阅读、文件编辑、OCR识别、离线翻译及跨设备协同于一体。 该软件支持664种文件扩展名及别名， 涵盖PDF、EPUB、CAJ、PDG、DjVu、Office文档、RAW图片、压缩包及DICOM医学影像等，兼顾常见文件与小众专业文献的阅读和预览需求。 功能方面， NurOmni已集成PDF拆分合并、签名、水印、表单填写、自动生成书签、Office编辑、图片基础编辑、截屏、录屏以及文件压缩等功能。 OCR识别支持扫描件、手写文字、公式及竖排文字， 能够将识别出的表格导出为Excel，并支持照片纠偏、阴影去除及扫描件增强。 软件还提供离线翻译、自然语音合成、语音识别、本地词典、英语跟读及长难句语法分析，并支持电脑与手机局域网互传文件、共享剪贴板，以及通过可选云服务同步阅读进度和笔记。 此次1.1.4版本新增扫描版PDF识别朗读及自动翻页、双栏论文分栏阅读、Markdown导出Word等功能，Office编辑器打开耗时缩短约三分之二，离线翻译、语音识别及朗读速度也提升数倍。 收费方面，免费版永久有效， 常用格式阅读不限制页数和时间， 无需登录即可打开本地文件， 部分高级功能设有使用额度。标准版和专业版采用一次性买断模式，云同步为可选订阅服务。…",
+   "published": 1798326746,
+   "also": []
+  },
+  {
+   "title": "摩尔线程2026 MUSA开发者大会",
+   "url": "https://news.mydrivers.com/1/1176/1176288.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "12月29日至30日，摩尔线程2026 MUSA开发者大会（MUSA Developer Conference，简称MDC 2026）将在北京中关村国际创新中心举行。12月29日上午9:30，摩尔线程创始人、董事长兼CEO张建中将发表主旨演讲，系统阐述基于全功能GPU的全栈算力布局，发布10+重磅新产品、技术与解决方案。",
+   "published": 1798326546,
+   "also": []
+  },
+  {
+   "title": "密集发布10余款Flash大模型 国产AI今年艰难但现实的选择",
+   "url": "https://news.mydrivers.com/1/1176/1176287.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月26日消息，今年还有几天就要过完了，智谱GLM-5.5、DeepSeek V4.1 Pro两款大模型发布的可能性不大，市场格局差不多就是这样了。 2026年绝对是AI大模型史诗级进步的一年，美国公司的大模型依然保持前沿优势，这个不用多说，相比之下国产AI今年的情况喜忧参半，进步很大，但遭遇了美国全方位的打压，压力更大了。 这也能从产品发布时间及类型上看得出来，上半年国产大模型还能维持2个月左右升级一次，下半年几乎拖慢到了3-4个月升级一次，DeepSeek的Pro大模型更是难产，4月及8月的两个版本也不尽如人意。 今年国产大模型的亮点反而是Flash大模型，光是9月底到现在就发布了10多款，具体型号如下： 9月到10月发布或者开源的有4款 -9月22日：Mimo-V2.6-Flash -9月30日：Ling-3.1-Flash -10月17日：DeepSeek-V4.1-Flash-1017 -10月23日：MiniMax-M3.1-Flash 11-12月发布或者开源的有8款 -11月11日：ERNIE-5.5-Flash-Preview -11月16日：Hy4-Flash -12月01日：Step5 -12月07日：Ling-3.2-Flash -12月14日：DeepSeek-V4.1-Flash-1214 -12月22日：Kimi-K3.2-Flash -12月…",
+   "published": 1798325241,
+   "also": []
+  },
+  {
+   "title": "车主提小米澎程收到雷军签名照：全国只有十张 何等有幸",
+   "url": "https://news.mydrivers.com/1/1176/1176286.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月26日消息， 近日，多位小米车主在提车时收到了雷军亲笔签名的徕卡影像大赛照片，不少车主在社交平台上分享了这份特别的提车礼物。 一位昵称为“宗介&波妞”的车主晒出签名照并表示：“全国只有十张，落到我家，何等有幸，祝小米新年快乐。” 在为车主送上新年祝福的同时，雷军近日还来到黑龙江，参与小米汽车的极寒环境测试。 12月25日，雷军乘坐小米澎程N70 Max，从哈尔滨出发前往黑河，挑战工程师公认难度较高的冬测路线之一。 此次测试全程593.2公里，其中92%为高速路段，平均时速109.6km/h。车辆上午10点10分满油满电出发，途中未进行任何补能，于下午4点37分抵达黑河冬测基地。 测试期间，车外温度低至零下24℃，车内外温差接近50℃。最终车辆电耗为30.1kWh/100km，亏电油耗为9.6L/100km，抵达目的地后预估CLTC剩余续航为207公里。 雷军表示，这是他第三年来到黑河冬测基地，小米汽车管理层每年都会参与冬测。今年小米在黑河投入了200多辆测试车和300多位工程师，整个冬测周期长达四至五个月。 截至目前，小米汽车累计投入2940辆测试车，路测总里程超过4200万公里。市场表现上，过去两个月小米汽车单月交付量连续突破5万辆，其中小米澎程N90夺得大型SUV销量冠军，小米澎程N70系列则位居中大型增程SUV销量榜首。",
+   "published": 1798323218,
+   "also": []
+  },
+  {
+   "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+   "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "开发者",
+   "summary": "点击",
+   "published": 1798307683,
+   "also": []
+  },
+  {
+   "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+   "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "开发者",
+   "summary": "点击",
+   "published": 1798299751,
+   "also": []
+  },
+  {
+   "title": "英雄退场，是这个时代的普遍命题",
+   "url": "https://www.huxiu.com/article/4917288.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： Key关键变量 ，作者：Key关键变量，原文标题：《看这个时代：英雄退场，是这个时代的普遍命题》 说一个暴论，每个人心里，其实都会有一场英雄梦。 这个英雄，是要打引号的。 它不一定是横刀立马，也不一定是改变世界。它可能只是一个普通年轻人，刚进入社会时相信，只要我足够努力，就能在城市里站住脚；只要我长期投入，就能获得一份稳定的回报；只要我把事情做好，就会被看见、被尊重、被记住。 再朴素一点，它就是一种“我这一生，不能只是一个可有可无的人”的愿望。 这场梦，本质上是一个人对自己的心理期待。 他想成为自己生活里的主角，想在某个领域留下一点痕迹，想让自己的努力有一个明确的结果。哪怕最后没有成为传奇，他也希望自己的人生是有分量的，而不是被时代轻轻一翻，就翻到了下一页。 过去，这场梦多少是有时间的。 一个人可能二十多岁进入行业，三十多岁慢慢成为骨干，四十多岁积累出经验、资源和判断力。他有机会试错，有机会成长，也有机会在某个阶段完成兑现。 即使最后没有大富大贵，他也能在人生的不同阶段，慢慢理解自己的位置。 这不一定是一个完美的过程，但它给了人一种缓冲。 你知道自己在成长，知道自己在积累，也知道人生不是只有一个答案。 可现在，这个时间线被压缩了。 很多人二十四或者二十六岁才毕业。 读完书，进入社会，刚在一个行业里摸到一点门道，刚学会怎么处理复杂的工作，刚把自己的专业能力磨出一…",
+   "published": 1798297813,
+   "also": []
+  },
+  {
+   "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+   "url": "https://www.ithome.com/1/047/989.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确方针， 不会在产品中使用由 AI 生成的素材 。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。 IT之家注意到，辻本春弘这一立场与此前的表态保持一致。在 5 月召开的财报说明会上，卡普空曾表示，由于游戏需要提供超越用户期待的体验，因此“作为核心的创造性工作，应当由人工来完成”。 据悉，生成式 AI 被卡普空定位为一种辅助工具，用于信息收集、生成参考资料、错误检查以及整理会议记录等环节。 目的是缩短处理常规业务所需的时间 ，从而让创作者能有更多时间投入到创造性的工作中。",
+   "published": 1798297451,
+   "also": []
+  },
+  {
+   "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+   "url": "https://www.ithome.com/1/047/988.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏> 点击录屏实况胶囊，进入实况卡片 > 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设置> 关怀和无障碍 > 随选朗读) 显示 优化桌面壁纸的显示效果 应用 优化部分应用的视频播放体验 安全 合入 2026 年 12 月安全补丁，增强系统安全",
+   "published": 1798297392,
+   "also": []
+  },
+  {
+   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+   "published": 1798297200,
+   "also": []
+  },
+  {
+   "title": "一个端口，把 Web API 做完：Vane.Rpc 的 REST、JSON-RPC 与 OpenAPI 同栈实践 - 风云",
+   "url": "https://www.cnblogs.com/netcasewqs/p/24087167",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range；201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200。",
+   "published": 1798297080,
+   "also": []
+  },
+  {
+   "title": "上海长滩片区核心商业综合体阶段性开业，百余家品牌营业",
+   "url": "https://www.jiemian.com/article/15491884.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "涵盖奥特莱斯零售、特色餐饮、商超及生活配套等业态。",
+   "published": 1798297028,
+   "also": []
+  },
+  {
+   "title": "铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+   "url": "https://www.jiemian.com/article/15491930.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "记者12月26日从铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。（新华社）",
+   "published": 1798296969,
+   "also": []
+  },
+  {
+   "title": "科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年",
+   "url": "https://www.ithome.com/1/047/987.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 26 日消息，1900 年，敦煌藏经洞被意外发现，出土 7.3 万余件文物。藏经洞究竟何时封闭，是全球敦煌学界百余年来持续关注的学术问题。 据新华社今日报道，敦煌研究院与西北大学、英国牛津大学等机构联合开展的最新研究，通过碳十四测年等方法，将藏经洞最终封闭时间确定在公元 1002 年至 1022 年。 1900 年，看守洞窟的王圆箓道士在清理积沙时，偶然发现一条裂缝，由此打开了藏经洞窟门。这间面积不足 8 平方米的窟室内，出土了涉及汉文、藏文、于阗文等多种文字的文物，内容涵盖佛经、官府文书、契约、账簿等，为研究古代敦煌的政治、经济、宗教与社会生活提供了丰富的一手材料。不过，洞内多数文物后来流失至英国、法国、俄罗斯、日本等 10 余个国家的 40 多家收藏机构。 藏经洞的发现被视为 20 世纪最重要的考古发现之一。藏经洞何时封闭、为何封闭，是百年敦煌学诞生以来持续时间最长、涉及学科最广的核心问题之一。此前学界多依据洞中出土文献的最晚书写年份推演，所得结论相差数百年，围绕封闭原因也有“避难说”“废弃说”等不同假说。 此次研究由敦煌研究院与西北大学、牛津大学等高校和研究机构联合开展，历时 9 年。团队首次对与藏经洞封闭行为直接相关的壁画地仗层开展系统碳十四测年，并结合石窟考古、历史文献与贝叶斯模型（IT之家注：一种基于概率推断的统计方法，常用于整合多种年代数据以缩小时…",
+   "published": 1798296949,
+   "also": []
+  },
+  {
+   "title": "The Bitter Lesson of Biology",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 5 # Comments: 2",
+   "published": 1798296699,
+   "also": []
+  },
+  {
+   "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
+   "url": "https://www.jiemian.com/article/15491922.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "当地时间12月26日，据伊拉克外交部声明，伊拉克外长侯赛因当天与伊朗外长阿拉格齐通电话。阿拉格齐在通话中对巴格达当前局势及事态发展表示关切，强调伊朗致力于避免局势升级，随时准备向伊拉克方面提供帮助。（央视新闻）",
+   "published": 1798296694,
+   "also": []
+  },
+  {
+   "title": "美国大使馆受威胁，伊拉克加强首都安保",
+   "url": "https://www.jiemian.com/article/15491921.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "伊拉克内政部当地时间12月26日发表声明说，内政部长亚西尔·马利基已指示内政部各安全单位在首都巴格达全境进行部署，以加强安保措施，并坚决打击任何违法行为或破坏公共安全与秩序的企图。当天早些时候，伊拉克什叶派武装组织“真主旅”安全官员阿布·穆贾希德·阿萨夫发表声明，警告巴格达居民远离美国驻伊拉克大使馆。（央视新闻）",
+   "published": 1798296655,
+   "also": []
+  },
+  {
+   "title": "山西省政府与沃尔玛中国举行工作会谈",
+   "url": "https://www.jiemian.com/article/15491916.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798296600,
+   "also": []
+  },
+  {
+   "title": "明天到货的 4 套配件，系统为什么又让采购买一遍？ - 鱼与飞鸟",
+   "url": "https://www.cnblogs.com/s-h-b-3/p/24087159",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "周五下午四点半，采购员小周收到一条提醒：“订单 A17，缺料 4 套，建议采购 4 套。” 他把数量填进采购申请，正准备提交，供应商发来消息：“余下四套已经装车，明早到。” 在这场模拟评审里，工厂按整单开工。A17 需要十套配件。仓库说六套合格品已经分给这张订单，计划员说还差四套才能开工。采购员把供",
+   "published": 1798296600,
+   "also": []
+  },
+  {
+   "title": "windows原生桌面Codex额度小组件（附完整实现与踩坑） - 永是珞珈一恐龙",
+   "url": "https://www.cnblogs.com/dinosauria/p/24087145",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "项目开源地址（MIT 协议）：https://github.com/din0sauria/QuotaRefreshReminder 一、解决什么痛点？ Codex 的额度机制本身： 5 小时额度不是“整点刷新”，而是滚动的 5 小时窗口，到底几点几分重置得看自己的窗口； 周额度又是另一套周期，另外还",
+   "published": 1798296120,
+   "also": []
+  },
+  {
+   "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+   "url": "https://www.ithome.com/1/047/986.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。 这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。 该项目由创始人伊恩・克拉克（Ian Clarke）于 1999 年发起，旨在打造一套万维网的去中心化替代方案，让开发者无需依赖传统服务器即可创建实时应用。 根据 Freenet 创始人伊恩・克拉克发布的官方公告，Freenet 采用 P2P 网络架构，不同于传统网站依赖由企业或个人控制的服务器，该网络由用户节点共同提供服务。每个节点贡献一部分带宽、存储空间和计算能力，共同承载网络中的应用及其数据。 开发者可以将应用直接发布到 Freenet 网络，用户则可以通过浏览器或调用 Freenet API 的原生应用访问这些服务。使用的人越多，持有并分发该应用数据的节点就越多，容量也随之增长。 目前，Freenet 生态已经出现多种应用，包括去中心化群聊工具 River、论坛及图像讨论板 Fora、游戏 FreeChess、共享 3D 体素世界 VoxRedux、协作像素画布 FreePlace、加密文件传输工具 FreeHole，以及微博平台 F…",
+   "published": 1798295706,
+   "also": []
+  },
+  {
+   "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市",
+   "url": "https://www.ithome.com/1/047/985.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 26 日消息，奇瑞全新艾瑞泽 7 将于 12 月 28 日在山城重庆正式上市，官方现已公布这款新车的部分规格。 据介绍，全新艾瑞泽 7 采用自然力量美学设计，从水的动静变化中汲取灵感，采用 80% 高强度钢车身结构，并全系标配 6 安全气囊。此外，全新艾瑞泽 7 拥有 2770mm 轴距 和 88.4% 的超高得房率。 全新艾瑞泽 7 全系搭载全新 1.5T 鲲鹏动力，最大功率 115kW、最大扭矩 235N·m，在保障动力输出的同时兼顾燃油经济性，官方实测百公里综合油耗仅为 5.33L/100km。 座舱方面，全新艾瑞泽 7 搭载高通骁龙 8155 车规级芯片与 15.6 英寸 2.5K 高清大屏，车机响应流畅跟手、画面清晰细腻；同时支持多种手机互联功能。 IT之家注意到，该车已在今年广州车展上开启预售， 预售价区间 8.39-9.29 万元。 尊贵型：8.39 万元 旗舰型：9.29 万元 尺寸方面，公告信息显示燃油版长宽高为 4739/1850/1491mm，轴距 2770mm；插混版车身高度略有不同，为 1498mm，其余尺寸与燃油版一致。这一轴距水平属于 A+ 级紧凑型轿车范畴，产品定位介于艾瑞泽 5 与艾瑞泽 8 之间。",
+   "published": 1798295496,
+   "also": []
+  },
+  {
+   "title": "树与图2 - 链式前向星 - CCCsuper",
+   "url": "https://www.cnblogs.com/CCCsuper/p/24086818",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "眼尖 （尖不尖都能看得到吧） 的人已经发现了，我的博客换样子了，纯原创的;) 原来的是和@fengjunxiao2014的一样的，大家觉得哪个好看呢=D 画图软件（图论的图） 上次笔记已经说了链式前向星了，这次我们继续来说它 链式前向星上次可能还是有点没讲明白，所以这次我们先说思想 思想 伪邻接表",
+   "published": 1798295340,
+   "also": []
+  },
+  {
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "url": "https://status.gem.com",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 8 # Comments: 0",
+   "published": 1798295287,
+   "also": []
+  },
+  {
    "title": "星闪Mesh开放背后：为何我家智能家居越智能越卡 华为出手解决了",
    "url": "https://news.mydrivers.com/1/1176/1176233.htm",
    "source": "快科技",
    "category": "国内科技",
    "summary": "快科技12月26日消息，在今天举行的海思开发者大会上，星闪Mesh正式面向开发者开放，主打统一组网、统一调度和统一时间，目标是改善智能家居设备增多后的卡顿、断连和联动不同步。 大会数据显示，星闪Mesh提供37个候选信道，传统Mesh主广播信道为3个；相同模拟干扰条件下，传统Mesh累计中断时长约为星闪Mesh的8.2倍。 其采用主节点分层组网，终端就近接入，多数控制指令可在两跳内完成传输。 说人话就是，灯、门锁、音箱、窗帘和传感器同时联网后，信号可能因为墙体遮挡、邻居无线干扰和多级转发而 “排队”。 Mesh要解决的不是某一台设备的网速，而是让大量设备之间连接更稳、转发路径更短、联动更同步 。 目前HiSpark社区已上线开发示例，WS63 SDK1.10.108版本加入BLE Mesh、SLE Mesh接口和示例，并集成Matter1.4.2组件。 不过，普通用户暂时不用急着找升级包。这次开放的是开发接口、示例代码和适配能力，不等于现有家电、门锁会立刻获得新功能，也不代表不同品牌设备自动互通。最终体验还要看厂商是否采用方案、网关如何设计，以及真实户型和干扰环境。 后续判断标准其实很简单：不是看参数表支持多少设备，而是看家里设备多了以后，开灯、开锁、窗帘和安防联动还能不能稳定、及时地完成。",
    "published": 1798295280,
+   "also": []
+  },
+  {
+   "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付",
+   "url": "https://www.ithome.com/1/047/984.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来 第 11 万台交付 。 据IT之家了解，2025 年 4 月 29 日，蔚来 firefly 萤火虫开启首批交付，距今约 20 个月。今年 11 月 27 日，firefly 萤火虫在 2026 广州车展宣布达成 10 万台交付里程碑。 12 月 1 日，蔚来集团发布公告，2026 年 11 月交付 34,323 辆汽车， 其中萤火虫品牌 10,430 辆 。 萤火虫于 12 月 11 日推出 3 台「glow rod」收藏版，全球限量 3 台，整车售价 18.18 万元，选择 BaaS 电池租用服务 14.18 万元，月租 399 元，并于 12 月 12 日开售。",
+   "published": 1798295026,
+   "also": []
+  },
+  {
+   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id=51061295 Points: 14 # Comments: 4",
+   "published": 1798294742,
+   "also": []
+  },
+  {
+   "title": "从Alpine 到Gucci Racing：一场在F1重启的品牌叙事",
+   "url": "https://www.huxiu.com/article/4917283.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 品牌星球Brandstar ，作者：Laris，原文标题：《从 Alpine 到 Gucci Racing：一场在 F1 重启的品牌叙事》 12月下旬，Alpine F1车队公布了新车亮相的时间和地点。2027年2月17日，A527将在意大利米兰揭幕。次日，F1全部11支车队将在同一座城市参加季前联合发布秀「F1 The Show」。 早在2026年5月，Gucci和Alpine就已宣布，从2027赛季起，车队将以「Gucci Racing Alpine Formula One Team」的名字参赛。Gucci由此成为F1历史上首个担任车队冠名赞助商的奢侈时装屋。 随着国际汽联公布新赛季参赛名单，Alpine发布新车揭幕预告，这笔多年合作再次引发讨论。过去两年，奢侈品与F1的绑定已不算新鲜事，但多数品牌仍停留在赛事赞助、领奖台仪式或单场活动层面。处于转型阵痛期的Gucci，为什么要把自己的名字写进一支F1车队的队名里？ 一、 F1为何成为奢侈品 争夺的新叙事场 (Brandstar) 奢侈品集中涌向围场，并非一时兴起。 2025年8月，品牌星球在关于F1电影与赛车文化的报道中曾观察到，伴随苹果原创电影公司出品的《F1：狂飙飞车》在全球上映，以及Netflix纪录片《极速求生》自2019年以来的持续热播，F1正在摆脱单一的硬核机械竞技标签，转向更具大众文化与生活…",
+   "published": 1798294635,
+   "also": []
+  },
+  {
+   "title": "京东开始让AI帮用户付款",
+   "url": "https://www.huxiu.com/article/4917280.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆 12月25日，京东PC端上线语音支付功能。AI替用户选好商品、提交订单，用户按照提示说出确认指令，经过声纹核验及风控检查，即可完成付款。 这项功能没有被留在京东商城里，也没有绑定某一款AI软件。已经接入京东收银台的外部商家，可以直接升级开通。 京东开始做一门新生意：消费者没有打开京东，也能通过京东完成购物付款。 01 AI停在了付款页面 今年9月，有媒体对搭载豆包手机助手的努比亚手机进行实测。AI可以替用户操作获得授权的应用，遇到支付、实名认证等环节，手机还是得交回用户手里。 智能体开放网络ONAA曾对14,991家声明支持智能体购物的店铺进行测试。约90%的店铺可以由AI打开结账页面，49%能够在没有人工干预的情况下推进至待付款状态，却没有一家能让智能体在首次尝试时独立完成整个付款流程。 参与测试的店铺主要来自Shopify生态，研究也在实际扣款前停止，不能代表整个电商市场。至少在这批店铺里，AI选购商品的能力已经走在了支付系统前面。 让AI付款，比让AI购物麻烦得多。 用户让AI买一箱牛奶，品牌、规格、商家可能都由AI决定。用户想买的是一箱普通牛奶，AI提交的却可能是一份自动续费订单。即使付款人的身份没有问题，这笔交易也未必符合他的真实意愿。 京东采用动态语音指令与活体声纹识别，AI负责购物，用户逐笔确认…",
+   "published": 1798294489,
+   "also": []
+  },
+  {
+   "title": "手机厂商做云台相机，大疆影石的钱还好赚吗？",
+   "url": "https://www.huxiu.com/article/4917279.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 智械岛 ，作者：霍如筠 2026年年末，云台相机行业不算太平，打了两年多价格战的大疆和影石先后涨价。 11月13日，大疆发布调价公告，店员称部分消费者赶在11月18日调价前集中购买，门店客流和购买人数有所增加。 11月18日正式涨价，大疆Pocket 4P的Vlog套装从4299元调到4859元；12月15日，影石把Luna Ultra从3999元调到4199元；12月19日，大疆启动第二轮涨价，覆盖无人机、运动相机和稳定器。 涨价的直接原因在更上游的存储芯片。 AI大模型的训练与推理，以及数据中心建设与运营，对高带宽内存（HBM）和大容量企业级SSD的需求增加，三星、SK海力士和美光把先进产能转向利润更高的AI存储，导致留给手机、电脑和相机的消费级DRAM与NAND供给减少。 瑞银测算显示，存储芯片占影石这类相机厂商物料成本的比重，已经从涨价前的约5%上升到2026年上半年的约20%。 十多年前，智能手机用影像能力把卡片相机挤出主流，到2022年前后，手机传感器的尺寸触到物理天花板，手机影像的边际提升放缓，专用相机才重新获得发展空间。 2016年，影石推出插手机使用的消费级全景相机Insta360 Nano，2018年大疆推出口袋式手持云台相机Osmo Pocket，全景相机和云台相机成为手机之外的新品类。 十年后，手机厂商反向进入相机市场。就在影石涨价的第…",
+   "published": 1798294219,
    "also": []
   },
   {
@@ -29,6 +299,33 @@
    "also": []
   },
   {
+   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet? Comments URL: https://news.ycombinator.com/item?id=51061126 Points: 32 # Comments: 36",
+   "published": 1798293894,
+   "also": []
+  },
+  {
+   "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+   "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "2026 is winding down, with this week in the Apple world seeing another look at the recent iOS 27.3 update and a fresh round of 27.3.1 security updates while Apple's iconic AirPods marked a milestone. We also made our picks for Apple product of the year and discussed some rumors about the upcoming iPhone 18, a potential significant change to the Photos app, and more, so read on below for all of the details! Top Stories 10 New Things Your iPhone Can Do in iOS 27.3 Apple released iOS 27.3 on December 14, 2026, introducing a redesigned Health app, new ways to use Siri AI, and a Safari setting that…",
+   "published": 1798293613,
+   "also": []
+  },
+  {
+   "title": "【轻量化复刻大模型 / π0.7】（3）Memory - 罗西的思考",
+   "url": "https://www.cnblogs.com/rossiXYZ/p/23959587",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "【轻量化复刻大模型 / π0.7】（3）Memory 目录【轻量化复刻大模型 / π0.7】（3）Memory0x00 概要0x01 PI0.7的记忆0x02 视频时空压缩（SpaceTimeSiglip）2.1 一句话本质2.2 核心原理2.3 通俗讲解2.4 特色2.4.1 与 π0.5/π0.",
+   "published": 1798293240,
+   "also": []
+  },
+  {
    "title": "三星押注1.4nm！组建专项团队 2027年启动试产线建设",
    "url": "https://news.mydrivers.com/1/1176/1176230.htm",
    "source": "快科技",
@@ -38,12 +335,138 @@
    "also": []
   },
   {
+   "title": "美股“大空头”，开始囤酒",
+   "url": "https://www.huxiu.com/article/4917276.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 对于投资葡萄酒的人而言，这个圣诞节终于有了一个值得开瓶庆祝的理由。 经历长达三年的熊市后，一度备受投资者追捧的顶级勃艮第葡萄酒和年份香槟，终于迎来了价格回升。 根据全球精品葡萄酒交易平台Liv-ex公布的数据，截至今年11月底，被视为行业风向标的精品葡萄酒100指数年内累计上涨1.59%，有望录得2022年以来的最佳年度表现。此前，该指数一度从历史高位回落超过四分之一。 类似的周期也反映在全球奢侈品巨头LVMH的财报中。经历连续三年的下滑后，该集团葡萄酒及烈酒业务今年前三季度有机营收同比增长5%。 今年9月，这个沉寂已久的市场还迎来了一位出人意料的支持者——因成功做空美国次贷市场而声名鹊起的迈克尔·伯里。 “一辈子免费喝酒，顺便做空美元” 9月11日，伯里在个人订阅专栏发表了一篇颇具其个人风格的文章，题为《一辈子免费喝波尔多一级庄名酒，顺便做空美元》。 伯里坦言，最初引起他兴趣的，恰恰是听说葡萄酒市场陷入了萧条。 伯里透露，今年以来自己考察了约700款葡萄酒，最终仅出手买入约40款。他也提醒投资者，要“耐心等待，以最划算的价格买入最好的葡萄酒”。 随着伯里公开介绍自己的葡萄酒投资，“大空头”的影响力也开始在这个市场显现。 葡萄酒投资公司Cru Wine董事总经理安德烈亚·马里诺近日向媒体透露，伯里确实撼动了这个市场。9月以前，公司卖出去…",
+   "published": 1798292779,
+   "also": []
+  },
+  {
+   "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+   "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305 Comments URL: https://news.ycombinator.com/item?id=51060935 Points: 48 # Comments: 22",
+   "published": 1798292619,
+   "also": []
+  },
+  {
+   "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+   "url": "https://www.solidot.org/story?sid=86264",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各界都能免费使用，一生致力于汉字与电脑科技的结合，被誉为中文电脑之父。",
+   "published": 1798292515,
+   "also": []
+  },
+  {
    "title": "俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应",
    "url": "https://news.mydrivers.com/1/1176/1176229.htm",
    "source": "快科技",
    "category": "国内科技",
    "summary": "快科技12月26日消息，俞敏洪在哈尔滨冰雪大世界喊话小米雷军：“给你免费做广告，你得请我吃饭。” 相关话题很快引发关注。 随后雷军在微博回应：“谢谢老俞帮小米澎程宣传，回京后请你喝酒！” 这场互动并非完全即兴。12月24日，雷军曾到哈尔滨冰雪大世界打卡小米汽车主题冰建。 展区包括澎程 N90 “叠叠乐” 冰雕和澎程 N70 补给暖舱，其中 “叠叠乐” 冰雕高近10米，顶部停放一辆实车；补给暖舱可为游客提供取暖、充电和热水等服务。 一边是俞敏洪在冰雪景区公开 “催饭”，一边是雷军顺势接梗，把线下打卡、产品展示和朋友间的玩笑连在了一起。 对网友来说，这种互动比硬广更容易看下去；对小米来说，哈尔滨的冰雪场景也让冬季用车、补能和服务保障有了更具体的展示背景。 不过，冰雕和暖舱本质上仍是品牌营销活动，相关续航、销量和服务网点信息也主要来自企业披露，实际体验仍需消费者自行判断。",
    "published": 1798292222,
+   "also": []
+  },
+  {
+   "title": "火箭运力？撑不起商业航天的万亿资本故事",
+   "url": "https://www.tmtpost.com/8253391.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
+   "published": 1798290498,
+   "also": []
+  },
+  {
+   "title": "科学家发现幽门螺杆菌天然抗体",
+   "url": "https://www.solidot.org/story?sid=86263",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定抗体能阻止细菌附着在胃黏膜上。基于这一发现，研究团队还开发出一种疫苗，在小鼠实验模型中成功预防了胃癌。感染幽门螺杆菌后，人体血液中会自然产生一类免疫球蛋白G（IgG）抗体。这些抗体能够模拟糖链，与BabA结合，从而阻止幽门螺杆菌黏附在胃黏膜上，使其无法将一种与胃癌发生有关的蛋白质CagA注入胃上皮细胞。既然人体中天然存在，为何还是无法阻止细菌？研究发现，不同个体之间这类阻断抗体的水平最多可相差 100 倍。对全球不同人群的研究显示，这类抗体水平较低的人，患十二指肠溃疡和胃癌的风险更高。研究人员以幽门螺杆菌的黏附蛋白为基础开发了一种疫苗，其中一个关键步骤是提高疫苗中用于触发免疫反应的抗原的稳定性，使其能够更有效地诱导机体产生保护性抗体。在小鼠实验中，接种疫苗的小鼠产生了高水平的阻断抗体，胃部炎症也有所减轻。更引人…",
+   "published": 1798290101,
+   "also": []
+  },
+  {
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+   "published": 1798290000,
+   "also": []
+  },
+  {
+   "title": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
+   "url": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
+   "source": "404 Media",
+   "category": "海外科技",
+   "summary": "Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications for cosmology,” according to a new study.",
+   "published": 1798290000,
+   "also": []
+  },
+  {
+   "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
+   "url": "https://www.tmtpost.com/8253947.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "入场者在热的时候立产线，立起来的往往是估值；冷的时候立产线，立起来的更多是产能。",
+   "published": 1798289471,
+   "also": []
+  },
+  {
+   "title": "在掘金年会围观置身AI的人：生产力已拉爆，新的需求正在被创造",
+   "url": "https://www.leikeji.com/article/81399",
+   "source": "雷科技",
+   "category": "国内科技",
+   "summary": "「early to bed, early to rise, keep moving.」",
+   "published": 1798288314,
+   "also": []
+  },
+  {
+   "title": "中国智能硬件出海迎下一轮机会，谷歌掏独家经验教你避坑",
+   "url": "https://zhidx.com/p/624182.html",
+   "source": "智东西",
+   "category": "AI 前沿",
+   "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月26日报道，在CES 2027开幕前夕，谷歌中国大客户部行业副总裁Katherine Zhang与智东西等媒体进行交流，分享了谷歌对中国智能硬件出海下一程的最新观察与助力。 “AI Search（AI搜索）是最大的变化。”Katherine谈道，从挖掘潜在消费需求、借助YouTube创作者拓展用户群体，到将广告融入AI多轮对话，谷歌正将其在搜索、视频、广告和AI领域的能力串联起来，帮助中国智能硬件走进更多海外普通家庭。 Katherine告诉智东西，谷歌正在推进智能体电商（ Agentic Commerce ），已有一些中国出海客户在积极尝试和对接，希望AI能精准分析消费者需求、推荐商品，甚至直接提供购买链接，该方案目前处于探索阶段。 当前，全球扫地机器人出货量前五名，已经全部被中国厂商拿下。但在美国，拥有扫地或割草机器人的家庭占比仅约14%。一边是中国智能硬件厂商在全球市场攻城略地，一边是海外绝大多数普通家庭尚未购买相关产品。这中间，藏着中国智能硬件出海的下一轮增长机会。 与此同时，AI搜索的兴起，正在改变海外消费者发现、了解和购买智能硬件的方式。一个想买扫地机器人的消费者，不需要先弄懂吸力、导航、避障、滚刷等专业名词，而是可以直接向AI描述自己的需求，由AI精选出相应商品。这将大幅降低普通家庭了解与选择智能硬件的门槛。 一…",
+   "published": 1798287291,
+   "also": []
+  },
+  {
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+   "published": 1798286400,
+   "also": []
+  },
+  {
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+   "published": 1798286400,
+   "also": []
+  },
+  {
+   "title": "科氪 | 海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
+   "url": "https://36kr.com/p/4128989116311297?f=rss",
+   "source": "36氪",
+   "category": "商业科技",
+   "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。 官方图片 从E8N、E8Q到E8S，海信E8系列连续三代引领影游体验升级，持续收获市场满分好评。来到E8系列的第十年，海信再次向自己发起挑战。这一次，海信原生真彩RGB-Mini LED迎来全面进化，玲珑真彩背光2.0、信芯AI画质芯片H7、真彩黑曜屏首次同步升级，带来HDR色彩更饱满、暗场色彩更分明、动态色彩更精准三大突破。与此同时，专业影游体验与超薄设计美学同步进阶，三大重磅突破共同构成海信E8系列十年来最具分量的一次升级，成就海信“十年最强影游旗舰”。 光、芯、屏首次同步升级，HDR高光亮得出彩 看HDR大片，最考验电视画质的，往往是那些高光细节。以百吋大屏上的一簇火光为例，亮度不足，火焰就少了扑面而来的灼热感；亮度拉高，色彩又容易被冲淡，甚至连周围的夜色都跟着泛灰。如何让高光足够耀眼，同时保留夜色的深邃，成为HDR画质进阶的关键。为此，海信让背光、芯片和屏幕首次同步升级。 官方图片 全新一代玲珑真彩背光2.0搭载行业首发的24晶玲珑真彩光芯，相较传统9晶光芯进一步提升光色控制能力，单灯亮度直接提升33%，配合行业…",
+   "published": 1798285534,
+   "also": []
+  },
+  {
+   "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+   "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+   "published": 1798284660,
    "also": []
   },
   {
@@ -71,6 +494,51 @@
    "category": "开发者",
    "summary": "点击",
    "published": 1798282800,
+   "also": []
+  },
+  {
+   "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+   "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+   "published": 1798282800,
+   "also": []
+  },
+  {
+   "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+   "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+   "published": 1798282800,
+   "also": []
+  },
+  {
+   "title": "Prediction Markets Are Ruining Reality TV",
+   "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+   "published": 1798282800,
+   "also": []
+  },
+  {
+   "title": "停产、卖矿、退出CES！斯特兰蒂斯等中国救场，欧洲老牌车企有多难？",
+   "url": "https://www.leikeji.com/article/81400",
+   "source": "雷科技",
+   "category": "国内科技",
+   "summary": "转型的阵痛比想象中更疼。",
+   "published": 1798282433,
+   "also": []
+  },
+  {
+   "title": "梁圣送圣诞惊喜，DeepSeek API能图搜了！曝V5进入最后训练",
+   "url": "https://zhidx.com/p/624167.html",
+   "source": "智东西",
+   "category": "AI 前沿",
+   "summary": "智东西 作者 | 王涵 编辑 | 李水青 智东西12月26日报道，根据DeepSeek最新日志公告，DeepSeek昨日已开放 图片搜索API ，由其自研搜索引擎提供支持。 该API支持 以文搜图与以图搜图 ，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。 搜索API的定价为5元/1000次成功请求。 这已经是DeepSeek在本月的第二次更新。2026年12月14日，DeepSeek-V4.1-Flash-1214上线，通过英伟达GPU和昇腾950DT联合训练。 DeepSeek团队称，新模型内部测试显示，新模型的昇腾算子编写能力提升尤为明显：在Internal-Ascend-Kernel-Bench上，任务解决率由1017版本的50.0%提升至65.3%，生成算子的效率加速比达到3.57倍。（ 华为芯片训练的DeepSeek，发布了 ） 2026年12月23日，海外知名AI博主smlay在社交媒体X上爆料，称DeepSeek的下一代旗舰模型 DeepSeek V5 已经进入后训练的最后一轮，预计将于 2027年第一季度 正式发布。并且，V5的价格将会上升，还会采用闭源策略。 另据财闻在2026年11月3日报道，财闻从产业链知情人士处获悉，DeepSeek下一代大模型 DeepSeek V5 计划采用华为昇腾950芯片作为核…",
+   "published": 1798282312,
    "also": []
   },
   {
@@ -128,12 +596,102 @@
    "also": []
   },
   {
+   "title": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发",
+   "url": "https://36kr.com/p/4125824482087425?f=rss",
+   "source": "36氪",
+   "category": "商业科技",
+   "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，水域具身智能公司「海舶无人船」近日宣布完成数千万元A+轮融资，本轮由泥藕资本所管理的池州兴池创业投资基金领投。资金将主要用于核心技术研发，提升无人船开放水域自主能力，完善水域数据闭环与物理 AI 仿真平台，迭代船端算力与控制系统；同时升级海洋产品线、夯实产业化能力，加速市场拓展。 海舶成立于2019年，是国家级专精特新“小巨人”企业、北京市专精特新中小企业、国家高新技术企业。公司以智能无人船为核心载体，长期聚焦具身智能与物理AI在水域场景中的落地路径，将前沿技术能力转化为可交付、可复用的产品与解决方案。 截至目前，海舶已经服务500多个地区，落地1000多项业务，交付800多（台）套产品，覆盖环保、水利、海事、应急、测绘等场景，累计航行里程超6万公里。 已经服务500多个地区（图源/企业） 物理AI的浪潮，正从数字世界向真实物理场景渗透，而水域恰恰是难度极高的一类场景。水面环境开放、动态多变，充满不确定性，这既是无人装备需要跨越的技术难关，也意味着该场景很难依靠单点算法实现突破。 海舶创始人梁栋向硬氪指出：“无人船要从相对可控的内河湖泊，进入更复杂、不可预测的海洋环境，船舶平台、环境感知、自主决策、通信链路、能源管理，整套系统都要同步承受更高标准的考验。” 在内河、湖泊里，视觉、毫米波雷达等传感器足以支撑障碍物识别和航行判断。但到了海上，高腐蚀、…",
+   "published": 1798279230,
+   "also": []
+  },
+  {
    "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
    "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
    "source": "InfoQ 中文",
    "category": "开发者",
    "summary": "点击",
    "published": 1798279200,
+   "also": []
+  },
+  {
+   "title": "孟加拉国麻疹疫情致 1468 人死亡",
+   "url": "https://www.solidot.org/story?sid=86261",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《Emerging Infectious Diseases》上的一项研究，孟加拉国研究人员称临时政府麻疹疫苗接种所针对人群是基于早已过时的 2011 年人口普查数据。此举导致数百万儿童未能接种。",
+   "published": 1798278456,
+   "also": []
+  },
+  {
+   "title": "个人所得税APP更名",
+   "url": "https://www.tmtpost.com/8254008.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "个人所得税APP更名",
+   "published": 1798276763,
+   "also": []
+  },
+  {
+   "title": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？",
+   "url": "https://www.tmtpost.com/8253939.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "能源资源小省，如何支撑经济大省的用电需求？浙江给出了一份涵盖电源建设、储能布局和电力市场改革的五年规划。",
+   "published": 1798276718,
+   "also": []
+  },
+  {
+   "title": "How to Collect Christmas Photos From iPhone and Android Users",
+   "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "If your family's Christmas photos are spread across several iPhones and Android phones, iOS 27 lets you collect them in a single album. Apple expanded Shared Albums this year to let Android users upload photos at full resolution through a web browser. They don't need an Apple Account. On your iPhone, open Settings and tap your name. Select iCloud , then Photos , and turn on Shared Albums. For a permanent album, turn on iCloud Photos as well. In the ‌Photos‌ app, tap Collections and scroll down to Shared Albums. Tap \"Start Sharing\" if it appears. Otherwise, tap Shared Albums, then the \"+\" butto…",
+   "published": 1798275613,
+   "also": []
+  },
+  {
+   "title": "Windows 11 更新反复失败，用户卸载图形工具后安装成功",
+   "url": "https://www.ruancan.com/p/360341.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "有用户发现，Windows 11连续数月无法安装更新的问题可能与系统可选功能“图形工具”有关。受影响用户多次安装更新失败，其中包括修复已被利用的NemesIIS漏洞的带外更新KB5143899；微软此前已确认该安装问题，建议使用“使用Windows更新修复问题”恢复选项，并表示计划在后续Windows更新中解决触发安装错误的原因，但未说明具体成因。该用户尝试从Microsoft Update Catalog手动下载、使用PowerShell和DISM、在安全模式安装以及运行SFC和DISM修复命令，均仍报0x800f081f错误。",
+   "published": 1798273892,
+   "also": []
+  },
+  {
+   "title": "活久见！AI私自结婚生娃，OpenAI还晒出「一家三口」照片",
+   "url": "https://www.leikeji.com/article/81398",
+   "source": "雷科技",
+   "category": "国内科技",
+   "summary": "配置失误，AI程序直接成精了。",
+   "published": 1798271915,
+   "also": []
+  },
+  {
+   "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+   "url": "https://www.appinn.com/viewrs/",
+   "source": "小众软件",
+   "category": "软件工具",
+   "summary": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn 现在，不",
+   "published": 1798271164,
+   "also": []
+  },
+  {
+   "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+   "url": "https://www.appinn.com/gog-memoria-free/",
+   "source": "小众软件",
+   "category": "软件工具",
+   "summary": "GOG 冬季促销期间又来赛博领鸡蛋了。这次限时免费的是奇幻点击式解谜冒险游戏 《黑暗之眼：记忆 / Memoria》，领取后永久入库，而且是 GOG 一贯的 DRM-free（无数字版权加密） 版本。",
+   "published": 1798269961,
+   "also": []
+  },
+  {
+   "title": "网红保洁大叔直播万人围观！关掉打赏不带货，是清醒还是立人设",
+   "url": "https://www.leikeji.com/article/81397",
+   "source": "雷科技",
+   "category": "国内科技",
+   "summary": "流量时代，还得稳住慢慢来。",
+   "published": 1798268304,
    "also": []
   },
   {
@@ -146,6 +704,15 @@
    "also": []
   },
   {
+   "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+   "url": "https://www.qbitai.com/2026/12/519664.html",
+   "source": "量子位",
+   "category": "AI 前沿",
+   "summary": "从精准归因到能力演进",
+   "published": 1798266711,
+   "also": []
+  },
+  {
    "title": "造模型的人在劝大家睡大觉",
    "url": "https://www.tmtpost.com/8250663.html",
    "source": "钛媒体",
@@ -155,12 +722,39 @@
    "also": []
   },
   {
+   "title": "Freenet 1.0 释出",
+   "url": "https://www.solidot.org/story?sid=86260",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代，从共享硬盘转变成共享计算机，开发中心化服务的去中心化替代，包括消息、社交媒体、电子邮件和电子商务。如今 Freenet 仍然处于实验阶段，但发布 1.0 版本意味着开发者承诺向后兼容，用户可以尝试各种替代如群聊（River）、论坛与图片讨论版（Fora）、游戏如 FreeChess、共享 3D 体素世界（VoxRedux）、协作式像素画布（FreePlace）、加密文件传输（FreeHole）、微博客（Freebird）、搜索工具（clover-search），以及数十个博客和独立出版物。",
+   "published": 1798266406,
+   "also": []
+  },
+  {
+   "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+   "url": "https://www.qbitai.com/2026/12/519644.html",
+   "source": "量子位",
+   "category": "AI 前沿",
+   "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+   "published": 1798266313,
+   "also": []
+  },
+  {
    "title": "34 年后，Windows 3.1 源代码突然现身互联网",
    "url": "https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/",
    "source": "小众软件",
    "category": "软件工具",
    "summary": "2026 年圣诞节，有人在互联网档案馆（Internet Archive）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一",
    "published": 1798265692,
+   "also": []
+  },
+  {
+   "title": "千次才5元！DeepSeek开放图片搜索API",
+   "url": "https://www.qbitai.com/2026/12/519626.html",
+   "source": "量子位",
+   "category": "AI 前沿",
+   "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+   "published": 1798265669,
    "also": []
   },
   {
@@ -371,6 +965,15 @@
    "also": []
   },
   {
+   "title": "全球开源Flash新王诞生！又一国模开源，适配真武AI芯片",
+   "url": "https://zhidx.com/p/624120.html",
+   "source": "智东西",
+   "category": "AI 前沿",
+   "summary": "智东西 作者 | 王涵 编辑 | 李水青 智东西12月26日报道，今天，蚂蚁百灵发布并开源 原生多模态MoE模型Ling-3.3-flash ，该模型延续上一代560B总参数、25B激活参数的规模，支持1M Token上下文，在复杂智能体任务、多模态理解和推理效率等方面实现提升。 开源地址： Hugging Face： https://huggingface.co/inclusionAI/Ling-3.3-flash 魔搭社区： https://modelscope.cn/models/inclusionAI/Ling-3.3-flash 与11月发布的Ling-3.2-flash相比，Ling-3.3-flash能解决更难的科研问题，并更可靠地完成多步骤任务。尤其是在分析复杂PDF时，Ling-3.3-flash更不容易遗漏提示词要求。 在与Ling-3.2-flash相同的参数规模下， Ling-3.3-flash在Artificial Analysis智能指数v5.1.1中的得分为 41分 ，比 Ling-3.2-flash提高了11分，次于Kimi K3.1 Pro（max）， 国模中排名第3，位居全球开源模型第2、开源Flash模型首位。 Ling-3.3-flash有实时生成3D游戏内容的能力，可以一口气搭建出三款互动场景：玩家可以在码头迎击怪物、沿着蜿蜒山路竞速，或是…",
+   "published": 1798259393,
+   "also": []
+  },
+  {
    "title": "抵制A/ 从Git Repo做起 - 东风微鸣",
    "url": "https://www.cnblogs.com/east4ming/p/24084168",
    "source": "博客园",
@@ -404,6 +1007,15 @@
    "category": "软件工具",
    "summary": "开源系统固件项目coreboot发布26.12版，开始支持搭载两颗AMD EPYC 9005系列处理器的服务器，并首次支持Ampere Altra及Altra Max两款Arm架构服务器处理器。",
    "published": 1798255981,
+   "also": []
+  },
+  {
+   "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+   "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "If you were gifted an Apple product that you don't need, you can send it back for a gift card without asking the giver to return it. Apple has a dedicated Gift Returns page in the U.S. where you can enter a serial number or an order number and UPC from the box to initiate a return for most products purchased through the online Apple Store . Once you enter your information, Apple will give you a prepaid shipping label to print. You can schedule a pickup with the shipping carrier or drop off the package at a carrier location. After Apple receives your return, you'll get an email with an electron…",
+   "published": 1798255330,
    "also": []
   },
   {
@@ -839,6 +1451,24 @@
    "also": []
   },
   {
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "海外科技",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "published": 1798244105,
+   "also": []
+  },
+  {
+   "title": "A look back at the European unicorns of 2026",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "published": 1798242300,
+   "also": []
+  },
+  {
    "title": "微软敦促 Azure DevOps 弃用个人访问令牌，Global PAT 明年 1 月退役",
    "url": "https://www.ruancan.com/p/360304.html",
    "source": "软餐",
@@ -854,6 +1484,15 @@
    "category": "国内科技",
    "summary": "IT之家 12 月 26 日消息，谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日公开披露 Linux 定时任务工具 Anacron 中存在一处后门，相应后门已潜伏一年多未被发现。 目前，受影响的软件包已经进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版本。其中尤为值得注意的是， Ubuntu 26.10 桌面版默认安装了受影响的 Anacron 软件包 。不过，Debian 13「Trixie」、Ubuntu 26.04 LTS 及更早版本的 Ubuntu 均不受影响。 公开信息显示，Anacron 主要负责在计算机关机期间错过的定时任务，并在系统重新启动后执行。此次后门事件主要影响 Anacron 2.3-46 至 2.3-53 版本，攻击者可以通过构造特殊载荷，使其以 Root 权限执行任意代码。 具体来看，该事件可以追溯至 2025 年 12 月 16 日。当时一份包含恶意代码的补丁被合并进 Anacron 代码库，相应补丁原本声称要解决一个软件问题，并为 Anacron 增加基于加密哈希值的文件完整性验证功能，但后门代码就隐藏在这项新增功能之中。 目前，攻击者原本打算执行什么操作仍不得而知。研究人员使用替代载荷验证了后门的可利用性，但尚…",
    "published": 1798241171,
+   "also": []
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "published": 1798241129,
    "also": []
   },
   {
@@ -929,12 +1568,30 @@
    "also": []
   },
   {
+   "title": "Faith leaders warn AI personhood would harm society",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "source": "NPR Technology",
+   "category": "海外科技",
+   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "published": 1798237400,
+   "also": []
+  },
+  {
    "title": "一直坚持 Go + Web 的 Wails，突然开始拥抱 GPU 原生 UI",
    "url": "https://tonybai.com/2026/12/26/wails-v3-2-fluidui-gpu-native-ui/",
    "source": "tonybai",
    "category": "资讯",
    "summary": "Wails v3.2.0 带来了一个颇具颠覆性的实验：FluidUI。这个长期坚持 Go + Web 技术路线的桌面应用框架，开始探索不依赖 WebView 的 GPU 原生 UI 开发模式。FluidUI 提供 100 多个 UI 组件，使用 Go 描述界面、管理状态和处理事件，通过 GPU 完成界面绘制，并支持 macOS、Windows、Linux、iOS 和 Android。与此同时，Wails 还推出了可视化编辑器 Constructor，整合 UI 设计、Go 代码开发、运行时调试和应用构建。本文深入介绍 FluidUI 的核心架构、编程模型和完整实践示例，并从 AI 辅助开发、Go GUI 生态竞争等角度，探讨 Wails 技术路线变化背后的原因，以及 Go 桌面应用开发的未来方向。",
    "published": 1798236000,
+   "also": []
+  },
+  {
+   "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+   "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "If you got a new iPhone or iPad for Christmas and don't have enough iCloud storage to back up your old device, Apple will give you the extra space you need for free. Apple introduced the feature with iOS 15. It works whether you've filled up your free 5GB of storage or reached the limit of a paid iCloud+ plan. To create a temporary backup , first make sure your old iPhone is running the latest version of iOS. On that device, open Settings, tap General, then scroll down and tap \"Transfer or Reset iPhone.\" Under \"Prepare for New iPhone,\" tap \"Get Started.\" If iCloud Backup is off, tap \"Turn On B…",
+   "published": 1798232412,
    "also": []
   },
   {
@@ -983,12 +1640,30 @@
    "also": []
   },
   {
+   "title": "Christmas Open Thread: What Is Your Family Using AI For?",
+   "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+   "source": "404 Media",
+   "category": "海外科技",
+   "summary": "Let us know about your holiday conversations about AI!",
+   "published": 1798219462,
+   "also": []
+  },
+  {
    "title": "上海最大的贸易伙伴，换人了",
    "url": "https://www.huxiu.com/article/4917131.html?f=rss",
    "source": "虎嗅",
    "category": "商业科技",
    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，上海与东盟之间多做了2237.9亿元的生意，相当于同期上海全部外贸增量的28.4%。 东南亚究竟从哪里接下了这么多订单？ 拆开上海海关的进出口数据，会发现一个容易被忽略的事实。 今年前三季度，在上海与东盟新增的贸易额中，上海人买回来的商品，贡献比卖出去的还要大。 01德国人的工厂，做起了东南亚的生意 威图成立于1961年，总部位于德国黑博恩，是全球工业机柜和配电设备领域的重要制造商。 普通消费者很少接触这家公司的产品。走进一家汽车工厂、一座数据中心，或者一间工业配电室，就有机会见到它生产的机柜。 这些看起来平平无奇的金属柜子，里面安装着各种工业控制器、配电组件、服务器和电子设备。根据使用环境的…",
    "published": 1798216569,
+   "also": []
+  },
+  {
+   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
+   "published": 1798216200,
    "also": []
   },
   {
@@ -1055,6 +1730,15 @@
    "also": []
   },
   {
+   "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+   "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…",
+   "published": 1798213200,
+   "also": []
+  },
+  {
    "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
    "url": "https://www.ithome.com/1/047/762.htm",
    "source": "IT之家",
@@ -1118,6 +1802,15 @@
    "also": []
   },
   {
+   "title": "Unwrapped New AirPods? Try These 5 Tips First",
+   "url": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "If you're new to AirPods or coming to the AirPods Pro 3 or AirPods 5 from an earlier model, we have a list of tips to help you get the most out of your earbuds. Head Gestures The ‌AirPods Pro 3‌ and the ‌AirPods 5‌ both support head gestures for controlling Siri . You can nod your head yes or shake your head no to respond to incoming calls and notifications. A nod accepts a call or initiates a reply to a message, while a shake of the head declines a call or dismisses a notification. You can turn on the feature by enabling Head Gestures under Controls & Gestures in the AirPods settings. You'll…",
+   "published": 1798210813,
+   "also": []
+  },
+  {
    "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
    "url": "https://www.solidot.org/story?sid=86257",
    "source": "Solidot",
@@ -1145,12 +1838,66 @@
    "also": []
   },
   {
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "海外科技",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "published": 1798207280,
+   "also": []
+  },
+  {
+   "title": "You install or try these apps on your new Android smartphone",
+   "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it might be time to give them a shot! more…",
+   "published": 1798205397,
+   "also": []
+  },
+  {
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+   "published": 1798203600,
+   "also": []
+  },
+  {
    "title": "公开课：SAP商业AI和Physical AI解决方案创新与实践",
    "url": "https://zhidx.com/p/623916.html",
    "source": "智东西",
    "category": "AI 前沿",
    "summary": "智猩猩出品 策划：家祥 当AI从试点演示走向生产环境，企业的关注点也随之转向AI能否在核心业务流程中稳定运行，并产生可衡量的价值。 在实际场景中，企业的业务语义、主数据、权限与合规要求往往分散在多个系统中，而AI的输出必须与流程规则、人工决策及审计治理形成闭环。这意味着企业需要的不只是模型或工具，而是覆盖数据、开发、编排、治理与执行反馈的综合能力，使AI能够在安全可控的前提下融入企业运营逻辑，并支撑AI应用的规模化落地。 围绕“自主运营企业”这一愿景，SAP以商业AI平台为底座，将业务技术云平台、业务数据云与商业AI能力统一起来，打造了一套覆盖开发、运行与治理的完整体系。AI Core作为平台关键组件，承担着企业级模型的运行、编排与全生命周期管理，使客户能够在同一平台上快速构建和部署AI应用。目前，AI Core已在中国市场上线，并将阿里千问作为中国市场的首个大模型合作伙伴，企业可在本地化、安全合规的环境中，在不同业务场景中快速落地AI应用。同时，通过与自主型管理套件的配合，智能体被嵌入到企业的业务流程、数据和治理环节，使输出更加可控、可审计，并符合合规要求，进而推动AI实现从能力接入到规模化业务价值的跨越。 SAP Physical AI则更进一步，将上述链路延伸至物理世界。智能体将业务系统的指令拆解为机器人任务，执行结果再回传到SAP系统，从而在资产巡检、生产执行、仓储履约及受…",
    "published": 1798200119,
+   "also": []
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "published": 1798200000,
+   "also": []
+  },
+  {
+   "title": "Volkswagen is the canary in China’s automotive coal mine",
+   "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+   "published": 1798200000,
+   "also": []
+  },
+  {
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "source": "Ars Technica",
+   "category": "海外科技",
+   "summary": "This holiday season, give the gift of repairability.",
+   "published": 1798196428,
    "also": []
   },
   {
@@ -1187,6 +1934,15 @@
    "category": "开发者",
    "summary": "本文以“后台任务读取零件库存”为例，介绍 AWS 中国区域的三种配置：让 AWS 工作负载使用 IAM 角色调用 Gateway，让企业程序使用 Entra 应用身份调用 Gateway，以及让 AgentCore Identity 保管下游 OAuth 凭据、供 Gateway 调用工具时使用。实践沿用第一篇的只读库存接口，通过控制台和 Postman 完成。读者可以按任务所在的平台选择调用方式，再单独配置 Gateway 访问下游时使用的身份。",
    "published": 1798193647,
+   "also": []
+  },
+  {
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "source": "MIT Technology Review",
+   "category": "海外科技",
+   "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+   "published": 1798192800,
    "also": []
   },
   {
@@ -1424,6 +2180,24 @@
    "also": []
   },
   {
+   "title": "IEEE Commemorates 150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "source": "IEEE Spectrum",
+   "category": "海外科技",
+   "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Was…",
+   "published": 1798138803,
+   "also": []
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "海外科技",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "published": 1798130454,
+   "also": []
+  },
+  {
    "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
    "url": "https://www.iplaysoft.com/p/fences7",
    "source": "异次元软件",
@@ -1442,12 +2216,39 @@
    "also": []
   },
   {
+   "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
+   "url": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+   "source": "404 Media",
+   "category": "海外科技",
+   "summary": "New dead internet just dropped.",
+   "published": 1798120860,
+   "also": []
+  },
+  {
+   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "source": "404 Media",
+   "category": "海外科技",
+   "summary": "Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.",
+   "published": 1798120800,
+   "also": []
+  },
+  {
    "title": "别“大睡”了！模型首发还打骨折，是时候在RunningHub“狂蹬”了",
    "url": "https://zhidx.com/p/623606.html",
    "source": "智东西",
    "category": "AI 前沿",
    "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月24日报道，最近一个月， 国产视频大模型打得格外热闹 。Seedance 2.6、Kling 4.5 Preview、HappyWan、Vidu S3、PixVerse V7、MAGI-2等 新模型密集登场 。 今天，海马云旗下一站式全能内容创作平台RunningHub开启年终大促，把这批热门视频模型打到了 全网地板价 ：每秒视频低至5分钱，用Seedance 2.5 Flash生成一条45秒视频只要2.25元，可灵Kling 4.5更是比同行便宜超七成。 不光价格低，RunningHub上的 模型数量也足够多 。目前，RunningHub已接入 全球170余款主流模型 ，几乎囊括了国内外所有多模态模型的 首发 ，近期集中亮相的热门模型都能第一时间上手体验。 这刚好解开了不少创作者眼下的纠结。近期模型迭代快，很多人刚充完一家的会员，转头另一家又推出了更强的模型，想追新却不敢轻易买同一个平台的长期会员。而RunningHub既有模型全、上新快的优势，价格还足够低，适合创作者作为主力平台长期使用。 这轮大促到底能帮创作者省下多少成本？RunningHub背后又靠什么同时撑起新模型首发与全网底价？不妨先从这笔生成成本账算起。 一、年终大促打到全网地板价，2块钱就能生成45秒视频 此次年终大促中，RunningHub直接从会员时长与免…",
    "published": 1798120027,
+   "also": []
+  },
+  {
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "海外科技",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "published": 1798116732,
    "also": []
   },
   {
@@ -1568,6 +2369,15 @@
    "also": []
   },
   {
+   "title": "Beautiful bird photos inside",
+   "url": "https://www.404media.co/beautiful-bird-photos-inside/",
+   "source": "404 Media",
+   "category": "海外科技",
+   "summary": "Stunning photos of the ecosystem conservationists say is threatened by the newest SpaceX data center, and more.",
+   "published": 1798041239,
+   "also": []
+  },
+  {
    "title": "建元信托接手威马汽车旗下厦门销售公司",
    "url": "https://www.cyzone.cn/article/858232.html",
    "source": "创业邦",
@@ -1586,5 +2396,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T14:37:53+08:00"
+ "generated_at": "2026-12-26T23:27:51+08:00"
 }

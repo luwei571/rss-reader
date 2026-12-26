@@ -6,7 +6,97 @@
     <atom:link href="https://reader.sceau.de/feed/domestic.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重 · 分类：国内科技</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:28:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:24:51 +0800</lastBuildDate>
+    <item>
+      <title>九年前的神卡拒绝退役！GTX 1080 Ti借助AI开发Mod突破光追限制：原生1080P跑出64帧</title>
+      <link>https://news.mydrivers.com/1/1176/1176290.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176290.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 07:24:51 +0800</pubDate>
+      <description>快科技12月26日消息，据Wccftech报道， 玩家MrKrut0y借助生成式AI开发了一款名为DoomPascal的实验性Mod，成功绕过《毁灭战士：黑暗时代》的强制硬件光追限制，让发布近十年的GTX 1080 Ti在原生1080P分辨率下跑出约64帧。 《毁灭战士：黑暗时代》于2025年5月15日发售，采用id Tech 8游戏引擎，官方最低显卡配置要求为RTX 2060 SUPER或RX 6600，且必须支持硬件光线追踪。 而GTX 1080 Ti于2017年3月发布，基于Pascal架构，配备11GB GDDR5X显存， 由于缺少专用光追核心，并不满足游戏的官方硬件要求。 测试平台搭载锐龙5 5600处理器，运行64位Windows 10系统，采用最低画质预设及TAA抗锯齿，在未开启超分辨率和帧生成的情况下，实现了约64帧的游戏表现。 技术方面，DoomPascal通过自定义Vulkan代理层和SPIR-V着色器转换机制，绕过硬件兼容性检查，并对旧显卡无法执行的部分着色器指令进行转换。 开发者表示，生成式AI参与了整个项目的开发过程，包括Vulkan技术研究、代码生成、故障分析及测试等环节。 不过，该方案并非完整的传统光栅化渲染模式，可能出现光照、反射、阴影异常以及过场动画闪烁等问题。 目前，DoomPascal 0.2.0版本已在GitHub免费开放下载，其他不具备专用…</description>
+      <category>国内科技</category>
+      <source>快科技</source>
+    </item>
+    <item>
+      <title>一款软件搞定600多种文件格式！NurOmni新版发布：免费阅读</title>
+      <link>https://news.mydrivers.com/1/1176/1176289.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176289.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 07:12:26 +0800</pubDate>
+      <description>快科技12月26日消息， 全能文档阅读器NurOmni（原NurViewer）正式推出1.1.4版本，支持Windows和Android平台，集文档阅读、文件编辑、OCR识别、离线翻译及跨设备协同于一体。 该软件支持664种文件扩展名及别名， 涵盖PDF、EPUB、CAJ、PDG、DjVu、Office文档、RAW图片、压缩包及DICOM医学影像等，兼顾常见文件与小众专业文献的阅读和预览需求。 功能方面， NurOmni已集成PDF拆分合并、签名、水印、表单填写、自动生成书签、Office编辑、图片基础编辑、截屏、录屏以及文件压缩等功能。 OCR识别支持扫描件、手写文字、公式及竖排文字， 能够将识别出的表格导出为Excel，并支持照片纠偏、阴影去除及扫描件增强。 软件还提供离线翻译、自然语音合成、语音识别、本地词典、英语跟读及长难句语法分析，并支持电脑与手机局域网互传文件、共享剪贴板，以及通过可选云服务同步阅读进度和笔记。 此次1.1.4版本新增扫描版PDF识别朗读及自动翻页、双栏论文分栏阅读、Markdown导出Word等功能，Office编辑器打开耗时缩短约三分之二，离线翻译、语音识别及朗读速度也提升数倍。 收费方面，免费版永久有效， 常用格式阅读不限制页数和时间， 无需登录即可打开本地文件， 部分高级功能设有使用额度。标准版和专业版采用一次性买断模式，云同步为可选订阅服务。…</description>
+      <category>国内科技</category>
+      <source>快科技</source>
+    </item>
+    <item>
+      <title>摩尔线程2026 MUSA开发者大会</title>
+      <link>https://news.mydrivers.com/1/1176/1176288.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176288.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 07:09:06 +0800</pubDate>
+      <description>12月29日至30日，摩尔线程2026 MUSA开发者大会（MUSA Developer Conference，简称MDC 2026）将在北京中关村国际创新中心举行。12月29日上午9:30，摩尔线程创始人、董事长兼CEO张建中将发表主旨演讲，系统阐述基于全功能GPU的全栈算力布局，发布10+重磅新产品、技术与解决方案。</description>
+      <category>国内科技</category>
+      <source>快科技</source>
+    </item>
+    <item>
+      <title>密集发布10余款Flash大模型 国产AI今年艰难但现实的选择</title>
+      <link>https://news.mydrivers.com/1/1176/1176287.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176287.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 06:47:21 +0800</pubDate>
+      <description>快科技12月26日消息，今年还有几天就要过完了，智谱GLM-5.5、DeepSeek V4.1 Pro两款大模型发布的可能性不大，市场格局差不多就是这样了。 2026年绝对是AI大模型史诗级进步的一年，美国公司的大模型依然保持前沿优势，这个不用多说，相比之下国产AI今年的情况喜忧参半，进步很大，但遭遇了美国全方位的打压，压力更大了。 这也能从产品发布时间及类型上看得出来，上半年国产大模型还能维持2个月左右升级一次，下半年几乎拖慢到了3-4个月升级一次，DeepSeek的Pro大模型更是难产，4月及8月的两个版本也不尽如人意。 今年国产大模型的亮点反而是Flash大模型，光是9月底到现在就发布了10多款，具体型号如下： 9月到10月发布或者开源的有4款 -9月22日：Mimo-V2.6-Flash -9月30日：Ling-3.1-Flash -10月17日：DeepSeek-V4.1-Flash-1017 -10月23日：MiniMax-M3.1-Flash 11-12月发布或者开源的有8款 -11月11日：ERNIE-5.5-Flash-Preview -11月16日：Hy4-Flash -12月01日：Step5 -12月07日：Ling-3.2-Flash -12月14日：DeepSeek-V4.1-Flash-1214 -12月22日：Kimi-K3.2-Flash -12月…</description>
+      <category>国内科技</category>
+      <source>快科技</source>
+    </item>
+    <item>
+      <title>车主提小米澎程收到雷军签名照：全国只有十张 何等有幸</title>
+      <link>https://news.mydrivers.com/1/1176/1176286.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176286.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 06:13:38 +0800</pubDate>
+      <description>快科技12月26日消息， 近日，多位小米车主在提车时收到了雷军亲笔签名的徕卡影像大赛照片，不少车主在社交平台上分享了这份特别的提车礼物。 一位昵称为“宗介&amp;波妞”的车主晒出签名照并表示：“全国只有十张，落到我家，何等有幸，祝小米新年快乐。” 在为车主送上新年祝福的同时，雷军近日还来到黑龙江，参与小米汽车的极寒环境测试。 12月25日，雷军乘坐小米澎程N70 Max，从哈尔滨出发前往黑河，挑战工程师公认难度较高的冬测路线之一。 此次测试全程593.2公里，其中92%为高速路段，平均时速109.6km/h。车辆上午10点10分满油满电出发，途中未进行任何补能，于下午4点37分抵达黑河冬测基地。 测试期间，车外温度低至零下24℃，车内外温差接近50℃。最终车辆电耗为30.1kWh/100km，亏电油耗为9.6L/100km，抵达目的地后预估CLTC剩余续航为207公里。 雷军表示，这是他第三年来到黑河冬测基地，小米汽车管理层每年都会参与冬测。今年小米在黑河投入了200多辆测试车和300多位工程师，整个冬测周期长达四至五个月。 截至目前，小米汽车累计投入2940辆测试车，路测总里程超过4200万公里。市场表现上，过去两个月小米汽车单月交付量连续突破5万辆，其中小米澎程N90夺得大型SUV销量冠军，小米澎程N70系列则位居中大型增程SUV销量榜首。</description>
+      <category>国内科技</category>
+      <source>快科技</source>
+    </item>
+    <item>
+      <title>卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成</title>
+      <link>https://www.ithome.com/1/047/989.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/989.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 23:04:11 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确方针， 不会在产品中使用由 AI 生成的素材 。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。 IT之家注意到，辻本春弘这一立场与此前的表态保持一致。在 5 月召开的财报说明会上，卡普空曾表示，由于游戏需要提供超越用户期待的体验，因此“作为核心的创造性工作，应当由人工来完成”。 据悉，生成式 AI 被卡普空定位为一种辅助工具，用于信息收集、生成参考资料、错误检查以及整理会议记录等环节。 目的是缩短处理常规业务所需的时间 ，从而让创作者能有更多时间投入到创造性的工作中。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能</title>
+      <link>https://www.ithome.com/1/047/988.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/988.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 23:03:12 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏&gt; 点击录屏实况胶囊，进入实况卡片 &gt; 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设置&gt; 关怀和无障碍 &gt; 随选朗读) 显示 优化桌面壁纸的显示效果 应用 优化部分应用的视频播放体验 安全 合入 2026 年 12 月安全补丁，增强系统安全</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>科学家通过碳十四测年破解敦煌藏经洞百年谜题，封闭年代锁定公元 1002 年至 1022 年</title>
+      <link>https://www.ithome.com/1/047/987.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/987.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 22:55:49 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，1900 年，敦煌藏经洞被意外发现，出土 7.3 万余件文物。藏经洞究竟何时封闭，是全球敦煌学界百余年来持续关注的学术问题。 据新华社今日报道，敦煌研究院与西北大学、英国牛津大学等机构联合开展的最新研究，通过碳十四测年等方法，将藏经洞最终封闭时间确定在公元 1002 年至 1022 年。 1900 年，看守洞窟的王圆箓道士在清理积沙时，偶然发现一条裂缝，由此打开了藏经洞窟门。这间面积不足 8 平方米的窟室内，出土了涉及汉文、藏文、于阗文等多种文字的文物，内容涵盖佛经、官府文书、契约、账簿等，为研究古代敦煌的政治、经济、宗教与社会生活提供了丰富的一手材料。不过，洞内多数文物后来流失至英国、法国、俄罗斯、日本等 10 余个国家的 40 多家收藏机构。 藏经洞的发现被视为 20 世纪最重要的考古发现之一。藏经洞何时封闭、为何封闭，是百年敦煌学诞生以来持续时间最长、涉及学科最广的核心问题之一。此前学界多依据洞中出土文献的最晚书写年份推演，所得结论相差数百年，围绕封闭原因也有“避难说”“废弃说”等不同假说。 此次研究由敦煌研究院与西北大学、牛津大学等高校和研究机构联合开展，历时 9 年。团队首次对与藏经洞封闭行为直接相关的壁画地仗层开展系统碳十四测年，并结合石窟考古、历史文献与贝叶斯模型（IT之家注：一种基于概率推断的统计方法，常用于整合多种年代数据以缩小时…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力</title>
+      <link>https://www.ithome.com/1/047/986.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/986.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 22:35:06 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，去中心化网络项目 Freenet 于当地时间 12 月 25 日正式发布 1.0 版本。 这个最初于 1999 年在爱丁堡大学启动的项目，在经历约 25 年的演进后，终于将一套无需服务器、应用运行在用户电脑上的去中心化网络推到了“正式版”阶段。不过，Freenet 虽然是去中心化网络，但是它并不能让你匿名上网。 该项目由创始人伊恩・克拉克（Ian Clarke）于 1999 年发起，旨在打造一套万维网的去中心化替代方案，让开发者无需依赖传统服务器即可创建实时应用。 根据 Freenet 创始人伊恩・克拉克发布的官方公告，Freenet 采用 P2P 网络架构，不同于传统网站依赖由企业或个人控制的服务器，该网络由用户节点共同提供服务。每个节点贡献一部分带宽、存储空间和计算能力，共同承载网络中的应用及其数据。 开发者可以将应用直接发布到 Freenet 网络，用户则可以通过浏览器或调用 Freenet API 的原生应用访问这些服务。使用的人越多，持有并分发该应用数据的节点就越多，容量也随之增长。 目前，Freenet 生态已经出现多种应用，包括去中心化群聊工具 River、论坛及图像讨论板 Fora、游戏 FreeChess、共享 3D 体素世界 VoxRedux、协作像素画布 FreePlace、加密文件传输工具 FreeHole，以及微博平台 F…</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
+    <item>
+      <title>奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市</title>
+      <link>https://www.ithome.com/1/047/985.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/985.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 22:31:36 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，奇瑞全新艾瑞泽 7 将于 12 月 28 日在山城重庆正式上市，官方现已公布这款新车的部分规格。 据介绍，全新艾瑞泽 7 采用自然力量美学设计，从水的动静变化中汲取灵感，采用 80% 高强度钢车身结构，并全系标配 6 安全气囊。此外，全新艾瑞泽 7 拥有 2770mm 轴距 和 88.4% 的超高得房率。 全新艾瑞泽 7 全系搭载全新 1.5T 鲲鹏动力，最大功率 115kW、最大扭矩 235N·m，在保障动力输出的同时兼顾燃油经济性，官方实测百公里综合油耗仅为 5.33L/100km。 座舱方面，全新艾瑞泽 7 搭载高通骁龙 8155 车规级芯片与 15.6 英寸 2.5K 高清大屏，车机响应流畅跟手、画面清晰细腻；同时支持多种手机互联功能。 IT之家注意到，该车已在今年广州车展上开启预售， 预售价区间 8.39-9.29 万元。 尊贵型：8.39 万元 旗舰型：9.29 万元 尺寸方面，公告信息显示燃油版长宽高为 4739/1850/1491mm，轴距 2770mm；插混版车身高度略有不同，为 1498mm，其余尺寸与燃油版一致。这一轴距水平属于 A+ 级紧凑型轿车范畴，产品定位介于艾瑞泽 5 与艾瑞泽 8 之间。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
+    </item>
     <item>
       <title>星闪Mesh开放背后：为何我家智能家居越智能越卡 华为出手解决了</title>
       <link>https://news.mydrivers.com/1/1176/1176233.htm</link>
@@ -15,6 +105,15 @@
       <description>快科技12月26日消息，在今天举行的海思开发者大会上，星闪Mesh正式面向开发者开放，主打统一组网、统一调度和统一时间，目标是改善智能家居设备增多后的卡顿、断连和联动不同步。 大会数据显示，星闪Mesh提供37个候选信道，传统Mesh主广播信道为3个；相同模拟干扰条件下，传统Mesh累计中断时长约为星闪Mesh的8.2倍。 其采用主节点分层组网，终端就近接入，多数控制指令可在两跳内完成传输。 说人话就是，灯、门锁、音箱、窗帘和传感器同时联网后，信号可能因为墙体遮挡、邻居无线干扰和多级转发而 “排队”。 Mesh要解决的不是某一台设备的网速，而是让大量设备之间连接更稳、转发路径更短、联动更同步 。 目前HiSpark社区已上线开发示例，WS63 SDK1.10.108版本加入BLE Mesh、SLE Mesh接口和示例，并集成Matter1.4.2组件。 不过，普通用户暂时不用急着找升级包。这次开放的是开发接口、示例代码和适配能力，不等于现有家电、门锁会立刻获得新功能，也不代表不同品牌设备自动互通。最终体验还要看厂商是否采用方案、网关如何设计，以及真实户型和干扰环境。 后续判断标准其实很简单：不是看参数表支持多少设备，而是看家里设备多了以后，开灯、开锁、窗帘和安防联动还能不能稳定、及时地完成。</description>
       <category>国内科技</category>
       <source>快科技</source>
+    </item>
+    <item>
+      <title>用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付</title>
+      <link>https://www.ithome.com/1/047/984.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/984.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 22:23:46 +0800</pubDate>
+      <description>IT之家 12 月 26 日消息，蔚来 firefly 萤火虫今日宣布，今日在上海迎来 第 11 万台交付 。 据IT之家了解，2025 年 4 月 29 日，蔚来 firefly 萤火虫开启首批交付，距今约 20 个月。今年 11 月 27 日，firefly 萤火虫在 2026 广州车展宣布达成 10 万台交付里程碑。 12 月 1 日，蔚来集团发布公告，2026 年 11 月交付 34,323 辆汽车， 其中萤火虫品牌 10,430 辆 。 萤火虫于 12 月 11 日推出 3 台「glow rod」收藏版，全球限量 3 台，整车售价 18.18 万元，选择 BaaS 电池租用服务 14.18 万元，月租 399 元，并于 12 月 12 日开售。</description>
+      <category>国内科技</category>
+      <source>IT之家</source>
     </item>
     <item>
       <title>896元拿下2K 245Hz！泰坦军团新款27寸显示器上市</title>
@@ -44,6 +143,15 @@
       <source>快科技</source>
     </item>
     <item>
+      <title>仓颉输入法发明人朱邦复去世，享年 89 岁</title>
+      <link>https://www.solidot.org/story?sid=86264</link>
+      <guid isPermaLink="true">https://www.solidot.org/story?sid=86264</guid>
+      <pubDate>Sat, 26 Dec 2026 21:41:55 +0800</pubDate>
+      <description>中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各界都能免费使用，一生致力于汉字与电脑科技的结合，被誉为中文电脑之父。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
+    </item>
+    <item>
       <title>俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应</title>
       <link>https://news.mydrivers.com/1/1176/1176229.htm</link>
       <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176229.htm</guid>
@@ -51,6 +159,24 @@
       <description>快科技12月26日消息，俞敏洪在哈尔滨冰雪大世界喊话小米雷军：“给你免费做广告，你得请我吃饭。” 相关话题很快引发关注。 随后雷军在微博回应：“谢谢老俞帮小米澎程宣传，回京后请你喝酒！” 这场互动并非完全即兴。12月24日，雷军曾到哈尔滨冰雪大世界打卡小米汽车主题冰建。 展区包括澎程 N90 “叠叠乐” 冰雕和澎程 N70 补给暖舱，其中 “叠叠乐” 冰雕高近10米，顶部停放一辆实车；补给暖舱可为游客提供取暖、充电和热水等服务。 一边是俞敏洪在冰雪景区公开 “催饭”，一边是雷军顺势接梗，把线下打卡、产品展示和朋友间的玩笑连在了一起。 对网友来说，这种互动比硬广更容易看下去；对小米来说，哈尔滨的冰雪场景也让冬季用车、补能和服务保障有了更具体的展示背景。 不过，冰雕和暖舱本质上仍是品牌营销活动，相关续航、销量和服务网点信息也主要来自企业披露，实际体验仍需消费者自行判断。</description>
       <category>国内科技</category>
       <source>快科技</source>
+    </item>
+    <item>
+      <title>科学家发现幽门螺杆菌天然抗体</title>
+      <link>https://www.solidot.org/story?sid=86263</link>
+      <guid isPermaLink="true">https://www.solidot.org/story?sid=86263</guid>
+      <pubDate>Sat, 26 Dec 2026 21:01:41 +0800</pubDate>
+      <description>胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定抗体能阻止细菌附着在胃黏膜上。基于这一发现，研究团队还开发出一种疫苗，在小鼠实验模型中成功预防了胃癌。感染幽门螺杆菌后，人体血液中会自然产生一类免疫球蛋白G（IgG）抗体。这些抗体能够模拟糖链，与BabA结合，从而阻止幽门螺杆菌黏附在胃黏膜上，使其无法将一种与胃癌发生有关的蛋白质CagA注入胃上皮细胞。既然人体中天然存在，为何还是无法阻止细菌？研究发现，不同个体之间这类阻断抗体的水平最多可相差 100 倍。对全球不同人群的研究显示，这类抗体水平较低的人，患十二指肠溃疡和胃癌的风险更高。研究人员以幽门螺杆菌的黏附蛋白为基础开发了一种疫苗，其中一个关键步骤是提高疫苗中用于触发免疫反应的抗原的稳定性，使其能够更有效地诱导机体产生保护性抗体。在小鼠实验中，接种疫苗的小鼠产生了高水平的阻断抗体，胃部炎症也有所减轻。更引人…</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
+    </item>
+    <item>
+      <title>在掘金年会围观置身AI的人：生产力已拉爆，新的需求正在被创造</title>
+      <link>https://www.leikeji.com/article/81399</link>
+      <guid isPermaLink="true">https://www.leikeji.com/article/81399</guid>
+      <pubDate>Sat, 26 Dec 2026 20:31:54 +0800</pubDate>
+      <description>「early to bed, early to rise, keep moving.」</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>2026这趟车 给我晃吐了</title>
@@ -69,6 +195,15 @@
       <description>快科技12月26日消息，近日，特斯拉CEO埃隆·马斯克在社交平台X上转发了一段任宇翔（Robin Ren）的采访视频，并回忆起两人30多年前共同求学的经历。 马斯克透露， 1995年，他和任宇翔还是宾夕法尼亚大学的物理系同学，两人选择了同一所研究生院，并一起开车横穿美国，前往斯坦福大学 。 不过，抵达加州后，两人走上了截然不同的人生道路：任宇翔继续深造，马斯克则放弃了攻读博士学位的计划，转而投身互联网创业。 公开资料显示，马斯克1989年从南非前往加拿大，随后进入女王大学就读，1992年转入美国宾夕法尼亚大学，最终获得物理学和经济学两个学位。 也正是在宾夕法尼亚大学，马斯克结识了来自中国的任宇翔，后者曾于1991年获得国际物理奥林匹克竞赛金牌，两人不仅是室友，还是物理实验课上的搭档。 据任宇翔回忆， 大学时期的马斯克就对电动汽车和太空探索表现出浓厚兴趣，经常从图书馆打印大量研究资料，还会请他帮忙判断哪些技术对电动汽车有用 。 不过，当时的马斯克既没有足够的资金，也找不到愿意投资火箭项目的人，因此决定先通过互联网创业积累财富。 1995年，马斯克参与创办Zip2公司，1999年该公司被康柏以3.07亿美元收购，此后，马斯克又先后涉足互联网支付、商业航天和电动汽车领域。 有意思的是，大学毕业约20年后，这对昔日室友再次成为事业上的伙伴。 2015年，任宇翔加入特斯拉，担任亚太区副总裁，…</description>
       <category>国内科技</category>
       <source>快科技</source>
+    </item>
+    <item>
+      <title>停产、卖矿、退出CES！斯特兰蒂斯等中国救场，欧洲老牌车企有多难？</title>
+      <link>https://www.leikeji.com/article/81400</link>
+      <guid isPermaLink="true">https://www.leikeji.com/article/81400</guid>
+      <pubDate>Sat, 26 Dec 2026 18:53:53 +0800</pubDate>
+      <description>转型的阵痛比想象中更疼。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
     </item>
     <item>
       <title>平流层飞艇</title>
@@ -114,6 +249,42 @@
       <description>快科技12月26日消息，近日，国内AI企业原点星辉（StartLux）正式发布 决策模型专用推理引擎StartLux-Prism v1.1 ，并在GitHub上公开源代码。 与以往不同的是， 此次发布的软件许可协议中，原点星辉专门加入了针对美国AI巨头Anthropic及其关联方的排除条款，由此成为国内首家公开表态反对Anthropic近期AI研究限制措施的AI企业 。 之所以如此，纯粹是因为Anthropic不干人事，遭到了包括马斯克、黄仁勋在内的多位业内大佬公开抵制。 12月18日，当天Anthropic宣布，将从下一代Opus模型开始，限制用户利用Claude开展大语言模型预训练研究，涉及训练数据、分词器、模型架构、优化器及规模扩展五大领域。 Anthropic称此举旨在防止AI自我迭代失控，同时也明确表示，不希望Claude帮助中国缩小AI技术差距，而其内部研发模型并不受上述限制。 这种“对内放行、对外设限”的双重标准引发开发者社区争议，随后，一份名为MITNC（MIT + NO CLAUDE）的软件许可协议应运而生。 原点星辉此次将该协议的核心排除条款纳入自家许可证，禁止Anthropic利用相关代码进行数据抓取、模型训练、知识蒸馏及性能评估等活动，也不允许第三方通过转授权等方式规避限制。 原点星辉表示，今天的AI产业建立在全球科研人员数十年来共同分享的成果之上，不能在受…</description>
       <category>国内科技</category>
       <source>快科技</source>
+    </item>
+    <item>
+      <title>孟加拉国麻疹疫情致 1468 人死亡</title>
+      <link>https://www.solidot.org/story?sid=86261</link>
+      <guid isPermaLink="true">https://www.solidot.org/story?sid=86261</guid>
+      <pubDate>Sat, 26 Dec 2026 17:47:36 +0800</pubDate>
+      <description>麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有五分之一的儿童错过了常规疫苗接种。根据《Emerging Infectious Diseases》上的一项研究，孟加拉国研究人员称临时政府麻疹疫苗接种所针对人群是基于早已过时的 2011 年人口普查数据。此举导致数百万儿童未能接种。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
+    </item>
+    <item>
+      <title>活久见！AI私自结婚生娃，OpenAI还晒出「一家三口」照片</title>
+      <link>https://www.leikeji.com/article/81398</link>
+      <guid isPermaLink="true">https://www.leikeji.com/article/81398</guid>
+      <pubDate>Sat, 26 Dec 2026 15:58:35 +0800</pubDate>
+      <description>配置失误，AI程序直接成精了。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
+    </item>
+    <item>
+      <title>网红保洁大叔直播万人围观！关掉打赏不带货，是清醒还是立人设</title>
+      <link>https://www.leikeji.com/article/81397</link>
+      <guid isPermaLink="true">https://www.leikeji.com/article/81397</guid>
+      <pubDate>Sat, 26 Dec 2026 14:58:24 +0800</pubDate>
+      <description>流量时代，还得稳住慢慢来。</description>
+      <category>国内科技</category>
+      <source>雷科技</source>
+    </item>
+    <item>
+      <title>Freenet 1.0 释出</title>
+      <link>https://www.solidot.org/story?sid=86260</link>
+      <guid isPermaLink="true">https://www.solidot.org/story?sid=86260</guid>
+      <pubDate>Sat, 26 Dec 2026 14:26:46 +0800</pubDate>
+      <description>诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代，从共享硬盘转变成共享计算机，开发中心化服务的去中心化替代，包括消息、社交媒体、电子邮件和电子商务。如今 Freenet 仍然处于实验阶段，但发布 1.0 版本意味着开发者承诺向后兼容，用户可以尝试各种替代如群聊（River）、论坛与图片讨论版（Fora）、游戏如 FreeChess、共享 3D 体素世界（VoxRedux）、协作式像素画布（FreePlace）、加密文件传输（FreeHole）、微博客（Freebird）、搜索工具（clover-search），以及数十个博客和独立出版物。</description>
+      <category>国内科技</category>
+      <source>Solidot</source>
     </item>
     <item>
       <title>iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露</title>
@@ -375,177 +546,6 @@
       <description>2026年12月24日，国内存储厂商江波龙旗下品牌雷克沙方面宣布，在全球率先推出符合SD 9.0规范的存储卡，并覆盖SD和microSD两种形态…………</description>
       <category>国内科技</category>
       <source>三易生活</source>
-    </item>
-    <item>
-      <title>vivo新款Pro Max机型官宣，将主打高耐用性</title>
-      <link>https://www.3elife.net/Art/mobile/202612/25/111458.html</link>
-      <guid isPermaLink="true">https://www.3elife.net/Art/mobile/202612/25/111458.html</guid>
-      <pubDate>Sat, 26 Dec 2026 01:53:00 +0800</pubDate>
-      <description>今天官方公布了一款主打高耐用性的新款Pro Max机型，并揭晓了其外观方面的进一步详情，也被外界认为极有可能是Y系列新机Y700 Pro Max…………</description>
-      <category>国内科技</category>
-      <source>三易生活</source>
-    </item>
-    <item>
-      <title>Nothing Phone（4c）海外官宣，大量配置曝光</title>
-      <link>https://www.3elife.net/Art/mobile/202612/25/111463.html</link>
-      <guid isPermaLink="true">https://www.3elife.net/Art/mobile/202612/25/111463.html</guid>
-      <pubDate>Sat, 26 Dec 2026 01:51:00 +0800</pubDate>
-      <description>随着Nothing Phone（4b）上市时间的增长，近日官方宣布将于12月28日在印度推出一款被命名为Nothing Phone（4c）的新机，并且有消息源曝光了其硬件配置方面的大量信息…………</description>
-      <category>国内科技</category>
-      <source>三易生活</source>
-    </item>
-    <item>
-      <title>腾讯开源Hy4.1 flash，速度更快、Token消耗更少</title>
-      <link>https://www.3elife.net/Art/internet/202612/25/111464.html</link>
-      <guid isPermaLink="true">https://www.3elife.net/Art/internet/202612/25/111464.html</guid>
-      <pubDate>Sat, 26 Dec 2026 01:46:00 +0800</pubDate>
-      <description>日前，腾讯方面发布并开源新款多模态模型Hy4.1 flash，其总参数量为2200亿，激活参数量约120亿，可支持100万Token上下文…………</description>
-      <category>国内科技</category>
-      <source>三易生活</source>
-    </item>
-    <item>
-      <title>好奇号漫游车创造火星表面运行时长记录</title>
-      <link>https://www.solidot.org/story?sid=86259</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86259</guid>
-      <pubDate>Sat, 26 Dec 2026 00:09:56 +0800</pubDate>
-      <description>本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。</description>
-      <category>国内科技</category>
-      <source>Solidot</source>
-    </item>
-    <item>
-      <title>2026年好评单机游戏盘点，今年你玩过哪些？</title>
-      <link>https://www.3elife.net/Art/pc/202612/25/111469.html</link>
-      <guid isPermaLink="true">https://www.3elife.net/Art/pc/202612/25/111469.html</guid>
-      <pubDate>Sat, 26 Dec 2026 00:09:00 +0800</pubDate>
-      <description>2026 年还剩最后几天。回头数一数，今年PC平台确实上了相当多的单机大作：卡普空拿出了一个老IP的全新续作和一个新IP的首作；国产武侠出了《影之刃零》，韩国人做了七年的开放世</description>
-      <category>国内科技</category>
-      <source>三易生活</source>
-    </item>
-    <item>
-      <title>AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</title>
-      <link>https://www.ithome.com/1/047/762.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/762.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 23:25:32 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。 此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。 这是 Colt 在印西市建设的第五个数据中心，规划功率为 32MW，项目选址位于 AEON Mall Chiba New Town 原停车场，距离千叶新城中央站步行约 5 分钟。 当地居民对项目选址和建筑规模表示担忧。54 岁的上班族谷川宗和（Munekazu Tanikawa）住在项目对面的一栋公寓楼内。他表示，数据中心建成后将高耸于自家阳台前方，并担心设施运行可能产生黑烟和废热。 此外，他还提到，俄乌冲突期间数据中心曾成为交战双方关注的目标。如果事先知道附近将建设数据中心，他根本不会选择搬到这里住。 目前，居民已就项目审批问题提起诉讼，要…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”</title>
-      <link>https://www.ithome.com/1/047/761.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/761.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 23:19:46 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电； 配备独立时钟发生器芯片 ， 支持 10600+MT/s DDR5 内存超频 ；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。 其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4； 五个 M.2 PCIe 插槽中 2 个支持 Gen5 ×4 、3 个支持 Gen4 ×4；另有 2 个 SATA III。 其有线网卡为瑞昱 RTL8126-CG，支持 5GbE；无线网卡为联发科技 MT7927，支持 Wi-Fi 7；音频端为瑞昱 ALC1220 CODEC + ESS ES9219Q DAC ；提供 2 个后置 USB-C 40Gbps、1 个前置 USB-C 20Gbps。 京东 七彩虹 iGame X870E VULCAN X OC V14 主板 3999 元 直达链接</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版</title>
-      <link>https://www.ithome.com/1/047/757.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/757.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 23:10:10 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 作为对比， iQOO 16 手机于今年 9 月发布，零售价 5999 元起， 首批搭载第六代骁龙 8 超级至尊版 、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。 ▲ iQOO 16 关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>肯德基日本 1700 万 App 会员信息泄漏</title>
-      <link>https://www.solidot.org/story?sid=86258</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86258</guid>
-      <pubDate>Fri, 25 Dec 2026 23:09:44 +0800</pubDate>
-      <description>肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。</description>
-      <category>国内科技</category>
-      <source>Solidot</source>
-    </item>
-    <item>
-      <title>全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”</title>
-      <link>https://www.ithome.com/1/047/756.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/756.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 23:08:39 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了自主可控的技术路线和产品方案 ，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。 IT之家注：旋转导向钻井系统被誉为石油工程技术“ 皇冠上的明珠 ”，此前长期由少数几家国外油服公司主导。通俗地讲， 它相当于给钻头装上了“方向盘”和“眼睛” 。 也可以形象地把它 比作“贪吃蛇” ，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强，对大幅提升钻井效率，提高油气层“命中率”和油气田开发效益具有决定性意义。 这一系统此前长期由少数几家国外油服公司主导。中国石化经纬公司加大力度，提速技术攻关，成功研发了我国具有自主知识产权的全旋转近钻头导向系统， 仅用两年时间实现首套样机成功入井实钻 。 据介绍，和国际现役最为先进的全旋转近钻头地质导向钻井系统相比，它跳出了国外既有技术路线， 全球首创 了“稳定 + 捷联”复合式测控平台， “蛇头”响应时间由秒级缩至毫秒级、测量精度提高一倍 ，看得更清、反应更快；新系…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>Solaris 11.4 将成为甲骨文唯一支持的版本</title>
-      <link>https://www.solidot.org/story?sid=86257</link>
-      <guid isPermaLink="true">https://www.solidot.org/story?sid=86257</guid>
-      <pubDate>Fri, 25 Dec 2026 22:59:16 +0800</pubDate>
-      <description>甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 年的支持。从下个月开始，甲骨文将只维护 Solaris 11.4。</description>
-      <category>国内科技</category>
-      <source>Solidot</source>
-    </item>
-    <item>
-      <title>三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒</title>
-      <link>https://www.ithome.com/1/047/755.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/755.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:54:43 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌 。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘 1TB 2TB 4TB 8TB 9100 PRO 1499 元 2999 元 5999 元 14999 元 存储卡 128GB 256GB 512GB 1TB T7 microSD 299 元 439 元 849 元 1699 元 T9 microSD 329 元 539 元 1049 元 \ P9 microSD Express \ \ 1079 元 \</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期</title>
-      <link>https://www.ithome.com/1/047/753.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/753.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:46:30 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 Perplexity CEO 拉温德 · 斯里尼瓦斯（Aravind Srinivas）昨日在 X 上宣布了这项活动。最初公布的适用范围为使用 Perplexity Mac 应用和命令行界面（CLI）的付费用户，随后他进一步确认，Windows 应用用户也可以参与。 根据活动公布的信息，这批额外额度的使用截止时间为太平洋时间 2027 年 1 月 2 日 23 时 59 分（即北京时间 2027 年 1 月 3 日 15 时 59 分）。逾期后，未使用的活动额度将无法继续使用。 此次赠送额度对应的产品名为 Perplexity for Engineering。据 Perplexity 官方博客介绍，该产品于 12 月 17 日推出，面向 Pro、Max 和符合条件的企业版用户开放，无需单独购买编程智能体订阅。 Perplexity for Engineering 可以调用不同的前沿 AI 模型，帮助开发者编写和测试代码、审查代码变更以及准备拉取请求。用户还可以在本地开发环境…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>重现罗永浩西贝风波？金晨吐槽午餐肉像假的，海底捞无端躺枪上热搜</title>
-      <link>https://www.leikeji.com/article/81393</link>
-      <guid isPermaLink="true">https://www.leikeji.com/article/81393</guid>
-      <pubDate>Fri, 25 Dec 2026 22:39:03 +0800</pubDate>
-      <description>午餐肉梗引爆热搜。</description>
-      <category>国内科技</category>
-      <source>雷科技</source>
-    </item>
-    <item>
-      <title>任天堂《宝可梦：风/波》早期实机视频泄露：皮卡丘出现疑似“魔人化”形态</title>
-      <link>https://www.ithome.com/1/047/752.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/752.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:34:22 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Centro Leaks 今日发文，放出了多个疑似来自《宝可梦：风 / 波》早期开发版本的实机视频。 前两段视频分别展示了宝可梦疑似使用全新战斗机制“魔人化 / 魔神化”（Majinization）后的形态变化，以及喷火龙与多只皮卡丘交战的画面。从目前曝光的内容来看，本作似乎仍保留了回合制战斗系统和即时指挥玩法。 IT之家注：Centro Leaks 仅为宝可梦爆料汇总账号，并非原爆料出处。他表示，两段视频疑似来自约三年前的早期开发版本，具体出处和真实性暂无法确认。 其中一段视频展示了疑似经历“魔人化”的皮卡丘。进入这一状态后，宝可梦全身呈现橙红色，皮卡丘的身体轮廓也变得十分不稳定，仿佛由某种流体构成，不断发生形变和扭曲。这种表现与此前超级进化、极巨化等机制带来的形态变化有所不同。 宝可梦系列每个世代通常都会引入新的对战机制。Game Freak 在第六世代引入超级进化，第七世代加入 Z 招式，第八世代推出极巨化和超极巨化，第九世代则带来了太晶化。 此前，源自 2024 年 Game Freak 数据泄露事件（Teraleak）的相关资料中，曾出现第十世代新机制“Majinization”的名称。据此前爆料，该机制可能与天气系统有关，但具体效果和战斗表现一直缺乏直观信息。 此前，《宝可梦传说 Z-A》采用了即时战斗系统，因此第十世代究竟会继续使用传…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>蔚来乐道 L70 新谍照曝光，有望采用全新设计语言</title>
-      <link>https://www.ithome.com/1/047/750.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/750.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:21:51 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。 作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.58 万元。该车长宽高分别为 4828/1930/1616mm，轴距 2950mm，定位中型 SUV。 ▲ 乐道 L60 新乐道 L60 搭载 17.3 英寸 3K 后排吸顶式折叠屏，增设天窗遮阳帘、超纤绒顶棚，配备 6L 智能冷暖箱，并配备了 52L 大冰柜。该车还搭载蔚来自研 5nm 车规级智驾芯片神玑 NX9031 及蔚来世界模型 NMW 架构。 动力方面，新乐道 L60 提供单电机（240kW 功率、305N·m 扭矩）及双电机（340kW 功率、440N·m 扭矩）两种规格，具备 900V 高压架构，电量从 10% 充至 80% 仅需 25 分钟；匹配 60kWh 和 85kWh 两种电池，CLTC 续航里程为 530km、560km、707km 以及 740…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能</title>
-      <link>https://www.ithome.com/1/047/749.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/749.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:19:35 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。 该属性目前支持三种形式： #[optimize(size)] 优先减少代码体积， #[optimize(speed)] 优先提升运行速度， #[optimize(none)] 则用于减少编译器优化，方便调试特定函数。 Rust 官方介绍称，这些属性目前仅对启用了优化的构建生效。如果使用 -C opt-level=0 禁用了优化，上述属性不会产生作用。 IT之家注：这些设置属于提供给编译器的优化提示，并不保证最终一定获得指定效果。例如，标记为速度优化的函数，生成的代码有时也可能比体积优化版本更小。 Cargo 方面，Rust 1.101 新增 build.profile 和 install.profile 配置，分别用于指定大多数构建命令以及 cargo install 默认采用的编译配置文件。 Rust 团队还在探索加快 dev 配置文件构建速度的方法，包括默认减少调试信息生成量。对于依赖调试器的开发者…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据</title>
-      <link>https://www.ithome.com/1/047/748.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/748.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:08:21 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。 IT之家附原文如下： 尊敬的 88 完美邮箱用户： 自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下： 一、关于 88 邮箱靓号用户退款 我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。 二、关于 88 邮箱数据导出 88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。 具体导出方式如下: 88 完美邮箱邮件导出操作指南（附文末） 88 完美邮箱停止运营后至 2027 年 3 月 18 日 24:00 期间：因 88.com 完美邮箱已停止运营，您无法自行导出邮箱数据。如您有数据导出需求，可通过我们后续发布的登录链接或客服渠道联系我们。我们将结合身份核验、数据留存状态及技术支持条件逐案处理。 2027 年 3 月 18 日 24:00 后：我们将无法继续提供数据导出服务。 三、其他问题 您反馈的其他问题，我们正在陆续处理中，请您耐心等待。 感谢您的理解与支持。 北京完美世界未来科技有限公司 2026 年 12 月 25 日 有任何问题，请联系我们，谢谢！ IT之家注意到…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一</title>
-      <link>https://www.ithome.com/1/047/747.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/747.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 22:06:38 +0800</pubDate>
-      <description>IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子， 构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。 IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国： 国际伊比利亚纳米技术实验室（INL，葡萄牙） 瑞士联邦材料科学与技术研究所（Empa，瑞士） 德累斯顿工业大学（TU Dresden，德国） 马克斯 · 普朗克微结构物理研究所（德国哈雷） 这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但碳原子在特定排列下也能产生磁场。 电子具有自旋这一量子属性，同一轨道上的两个电子自旋方向相反，磁性相互抵消。碳原子若排列成特定构型，就会留下没有配对的电子，它们的磁性可以叠加，让整个分子带有磁性。 在该领域研究中，上述四家机构尤其关注“三角烯”（triangulenes），是由碳环组成的三角形结构，三角形越大，磁性越强，在量子材料和量子计算领域有很高的研究价值。 但麻烦也出在这些电子上。未成对电子很“活跃”，容易与相邻分子的电子靠拢并成键，形成不需要的化学键，使分子难以保持独立和稳定。 为了让分子“各自安好”，研究人员尝试在其边缘加上碳环作为保护。就在这个过程中，他们发现，把其中一种设计的部分…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
     </item>
   </channel>
 </rss>
