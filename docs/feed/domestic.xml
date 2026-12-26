@@ -17,6 +17,15 @@
       <source>快科技</source>
     </item>
     <item>
+      <title>多家中国公司出手抵制Anthropic：从屏蔽爬虫到拒绝授权！</title>
+      <link>https://news.mydrivers.com/1/1176/1176295.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176295.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 07:55:00 +0800</pubDate>
+      <description>快科技12月26日消息，“多家中国公司出手抵制Anthropic” 相关话题登上百度热搜。 近日，声湃、蚂蚁集团旗下inclusionAI、原点星辉等中国平台或团队，分别从访问限制、模型授权和推理引擎许可等层面，对Anthropic及其Claude相关产品作出限制。 争议背景之一是实体书扫描。据央视新闻报道，韩国出版文化协会调查的121家出版社中，28家过去三年收到过陌生客户的大宗购书订单。 韩国《中央日报》此前称，Anthropic在2025年3月至2026年6月分七批从韩国采购约41.4万册图书，并采用切脊扫描等方式处理。 美国法院曾在相关诉讼中认定部分购入实体书后的扫描使用构成合理使用，但美国作家协会、出版商协会等机构仍强烈反对，认为作者权益受到损害。 另一导火索是 Anthropic 的研究限制。该公司12月18日在官网宣布，下一代Opus模型将屏蔽外部用户利用Claude开展大语言模型预训练相关研究，涉及训练数据、分词器、模型架构、优化器和规模扩展等方向，但其内部研究模型不受同样限制。 Anthropic称，此举是为防止危险模型扩散、AI进步失控以及缩小中美AI差距；同时强调日常编程、金融模型、推荐系统等非大语言模型研究不在限制范围内。 地区访问政策也被卷入讨论。Anthropic官网支持地区列表未包含中国大陆，其政策还覆盖身处非支持地区的用户、在相关地区注册或总部位于当…</description>
+      <category>国内科技</category>
+      <source>快科技</source>
+    </item>
+    <item>
       <title>不用高端主板、不用液氮！玩家用普通B450主板将锐龙5 3500X超频至4.825GHz</title>
       <link>https://news.mydrivers.com/1/1176/1176293.htm</link>
       <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176293.htm</guid>
@@ -535,15 +544,6 @@
       <guid isPermaLink="true">https://www.ithome.com/1/047/772.htm</guid>
       <pubDate>Sat, 26 Dec 2026 07:26:11 +0800</pubDate>
       <description>IT之家 12 月 26 日消息，谷歌安全研究员 Charlie Schaezlein 于 12 月 24 日公开披露 Linux 定时任务工具 Anacron 中存在一处后门，相应后门已潜伏一年多未被发现。 目前，受影响的软件包已经进入 Debian Testing、Unstable 和 Experimental 分支，以及 Ubuntu 26.10 和 Ubuntu 27.04 开发版本。其中尤为值得注意的是， Ubuntu 26.10 桌面版默认安装了受影响的 Anacron 软件包 。不过，Debian 13「Trixie」、Ubuntu 26.04 LTS 及更早版本的 Ubuntu 均不受影响。 公开信息显示，Anacron 主要负责在计算机关机期间错过的定时任务，并在系统重新启动后执行。此次后门事件主要影响 Anacron 2.3-46 至 2.3-53 版本，攻击者可以通过构造特殊载荷，使其以 Root 权限执行任意代码。 具体来看，该事件可以追溯至 2025 年 12 月 16 日。当时一份包含恶意代码的补丁被合并进 Anacron 代码库，相应补丁原本声称要解决一个软件问题，并为 Anacron 增加基于加密哈希值的文件完整性验证功能，但后门代码就隐藏在这项新增功能之中。 目前，攻击者原本打算执行什么操作仍不得而知。研究人员使用替代载荷验证了后门的可利用性，但尚…</description>
-      <category>国内科技</category>
-      <source>IT之家</source>
-    </item>
-    <item>
-      <title>OpenAI AI 额度二次重置最迟北京时间明日 8 时落地</title>
-      <link>https://www.ithome.com/1/047/771.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/771.htm</guid>
-      <pubDate>Sat, 26 Dec 2026 07:24:27 +0800</pubDate>
-      <description>IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。 因多次手动为全体用户重置 Codex 使用额度，Tibo 被网友戏称为「重置之神」「掌管额度重置的赛博义父」。他曾在播客中透露，Codex 的重置按钮实际是一个物理实体按钮。 此次重置与 GPT-6.3 Astra 有关。OpenAI 于 2026 年 12 月 11 日发布该旗舰模型；12 月 12 日 Tibo 曾宣布重置用户额度，当天恰逢 OpenAI 成立 11 周年，且当时 GPT-6.3 Astra 提供…</description>
       <category>国内科技</category>
       <source>IT之家</source>
     </item>
