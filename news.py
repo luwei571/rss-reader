@@ -59,7 +59,7 @@ CST = timezone(timedelta(hours=8))
 WEEKDAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36 DailyRSSReader/1.0"
+    "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
 
 MAX_AGE_HOURS = 72        # 初次运行时忽略超过 72 小时的旧文章
@@ -358,6 +358,7 @@ def fetch_feed(url: str):
         headers={
             "User-Agent": UA,
             "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
         },
         timeout=20,
         stream=True,
@@ -390,7 +391,7 @@ def http_get(url: str, max_bytes: int = MAX_HTML_BYTES, timeout: int = 20,
                 return {"error": "不支持的链接协议"}
             with requests.get(
                 url,
-                headers={"User-Agent": UA, "Accept": accept},
+                headers={"User-Agent": UA, "Accept": accept, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"},
                 timeout=timeout,
                 stream=True,
                 allow_redirects=True,
