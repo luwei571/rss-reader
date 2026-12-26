@@ -2447,14 +2447,34 @@ def write_feed(config, days) -> None:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>订阅 Feed · {esc(site_title)}</title>
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/svg+xml" href="../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../static/apple-touch-icon.png">
 <link rel="stylesheet" href="../static/style.css">
 </head>
 <body data-root="../">
 <header class="topbar"><div class="topbar-inner">
-  <div class="brand-wrap">
-    <a class="brand" href="../index.html">Reader<span class="brand-pill">.de</span></a>
-    <span class="brand-sub">{esc(site_sub)}</span>
+  <div class="brand-b">
+    <a class="brand-b-main" href="../index.html" aria-label="reader.sceau.de 首页">
+      <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+        <defs>
+          <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+          </linearGradient>
+          <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+        <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+        <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+        <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+        <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+      </svg>
+      <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+    </a>
+    <span class="bb-rule" aria-hidden="true"></span>
+    <span class="bb-sub">{esc(site_sub)}</span>
   </div>
   <div class="topbar-right"><a class="top-link" href="../index.html">返回阅读页</a></div>
 </div></header>
@@ -2621,6 +2641,12 @@ def render_site(config) -> None:
     (DOCS / "static").mkdir(parents=True, exist_ok=True)
     (DOCS / "static" / "style.css").write_text(style, encoding="utf-8")
     (DOCS / "static" / "reader.js").write_text(reader_js, encoding="utf-8")
+    for asset in ("favicon.svg", "favicon.ico", "favicon-32x32.png", "apple-touch-icon.png"):
+        asset_src = TEMPLATES / asset
+        if asset_src.exists():
+            (DOCS / "static" / asset).write_bytes(asset_src.read_bytes())
+    if (TEMPLATES / "favicon.ico").exists():
+        (DOCS / "favicon.ico").write_bytes((TEMPLATES / "favicon.ico").read_bytes())
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
     # 简单的订阅源管理后台（纯静态页，不链接在公开页面里，noindex）
