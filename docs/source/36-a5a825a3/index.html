@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>36氪 · RSS 读报</title>
+<link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../feed.xml">
+<link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../atom.xml">
+<link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../feed.json">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../static/style.css?v=39059a3961">
+<script>
+(function () {
+  try {
+    var s = JSON.parse(localStorage.getItem("rssReaderStateV1") || "{}").settings || {};
+    var html = document.documentElement;
+    var font = s.font || "md";
+    var density = s.density || "comfortable";
+    var theme = s.theme || "auto";
+    html.setAttribute("data-font", font);
+    html.setAttribute("data-density", density);
+    var dark = theme === "dark" || (theme === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    html.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-root="../../" data-search-ver="95de969543" data-today-url="../../data/2026-12-26.json">
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-wrap">
+      <a class="brand" href="../../index.html">Reader<span class="brand-pill">.de</span></a>
+      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    </div>
+    <div class="topbar-right">
+      <a class="top-link" href="../../feed.xml">RSS 订阅</a>
+      <span class="today">2026-12-26</span>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="side-block">
+      <h2 class="side-title">订阅源</h2>
+      <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">18</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
+      </ul>
+      <details class="feed-more">
+        <summary><span class="feed-more-closed">展开其余 24 个源</span><span class="feed-more-open">收起</span></summary>
+        <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items active"><a class="feed-link" href="../../source/36-a5a825a3/" aria-current="page"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-db533d56/"><span class="feed-dot"></span><span class="feed-name">张智勇</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-297b5345/"><span class="feed-dot"></span><span class="feed-name">王建硕的博客</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-2490f404/"><span class="feed-dot"></span><span class="feed-name">阮一峰</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/vps-8f6497db/"><span class="feed-dot"></span><span class="feed-name">VPS侦探</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/src-0fbfced6/"><span class="feed-dot"></span><span class="feed-name">开源中国</span><span class="feed-count">0</span></a></li>
+        <li class="feed-row"><a class="feed-link" href="../../source/hellogithub-6617c6be/"><span class="feed-dot"></span><span class="feed-name">HelloGitHub</span><span class="feed-count">0</span></a></li>
+        </ul>
+      </details>
+    </div>
+    <div class="side-block" id="saved-views-block">
+      <h2 class="side-title">我的关注</h2>
+      <div class="saved-views-list" id="saved-views-list"></div>
+      <p class="side-note" id="saved-views-empty">在工具条点「保存为关注」，把关键词、分类和屏蔽词存成快捷入口。</p>
+    </div>
+    <div class="side-block" id="archive">
+      <h2 class="side-title">归档</h2>
+      <ul class="archive-list">
+        <li><a href="../../d/2026-12-26/"><span>2026-12-26</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-25/"><span>2026-12-25</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-23/"><span>2026-12-23</span><span class="archive-weekday">周三</span></a></li>
+        <li><a href="../../d/2026-12-22/"><span>2026-12-22</span><span class="archive-weekday">周二</span></a></li>
+        <li><a href="../../d/2026-12-21/"><span>2026-12-21</span><span class="archive-weekday">周一</span></a></li>
+        <li><a href="../../d/2026-12-20/"><span>2026-12-20</span><span class="archive-weekday">周日</span></a></li>
+        <li><a href="../../d/2026-12-19/"><span>2026-12-19</span><span class="archive-weekday">周六</span></a></li>
+        <li><a href="../../d/2026-12-18/"><span>2026-12-18</span><span class="archive-weekday">周五</span></a></li>
+        <li><a href="../../d/2026-12-17/"><span>2026-12-17</span><span class="archive-weekday">周四</span></a></li>
+        <li><a href="../../d/2026-12-16/"><span>2026-12-16</span><span class="archive-weekday">周三</span></a></li>
+      </ul>
+      <p class="archive-more"><a href="../../archive/">查看全部归档 →</a></p>
+      <p class="archive-more"><a href="../../digest/">每日 / 每周简报 →</a></p>
+    </div>
+    <div class="side-block friend-links-block" id="friend-links">
+      <h2 class="side-title">友情链接</h2>
+      <ul class="friend-links-list">
+        <li><a href="https://chuantu.de" target="_blank" rel="noopener noreferrer nofollow">图片上传</a></li>
+        <li><a href="https://taourl.de" target="_blank" rel="noopener noreferrer nofollow">短网址</a></li>
+        <li><a href="https://suavite.de/" target="_blank" rel="noopener noreferrer nofollow">临时邮箱</a></li>
+      </ul>
+    </div>
+    <div class="side-block subscribe-block">
+      <h2 class="side-title">订阅本站</h2>
+      <div class="feed-links">
+        <a href="../../feed.xml">RSS</a>
+        <a href="../../atom.xml">Atom</a>
+        <a href="../../feed.json">JSON</a>
+        <a href="../../feed/">分类 Feed</a>
+      </div>
+    </div>
+    <div class="side-block appearance-block">
+      <h2 class="side-title">外观</h2>
+      <div class="appearance-row"><span class="appearance-label">字号</span><div class="appearance-group">
+        <button type="button" class="appearance-btn" data-setting="font" data-value="sm">小</button>
+        <button type="button" class="appearance-btn is-active" data-setting="font" data-value="md">标准</button>
+        <button type="button" class="appearance-btn" data-setting="font" data-value="lg">大</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">密度</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="density" data-value="comfortable">舒适</button>
+        <button type="button" class="appearance-btn" data-setting="density" data-value="compact">紧凑</button>
+      </div></div>
+      <div class="appearance-row"><span class="appearance-label">主题</span><div class="appearance-group">
+        <button type="button" class="appearance-btn is-active" data-setting="theme" data-value="auto">自动</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="light">浅色</button>
+        <button type="button" class="appearance-btn" data-setting="theme" data-value="dark">深色</button>
+      </div></div>
+      <p class="side-note">个人 RSS 阅读器，只保留标题、短摘要和原文链接。</p>
+    </div>
+  </aside>
+
+  <section class="content">
+    <div class="content-head" id="content-head">
+      <div class="content-head-main">
+        <div class="content-title">
+          <h1 id="page-heading">36氪</h1>
+          <p class="content-sub" id="page-sub">共 5 条 · 分类：商业科技</p>
+        </div>
+        <div class="content-actions">
+          <form class="reader-search" id="reader-search" role="search">
+            <label class="sr-only" for="reader-q">搜索全站文章</label>
+            <input id="reader-q" type="search" placeholder="搜索全站标题、摘要、来源…" autocomplete="off">
+            <button type="submit" class="reader-btn primary">搜索</button>
+            <button type="button" id="reader-clear" class="reader-btn reader-clear-btn" hidden>清空</button>
+          </form>
+          <button type="button" class="reader-mini-btn reader-filter-toggle" id="reader-filter-toggle" aria-expanded="false" aria-controls="reader-filter-panel">筛选<span class="filter-caret" aria-hidden="true">▾</span><span class="filter-badge" id="reader-filter-badge" hidden>0</span></button>
+          <button type="button" class="reader-mini-btn" id="preset-save">＋ 保存为关注</button>
+        </div>
+      </div>
+      <div class="reader-filter-panel" id="reader-filter-panel" hidden>
+        <div class="filter-panel-line">
+          <span class="filter-panel-label">状态</span>
+          <div class="filter-tabs" role="group" aria-label="阅读状态筛选">
+            <button type="button" class="filter-tab is-active" data-filter="all">全部</button>
+            <button type="button" class="filter-tab" data-filter="unread">未读 <span class="tab-count" data-count="unread">0</span></button>
+            <button type="button" class="filter-tab" data-filter="fav">收藏 <span class="tab-count" data-count="fav">0</span></button>
+            <button type="button" class="filter-tab" data-filter="later">稍后读 <span class="tab-count" data-count="later">0</span></button>
+          </div>
+          <div class="keyword-filters">
+            <label>包含<input id="kw-include" type="search" placeholder="如 AI 芯片" autocomplete="off"></label>
+            <label>屏蔽<input id="kw-exclude" type="search" placeholder="如 招聘 广告" autocomplete="off"></label>
+          </div>
+        </div>
+        <div class="reader-category-row">
+          <span class="filter-label">分类</span>
+          <div class="category-tabs" id="category-tabs" role="group" aria-label="分类筛选">
+            <button type="button" class="category-tab is-active" data-category="" aria-pressed="true">全部</button><button type="button" class="category-tab" data-category="国内科技" aria-pressed="false">国内科技</button><button type="button" class="category-tab" data-category="AI 前沿" aria-pressed="false">AI 前沿</button><button type="button" class="category-tab" data-category="软件工具" aria-pressed="false">软件工具</button><button type="button" class="category-tab" data-category="商业科技" aria-pressed="false">商业科技</button><button type="button" class="category-tab" data-category="资讯" aria-pressed="false">资讯</button><button type="button" class="category-tab" data-category="开发者" aria-pressed="false">开发者</button>
+          </div>
+        </div>
+        <p class="reader-tools-status" id="reader-tools-status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div id="reader-results" class="reader-results" hidden></div>
+    <div id="digest-items">
+      <article class="item" data-url="https://36kr.com/p/4128351926904585?f=rss" data-title="9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元" data-source="36氪" data-category="商业科技" data-summary="今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未达预期的情况下，仍然保证90%拿满年终奖。（第一财经） 散户大举抄底英伟达 尽管英伟达股价已较历史高点下跌逾四成，散户仍在大举逢低买入这家人工智能（AI）芯片巨头的股票。今年第四季度以来，英伟达一只股票就占据了美股散户净买入总额的36%。 然而，在散户持续抄底之际，美国互联网券商Robinhood旗…" data-published="1798246617" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T08:56:57+08:00">2026-12-26 08:56</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4128351926904585?f=rss" target="_blank" rel="noopener noreferrer nofollow">9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元</a></h2>
+        <p class="item-summary">今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。 京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未达预期的情况下，仍然保证90%拿满年终奖。（第一财经） 散户大举抄底英伟达 尽管英伟达股价已较历史高点下跌逾四成，散户仍在大举逢低买入这家人工智能（AI）芯片巨头的股票。今年第四季度以来，英伟达一只股票就占据了美股散户净买入总额的36%。 然而，在散户持续抄底之际，美国互联网券商Robinhood旗…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://36kr.com/p/4126212773829120?f=rss" data-title="科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发" data-source="36氪" data-category="商业科技" data-summary="过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主人的话转换为模拟的猫狗叫声。 PettiChat创始人李景元告诉36氪，截至目前，这款宠物AI翻译器已累计售出约3万台。其海外标准售价为179美元，销售渠道包括品牌独立站、亚马逊及TikTok等。在国内，产品也已进入京东、淘宝等电商平台。从用户构成来看，养猫与养狗的用户比例接近1∶1，其中美国市场的…" data-published="1798190376" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T17:19:36+08:00">2026-12-25 17:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4126212773829120?f=rss" target="_blank" rel="noopener noreferrer nofollow">科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发</a></h2>
+        <p class="item-summary">过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主人的话转换为模拟的猫狗叫声。 PettiChat创始人李景元告诉36氪，截至目前，这款宠物AI翻译器已累计售出约3万台。其海外标准售价为179美元，销售渠道包括品牌独立站、亚马逊及TikTok等。在国内，产品也已进入京东、淘宝等电商平台。从用户构成来看，养猫与养狗的用户比例接近1∶1，其中美国市场的…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://36kr.com/p/4127277360454149?f=rss" data-title="36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告" data-source="36氪" data-category="商业科技" data-summary="从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习闭环能力，直接决定具身智能的应用边界与商业价值。 政策层面，2023年10月，工业和信息化部印发《人形机器人创新发展指导意见》（工信部科〔2023〕193号），聚焦大脑、小脑与肢体等关键环节推进技术攻关；2025年3月，具身智能首次写入政府工作报告；2026年3月，政府工作报告进一步提出培育发展具身智能等未来产业，“十五五”规划纲要提出推动具身智能等成为新的经济增长点。2026年6月，工业和信息化部与国务院国资委启动实景实训专项行动，目标到2026年底形成百个以上高价值应用场景和万台级规模落地能力；同年11月，工业和信息化部发布《人形机器人 智能化能力分级》（SJ/T 12355-2026）等5项行业标准，能力分级评价逐步走向标准化。政策重心正由关键环节技术攻关，延伸至场景实训、规模化落地与智能化能力分级，具身…" data-published="1798185525" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T15:58:45+08:00">2026-12-25 15:58</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4127277360454149?f=rss" target="_blank" rel="noopener noreferrer nofollow">36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告</a></h2>
+        <p class="item-summary">从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习闭环能力，直接决定具身智能的应用边界与商业价值。 政策层面，2023年10月，工业和信息化部印发《人形机器人创新发展指导意见》（工信部科〔2023〕193号），聚焦大脑、小脑与肢体等关键环节推进技术攻关；2025年3月，具身智能首次写入政府工作报告；2026年3月，政府工作报告进一步提出培育发展具身智能等未来产业，“十五五”规划纲要提出推动具身智能等成为新的经济增长点。2026年6月，工业和信息化部与国务院国资委启动实景实训专项行动，目标到2026年底形成百个以上高价值应用场景和万台级规模落地能力；同年11月，工业和信息化部发布《人形机器人 智能化能力分级》（SJ/T 12355-2026）等5项行业标准，能力分级评价逐步走向标准化。政策重心正由关键环节技术攻关，延伸至场景实训、规模化落地与智能化能力分级，具身…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://36kr.com/p/4121576025231369?f=rss" data-title="可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测" data-source="36氪" data-category="商业科技" data-summary="引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。 视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation 此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。 10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒，支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。 表格：可灵4.0 vs 3.0 升级对比 但这次升级究竟有多少真正落到了成片上？ 为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。 先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但…" data-published="1798180197" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T14:29:57+08:00">2026-12-25 14:29</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4121576025231369?f=rss" target="_blank" rel="noopener noreferrer nofollow">可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测</a></h2>
+        <p class="item-summary">引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。 视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation 此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。 10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒，支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。 表格：可灵4.0 vs 3.0 升级对比 但这次升级究竟有多少真正落到了成片上？ 为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。 先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://36kr.com/p/4127019412953858?f=rss" data-title="最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌" data-source="36氪" data-category="商业科技" data-summary="图源/企业 本文约 1400 字，建议阅读 3 分钟 作者丨欧雪 编辑丨袁斯来 无线温度探针的行业座次正在重排。 硬氪获悉，AI烹饪品牌虎一科技（Typhur）已与美国纽交所上市公司Traeger, Inc.（NYSE: COOK）签署正式收购协议，将收购无线温度探针品类开创者MEATER。交易完成后，虎一科技将同时拥有Typhur与MEATER两大品牌。 MEATER于2015年创立于英国，开创了真无线智能肉类温度探针品类。2021年，木颗粒烤炉品牌Traeger以约1亿美元将其收购。五年后，收购方换成了2024年才推出首款产品的Typhur。 从进入无线温度探针市场到签约收购品类开创者，Typhur用了约三年时间。 MEATER的行业地位源于其开创的烹饪体验——将无线探针插入食材，通过手机实时查看温度、预估烹饪完成时间。这一交互方式被广泛应用于家庭烹饪与专业烧烤场景。MEATER拥有近千万全球用户，累计记录近亿次烹饪数据，年营收曾超过1亿美元，在全球持有近百项专利。2021年Traeger收购时，交易结构为交割时6000万美元加基于收入目标的4000万美元或有对价。 Typhur则从精准传感、无线连接和温度控制技术切入。2024年，其无线温度探针Typhur Sync和Sync Gold系列正式上线，将Sub-1GHz射频技术引入消费级烹饪温度计，连接距离可达3,000英尺，测…" data-published="1798165325" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T10:22:05+08:00">2026-12-25 10:22</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4127019412953858?f=rss" target="_blank" rel="noopener noreferrer nofollow">最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌</a></h2>
+        <p class="item-summary">图源/企业 本文约 1400 字，建议阅读 3 分钟 作者丨欧雪 编辑丨袁斯来 无线温度探针的行业座次正在重排。 硬氪获悉，AI烹饪品牌虎一科技（Typhur）已与美国纽交所上市公司Traeger, Inc.（NYSE: COOK）签署正式收购协议，将收购无线温度探针品类开创者MEATER。交易完成后，虎一科技将同时拥有Typhur与MEATER两大品牌。 MEATER于2015年创立于英国，开创了真无线智能肉类温度探针品类。2021年，木颗粒烤炉品牌Traeger以约1亿美元将其收购。五年后，收购方换成了2024年才推出首款产品的Typhur。 从进入无线温度探针市场到签约收购品类开创者，Typhur用了约三年时间。 MEATER的行业地位源于其开创的烹饪体验——将无线探针插入食材，通过手机实时查看温度、预估烹饪完成时间。这一交互方式被广泛应用于家庭烹饪与专业烧烤场景。MEATER拥有近千万全球用户，累计记录近亿次烹饪数据，年营收曾超过1亿美元，在全球持有近百项专利。2021年Traeger收购时，交易结构为交割时6000万美元加基于收入目标的4000万美元或有对价。 Typhur则从精准传感、无线连接和温度控制技术切入。2024年，其无线温度探针Typhur Sync和Sync Gold系列正式上线，将Sub-1GHz射频技术引入消费级烹饪温度计，连接距离可达3,000英尺，测…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+
+      <p class="empty reader-empty" id="page-filter-empty" hidden>当前页面没有符合条件的条目。</p>
+    </div>
+  </section>
+</main>
+
+<p class="reader-preset-hint" id="preset-hint" role="status" aria-live="polite" hidden></p>
+
+<footer class="footer">
+  <p>本站是一个个人 RSS 阅读器，仅展示标题、短摘要片段与原文链接，文章版权归原作者及原媒体所有。 · 由 GitHub Actions 每日自动更新</p>
+</footer>
+<script src="../../static/reader.js?v=6652c07652" defer></script>
+</body>
+</html>

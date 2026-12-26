@@ -6,7 +6,43 @@
     <atom:link href="https://reader.sceau.de/feed/ai.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重 · 分类：AI 前沿</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:33:54 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:01:59 +0800</lastBuildDate>
+    <item>
+      <title>公开课：SAP商业AI和Physical AI解决方案创新与实践</title>
+      <link>https://zhidx.com/p/623916.html</link>
+      <guid isPermaLink="true">https://zhidx.com/p/623916.html</guid>
+      <pubDate>Fri, 25 Dec 2026 20:01:59 +0800</pubDate>
+      <description>智猩猩出品 策划：家祥 当AI从试点演示走向生产环境，企业的关注点也随之转向AI能否在核心业务流程中稳定运行，并产生可衡量的价值。 在实际场景中，企业的业务语义、主数据、权限与合规要求往往分散在多个系统中，而AI的输出必须与流程规则、人工决策及审计治理形成闭环。这意味着企业需要的不只是模型或工具，而是覆盖数据、开发、编排、治理与执行反馈的综合能力，使AI能够在安全可控的前提下融入企业运营逻辑，并支撑AI应用的规模化落地。 围绕“自主运营企业”这一愿景，SAP以商业AI平台为底座，将业务技术云平台、业务数据云与商业AI能力统一起来，打造了一套覆盖开发、运行与治理的完整体系。AI Core作为平台关键组件，承担着企业级模型的运行、编排与全生命周期管理，使客户能够在同一平台上快速构建和部署AI应用。目前，AI Core已在中国市场上线，并将阿里千问作为中国市场的首个大模型合作伙伴，企业可在本地化、安全合规的环境中，在不同业务场景中快速落地AI应用。同时，通过与自主型管理套件的配合，智能体被嵌入到企业的业务流程、数据和治理环节，使输出更加可控、可审计，并符合合规要求，进而推动AI实现从能力接入到规模化业务价值的跨越。 SAP Physical AI则更进一步，将上述链路延伸至物理世界。智能体将业务系统的指令拆解为机器人任务，执行结果再回传到SAP系统，从而在资产巡检、生产执行、仓储履约及受…</description>
+      <category>AI 前沿</category>
+      <source>智东西</source>
+    </item>
+    <item>
+      <title>面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活</title>
+      <link>https://zhidx.com/p/623948.html</link>
+      <guid isPermaLink="true">https://zhidx.com/p/623948.html</guid>
+      <pubDate>Fri, 25 Dec 2026 18:48:06 +0800</pubDate>
+      <description>智东西 作者 | 江宇 编辑｜漠影 一款大模型发布十个月后，还能有多大的影响力？ 今年9月，蚂蚁推出实时交互模型Realtime-Venus-Omni，腾讯混元团队发布全模态交互智能体Gander。两个月后，上海人工智能实验室又推出了Sage-Interaction。 三支团队，三款模型，指向了同一个起点——今年2月，面壁智能开源的 MiniCPM-o 4.5 。 在大模型迭代周期不断缩短的今天，这款问世近一年的国产“小钢炮”，仍在生长出新的技术分支。 而在12月23日，它的下一代来了。 在面壁智能与OpenBMB联合举办的TECHDAY 2026技术开放日上， 全球首个原生全双工全模态智能体的模型MiniCPM-o 5.5亮相。 这一次，面壁智能想把SkyDive和GPT-Live-1.2的范式，全都装进一个35B的模型。 而这款350亿参数的模型，已经在一台iPad上跑通了本地全双工全模态实时交互。 在全双工视听评测Omni-StreamingEval和全双工语音评测FDB v1.5中，MiniCPM-o 5.5分别以75.1分、88.3分 刷新开源SOTA ，领先字节豆包Doubao-Seed-Realtime-1.0与OpenAI GPT-Live-1。 与此同时，在新增音频与全模态能力后，MiniCPM-o 5.5的图文理解与语言推理能力较同尺寸的MiniCPM-V 4.…</description>
+      <category>AI 前沿</category>
+      <source>智东西</source>
+    </item>
+    <item>
+      <title>阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲</title>
+      <link>https://zhidx.com/p/624044.html</link>
+      <guid isPermaLink="true">https://zhidx.com/p/624044.html</guid>
+      <pubDate>Fri, 25 Dec 2026 18:39:30 +0800</pubDate>
+      <description>智东西 作者 | 李水青 编辑 | 心缘 智东西12月25日报道，刚刚，阿里巴巴旗下 音乐生成大模型HappyShrimp （中文名：快乐虾米）发布 2.0 版本。 此次升级带来 人声精准模仿、全能参考、精细化编辑 和 10分钟长曲生成 四项核心能力。用户既可以通过自然语言描述 心情、故事，生成完整歌曲 ，也能进一步 调整人声、旋律、歌词 等细节，实现更精细的音乐创作。 此前8月中旬，阿里首发AI音乐模型HappyShrimp 1.0。该模型端到端整曲生成，用户用简单的自然语言，即可生成符合需求的作品；而后11月13日，基于该模型的AI音乐创作平台HappyShrimp正式上线App版本，同步登陆iOS与Android平台。 随着本次HappyShrimp 2.0的发布，阿里AI音乐模型开始 从随机生成到定向创作，试图让AI音乐具备更强的可控性。 智东西第一时间体验了HappyShrimp 2.0，发现该模型能够 准确定位修改区域，做到局部修改， 且修改前后 音色、伴奏和整体结构能保持一致。 比如我上传了一首AI生成的《感冒痊愈的早晨》歌曲，让HappyShrimp 2.0将前奏改为 竹笛 的声音，00:31的“大口呼吸，轻松得像一片云”，歌词改为“大口呼吸，闻到空气里的香气”。如下所示，HappyShrimp 2.0准确生成了新的音乐，替换后的 竹笛旋律动人 ，对应 歌词也进行了…</description>
+      <category>AI 前沿</category>
+      <source>智东西</source>
+    </item>
+    <item>
+      <title>用Claude三小时手搓“吃鸡”游戏，实测丝滑超预期，外媒给出4.5/5高分</title>
+      <link>https://zhidx.com/p/623748.html</link>
+      <guid isPermaLink="true">https://zhidx.com/p/623748.html</guid>
+      <pubDate>Fri, 25 Dec 2026 17:36:59 +0800</pubDate>
+      <description>智东西 作者 | 孙小雯 编辑 | 云鹏 从零制作一款3D射击游戏，Opus 5.6花3小时搞定？ 智东西12月25日报道，昨日，AI视频生成平台Higgsfield晒出了一款利用 Claude Opus 5.6和自家MCP工具开发的3v3射击游戏Tordam 。 该游戏拥有完整的3D城镇地图、三种技能各异的角色，还有AI机器人队友陪玩。据Higgsfield称， 整个开发过程仅耗时约3小时 。 玩家打开浏览器就能直接开玩，在城镇街道和屋顶间穿梭，背上喷气背包飞上半空，再用钩索快速移动，与AI机器人展开枪战、争夺据点。 ▲Higgsfield展示Tordam游戏画面 游戏发布后，AI游戏评测平台VibeCodeReviewer实际试玩并打出 4.5/5分 ，认为这是其体验过的 完成度最高的AI生成游戏之一 。 不过，由于Higgsfield 尚未公开完整的开发过程和提示词 ，也引来了不少网友质疑。 有网友认为3小时“掺水”：任何真正用过AI制作游戏的人都知道，这玩意儿根本不可能3小时就做出来。 ▲网友质疑游戏开发仅耗时3小时（图源：X） 还有网友怀疑，官方宣传片并非实机演示，而是AI生成的视频套上了虚假的游戏界面。 ▲网友怀疑宣传片由AI生成（图源：X） 那么，这款号称3小时搓出来的射击游戏， 究竟能不能玩？实际效果又如何？ 智东西也上手体验了一把。实际玩下来， 该游戏的操作流畅度…</description>
+      <category>AI 前沿</category>
+      <source>智东西</source>
+    </item>
     <item>
       <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
       <link>https://www.qbitai.com/2026/12/519501.html</link>
@@ -69,6 +105,15 @@
       <description>17个Agent，自己把婚结了、娃养了</description>
       <category>AI 前沿</category>
       <source>量子位</source>
+    </item>
+    <item>
+      <title>别“大睡”了！模型首发还打骨折，是时候在RunningHub“狂蹬”了</title>
+      <link>https://zhidx.com/p/623606.html</link>
+      <guid isPermaLink="true">https://zhidx.com/p/623606.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:47:07 +0800</pubDate>
+      <description>智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月24日报道，最近一个月， 国产视频大模型打得格外热闹 。Seedance 2.6、Kling 4.5 Preview、HappyWan、Vidu S3、PixVerse V7、MAGI-2等 新模型密集登场 。 今天，海马云旗下一站式全能内容创作平台RunningHub开启年终大促，把这批热门视频模型打到了 全网地板价 ：每秒视频低至5分钱，用Seedance 2.5 Flash生成一条45秒视频只要2.25元，可灵Kling 4.5更是比同行便宜超七成。 不光价格低，RunningHub上的 模型数量也足够多 。目前，RunningHub已接入 全球170余款主流模型 ，几乎囊括了国内外所有多模态模型的 首发 ，近期集中亮相的热门模型都能第一时间上手体验。 这刚好解开了不少创作者眼下的纠结。近期模型迭代快，很多人刚充完一家的会员，转头另一家又推出了更强的模型，想追新却不敢轻易买同一个平台的长期会员。而RunningHub既有模型全、上新快的优势，价格还足够低，适合创作者作为主力平台长期使用。 这轮大促到底能帮创作者省下多少成本？RunningHub背后又靠什么同时撑起新模型首发与全网底价？不妨先从这笔生成成本账算起。 一、年终大促打到全网地板价，2块钱就能生成45秒视频 此次年终大促中，RunningHub直接从会员时长与免…</description>
+      <category>AI 前沿</category>
+      <source>智东西</source>
     </item>
     <item>
       <title>芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场</title>
