@@ -88,6 +88,46 @@
     <author><name>美团技术团队</name></author>
   </entry>
   <entry>
+    <id>https://juejin.cn/post/7723160305732010024</id>
+    <title>&quot;你再答错我就换模型了&quot;：AI 给你写的一封投诉信，顺便盘点 40 个真实翻车现场</title>
+    <link href="https://juejin.cn/post/7723160305732010024"/>
+    <updated>2026-12-26T10:50:30+08:00</updated>
+    <published>2026-12-26T10:50:30+08:00</published>
+    <summary>被问崩的 AI 写给用户的投诉信。不讲道理，只摆真实对话：一句话需求、只发一句报错、逼我说确定的话、拿换模型和差评施压、把输出不复核就发上线。三十多个翻车现场逐条拆开，说我怎么想、错在哪、下次怎么问。</summary>
+    <category term="开发者"/>
+    <author><name>掘金</name></author>
+  </entry>
+  <entry>
+    <id>https://juejin.cn/post/7723379621920538651</id>
+    <title>用代码拍一部 4 分钟 3D 短片要花 1.4 万美元？拆解 AI 视频新路线：从 OpenAI、英伟达集群到个人笔记本实测</title>
+    <link href="https://juejin.cn/post/7723379621920538651"/>
+    <updated>2026-12-26T10:47:05+08:00</updated>
+    <published>2026-12-26T10:47:05+08:00</published>
+    <summary>OpenAI 推 GPT-Ada 物理仿真，英伟达开源 nanolize 摊开 3D 短片实账（232s ,660）。本机零 GPU 实测周榜第一 Cinetic，12 秒出 1080p60。</summary>
+    <category term="开发者"/>
+    <author><name>掘金</name></author>
+  </entry>
+  <entry>
+    <id>https://juejin.cn/post/7723151542144696355</id>
+    <title>见词卸甲？5分钟教你明白什么是大模型“破甲”</title>
+    <link href="https://juejin.cn/post/7723151542144696355"/>
+    <updated>2026-12-26T10:44:12+08:00</updated>
+    <published>2026-12-26T10:44:12+08:00</published>
+    <summary>为什么同一句话，换个问法AI就肯说了？一文讲透大模型“破甲”：三层甲在哪、六种方法怎么撬、为什么越来越难。看懂破甲，才懂AI的边界，才能打造更强补丁，让AI安全可控造福人类</summary>
+    <category term="开发者"/>
+    <author><name>掘金</name></author>
+  </entry>
+  <entry>
+    <id>https://juejin.cn/post/7723117772742623272</id>
+    <title>轨迹动画跑十分钟就崩：点线面圆四类几何的四条不同路</title>
+    <link href="https://juejin.cn/post/7723117772742623272"/>
+    <updated>2026-12-26T10:36:16+08:00</updated>
+    <published>2026-12-26T10:36:16+08:00</published>
+    <summary>轨迹跑十分钟页面崩，几百个点就卡：把点线面圆的动画拆成几何、样式、逐要素三条路，讲清 setData 内存坑、虚线流动、状态调度与时间基准，附版本矩阵、浏览器差异、降级方案和一份可抄的完整调度器骨架。</summary>
+    <category term="开发者"/>
+    <author><name>掘金</name></author>
+  </entry>
+  <entry>
     <id>https://www.cnblogs.com/netcasewqs/p/24083385</id>
     <title>不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云</title>
     <link href="https://www.cnblogs.com/netcasewqs/p/24083385"/>
@@ -96,6 +136,16 @@
     <summary>同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4；对 gRPC 64 KiB 吞吐 5.07×；对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89；对 RestSharp 并发 2.29×、分配 0.12×。一次 ...</summary>
     <category term="开发者"/>
     <author><name>博客园</name></author>
+  </entry>
+  <entry>
+    <id>https://juejin.cn/post/7723133455086108699</id>
+    <title>从阿罗不可能定理看张罗红利</title>
+    <link href="https://juejin.cn/post/7723133455086108699"/>
+    <updated>2026-12-26T10:32:41+08:00</updated>
+    <published>2026-12-26T10:32:41+08:00</published>
+    <summary>公司团建吃什么，群里聊了几十条，去处还是定不下来。组织者提了个办法：每个人先报一个想去的，由他列成清单，定下截止时间，再组织投票。讨论从「去哪家」变成「怎么定」</summary>
+    <category term="开发者"/>
+    <author><name>掘金</name></author>
   </entry>
   <entry>
     <id>https://www.cnblogs.com/jiangrunjian/p/24083133</id>
