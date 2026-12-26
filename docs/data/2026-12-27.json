@@ -29,12 +29,57 @@
    "also": []
   },
   {
+   "title": "LM Studio 智能体应用 Bionic 登陆 iPhone 和 iPad，可远程指挥电脑上的智能体",
+   "url": "https://www.ruancan.com/p/358754.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "LM Studio智能体应用Bionic登陆iPhone和iPad，可远程指挥电脑上的智能体",
+   "published": 1798301581,
+   "also": []
+  },
+  {
+   "title": "ChatGPT 与微软 Office 共享对话历史，跨设备续聊",
+   "url": "https://www.ruancan.com/p/358771.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "ChatGPT与微软Office共享对话历史，跨设备续聊",
+   "published": 1798301569,
+   "also": []
+  },
+  {
    "title": "rpi 、原生 Pi 、Claude、Codex 四款编程 Agent 同题实测，表现到底怎么样？",
    "url": "https://rustcc.cn/article?id=03f691ff-814c-497f-b509-b486607c6b10",
    "source": "Rustcc",
    "category": "开发者",
    "summary": "rpi、原生 Pi、Claude Code 和 Codex CLI 都用同一个 DeepSeek 跑了同一套五道题。四端实测沿用各自的工具和权限配置，两端配对复测则给 rpi 和原生 Pi 统一了工具。 四客户端实测，原生 Pi 的用量和耗时中位数最低 四端各跑 15 次，共 60 次。每端按各自的协议、工具和权限设置运行。 客户端 完成 响应次数 总 token 耗时（秒） rpi 1.5.0 15/15 7 13,578 29.03 原生 Pi 1.11.0 15/15 6 11,892 27.50 Claude Code 2.1.337 14/15 12 41,093 61.25 Codex CLI 0.172.0 15/15 6 53,484 47.64 后三列取每端 15 次尝试的中位数，包含未完成的尝试。四端以 medium 档位并发使用同一网关。 表里的 rpi 1.5.0 是用 Git 提交 6bf116eb3 的源码编译出来的。两端复测用了三份不同的 rpi 程序，版本号都显示 1.5.0，所以用 Git 提交号标明每一批用的源码。 每端 15 次的中位数。四端协议、工具和权限不同，这组数据不能直接当作官方默认配置的排名。 这张表最直观的结论有三个： rpi 和 Pi 的总 token 中位数都在 1 万多，Claude Code 和 Codex CLI 都在 4…",
    "published": 1798301567,
+   "also": []
+  },
+  {
+   "title": "AI 编程智能体 Devin 登陆 iPhone 和 iPad，可在手机上合并拉取请求",
+   "url": "https://www.ruancan.com/p/358908.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "AI编程智能体Devin登陆iPhone和iPad，可在手机上合并拉取请求",
+   "published": 1798301556,
+   "also": []
+  },
+  {
+   "title": "待办应用 Things 3.26 支持 ChatGPT 和 Claude 管理任务",
+   "url": "https://www.ruancan.com/p/358611.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "待办应用Things 3.26支持ChatGPT和Claude管理任务",
+   "published": 1798301483,
+   "also": []
+  },
+  {
+   "title": "谷歌 Antigravity 圣诞重置 Gemini 配额，周刷新时间不变",
+   "url": "https://www.ruancan.com/p/360138.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "谷歌Antigravity圣诞重置Gemini配额，周刷新时间不变",
+   "published": 1798301123,
    "also": []
   },
   {
@@ -65,5 +110,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-27T00:16:33+08:00"
+ "generated_at": "2026-12-27T00:26:31+08:00"
 }
