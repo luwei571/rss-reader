@@ -41,6 +41,23 @@
       ]
     },
     {
+      "id": "https://juejin.cn/post/7723231933267083279",
+      "url": "https://juejin.cn/post/7723231933267083279",
+      "title": "详解 Spring 事件机制：从原理到实践，实现业务解耦",
+      "summary": "一、事件机制的核心本质 1.1 概述 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理。而监听器按各自感兴趣的类",
+      "content_text": "一、事件机制的核心本质 1.1 概述 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理。而监听器按各自感兴趣的类",
+      "date_published": "2026-12-26T23:26:44+08:00",
+      "authors": [
+        {
+          "name": "掘金"
+        }
+      ],
+      "tags": [
+        "开发者",
+        "掘金"
+      ]
+    },
+    {
       "id": "https://www.cnblogs.com/netcasewqs/p/24087167",
       "url": "https://www.cnblogs.com/netcasewqs/p/24087167",
       "title": "一个端口，把 Web API 做完：Vane.Rpc 的 REST、JSON-RPC 与 OpenAPI 同栈实践 - 风云",
@@ -89,6 +106,57 @@
       "tags": [
         "开发者",
         "博客园"
+      ]
+    },
+    {
+      "id": "https://juejin.cn/post/7723265934430044160",
+      "url": "https://juejin.cn/post/7723265934430044160",
+      "title": "2005-2025年五菱维修手册电路图线路接线扭力正时大修资料拆装保养故障诊断针脚定义保险丝继电器图解线束分布模块传感器安装位置",
+      "summary": "覆盖车型：之光 之光S 兴旺 宏光 宏光S 宏光S1 宏光V 征程 荣光 荣光S 荣光V 鸿途 AIR EV E10 NanoEV 佳辰 凯捷 宏光MINI 宏光PLUS 宏光S3 征途 星云 星光",
+      "content_text": "覆盖车型：之光 之光S 兴旺 宏光 宏光S 宏光S1 宏光V 征程 荣光 荣光S 荣光V 鸿途 AIR EV E10 NanoEV 佳辰 凯捷 宏光MINI 宏光PLUS 宏光S3 征途 星云 星光",
+      "date_published": "2026-12-26T22:38:43+08:00",
+      "authors": [
+        {
+          "name": "掘金"
+        }
+      ],
+      "tags": [
+        "开发者",
+        "掘金"
+      ]
+    },
+    {
+      "id": "https://juejin.cn/post/7723236085778726954",
+      "url": "https://juejin.cn/post/7723236085778726954",
+      "title": "Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题",
+      "summary": "Node 能运行，MCP 仍可能因为脚本路径、环境变量或配置冲突而启动失败。用开源工具 Agent Doctor 在本地排查这类问题，并生成可脱敏的报告。",
+      "content_text": "Node 能运行，MCP 仍可能因为脚本路径、环境变量或配置冲突而启动失败。用开源工具 Agent Doctor 在本地排查这类问题，并生成可脱敏的报告。",
+      "date_published": "2026-12-26T22:34:48+08:00",
+      "authors": [
+        {
+          "name": "掘金"
+        }
+      ],
+      "tags": [
+        "开发者",
+        "掘金"
+      ]
+    },
+    {
+      "id": "https://juejin.cn/post/7723387735968694287",
+      "url": "https://juejin.cn/post/7723387735968694287",
+      "title": "OpenCode + OpenSpec + Superpowers 企业级 SDD 完整实践教程",
+      "summary": "OpenCode + OpenSpec + Superpowers 企业级 SDD 完整实践教程，SDD开发实战保姆级入门教程",
+      "content_text": "OpenCode + OpenSpec + Superpowers 企业级 SDD 完整实践教程，SDD开发实战保姆级入门教程",
+      "date_published": "2026-12-26T22:30:29+08:00",
+      "authors": [
+        {
+          "name": "掘金"
+        }
+      ],
+      "tags": [
+        "开发者",
+        "掘金"
       ]
     },
     {
@@ -956,74 +1024,6 @@
       "tags": [
         "开发者",
         "AWS 中国博客"
-      ]
-    },
-    {
-      "id": "https://aws.amazon.com/cn/blogs/china/kiro-iam-identity-center-approval-management/",
-      "url": "https://aws.amazon.com/cn/blogs/china/kiro-iam-identity-center-approval-management/",
-      "title": "Kiro 账号自助开通：用 IAM Identity Center 与飞书审批管理积分池",
-      "summary": "本文介绍一个开源示例方案：员工在门户自助申请 Kiro 账号，管理员在飞书卡片上审批，后台通过 AWS IAM Identity Center 和 Kiro 积分池自动完成开通、额度设置和台账登记，并在一个页面集中查看积分池的余额与消耗。",
-      "content_text": "本文介绍一个开源示例方案：员工在门户自助申请 Kiro 账号，管理员在飞书卡片上审批，后台通过 AWS IAM Identity Center 和 Kiro 积分池自动完成开通、额度设置和台账登记，并在一个页面集中查看积分池的余额与消耗。",
-      "date_published": "2026-12-24T15:11:13+08:00",
-      "authors": [
-        {
-          "name": "AWS 中国博客"
-        }
-      ],
-      "tags": [
-        "开发者",
-        "AWS 中国博客"
-      ]
-    },
-    {
-      "id": "https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/",
-      "url": "https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/",
-      "title": "用 OpenSearch MCP Apps 在 AI 对话中查数据、看交互图表",
-      "summary": "一次 Agent 会话用了 6 分多钟，时间花在了模型响应上，还是在等某个工具返回？本文以 Codex 为例，介绍如何配置 OpenSearch MCP Apps，用自然语言查询 OpenSearch 中的数据，直接在对话里展开调用瀑布图，核对每一步的耗时。我们也用同样的方式分析 VPC 流日志，从凌晨的两个高峰入手，区分放行和拒绝记录，再追查入站拒绝集中在哪块网卡、哪几分钟。",
-      "content_text": "一次 Agent 会话用了 6 分多钟，时间花在了模型响应上，还是在等某个工具返回？本文以 Codex 为例，介绍如何配置 OpenSearch MCP Apps，用自然语言查询 OpenSearch 中的数据，直接在对话里展开调用瀑布图，核对每一步的耗时。我们也用同样的方式分析 VPC 流日志，从凌晨的两个高峰入手，区分放行和拒绝记录，再追查入站拒绝集中在哪块网卡、哪几分钟。",
-      "date_published": "2026-12-24T15:06:14+08:00",
-      "authors": [
-        {
-          "name": "AWS 中国博客"
-        }
-      ],
-      "tags": [
-        "开发者",
-        "AWS 中国博客"
-      ]
-    },
-    {
-      "id": "https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-build/",
-      "url": "https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-build/",
-      "title": "基于 Amazon Bedrock AgentCore 中国区构建多宠识别与萌宠 Vlog Agent",
-      "summary": "本文介绍在亚马逊云科技宁夏区（cn-northwest-1）落地的多宠识别与萌宠 Vlog Agent 方案：用 AWS Lambda 承载多宠识别与素材入库，用 Amazon S3 Vectors 做片段检索，用 Amazon Bedrock AgentCore Runtime 托管选段与剪辑两个 Agent，并以 Mem0 + Amazon Aurora Serverless PostgreSQL 构建 Agent 长期记忆，将宠物摄像头的海量事件视频自动剪成带第一人称字幕的短片。",
-      "content_text": "本文介绍在亚马逊云科技宁夏区（cn-northwest-1）落地的多宠识别与萌宠 Vlog Agent 方案：用 AWS Lambda 承载多宠识别与素材入库，用 Amazon S3 Vectors 做片段检索，用 Amazon Bedrock AgentCore Runtime 托管选段与剪辑两个 Agent，并以 Mem0 + Amazon Aurora Serverless PostgreSQL 构建 Agent 长期记忆，将宠物摄像头的海量事件视频自动剪成带第一人称字幕的短片。",
-      "date_published": "2026-12-24T15:02:17+08:00",
-      "authors": [
-        {
-          "name": "AWS 中国博客"
-        }
-      ],
-      "tags": [
-        "开发者",
-        "AWS 中国博客"
-      ]
-    },
-    {
-      "id": "https://rustcc.cn/article?id=07c7e549-683b-4bb6-851c-8f8b7cf2a3c4",
-      "url": "https://rustcc.cn/article?id=07c7e549-683b-4bb6-851c-8f8b7cf2a3c4",
-      "title": "把一款长线运营的 3D MMORPG 客户端搬到 Bevy 上：12 个已发布的开源 crate、双后端 Wasm 和一个离线演示",
-      "summary": "为什么用 Bevy 服务端是 .NET 写的权威服，存档在 Redis，客户端与服务端之间走 WebSocket 二进制帧。 客户端这边要的是同一套代码同时产出原生桌面构建和浏览器构建。Bevy 提供了 ECS、渲染管线、 蒙皮网格、UI 节点和资产加载，MMO 客户端特有的部分都得自己在上面写。 仓库跟随 Bevy 主线（main），不锁版本。这件事带来一个现实约束：crates.io 不接受 git 依赖， 所以开源部分要做\"稳定版 + 主线\"双轨，同一份源码对两个 Bevy 版本都成立。 引擎怎么分层：12 个 crate 已经发布 引擎里大约 60 个模块，按职责归成 12 个 crate，与游戏无关的那部分已经以 bevy_mmo_* 发布到 crates.io， 许可证 MIT OR Apache-2.0，跟随 Bevy 0.20： crate 最新稳定版 覆盖 bevy_mmo_core 0.1.2 ASTC 4×4 与 BC7 贴图载入、线性数据贴图、mip 生成、关键帧曲线采样 bevy_mmo_terrain 0.1.20 分块高度场、最多 12 层地表、烘焙光照、地物合批、风动植被、支撑面与机关门 bevy_mmo_render 0.4.1 水面倒影与折射、体积雾、后处理、离屏抓帧 bevy_mmo_environment 0.1.6 世界时钟、季节天气、日月…",
-      "content_text": "为什么用 Bevy 服务端是 .NET 写的权威服，存档在 Redis，客户端与服务端之间走 WebSocket 二进制帧。 客户端这边要的是同一套代码同时产出原生桌面构建和浏览器构建。Bevy 提供了 ECS、渲染管线、 蒙皮网格、UI 节点和资产加载，MMO 客户端特有的部分都得自己在上面写。 仓库跟随 Bevy 主线（main），不锁版本。这件事带来一个现实约束：crates.io 不接受 git 依赖， 所以开源部分要做\"稳定版 + 主线\"双轨，同一份源码对两个 Bevy 版本都成立。 引擎怎么分层：12 个 crate 已经发布 引擎里大约 60 个模块，按职责归成 12 个 crate，与游戏无关的那部分已经以 bevy_mmo_* 发布到 crates.io， 许可证 MIT OR Apache-2.0，跟随 Bevy 0.20： crate 最新稳定版 覆盖 bevy_mmo_core 0.1.2 ASTC 4×4 与 BC7 贴图载入、线性数据贴图、mip 生成、关键帧曲线采样 bevy_mmo_terrain 0.1.20 分块高度场、最多 12 层地表、烘焙光照、地物合批、风动植被、支撑面与机关门 bevy_mmo_render 0.4.1 水面倒影与折射、体积雾、后处理、离屏抓帧 bevy_mmo_environment 0.1.6 世界时钟、季节天气、日月…",
-      "date_published": "2026-12-24T12:28:25+08:00",
-      "authors": [
-        {
-          "name": "Rustcc"
-        }
-      ],
-      "tags": [
-        "开发者",
-        "Rustcc"
       ]
     }
   ]
