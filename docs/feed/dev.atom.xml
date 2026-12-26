@@ -38,6 +38,76 @@
     <author><name>InfoQ 中文</name></author>
   </entry>
   <entry>
+    <id>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</id>
+    <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
+    <link href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html"/>
+    <updated>2026-12-26T11:16:29+08:00</updated>
+    <published>2026-12-26T11:16:29+08:00</published>
+    <summary>本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。</summary>
+    <category term="开发者"/>
+    <author><name>美团技术团队</name></author>
+  </entry>
+  <entry>
+    <id>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</id>
+    <title>从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</title>
+    <link href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"/>
+    <updated>2026-12-26T11:16:29+08:00</updated>
+    <published>2026-12-26T11:16:29+08:00</published>
+    <summary>美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。</summary>
+    <category term="开发者"/>
+    <author><name>美团技术团队</name></author>
+  </entry>
+  <entry>
+    <id>https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</id>
+    <title>从模仿到自我纠错：Keeta客服模型的RSI实践</title>
+    <link href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"/>
+    <updated>2026-12-26T11:16:29+08:00</updated>
+    <published>2026-12-26T11:16:29+08:00</published>
+    <summary>一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。</summary>
+    <category term="开发者"/>
+    <author><name>美团技术团队</name></author>
+  </entry>
+  <entry>
+    <id>https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</id>
+    <title>EMNLP 2026 | 美团技术团队学术论文精选</title>
+    <link href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"/>
+    <updated>2026-12-26T11:16:29+08:00</updated>
+    <published>2026-12-26T11:16:29+08:00</published>
+    <summary>2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。</summary>
+    <category term="开发者"/>
+    <author><name>美团技术团队</name></author>
+  </entry>
+  <entry>
+    <id>https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</id>
+    <title>《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</title>
+    <link href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"/>
+    <updated>2026-12-26T11:16:29+08:00</updated>
+    <published>2026-12-26T11:16:29+08:00</published>
+    <summary>本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。</summary>
+    <category term="开发者"/>
+    <author><name>美团技术团队</name></author>
+  </entry>
+  <entry>
+    <id>https://www.cnblogs.com/netcasewqs/p/24083385</id>
+    <title>不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云</title>
+    <link href="https://www.cnblogs.com/netcasewqs/p/24083385"/>
+    <updated>2026-12-26T10:35:00+08:00</updated>
+    <published>2026-12-26T10:35:00+08:00</published>
+    <summary>同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4；对 gRPC 64 KiB 吞吐 5.07×；对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89；对 RestSharp 并发 2.29×、分配 0.12×。一次 ...</summary>
+    <category term="开发者"/>
+    <author><name>博客园</name></author>
+  </entry>
+  <entry>
+    <id>https://www.cnblogs.com/jiangrunjian/p/24083133</id>
+    <title>父子模块项目中新增子模块导致控制器 404 的典型场景 - 浮丶尘</title>
+    <link href="https://www.cnblogs.com/jiangrunjian/p/24083133"/>
+    <updated>2026-12-26T09:35:00+08:00</updated>
+    <published>2026-12-26T09:35:00+08:00</published>
+    <summary>现象 在 Spring Boot 父子模块项目中，新建了一个子模块并编写了 Controller。父模块的 &lt;modules&gt; 已经包含该子模块，Maven 能正常识别和编译，但启动应用后访问该 Controller 仍然返回 404。（类加载和RequestMaperring都已配置） 根因 父模</summary>
+    <category term="开发者"/>
+    <author><name>博客园</name></author>
+  </entry>
+  <entry>
     <id>https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article</id>
     <title>当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化</title>
     <link href="https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article"/>
@@ -76,6 +146,36 @@
     <summary>点击</summary>
     <category term="开发者"/>
     <author><name>InfoQ 中文</name></author>
+  </entry>
+  <entry>
+    <id>https://www.cnblogs.com/moonout/p/24080250</id>
+    <title>LLM · 后训练 · RL | 如何让 RL 更可靠的个人见解 - MoonOut</title>
+    <link href="https://www.cnblogs.com/moonout/p/24080250"/>
+    <updated>2026-12-25T23:16:00+08:00</updated>
+    <published>2026-12-25T23:16:00+08:00</published>
+    <summary>这篇博客希望以代码任务为例，讨论在 LLM 后训练场景下，如何让 RL 过程更可靠。 但是不讨论任何 RL 算法和 infra 优化，我也不懂这些（）只从纯数据角度出发，纯工程。 写完后，发现不只适用于 RL，也适用于 sft（） （纯个人总结，里面可能包含很多不成熟的地方和幻觉，以及适用性很有限的</summary>
+    <category term="开发者"/>
+    <author><name>博客园</name></author>
+  </entry>
+  <entry>
+    <id>https://www.cnblogs.com/rrooyy/p/24080464</id>
+    <title>表间联动之二：依存联动模型 - 良村</title>
+    <link href="https://www.cnblogs.com/rrooyy/p/24080464"/>
+    <updated>2026-12-25T23:13:00+08:00</updated>
+    <published>2026-12-25T23:13:00+08:00</published>
+    <summary>依存联动模型让目标记录随来源数据“同生共死”：来源满足条件则生成并刷新目标，不满足或删除则撤销；靠目标线索、补充线索定位，装填字段保持内容一致，并以唯一约束、加锁、幂等重放和批量补齐清理保障并发与存量数据一致。</summary>
+    <category term="开发者"/>
+    <author><name>博客园</name></author>
+  </entry>
+  <entry>
+    <id>https://www.cnblogs.com/SRE-0316-lph/p/24080384</id>
+    <title>202612_DAY25_01_测试运算符 - lph_SRE进阶</title>
+    <link href="https://www.cnblogs.com/SRE-0316-lph/p/24080384"/>
+    <updated>2026-12-25T22:40:00+08:00</updated>
+    <published>2026-12-25T22:40:00+08:00</published>
+    <summary>文件测试 test -d /etc ; echo $? 0 [ -d /etc/passwd ];echo $? 0 [ -s /etc/passwd ];echo $? 0 [ -s a.txt ];echo $? 1 [ -f a.txt ];echo $? 0 [ -w a.txt ];ech</summary>
+    <category term="开发者"/>
+    <author><name>博客园</name></author>
   </entry>
   <entry>
     <id>https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&amp;utm_medium=article</id>
@@ -128,6 +228,26 @@
     <author><name>InfoQ 中文</name></author>
   </entry>
   <entry>
+    <id>https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/</id>
+    <title>苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了</title>
+    <link href="https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/"/>
+    <updated>2026-12-25T18:54:55+08:00</updated>
+    <published>2026-12-25T18:54:55+08:00</published>
+    <summary>移动端开发，有个最烦人千古难题，就是iOS端，尤其fixed吸底定位的输入框，在软键盘呼起的时候，fixed定位会失效，导致布局怪怪的，现在终于有了终极解决方案，iOS和Android最新版本浏览器都已经支持了。</summary>
+    <category term="开发者"/>
+    <author><name>张鑫旭</name></author>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/cn/blogs/china/aws-agentcore-entra-id-authentication-practice-using-application/</id>
+    <title>AWS 中国区域 AgentCore 与世纪互联 Entra ID 认证实践：（二）使用应用身份调用 AgentCore 工具</title>
+    <link href="https://aws.amazon.com/cn/blogs/china/aws-agentcore-entra-id-authentication-practice-using-application/"/>
+    <updated>2026-12-25T18:14:07+08:00</updated>
+    <published>2026-12-25T18:14:07+08:00</published>
+    <summary>本文以“后台任务读取零件库存”为例，介绍 AWS 中国区域的三种配置：让 AWS 工作负载使用 IAM 角色调用 Gateway，让企业程序使用 Entra 应用身份调用 Gateway，以及让 AgentCore Identity 保管下游 OAuth 凭据、供 Gateway 调用工具时使用。实践沿用第一篇的只读库存接口，通过控制台和 Postman 完成。读者可以按任务所在的平台选择调用方式，再单独配置 Gateway 访问下游时使用的身份。</summary>
+    <category term="开发者"/>
+    <author><name>AWS 中国博客</name></author>
+  </entry>
+  <entry>
     <id>https://www.oschina.net/doc/866</id>
     <title>开源 Python 库 Badgers 用因果图模拟数据质量问题</title>
     <link href="https://www.oschina.net/doc/866"/>
@@ -178,6 +298,16 @@
     <author><name>开源中国</name></author>
   </entry>
   <entry>
+    <id>https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6</id>
+    <title>【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差</title>
+    <link href="https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6"/>
+    <updated>2026-12-25T14:46:18+08:00</updated>
+    <published>2026-12-25T14:46:18+08:00</published>
+    <summary>【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Anthropic 以研究预览发布了类 Rust 语言 Rattle，以及用来编写其契约和证明的证明助手 AnTT。Rattle 的解析器经过形式化验证：证明它与一份写成可执行程序的语法规格一致，并且证明可以通过。 Modestas Valauskas 在这份规格里指出三处问题。解析器并没有违反证明，它做的就是规格所写的事，只是规格和作者很可能想要的语法并不一样。因此按定义解析器是正确的，被拒绝的程序在形式上也不算 Rattle；这些拒绝来自规格的写法，而不是有意的语言设计。例如，没有理由让 char 字面量前的一个 hint 破坏 match，或让名为 spec 的 supertrait 破坏 trait 声明。 三处问题各自配有一段对照程序，只差几个 token，却能被接受。其中一处是 hint：它类似 #[allow(unreachable_patterns)]，不改变程序含义，可以写在 match 分支、参数和语句前，解析时会被丢掉。检查 hint 的每个 token 是否越界时，连闭合 ] 后面的那个 token 也会被看进去；若该 token 是字…</summary>
+    <category term="开发者"/>
+    <author><name>Rustcc</name></author>
+  </entry>
+  <entry>
     <id>https://www.oschina.net/news/504547</id>
     <title>🔥ApiGo 接口发布平台 v5.6.3 发布</title>
     <link href="https://www.oschina.net/news/504547"/>
@@ -218,6 +348,26 @@
     <author><name>开源中国</name></author>
   </entry>
   <entry>
+    <id>https://rustcc.cn/article?id=a3aaa10b-a694-4253-94fa-f3fddb118f38</id>
+    <title>【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退</title>
+    <link href="https://rustcc.cn/article?id=a3aaa10b-a694-4253-94fa-f3fddb118f38"/>
+    <updated>2026-12-25T03:32:55+08:00</updated>
+    <published>2026-12-25T03:32:55+08:00</published>
+    <summary>【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget 是一组用 Rust 编写的库，用来处理复杂的闭式隐式曲面。它的主要目标是把一大段数学表达式快速、高效地求值：表达式常常包含成千上万次算术运算，变量通常是空间中的 X、Y、Z，也可以表示文字之类的形状。作者最近调整了推荐的表达式构建方式，GPU 字节码解释器的渲染性能因此回退了 37%。根因是多个子系统相互作用，文章从并集表达式树如何排布讲起。 模型常常由许多实体经并集合并而成。以 Prospero Challenge 为例，最终形状就是所有字母的并集；在 Fidget 采用的数学范式里，并集实现为 min。Fidget 不支持多元运算，要对多个表达式取 min，只能写成许多二元 min。这些子句可以排成平衡二叉树，也可以排成左偏或右偏的树。 Fidget 把树降低为指令带（instruction tape），更一般的输入是有向无环图。指令带相当于一个极简虚拟机的字节码，降低时有两种形式：SSA 带使用全局唯一的变量，寄存器分配后的带则复用一组可变寄存器。求值器在单次求值中不会短路，每个节点都会执行，因此平衡二叉树并不合适，同时存活的寄存器最多约为 O(log2(N))，寄存器压力较高。左偏和右偏的树降低之后都…</summary>
+    <category term="开发者"/>
+    <author><name>Rustcc</name></author>
+  </entry>
+  <entry>
+    <id>https://rustcc.cn/article?id=52eb1f21-6da5-4473-a0d3-d740e3d767d6</id>
+    <title>分享我开发的一个港股打新工具 hkipo.io，查新股日历、孖展和配售结果</title>
+    <link href="https://rustcc.cn/article?id=52eb1f21-6da5-4473-a0d3-d740e3d767d6"/>
+    <updated>2026-12-24T22:49:36+08:00</updated>
+    <published>2026-12-24T22:49:36+08:00</published>
+    <summary>我做了一个港股新股数据网站 hkipo.io ，把从招股、申购到上市的常用数据整理到一起，方便日常查看。 新股日历 ：查看招股截止、中签公布、暗盘和上市日期。 孖展数据与中签预测 ：查看各家券商的融资认购情况，按预算估算不同申购档位的获配手数。 配售结果 ：查询一手中签率、公开认购倍数，以及甲组和乙组各档位的实际获配情况。 暗盘与上市表现 ：对比辉立、富途的暗盘走势和上市首日表现，也可以用历史数据回测不同申购和卖出方案。 如果你平时关注港股新股，欢迎试用。有哪些数据你经常要到几个地方才能查全，也欢迎留言告诉我。</summary>
+    <category term="开发者"/>
+    <author><name>Rustcc</name></author>
+  </entry>
+  <entry>
     <id>https://www.oschina.net/news/504539</id>
     <title>JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘</title>
     <link href="https://www.oschina.net/news/504539"/>
@@ -226,5 +376,65 @@
     <summary>项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。分三大模块：JimuReport 主攻复杂报表与打印，JimuBI 专注数据大屏与仪表盘可视化，JimuChatBI 提供对话式智能数据分析。 AI 智能生成：...</summary>
     <category term="开发者"/>
     <author><name>开源中国</name></author>
+  </entry>
+  <entry>
+    <id>https://rustcc.cn/article?id=0f9ee423-3bca-4871-a6f0-3196807600d4</id>
+    <title>StateVec v1.0.0RC.2 发布 —— 基于 Rust 的高性能确定性事务处理引擎</title>
+    <link href="https://rustcc.cn/article?id=0f9ee423-3bca-4871-a6f0-3196807600d4"/>
+    <updated>2026-12-24T18:59:43+08:00</updated>
+    <published>2026-12-24T18:59:43+08:00</published>
+    <summary>大家好，分享一下我最近一直在做的一个项目 StateVec，目前已经发布 RC.2 版本。 过去多年一直从事金融后台系统的研发，包括账户、交易、风控、支付和账务系统。在实际开发过程中，我发现很多业务系统在对性能、一致性和可靠性提出较高要求之后，基础设施相关的复杂度往往会远远超过业务逻辑本身。 于是开始思考，能否通过改变编程模型，将更多的复杂度下沉到运行时，让业务开发者专注于业务逻辑本身？ StateVec 就是基于这个想法开发的，底层使用 Rust 实现。 核心设计 Deterministic Execution：基于确定性状态机的事务执行模型。 Single-threaded Execution：单线程执行业务逻辑，简化并发控制。 In-memory State：以内存作为主要的业务状态存储。 Raft Replication：基于 Raft 的多副本复制与高可用。 Verified Execution：在集群中对多副本的执行结果进行一致性校验。 Snapshot &amp; Replay：支持快照、事务日志及确定性重放。 Read-only Projector：将查询、数据投影与核心事务处理解耦。 性能表现 目前在内部特定测试场景下： 单机银行转账模型约 150 万 TPS。 三节点 Raft 集群可稳定运行在 50 万 TPS 以上。 具体性能取决于业务逻辑、硬件配置及持久化策略。…</summary>
+    <category term="开发者"/>
+    <author><name>Rustcc</name></author>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/</id>
+    <title>在亚马逊云科技上训练与部署 Jev 式决策模型</title>
+    <link href="https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/"/>
+    <updated>2026-12-24T15:16:13+08:00</updated>
+    <published>2026-12-24T15:16:13+08:00</published>
+    <summary>决策模型读入一段状态和一道或多选择题（多选、是/否、打分），输出每个题目的答案及每个选项的校准概率。本文介绍如何在 Amazon SageMaker上通过LoRA微调开源大模型得到决策模型，以及如何用 SageMaker 实时端点或 AWS Trainium2（Amazon EC2 trn2.3xlarge + vLLM Neuron）部署它。我们基于Gemma-4-31B-it训练的决策模型在 OpenDecisions 上 Capability 为 88.9，在该排行榜上排名第二，仅比排名第一的 Jeff-1.1-Large（89.0）低0.1。此外，我们对模型在 H100、H200、RTX Pro 6000 和 Trainium2芯片上的推理速度和成本进行了对比：512 个 token 的输入下单次决策分别为 57、56、103 和 134 ms（两颗 Trainium2 为 82 ms）；按 EC2 价格折算，每百万次决策三种 GPU 按需为 $76–85，Trainium2 为 $63–80（Capacity Block），每次决策的成本Trainium2芯片与GPU相当。</summary>
+    <category term="开发者"/>
+    <author><name>AWS 中国博客</name></author>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/cn/blogs/china/kiro-iam-identity-center-approval-management/</id>
+    <title>Kiro 账号自助开通：用 IAM Identity Center 与飞书审批管理积分池</title>
+    <link href="https://aws.amazon.com/cn/blogs/china/kiro-iam-identity-center-approval-management/"/>
+    <updated>2026-12-24T15:11:13+08:00</updated>
+    <published>2026-12-24T15:11:13+08:00</published>
+    <summary>本文介绍一个开源示例方案：员工在门户自助申请 Kiro 账号，管理员在飞书卡片上审批，后台通过 AWS IAM Identity Center 和 Kiro 积分池自动完成开通、额度设置和台账登记，并在一个页面集中查看积分池的余额与消耗。</summary>
+    <category term="开发者"/>
+    <author><name>AWS 中国博客</name></author>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/</id>
+    <title>用 OpenSearch MCP Apps 在 AI 对话中查数据、看交互图表</title>
+    <link href="https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/"/>
+    <updated>2026-12-24T15:06:14+08:00</updated>
+    <published>2026-12-24T15:06:14+08:00</published>
+    <summary>一次 Agent 会话用了 6 分多钟，时间花在了模型响应上，还是在等某个工具返回？本文以 Codex 为例，介绍如何配置 OpenSearch MCP Apps，用自然语言查询 OpenSearch 中的数据，直接在对话里展开调用瀑布图，核对每一步的耗时。我们也用同样的方式分析 VPC 流日志，从凌晨的两个高峰入手，区分放行和拒绝记录，再追查入站拒绝集中在哪块网卡、哪几分钟。</summary>
+    <category term="开发者"/>
+    <author><name>AWS 中国博客</name></author>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-build/</id>
+    <title>基于 Amazon Bedrock AgentCore 中国区构建多宠识别与萌宠 Vlog Agent</title>
+    <link href="https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-build/"/>
+    <updated>2026-12-24T15:02:17+08:00</updated>
+    <published>2026-12-24T15:02:17+08:00</published>
+    <summary>本文介绍在亚马逊云科技宁夏区（cn-northwest-1）落地的多宠识别与萌宠 Vlog Agent 方案：用 AWS Lambda 承载多宠识别与素材入库，用 Amazon S3 Vectors 做片段检索，用 Amazon Bedrock AgentCore Runtime 托管选段与剪辑两个 Agent，并以 Mem0 + Amazon Aurora Serverless PostgreSQL 构建 Agent 长期记忆，将宠物摄像头的海量事件视频自动剪成带第一人称字幕的短片。</summary>
+    <category term="开发者"/>
+    <author><name>AWS 中国博客</name></author>
+  </entry>
+  <entry>
+    <id>https://rustcc.cn/article?id=07c7e549-683b-4bb6-851c-8f8b7cf2a3c4</id>
+    <title>把一款长线运营的 3D MMORPG 客户端搬到 Bevy 上：12 个已发布的开源 crate、双后端 Wasm 和一个离线演示</title>
+    <link href="https://rustcc.cn/article?id=07c7e549-683b-4bb6-851c-8f8b7cf2a3c4"/>
+    <updated>2026-12-24T12:28:25+08:00</updated>
+    <published>2026-12-24T12:28:25+08:00</published>
+    <summary>为什么用 Bevy 服务端是 .NET 写的权威服，存档在 Redis，客户端与服务端之间走 WebSocket 二进制帧。 客户端这边要的是同一套代码同时产出原生桌面构建和浏览器构建。Bevy 提供了 ECS、渲染管线、 蒙皮网格、UI 节点和资产加载，MMO 客户端特有的部分都得自己在上面写。 仓库跟随 Bevy 主线（main），不锁版本。这件事带来一个现实约束：crates.io 不接受 git 依赖， 所以开源部分要做&quot;稳定版 + 主线&quot;双轨，同一份源码对两个 Bevy 版本都成立。 引擎怎么分层：12 个 crate 已经发布 引擎里大约 60 个模块，按职责归成 12 个 crate，与游戏无关的那部分已经以 bevy_mmo_* 发布到 crates.io， 许可证 MIT OR Apache-2.0，跟随 Bevy 0.20： crate 最新稳定版 覆盖 bevy_mmo_core 0.1.2 ASTC 4×4 与 BC7 贴图载入、线性数据贴图、mip 生成、关键帧曲线采样 bevy_mmo_terrain 0.1.20 分块高度场、最多 12 层地表、烘焙光照、地物合批、风动植被、支撑面与机关门 bevy_mmo_render 0.4.1 水面倒影与折射、体积雾、后处理、离屏抓帧 bevy_mmo_environment 0.1.6 世界时钟、季节天气、日月…</summary>
+    <category term="开发者"/>
+    <author><name>Rustcc</name></author>
   </entry>
 </feed>
