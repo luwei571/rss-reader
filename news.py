@@ -52,6 +52,7 @@ CATEGORY_SLUGS = {
     "商业科技": "business",
     "资讯": "news",
     "开发者": "dev",
+    "海外科技": "world",
 }
 
 CST = timezone(timedelta(hours=8))
