@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 7 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 7 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,59 +218,14 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://www.ithome.com/1/047/771.htm" data-title="OpenAI AI 额度二次重置最迟北京时间明日 8 时落地" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。 因多次手动为全体用户重置 Codex 使用额度，Tibo 被网友戏称为「重置之神」「掌管额度重置的赛博义父」。他曾在播客中透露，Codex 的重置按钮实际是一个物理实体按钮。 此次重置与 GPT-6.3 Astra 有关。OpenAI 于 2026 年 12 月 11 日发布该旗舰模型；12 月 12 日 Tibo 曾宣布重置用户额度，当天恰逢 OpenAI 成立 11 周年，且当时 GPT-6.3 Astra 提供…" data-published="1798241067" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T07:24:27+08:00">07:24</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/771.htm" target="_blank" rel="noopener noreferrer nofollow">OpenAI AI 额度二次重置最迟北京时间明日 8 时落地</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设施相关工作，并担任 Gemini 的人类数据团队负责人。 因多次手动为全体用户重置 Codex 使用额度，Tibo 被网友戏称为「重置之神」「掌管额度重置的赛博义父」。他曾在播客中透露，Codex 的重置按钮实际是一个物理实体按钮。 此次重置与 GPT-6.3 Astra 有关。OpenAI 于 2026 年 12 月 11 日发布该旗舰模型；12 月 12 日 Tibo 曾宣布重置用户额度，当天恰逢 OpenAI 成立 11 周年，且当时 GPT-6.3 Astra 提供…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/770.htm" data-title="每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能赢得市场。” 据悉，两家德国企业还参与了 Humanoid 今年 7 月的 1.52 亿美元 （IT之家注：现汇率约合 10.17 亿元人民币） 融资。舍弗勒计划到 2032 年在各项业务中部署 1000 至 2000 台机器人。 对 Humanoid 而言，舍弗勒集供应商、投资者和客户三重身份于一身，让公司得以 在真实的工作环境中打磨产品 。模拟工业生产流程、搭建专门的训练场地来训练机器人，既费时又费钱，能直接进入运转中的生产线尤为难得。" data-published="1798240857" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T07:20:57+08:00">07:20</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/770.htm" target="_blank" rel="noopener noreferrer nofollow">每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。” 这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。 Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能赢得市场。” 据悉，两家德国企业还参与了 Humanoid 今年 7 月的 1.52 亿美元 （IT之家注：现汇率约合 10.17 亿元人民币） 融资。舍弗勒计划到 2032 年在各项业务中部署 1000 至 2000 台机器人。 对 Humanoid 而言，舍弗勒集供应商、投资者和客户三重身份于一身，让公司得以 在真实的工作环境中打磨产品 。模拟工业生产流程、搭建专门的训练场地来训练机器人，既费时又费钱，能直接进入运转中的生产线尤为难得。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/769.htm" data-title="第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 PlayStation Portal 上运行，用户也能够安装任意 Android 应用，不过目前这些修改无法在设备重启后保留。根据其说法，目前能够持续保留的是 ADB 功能，用户可以通过电脑对设备进行控制。 对于大多数 PlayStation Portal 用户而言，目前还无法直接利用这些成果实现设备破解。一直停留在旧版固件也存在一定风险，索尼提醒用户，跳过系统更新可能使设备面临安全风险，甚至导致其无法连接在线服务。 索尼此前也曾修复过类似漏洞。2024 年，安全研究人员曾利用相关漏洞，通过 PSP 模拟器在 PlayStation Portal 上运行《侠盗猎车手：自由城故事》。不过，索尼随后在系统软件 2.06 版本中修复了这一漏洞。" data-published="1798240643" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T07:17:23+08:00">07:17</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/769.htm" target="_blank" rel="noopener noreferrer nofollow">第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam Link 和 Moonlight 等应用，另一张照片则展示了设备运行系统软件 8.0.0 的版本信息。 在后续回复中，scanf 表示 Steam Link 已经可以正常在 PlayStation Portal 上运行，用户也能够安装任意 Android 应用，不过目前这些修改无法在设备重启后保留。根据其说法，目前能够持续保留的是 ADB 功能，用户可以通过电脑对设备进行控制。 对于大多数 PlayStation Portal 用户而言，目前还无法直接利用这些成果实现设备破解。一直停留在旧版固件也存在一定风险，索尼提醒用户，跳过系统更新可能使设备面临安全风险，甚至导致其无法连接在线服务。 索尼此前也曾修复过类似漏洞。2024 年，安全研究人员曾利用相关漏洞，通过 PSP 模拟器在 PlayStation Portal 上运行《侠盗猎车手：自由城故事》。不过，索尼随后在系统软件 2.06 版本中修复了这一漏洞。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917134.html?f=rss" data-title="贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2017年8月号，《汽车商业评论》做过一期封面故事，叫《杀死传统汽车》。 这篇长达6万字的文章用了相当大的篇幅来论证，未来人们为什么没有必要再购买汽车了。 九年后的12月23日，一个美国人在自家门口收到了他向特斯拉购买的一辆无人驾驶出租车。 这是特斯拉首批交付给个人的Cybercab中的一辆。两个座位，没有方向盘和制动踏板，售价29990美元，每月还要另外缴纳299美元的自动驾驶订阅费。 特斯拉既然已经自己经营无人驾驶出租车了，为什么还要把这样的汽车卖给个人？ 买车的这个美国人叫马特·霍尔姆（Matt Holm），是得克萨斯州奥斯汀的一位房地产经纪人，也是当地特斯拉车主俱乐部的创始人兼主席。此前，他已经买过9辆特斯拉汽车。 今年11月，特斯拉开始接受个人购买Cybercab的预订，只有受邀者才有资格购买。 这次交付多少还有点儿戏的成分。 2024年10月，马斯克发布Cybercab的时候，美国科技博主马奎斯·布朗利（Marques Brownlee，网名MKBHD）曾经打赌，如果特斯拉能够在2027年之前以不超过3万美元的价格把这样一辆没有方向盘的汽车交付给普通消费者，他就当着观众的面把自己的头发剃光。 特斯拉赶在12月23日交了车，售价比3万美元低了10美元。马斯克在12月初举行的年度股东大会上也不讳言，…" data-published="1798240296" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.huxiu.com/article/4917166.html?f=rss" data-title="“本质哥”、“表征王”，小天才热潮的B面" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 豹变 ，作者：周可，编辑：邢昀，原文标题：《「本质哥」、「表征王」，小天才热潮的B面》 一级市场追捧“小天才”，也在制造更多荒诞的竞争和囚徒困境。 2026年年尾，“本质哥”和“表征王”刷屏全网。近两天，各自也都有了新的消息。 人称“本质哥”的张林已在家人陪伴下就医。12月16日，一组名为“交嵘上桌”的微信群聊截图刷爆创投圈，群主张林拉来红杉、高瓴、IDG、经纬、五源等一线机构的投资人，要求当天内帮忙约见梁文锋、吴泳铭等科技大佬，约不到就以“不够格上桌”为由直接踢出群聊，被踢出的人中甚至包括他的杰出校友、米哈游创始人刘伟。 因为发言中开口闭口不离“本质”，张林被网友戏称为交大“本质哥”。 不少网友指出他的表现类似双相情感障碍。随后他的同学、前合伙人陆续发声，一个截然不同的张林浮出水面：在校期间拿过国家奖学金，待人接物颇为谦逊。刘伟也表示，今年4月见过张林本人，那时候他还很“正常”，是个“很努力”的年轻人。 几乎同一时间，浙江大学计算机学院博一的孙俊涵在海外社交平台X上宣称，自己已经“彻底解决”了JEPA（联合嵌入预测架构），并预言多模态新时代即将到来。几小时后，力推JEPA的杨立昆本人现身评论区，推文浏览量迅速冲破千万，这位年轻研究者也很快被圈内人冠以“表征王”的称号。 在被质疑多日后，12月23日晚，孙俊涵终于甩出一组真机实拍视频，展示机械臂纯靠仿真训练完成…" data-published="1798253237" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T07:11:36+08:00">07:11</time>
+          <time class="item-time" datetime="2026-12-26T10:47:17+08:00">10:47</time>
         </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917134.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车</a></h2>
-        <p class="item-summary">本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2017年8月号，《汽车商业评论》做过一期封面故事，叫《杀死传统汽车》。 这篇长达6万字的文章用了相当大的篇幅来论证，未来人们为什么没有必要再购买汽车了。 九年后的12月23日，一个美国人在自家门口收到了他向特斯拉购买的一辆无人驾驶出租车。 这是特斯拉首批交付给个人的Cybercab中的一辆。两个座位，没有方向盘和制动踏板，售价29990美元，每月还要另外缴纳299美元的自动驾驶订阅费。 特斯拉既然已经自己经营无人驾驶出租车了，为什么还要把这样的汽车卖给个人？ 买车的这个美国人叫马特·霍尔姆（Matt Holm），是得克萨斯州奥斯汀的一位房地产经纪人，也是当地特斯拉车主俱乐部的创始人兼主席。此前，他已经买过9辆特斯拉汽车。 今年11月，特斯拉开始接受个人购买Cybercab的预订，只有受邀者才有资格购买。 这次交付多少还有点儿戏的成分。 2024年10月，马斯克发布Cybercab的时候，美国科技博主马奎斯·布朗利（Marques Brownlee，网名MKBHD）曾经打赌，如果特斯拉能够在2027年之前以不超过3万美元的价格把这样一辆没有方向盘的汽车交付给普通消费者，他就当着观众的面把自己的头发剃光。 特斯拉赶在12月23日交了车，售价比3万美元低了10美元。马斯克在12月初举行的年度股东大会上也不讳言，…</p>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917166.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">“本质哥”、“表征王”，小天才热潮的B面</a></h2>
+        <p class="item-summary">本文来自微信公众号： 豹变 ，作者：周可，编辑：邢昀，原文标题：《「本质哥」、「表征王」，小天才热潮的B面》 一级市场追捧“小天才”，也在制造更多荒诞的竞争和囚徒困境。 2026年年尾，“本质哥”和“表征王”刷屏全网。近两天，各自也都有了新的消息。 人称“本质哥”的张林已在家人陪伴下就医。12月16日，一组名为“交嵘上桌”的微信群聊截图刷爆创投圈，群主张林拉来红杉、高瓴、IDG、经纬、五源等一线机构的投资人，要求当天内帮忙约见梁文锋、吴泳铭等科技大佬，约不到就以“不够格上桌”为由直接踢出群聊，被踢出的人中甚至包括他的杰出校友、米哈游创始人刘伟。 因为发言中开口闭口不离“本质”，张林被网友戏称为交大“本质哥”。 不少网友指出他的表现类似双相情感障碍。随后他的同学、前合伙人陆续发声，一个截然不同的张林浮出水面：在校期间拿过国家奖学金，待人接物颇为谦逊。刘伟也表示，今年4月见过张林本人，那时候他还很“正常”，是个“很努力”的年轻人。 几乎同一时间，浙江大学计算机学院博一的孙俊涵在海外社交平台X上宣称，自己已经“彻底解决”了JEPA（联合嵌入预测架构），并预言多模态新时代即将到来。几小时后，力推JEPA的杨立昆本人现身评论区，推文浏览量迅速冲破千万，这位年轻研究者也很快被圈内人冠以“表征王”的称号。 在被质疑多日后，12月23日晚，孙俊涵终于甩出一组真机实拍视频，展示机械臂纯靠仿真训练完成…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -258,14 +233,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.tortorse.com/archives/ai-says-tests-passed-now-what/" data-title="AI 说测试通过了，然后呢？" data-source="愆伏" data-category="资讯" data-summary="屏幕上一片绿色通过，桌前的人却还在盯着看" data-published="1798240137" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://juejin.cn/post/7723379621920538651" data-title="用代码拍一部 4 分钟 3D 短片要花 1.4 万美元？拆解 AI 视频新路线：从 OpenAI、英伟达集群到个人笔记本实测" data-source="掘金" data-category="开发者" data-summary="OpenAI 推 GPT-Ada 物理仿真，英伟达开源 nanolize 摊开 3D 短片实账（232s ,660）。本机零 GPU 实测周榜第一 Cinetic，12 秒出 1080p60。" data-published="1798253225" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">愆伏</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-26T07:08:57+08:00">07:08</time>
+          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T10:47:05+08:00">10:47</time>
         </div>
-        <h2 class="item-title"><a href="https://www.tortorse.com/archives/ai-says-tests-passed-now-what/" target="_blank" rel="noopener noreferrer nofollow">AI 说测试通过了，然后呢？</a></h2>
-        <p class="item-summary">屏幕上一片绿色通过，桌前的人却还在盯着看</p>
+        <h2 class="item-title"><a href="https://juejin.cn/post/7723379621920538651" target="_blank" rel="noopener noreferrer nofollow">用代码拍一部 4 分钟 3D 短片要花 1.4 万美元？拆解 AI 视频新路线：从 OpenAI、英伟达集群到个人笔记本实测</a></h2>
+        <p class="item-summary">OpenAI 推 GPT-Ada 物理仿真，英伟达开源 nanolize 摊开 3D 短片实账（232s ,660）。本机零 GPU 实测周榜第一 Cinetic，12 秒出 1080p60。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -273,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/768.htm" data-title="粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可以通过赢得比赛收集积木、组装专属赛车的玩法，仍然吸引了一批忠实玩家。 事实上，许多游戏在正式发售时都无法完整实现最初规划的全部内容，而早在上世纪 90 年代，就有玩家对《Lego Racers》的最终对决设计感到疑惑：游戏封面重点宣传的最终对手 Rocket Racer，最终却只出现在一条赛道中。 对此，Navigator Sharp 在 Reddit 上表示，原版开发团队实际上曾计划加入名为 Time Twisters 的主题，并希望以此串联游戏中的全部内容。他认为，能够帮助游戏补回部分最初构想，是一件令人欣慰的事。后续其将为游戏推出更多赛道。" data-published="1798240063" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.leikeji.com/article/81309" data-title="仅需549元！存储涨价带火闲鱼手搓迷你主机：体验一般，毛病不少" data-source="雷科技" data-category="国内科技" data-summary="这玩意儿竟然也会跟着涨价。" data-published="1798253193" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T07:07:43+08:00">07:07</time>
+          <span class="chip">雷科技</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T10:46:33+08:00">10:46</time>
         </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/768.htm" target="_blank" rel="noopener noreferrer nofollow">粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。 游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可以通过赢得比赛收集积木、组装专属赛车的玩法，仍然吸引了一批忠实玩家。 事实上，许多游戏在正式发售时都无法完整实现最初规划的全部内容，而早在上世纪 90 年代，就有玩家对《Lego Racers》的最终对决设计感到疑惑：游戏封面重点宣传的最终对手 Rocket Racer，最终却只出现在一条赛道中。 对此，Navigator Sharp 在 Reddit 上表示，原版开发团队实际上曾计划加入名为 Time Twisters 的主题，并希望以此串联游戏中的全部内容。他认为，能够帮助游戏补回部分最初构想，是一件令人欣慰的事。后续其将为游戏推出更多赛道。</p>
+        <h2 class="item-title"><a href="https://www.leikeji.com/article/81309" target="_blank" rel="noopener noreferrer nofollow">仅需549元！存储涨价带火闲鱼手搓迷你主机：体验一般，毛病不少</a></h2>
+        <p class="item-summary">这玩意儿竟然也会跟着涨价。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -288,14 +263,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917133.html?f=rss" data-title="安踏去NBA抢人" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 涌流商业 ，作者：林耕 12月17日，费城76人队的杰伦·布朗伤愈复出。眼尖的球迷发现，他换了一双鞋。 一双黑色的安踏篮球鞋。 布朗换鞋引起关注，是因为他自己就是一家运动鞋公司的老板。 两年前，为了创办这家公司，布朗放弃了超过5000万美元的球鞋代言机会。 一周后，安踏和布朗公布了合作计划。 布朗将出任安踏篮球首席创新官（Chief Innovation Officer）。安踏帮他研发、生产运动鞋，把他的个人品牌741卖到世界各地。 布朗保留741的全部所有权和知识产权。 双方还在敲定正式协议，预计2027年年中推出首批合作产品。 布朗是安踏篮球近三年来迎来的第二位NBA高管。 2023年7月，安踏签下了刚刚与耐克分手的凯里·欧文，给了他一个首席创意官（Chief Creative Officer）的职位。 NBA总冠军卖鞋 2016年，19岁的布朗以探花身份进入NBA，加盟波士顿凯尔特人队。他的第一份球鞋代言合同来自阿迪达斯。 2021年，合同到期。此后一段时间，布朗经常穿着其他球星的签名鞋打比赛，尤其喜欢耐克的科比系列。他用胶带把鞋子上的品牌标志遮起来，有时还会在鞋面上画些自己设计的图案。 2022年，布朗成为第一位签约美国说唱歌手坎耶·韦斯特旗下经纪公司Donda Sports的NBA球员。 当时，韦斯特与阿迪达斯合作的Yeezy系列运动鞋风靡全球。布朗…" data-published="1798240008" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.huxiu.com/article/4917164.html?f=rss" data-title="智谱没多堆参数，做一道题却比DeepSeek贵5倍多" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 参数没多存，贵了5.6倍；37分输给40分。 AI行业今年最流行的一句卖点是省参数，智谱让28层跑两遍凑出106层，参数没多存，做一道题却要6.57美元。 12月23日深夜，智谱（Z.ai）在Hugging Face放上GLM-5.4的权重：BF16全量版（不压缩）约1.5TB，MXFP8压缩版约780GB；7540亿参数，上下文100万token，能读文本、图片和视频。API价格没动，国内输入每百万token 8元、输出28元，跟上一代GLM-5.3持平。 同一组层跑两遍，省的是参数存储 模型卡里最特别的一行是层数。GLM-5.4的解码器盘里只存78层，每生成一个token却要走106层：前段26层跑一次，中间28层跑两遍，后段24层再跑一次。第二遍不另存一套权重，用的还是那28层。这里省的参数是显存里的权重存储，不是训练参数。智谱在技术博客里写道：“一组共享权重的层被反复执行，精炼上一轮留下的隐藏状态。”这是他们第一台Loop Transformer（循环Transformer）旗舰。 说白了，不是再造一层，而是让同一层多想一遍。麻烦在于第二遍会把数算炸：直接把新结果盖回原来的位置，激活值会越滚越大，后面的层接到的东西就跑偏了。智谱为7540亿参数这个体量改了三处。 第一处是门控渐进更新。每一轮给每个token一道学…" data-published="1798253174" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T07:06:48+08:00">07:06</time>
+          <time class="item-time" datetime="2026-12-26T10:46:14+08:00">10:46</time>
         </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917133.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">安踏去NBA抢人</a></h2>
-        <p class="item-summary">本文来自微信公众号： 涌流商业 ，作者：林耕 12月17日，费城76人队的杰伦·布朗伤愈复出。眼尖的球迷发现，他换了一双鞋。 一双黑色的安踏篮球鞋。 布朗换鞋引起关注，是因为他自己就是一家运动鞋公司的老板。 两年前，为了创办这家公司，布朗放弃了超过5000万美元的球鞋代言机会。 一周后，安踏和布朗公布了合作计划。 布朗将出任安踏篮球首席创新官（Chief Innovation Officer）。安踏帮他研发、生产运动鞋，把他的个人品牌741卖到世界各地。 布朗保留741的全部所有权和知识产权。 双方还在敲定正式协议，预计2027年年中推出首批合作产品。 布朗是安踏篮球近三年来迎来的第二位NBA高管。 2023年7月，安踏签下了刚刚与耐克分手的凯里·欧文，给了他一个首席创意官（Chief Creative Officer）的职位。 NBA总冠军卖鞋 2016年，19岁的布朗以探花身份进入NBA，加盟波士顿凯尔特人队。他的第一份球鞋代言合同来自阿迪达斯。 2021年，合同到期。此后一段时间，布朗经常穿着其他球星的签名鞋打比赛，尤其喜欢耐克的科比系列。他用胶带把鞋子上的品牌标志遮起来，有时还会在鞋面上画些自己设计的图案。 2022年，布朗成为第一位签约美国说唱歌手坎耶·韦斯特旗下经纪公司Donda Sports的NBA球员。 当时，韦斯特与阿迪达斯合作的Yeezy系列运动鞋风靡全球。布朗…</p>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917164.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">智谱没多堆参数，做一道题却比DeepSeek贵5倍多</a></h2>
+        <p class="item-summary">本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 参数没多存，贵了5.6倍；37分输给40分。 AI行业今年最流行的一句卖点是省参数，智谱让28层跑两遍凑出106层，参数没多存，做一道题却要6.57美元。 12月23日深夜，智谱（Z.ai）在Hugging Face放上GLM-5.4的权重：BF16全量版（不压缩）约1.5TB，MXFP8压缩版约780GB；7540亿参数，上下文100万token，能读文本、图片和视频。API价格没动，国内输入每百万token 8元、输出28元，跟上一代GLM-5.3持平。 同一组层跑两遍，省的是参数存储 模型卡里最特别的一行是层数。GLM-5.4的解码器盘里只存78层，每生成一个token却要走106层：前段26层跑一次，中间28层跑两遍，后段24层再跑一次。第二遍不另存一套权重，用的还是那28层。这里省的参数是显存里的权重存储，不是训练参数。智谱在技术博客里写道：“一组共享权重的层被反复执行，精炼上一轮留下的隐藏状态。”这是他们第一台Loop Transformer（循环Transformer）旗舰。 说白了，不是再造一层，而是让同一层多想一遍。麻烦在于第二遍会把数算炸：直接把新结果盖回原来的位置，激活值会越滚越大，后面的层接到的东西就跑偏了。智谱为7540亿参数这个体量改了三处。 第一处是门控渐进更新。每一轮给每个token一道学…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -303,14 +278,29 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/767.htm" data-title="马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。 推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。 普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网…" data-published="1798239589" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://juejin.cn/post/7723151542144696355" data-title="见词卸甲？5分钟教你明白什么是大模型“破甲”" data-source="掘金" data-category="开发者" data-summary="为什么同一句话，换个问法AI就肯说了？一文讲透大模型“破甲”：三层甲在哪、六种方法怎么撬、为什么越来越难。看懂破甲，才懂AI的边界，才能打造更强补丁，让AI安全可控造福人类" data-published="1798253052" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T10:44:12+08:00">10:44</time>
+        </div>
+        <h2 class="item-title"><a href="https://juejin.cn/post/7723151542144696355" target="_blank" rel="noopener noreferrer nofollow">见词卸甲？5分钟教你明白什么是大模型“破甲”</a></h2>
+        <p class="item-summary">为什么同一句话，换个问法AI就肯说了？一文讲透大模型“破甲”：三层甲在哪、六种方法怎么撬、为什么越来越难。看懂破甲，才懂AI的边界，才能打造更强补丁，让AI安全可控造福人类</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/811.htm" data-title="未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。 在直播活动中，xQc 围绕 Anthropic 的 Claude 做了多项尝试，包括让它制作滑板游戏、基于物理的 3D 鼠标平台游戏，甚至一集动画。IT之家附上相关视频如下： 在这些尝试中，他向观众发问：“如果我抄了这家伙的游戏会怎样？”并说自己会因此感到难受。他同时承认，这款游戏很不错，自己也喜欢它的试玩版。 随后，聊天室观众开始刷屏“DO IT”（去做吧）。xQc 自我开解说，只要不发布、“只是玩玩”就没有问题。他最终借助 Claude，在几分钟内还原了游戏的基本玩法。 原游戏开发者 Orange3000K 在 Reddit 上就此事发声， 表示自己“非常沮丧和焦虑” ，同时也承认自己“或许应该感激”xQc 玩了他的 demo 并进行了大量的宣传。 Tom&#x27;s Hardware 此前报道过， 一名独立开发者在一款售价 11 美元的 ChatGPT 克隆游戏出现后，选择退出游戏开发 。该克隆游戏在约 20 分钟内复制了他耗时约五年的作品。" data-published="1798252974" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T06:59:49+08:00">06:59</time>
+          <time class="item-time" datetime="2026-12-26T10:42:54+08:00">10:42</time>
         </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/767.htm" target="_blank" rel="noopener noreferrer nofollow">马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。 推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。 普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网…</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/811.htm" target="_blank" rel="noopener noreferrer nofollow">未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。 在直播活动中，xQc 围绕 Anthropic 的 Claude 做了多项尝试，包括让它制作滑板游戏、基于物理的 3D 鼠标平台游戏，甚至一集动画。IT之家附上相关视频如下： 在这些尝试中，他向观众发问：“如果我抄了这家伙的游戏会怎样？”并说自己会因此感到难受。他同时承认，这款游戏很不错，自己也喜欢它的试玩版。 随后，聊天室观众开始刷屏“DO IT”（去做吧）。xQc 自我开解说，只要不发布、“只是玩玩”就没有问题。他最终借助 Claude，在几分钟内还原了游戏的基本玩法。 原游戏开发者 Orange3000K 在 Reddit 上就此事发声， 表示自己“非常沮丧和焦虑” ，同时也承认自己“或许应该感激”xQc 玩了他的 demo 并进行了大量的宣传。 Tom&#x27;s Hardware 此前报道过， 一名独立开发者在一款售价 11 美元的 ChatGPT 克隆游戏出现后，选择退出游戏开发 。该克隆游戏在约 20 分钟内复制了他耗时约五年的作品。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -318,14 +308,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tonybai.com/2026/12/26/wails-v3-2-fluidui-gpu-native-ui/" data-title="一直坚持 Go + Web 的 Wails，突然开始拥抱 GPU 原生 UI" data-source="tonybai" data-category="资讯" data-summary="Wails v3.2.0 带来了一个颇具颠覆性的实验：FluidUI。这个长期坚持 Go + Web 技术路线的桌面应用框架，开始探索不依赖 WebView 的 GPU 原生 UI 开发模式。FluidUI 提供 100 多个 UI 组件，使用 Go 描述界面、管理状态和处理事件，通过 GPU 完成界面绘制，并支持 macOS、Windows、Linux、iOS 和 Android。与此同时，Wails 还推出了可视化编辑器 Constructor，整合 UI 设计、Go 代码开发、运行时调试和应用构建。本文深入介绍 FluidUI 的核心架构、编程模型和完整实践示例，并从 AI 辅助开发、Go GUI 生态竞争等角度，探讨 Wails 技术路线变化背后的原因，以及 Go 桌面应用开发的未来方向。" data-published="1798236000" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.huxiu.com/article/4917160.html?f=rss" data-title="好痛的许艺馨，好学生的悲歌" data-source="虎嗅" data-category="商业科技" data-summary="我们悼念许艺馨，是为了不再让年轻人们成为下一个许艺馨" data-published="1798252971" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">tonybai</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-26T06:00:00+08:00">06:00</time>
+          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T10:42:51+08:00">10:42</time>
         </div>
-        <h2 class="item-title"><a href="https://tonybai.com/2026/12/26/wails-v3-2-fluidui-gpu-native-ui/" target="_blank" rel="noopener noreferrer nofollow">一直坚持 Go + Web 的 Wails，突然开始拥抱 GPU 原生 UI</a></h2>
-        <p class="item-summary">Wails v3.2.0 带来了一个颇具颠覆性的实验：FluidUI。这个长期坚持 Go + Web 技术路线的桌面应用框架，开始探索不依赖 WebView 的 GPU 原生 UI 开发模式。FluidUI 提供 100 多个 UI 组件，使用 Go 描述界面、管理状态和处理事件，通过 GPU 完成界面绘制，并支持 macOS、Windows、Linux、iOS 和 Android。与此同时，Wails 还推出了可视化编辑器 Constructor，整合 UI 设计、Go 代码开发、运行时调试和应用构建。本文深入介绍 FluidUI 的核心架构、编程模型和完整实践示例，并从 AI 辅助开发、Go GUI 生态竞争等角度，探讨 Wails 技术路线变化背后的原因，以及 Go 桌面应用开发的未来方向。</p>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917160.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">好痛的许艺馨，好学生的悲歌</a></h2>
+        <p class="item-summary">我们悼念许艺馨，是为了不再让年轻人们成为下一个许艺馨</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -333,14 +323,44 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.3elife.net/Art/ie/202612/25/111461.html" data-title="SD新规范的落地，这次为什么是中国厂商？" data-source="三易生活" data-category="国内科技" data-summary="2026年12月24日，国内存储厂商江波龙旗下品牌雷克沙方面宣布，在全球率先推出符合SD 9.0规范的存储卡，并覆盖SD和microSD两种形态…………" data-published="1798222800" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.jiemian.com/article/15491317.html" data-title="山西省财政已下达市县财力性转移支付逾千亿元" data-source="界面新闻" data-category="商业科技" data-summary="着力兜牢保基本民生、保工资、保运转底线，夯实县域财政平稳运行保障基础。" data-published="1798252848" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">三易生活</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T02:20:00+08:00">02:20</time>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T10:40:48+08:00">10:40</time>
         </div>
-        <h2 class="item-title"><a href="https://www.3elife.net/Art/ie/202612/25/111461.html" target="_blank" rel="noopener noreferrer nofollow">SD新规范的落地，这次为什么是中国厂商？</a></h2>
-        <p class="item-summary">2026年12月24日，国内存储厂商江波龙旗下品牌雷克沙方面宣布，在全球率先推出符合SD 9.0规范的存储卡，并覆盖SD和microSD两种形态…………</p>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491317.html" target="_blank" rel="noopener noreferrer nofollow">山西省财政已下达市县财力性转移支付逾千亿元</a></h2>
+        <p class="item-summary">着力兜牢保基本民生、保工资、保运转底线，夯实县域财政平稳运行保障基础。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.jiemian.com/article/15491241.html" data-title="山西省委书记唐登杰主持召开省委常委会会议" data-source="界面新闻" data-category="商业科技" data-summary="研究建设现代化产业体系、群众身边不正之风和腐败问题集中整治、高校思想政治、安全生产等工作。" data-published="1798252778" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T10:39:38+08:00">10:39</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491241.html" target="_blank" rel="noopener noreferrer nofollow">山西省委书记唐登杰主持召开省委常委会会议</a></h2>
+        <p class="item-summary">研究建设现代化产业体系、群众身边不正之风和腐败问题集中整治、高校思想政治、安全生产等工作。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.leikeji.com/article/81181" data-title="95%的用户在白嫖！AI月活数亿，为啥大多数人不愿意掏钱买Token？" data-source="雷科技" data-category="国内科技" data-summary="免费真香，付费太难。" data-published="1798252665" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">雷科技</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T10:37:45+08:00">10:37</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.leikeji.com/article/81181" target="_blank" rel="noopener noreferrer nofollow">95%的用户在白嫖！AI月活数亿，为啥大多数人不愿意掏钱买Token？</a></h2>
+        <p class="item-summary">免费真香，付费太难。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p6/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p6/" aria-label="第 6 页">6</a><span class="pg-num cur" aria-current="page">7</span><a class="pg-num" href="../../../d/2026-12-26/p8/" aria-label="第 8 页">8</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p6/" aria-label="第 6 页">6</a><span class="pg-num cur" aria-current="page">7</span><a class="pg-num" href="../../../d/2026-12-26/p8/" aria-label="第 8 页">8</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p8/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

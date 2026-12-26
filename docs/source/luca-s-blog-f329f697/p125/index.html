@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items active"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/" aria-current="page"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items active"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/" aria-current="page"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">Luca&#x27;s Blog</h1>
-          <p class="content-sub" id="page-sub">共 2535 条 · 分类：资讯 · 第 125 / 254 页</p>
+          <p class="content-sub" id="page-sub">共 2536 条 · 分类：资讯 · 第 125 / 254 页</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,6 +218,21 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
+      <article class="item" data-url="https://wulujia.com/startupnotes/startup-note-462/" data-title="创业笔记 462：良好的工作氛围" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="前些天和同事讨论，他提到：要创造出好的工作氛围，在这个氛围里，大家会更热情、积极地做事（不做、做了没效果反而是小众、不愉快的）。 深以为然。 但是怎样才能做到这一点呢？一番请教、讨论后，目前考虑就用 OKR 来落地：" data-published="1635427941" data-date="2021-10-28" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2021-10-28T21:32:21+08:00">2021-10-28 21:32</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-462/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 462：良好的工作氛围</a></h2>
+        <p class="item-summary">前些天和同事讨论，他提到：要创造出好的工作氛围，在这个氛围里，大家会更热情、积极地做事（不做、做了没效果反而是小众、不愉快的）。 深以为然。 但是怎样才能做到这一点呢？一番请教、讨论后，目前考虑就用 OKR 来落地：</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
       <article class="item" data-url="https://wulujia.com/posts/read-table-of-contents-after/" data-title="读完书后看目录" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="大约两周前，读完了这本书，当时就觉得喜欢。今天拿起来，打算做个尝试：看着目录，写下每个章节的大意，或我的理解，或我的收获（这也是检验我自己是不是有收获的方法之一）。 01 学习第二层次思维 学会思考，学会想深一步，学会观察、分析、理解大众思维，并从中得出有效指导行动的方案。 02 理解市场的有效性及局限性 理解所..." data-published="1635347325" data-date="2021-10-27" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
@@ -326,21 +361,6 @@
         </div>
         <h2 class="item-title"><a href="https://wulujia.com/startupnotes/startup-note-458/" target="_blank" rel="noopener noreferrer nofollow">创业笔记 458：签约星球</a></h2>
         <p class="item-summary">caoz 前些天到深圳，聊天的时候，曹老师提了些建议，其中一个是：可以和知识星球里的部分星主签约。 仔细想了想，可以考虑比如： 签约星主赠送推荐文章（服务号、订阅号、个人号）。 签约星主赠送推荐位（banner、推荐区等）。 提供专属服务群</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://wulujia.com/posts/threat-intelligence-primer/" data-title="威胁情报的入门小书" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="知识星球里有内容，就会遇上盗版。有些盗版发生在闲鱼、QQ 或微信群，我们会直接与平台协调，申请下架盗版内容。有些盗版更嚣张些，比如我们遇到过自建网站卖盗版，甚至做了 App 卖盗版的。 尝试过自己处置。方式一是通过搜索或社工手段找到具体的盗版者，法务致电明确告知如果不停止侵权，会诉诸法律。方式二是找域名提供商、网..." data-published="1633667337" data-date="2021-10-08" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2021-10-08T12:28:57+08:00">2021-10-08 12:28</time>
-        </div>
-        <h2 class="item-title"><a href="https://wulujia.com/posts/threat-intelligence-primer/" target="_blank" rel="noopener noreferrer nofollow">威胁情报的入门小书</a></h2>
-        <p class="item-summary">知识星球里有内容，就会遇上盗版。有些盗版发生在闲鱼、QQ 或微信群，我们会直接与平台协调，申请下架盗版内容。有些盗版更嚣张些，比如我们遇到过自建网站卖盗版，甚至做了 App 卖盗版的。 尝试过自己处置。方式一是通过搜索或社工手段找到具体的盗版者，法务致电明确告知如果不停止侵权，会诉诸法律。方式二是找域名提供商、网...</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>

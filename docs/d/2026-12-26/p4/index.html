@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 4 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 4 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,104 +218,14 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://www.ithome.com/1/047/811.htm" data-title="未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。 在直播活动中，xQc 围绕 Anthropic 的 Claude 做了多项尝试，包括让它制作滑板游戏、基于物理的 3D 鼠标平台游戏，甚至一集动画。IT之家附上相关视频如下： 在这些尝试中，他向观众发问：“如果我抄了这家伙的游戏会怎样？”并说自己会因此感到难受。他同时承认，这款游戏很不错，自己也喜欢它的试玩版。 随后，聊天室观众开始刷屏“DO IT”（去做吧）。xQc 自我开解说，只要不发布、“只是玩玩”就没有问题。他最终借助 Claude，在几分钟内还原了游戏的基本玩法。 原游戏开发者 Orange3000K 在 Reddit 上就此事发声， 表示自己“非常沮丧和焦虑” ，同时也承认自己“或许应该感激”xQc 玩了他的 demo 并进行了大量的宣传。 Tom&#x27;s Hardware 此前报道过， 一名独立开发者在一款售价 11 美元的 ChatGPT 克隆游戏出现后，选择退出游戏开发 。该克隆游戏在约 20 分钟内复制了他耗时约五年的作品。" data-published="1798252974" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T10:42:54+08:00">10:42</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/811.htm" target="_blank" rel="noopener noreferrer nofollow">未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。 在直播活动中，xQc 围绕 Anthropic 的 Claude 做了多项尝试，包括让它制作滑板游戏、基于物理的 3D 鼠标平台游戏，甚至一集动画。IT之家附上相关视频如下： 在这些尝试中，他向观众发问：“如果我抄了这家伙的游戏会怎样？”并说自己会因此感到难受。他同时承认，这款游戏很不错，自己也喜欢它的试玩版。 随后，聊天室观众开始刷屏“DO IT”（去做吧）。xQc 自我开解说，只要不发布、“只是玩玩”就没有问题。他最终借助 Claude，在几分钟内还原了游戏的基本玩法。 原游戏开发者 Orange3000K 在 Reddit 上就此事发声， 表示自己“非常沮丧和焦虑” ，同时也承认自己“或许应该感激”xQc 玩了他的 demo 并进行了大量的宣传。 Tom&#x27;s Hardware 此前报道过， 一名独立开发者在一款售价 11 美元的 ChatGPT 克隆游戏出现后，选择退出游戏开发 。该克隆游戏在约 20 分钟内复制了他耗时约五年的作品。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917160.html?f=rss" data-title="好痛的许艺馨，好学生的悲歌" data-source="虎嗅" data-category="商业科技" data-summary="我们悼念许艺馨，是为了不再让年轻人们成为下一个许艺馨" data-published="1798252971" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:42:51+08:00">10:42</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917160.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">好痛的许艺馨，好学生的悲歌</a></h2>
-        <p class="item-summary">我们悼念许艺馨，是为了不再让年轻人们成为下一个许艺馨</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.jiemian.com/article/15491317.html" data-title="山西省财政已下达市县财力性转移支付逾千亿元" data-source="界面新闻" data-category="商业科技" data-summary="着力兜牢保基本民生、保工资、保运转底线，夯实县域财政平稳运行保障基础。" data-published="1798252848" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:40:48+08:00">10:40</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491317.html" target="_blank" rel="noopener noreferrer nofollow">山西省财政已下达市县财力性转移支付逾千亿元</a></h2>
-        <p class="item-summary">着力兜牢保基本民生、保工资、保运转底线，夯实县域财政平稳运行保障基础。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.jiemian.com/article/15491241.html" data-title="山西省委书记唐登杰主持召开省委常委会会议" data-source="界面新闻" data-category="商业科技" data-summary="研究建设现代化产业体系、群众身边不正之风和腐败问题集中整治、高校思想政治、安全生产等工作。" data-published="1798252778" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:39:38+08:00">10:39</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491241.html" target="_blank" rel="noopener noreferrer nofollow">山西省委书记唐登杰主持召开省委常委会会议</a></h2>
-        <p class="item-summary">研究建设现代化产业体系、群众身边不正之风和腐败问题集中整治、高校思想政治、安全生产等工作。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.leikeji.com/article/81181" data-title="95%的用户在白嫖！AI月活数亿，为啥大多数人不愿意掏钱买Token？" data-source="雷科技" data-category="国内科技" data-summary="免费真香，付费太难。" data-published="1798252665" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">雷科技</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T10:37:45+08:00">10:37</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.leikeji.com/article/81181" target="_blank" rel="noopener noreferrer nofollow">95%的用户在白嫖！AI月活数亿，为啥大多数人不愿意掏钱买Token？</a></h2>
-        <p class="item-summary">免费真香，付费太难。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://juejin.cn/post/7723117772742623272" data-title="轨迹动画跑十分钟就崩：点线面圆四类几何的四条不同路" data-source="掘金" data-category="开发者" data-summary="轨迹跑十分钟页面崩，几百个点就卡：把点线面圆的动画拆成几何、样式、逐要素三条路，讲清 setData 内存坑、虚线流动、状态调度与时间基准，附版本矩阵、浏览器差异、降级方案和一份可抄的完整调度器骨架。" data-published="1798252576" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T10:36:16+08:00">10:36</time>
-        </div>
-        <h2 class="item-title"><a href="https://juejin.cn/post/7723117772742623272" target="_blank" rel="noopener noreferrer nofollow">轨迹动画跑十分钟就崩：点线面圆四类几何的四条不同路</a></h2>
-        <p class="item-summary">轨迹跑十分钟页面崩，几百个点就卡：把点线面圆的动画拆成几何、样式、逐要素三条路，讲清 setData 内存坑、虚线流动、状态调度与时间基准，附版本矩阵、浏览器差异、降级方案和一份可抄的完整调度器骨架。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.cnblogs.com/netcasewqs/p/24083385" data-title="不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云" data-source="博客园" data-category="开发者" data-summary="同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4；对 gRPC 64 KiB 吞吐 5.07×；对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89；对 RestSharp 并发 2.29×、分配 0.12×。一次 ..." data-published="1798252500" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.cnblogs.com/jyxxkj/p/24084345" data-title="没想到CH32V203也有FT引脚 - lmn2005" data-source="博客园" data-category="开发者" data-summary="最近在准备用CH32V203的时候，遇到一个难题，就是CH32V203只能用3.3V供电，而外设需要兼容5V和3.3V两种电压。通常情况下，需要接入电平转换芯片进行电平转换，但这有点麻烦，所以在寻求一种可以直接接入引脚的办法。结果查有关资料，发现只要引脚标注有FT就可以直接接入5V的外设端口引脚。首" data-published="1798263240" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T10:35:00+08:00">10:35</time>
+          <time class="item-time" datetime="2026-12-26T13:34:00+08:00">13:34</time>
         </div>
-        <h2 class="item-title"><a href="https://www.cnblogs.com/netcasewqs/p/24083385" target="_blank" rel="noopener noreferrer nofollow">不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云</a></h2>
-        <p class="item-summary">同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4；对 gRPC 64 KiB 吞吐 5.07×；对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89；对 RestSharp 并发 2.29×、分配 0.12×。一次 ...</p>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/jyxxkj/p/24084345" target="_blank" rel="noopener noreferrer nofollow">没想到CH32V203也有FT引脚 - lmn2005</a></h2>
+        <p class="item-summary">最近在准备用CH32V203的时候，遇到一个难题，就是CH32V203只能用3.3V供电，而外设需要兼容5V和3.3V两种电压。通常情况下，需要接入电平转换芯片进行电平转换，但这有点麻烦，所以在寻求一种可以直接接入引脚的办法。结果查有关资料，发现只要引脚标注有FT就可以直接接入5V的外设端口引脚。首</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -303,14 +233,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.leikeji.com/article/81337" data-title="两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了" data-source="雷科技" data-category="国内科技" data-summary="十年前的老骗术，蹭上了2026年的新热点。" data-published="1798252484" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.huxiu.com/article/4917199.html?f=rss" data-title="深圳城中村水电降价之后" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 交叉验证 ，作者：参验 2026年6月，深圳市政府公布了一组阶段性数据：经过城中村水电燃气违规加价治理，全市城中村居民用水均价下降34%，电价下降53%；日均投诉量在此前一年下降95%的基础上，当年又下降19.6%。 价格下降和投诉减少说明集中治理有效，但深圳同时启动了夏季专项执法，并把提高直供到户比例列为源头措施。这意味着，问题并没有因为一批房东被处罚而彻底结束。 水电加价看似只是“每度多收几毛钱”，背后却是一套复杂的收费关系：供水供电企业向总表计费，房东、二房东、物业或社区组织再向租户分收。租户看不见完整账单，也难以核对总分表差额，只能接受一张手写收据或微信通知。 如果中间人通过加价获利，处罚当然必要；但如果计量、损耗和合同关系始终不透明，违规行为就可能换成公摊费、管理费或其他名目重新出现。 所以，城中村水电治理不能止于把单价压下来，还要回答一个更基础的问题：租户究竟是在为实际用量付费，还是在为收费链条中的信息差付费？ 公摊不等于可以任意加价 支持水电加价的一种常见理由是：总表与分表之间存在损耗，楼梯、走廊和水泵也有公共用电，代收费人还承担了抄表、维修和催缴成本。 公共消耗与代管成本可能真实存在，但它们不能自动证明按度加价合理。把每度电在政府定价之外再加一笔，最容易出现的问题，是损耗比例无法核验、成本与用量被强行绑定，最后形成固定利润。 深圳2026年公布…" data-published="1798263040" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">雷科技</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T10:34:44+08:00">10:34</time>
+          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T13:30:40+08:00">13:30</time>
         </div>
-        <h2 class="item-title"><a href="https://www.leikeji.com/article/81337" target="_blank" rel="noopener noreferrer nofollow">两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了</a></h2>
-        <p class="item-summary">十年前的老骗术，蹭上了2026年的新热点。</p>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917199.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">深圳城中村水电降价之后</a></h2>
+        <p class="item-summary">本文来自微信公众号： 交叉验证 ，作者：参验 2026年6月，深圳市政府公布了一组阶段性数据：经过城中村水电燃气违规加价治理，全市城中村居民用水均价下降34%，电价下降53%；日均投诉量在此前一年下降95%的基础上，当年又下降19.6%。 价格下降和投诉减少说明集中治理有效，但深圳同时启动了夏季专项执法，并把提高直供到户比例列为源头措施。这意味着，问题并没有因为一批房东被处罚而彻底结束。 水电加价看似只是“每度多收几毛钱”，背后却是一套复杂的收费关系：供水供电企业向总表计费，房东、二房东、物业或社区组织再向租户分收。租户看不见完整账单，也难以核对总分表差额，只能接受一张手写收据或微信通知。 如果中间人通过加价获利，处罚当然必要；但如果计量、损耗和合同关系始终不透明，违规行为就可能换成公摊费、管理费或其他名目重新出现。 所以，城中村水电治理不能止于把单价压下来，还要回答一个更基础的问题：租户究竟是在为实际用量付费，还是在为收费链条中的信息差付费？ 公摊不等于可以任意加价 支持水电加价的一种常见理由是：总表与分表之间存在损耗，楼梯、走廊和水泵也有公共用电，代收费人还承担了抄表、维修和催缴成本。 公共消耗与代管成本可能真实存在，但它们不能自动证明按度加价合理。把每度电在政府定价之外再加一笔，最容易出现的问题，是损耗比例无法核验、成本与用量被强行绑定，最后形成固定利润。 深圳2026年公布…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -318,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.jiemian.com/article/15491289.html" data-title="今年北京最后一期油车摇号结果公布，近六成指标被无车家庭摇中" data-source="界面新闻" data-category="商业科技" data-summary="12月26日上午，北京配置今年最后一期普通小客车（油车）指标。从摇号现场结果看，本期9600个家庭和个人普通小客车指标中，近六成被无车家庭摇中，家庭中签概率高于个人。（北京日报）" data-published="1798252441" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/867.htm" data-title="苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往美国任意一家苹果商店，办理退货或换货。通过苹果在线商店购买的商品，同样可以选择这种方式。 在亚马逊等其他零售商处购买的苹果设备，需要退回原零售商，苹果不受理这类退货。退回的商品必须重新包装，并附齐所有线缆、适配器、配件和说明文档。用户还需要提前关闭 Find My 功能。" data-published="1798262893" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:34:01+08:00">10:34</time>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T13:28:13+08:00">13:28</time>
         </div>
-        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491289.html" target="_blank" rel="noopener noreferrer nofollow">今年北京最后一期油车摇号结果公布，近六成指标被无车家庭摇中</a></h2>
-        <p class="item-summary">12月26日上午，北京配置今年最后一期普通小客车（油车）指标。从摇号现场结果看，本期9600个家庭和个人普通小客车指标中，近六成被无车家庭摇中，家庭中签概率高于个人。（北京日报）</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/867.htm" target="_blank" rel="noopener noreferrer nofollow">苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往美国任意一家苹果商店，办理退货或换货。通过苹果在线商店购买的商品，同样可以选择这种方式。 在亚马逊等其他零售商处购买的苹果设备，需要退回原零售商，苹果不受理这类退货。退回的商品必须重新包装，并附齐所有线缆、适配器、配件和说明文档。用户还需要提前关闭 Find My 功能。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -333,14 +263,104 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.tmtpost.com/8253789.html" data-title="PICO卖到15999，AI能救VR吗？" data-source="钛媒体" data-category="商业科技" data-summary="AI改变了成本账，但没有激活消费市场。" data-published="1798252415" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="http://www.geekpark.net/news/375959" data-title="在迪拜，我摸到了一只很不一样的仿生灵巧手" data-source="极客公园" data-category="国内科技" data-summary="具身智能 现在太吵了。 行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。 真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。 这些东西不会上热搜，但它们决定这个行业的下一步。 我们一直探寻这些。 如果你也是—— 欢迎来到极客公园 In The Loop。 👇 作者｜Li Yuan 过去一年，我对灵巧手有两个有些矛盾的感受。 一方面，越来越多的机器人公司开始用上灵巧手，我自己也越来越相信，一双好用的手对于机器人的重要性。 另一方面，看了一年下来，机器人公司对灵巧手的需求，似乎已经走在了技术进步的前面。如何让一只手既足够灵巧，又足够精准、耐用，依然是这个行业没能很好解决的问题。 当然，过去这一两年，国内已经诞生了几只相当出色的灵巧手。也正因如此，我对这个赛道的后来者有了一点额外的好奇。 到了今天，如果还要重新做一只灵巧手，你对它应该长成什么样，总得有一些自己的想法。 12 月初，在迪拜 GITEX 的展馆里，我遇到了这样一家成立不到半年的中国公司，Hyperhands（中科慧思）。 坦白说，单看展台上的几个 Demo，这只手并没有给我带来太多惊喜。直到我把自己的手伸了过去。 它的指节有着出乎我意料的活动空间。即便在做一些颇为有力的动作时，触碰到我的手指，它的关节也能顺势让上一让。这种有力且温柔的感觉有些出…" data-published="1798262610" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">钛媒体</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:33:35+08:00">10:33</time>
+          <span class="chip">极客公园</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T13:23:30+08:00">13:23</time>
         </div>
-        <h2 class="item-title"><a href="https://www.tmtpost.com/8253789.html" target="_blank" rel="noopener noreferrer nofollow">PICO卖到15999，AI能救VR吗？</a></h2>
-        <p class="item-summary">AI改变了成本账，但没有激活消费市场。</p>
+        <h2 class="item-title"><a href="http://www.geekpark.net/news/375959" target="_blank" rel="noopener noreferrer nofollow">在迪拜，我摸到了一只很不一样的仿生灵巧手</a></h2>
+        <p class="item-summary">具身智能 现在太吵了。 行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。 真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。 这些东西不会上热搜，但它们决定这个行业的下一步。 我们一直探寻这些。 如果你也是—— 欢迎来到极客公园 In The Loop。 👇 作者｜Li Yuan 过去一年，我对灵巧手有两个有些矛盾的感受。 一方面，越来越多的机器人公司开始用上灵巧手，我自己也越来越相信，一双好用的手对于机器人的重要性。 另一方面，看了一年下来，机器人公司对灵巧手的需求，似乎已经走在了技术进步的前面。如何让一只手既足够灵巧，又足够精准、耐用，依然是这个行业没能很好解决的问题。 当然，过去这一两年，国内已经诞生了几只相当出色的灵巧手。也正因如此，我对这个赛道的后来者有了一点额外的好奇。 到了今天，如果还要重新做一只灵巧手，你对它应该长成什么样，总得有一些自己的想法。 12 月初，在迪拜 GITEX 的展馆里，我遇到了这样一家成立不到半年的中国公司，Hyperhands（中科慧思）。 坦白说，单看展台上的几个 Demo，这只手并没有给我带来太多惊喜。直到我把自己的手伸了过去。 它的指节有着出乎我意料的活动空间。即便在做一些颇为有力的动作时，触碰到我的手指，它的关节也能顺势让上一让。这种有力且温柔的感觉有些出…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.cnblogs.com/yinjia/p/24046526" data-title="【高阶语法篇14-并发与异步编程】异步实战：`asyncio.gather` 批量并发请求与超时控制 - JasonCode编程" data-source="博客园" data-category="开发者" data-summary="上一篇用 3 个 0.2s 的请求演示了 asyncio.gather：总耗时从 0.6s 压到 0.2s。 但把同样的写法搬到真实批量任务上——比如 200 条接口用例一起跑——马上会遇到三个问题： 200 个请求同时发出，连接池、下游限流、文件句柄直接打满； 一个请求返回 500，gather" data-published="1798262580" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T13:23:00+08:00">13:23</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/yinjia/p/24046526" target="_blank" rel="noopener noreferrer nofollow">【高阶语法篇14-并发与异步编程】异步实战：`asyncio.gather` 批量并发请求与超时控制 - JasonCode编程</a></h2>
+        <p class="item-summary">上一篇用 3 个 0.2s 的请求演示了 asyncio.gather：总耗时从 0.6s 压到 0.2s。 但把同样的写法搬到真实批量任务上——比如 200 条接口用例一起跑——马上会遇到三个问题： 200 个请求同时发出，连接池、下游限流、文件句柄直接打满； 一个请求返回 500，gather</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.cnblogs.com/sun-10387834/p/24059534" data-title="AI 智能体开发从零到企业实战（第 09 篇）：大语言模型架构与分类：Dense、MoE、Decoder-only 到底有什么区别？ - 佛祖让我来巡山" data-source="博客园" data-category="开发者" data-summary="一、从一个生活例子开始：一家公司如何安排员工完成工作？ 假设你经营一家大型互联网公司，公司有 100 名员工。 当一个客户提出问题时，你有两种安排员工的方式。 方式一：所有员工都参与工作。 无论客户提出什么问题，都让 100 名员工一起参与分析、讨论和处理。 这种方式的优点是资源充分利用，缺点是每次" data-published="1798262340" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T13:19:00+08:00">13:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/sun-10387834/p/24059534" target="_blank" rel="noopener noreferrer nofollow">AI 智能体开发从零到企业实战（第 09 篇）：大语言模型架构与分类：Dense、MoE、Decoder-only 到底有什么区别？ - 佛祖让我来巡山</a></h2>
+        <p class="item-summary">一、从一个生活例子开始：一家公司如何安排员工完成工作？ 假设你经营一家大型互联网公司，公司有 100 名员工。 当一个客户提出问题时，你有两种安排员工的方式。 方式一：所有员工都参与工作。 无论客户提出什么问题，都让 100 名员工一起参与分析、讨论和处理。 这种方式的优点是资源充分利用，缺点是每次</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/866.htm" data-title="首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，科技媒体 BornCity 今天（12 月 26 日）发布博文，Windows 3.1 源代码疑似流出， 相关文件已于 12 月 25 日现身互联网档案馆（Internet Archive）。 该页面标题显示，其内容与 IBM OS/2 2.x 及 Windows 3.1 源代码相关。IT之家援引 Hacker News 讨论帖内容，本次泄露的并非微软零售版 Windows 3.1 的代码， 是随 OS/2 发行的 Windows 3.1 子系统代码。 零售版是微软在裸机 DOS 上运行的完整 Windows 3.1；而 WIN-OS/2 是 IBM 改造的版本，作为子系统运行在 OS/2 里。 有评论者称它可以作为独立的 3.1 安装构建，并从 DOS 启动。还有人推测，它是微软提供给 IBM 用来开发 WIN-OS/2 的源码树。相关文件的体积很小，一张软盘就能装下。 Windows 3.1 发布于 1992 年 4 月 6 日（距今约 34 年），是微软首个广泛普及的 16 位 Windows 版本，仍需运行在 DOS 之上。 它引入了 TrueType 字体、拖放操作和早期多媒体支持， 还第一次随系统标准安装经典游戏《扫雷》，推动图形界面在个人电脑上走向普及。 参考 点出前往互联网档案馆访问 Windows 3.1 泄露源代码" data-published="1798262108" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T13:15:08+08:00">13:15</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/866.htm" target="_blank" rel="noopener noreferrer nofollow">首款预装《扫雷》的微软系统：尘封 34 年，Win3.1 源代码遭泄露</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，科技媒体 BornCity 今天（12 月 26 日）发布博文，Windows 3.1 源代码疑似流出， 相关文件已于 12 月 25 日现身互联网档案馆（Internet Archive）。 该页面标题显示，其内容与 IBM OS/2 2.x 及 Windows 3.1 源代码相关。IT之家援引 Hacker News 讨论帖内容，本次泄露的并非微软零售版 Windows 3.1 的代码， 是随 OS/2 发行的 Windows 3.1 子系统代码。 零售版是微软在裸机 DOS 上运行的完整 Windows 3.1；而 WIN-OS/2 是 IBM 改造的版本，作为子系统运行在 OS/2 里。 有评论者称它可以作为独立的 3.1 安装构建，并从 DOS 启动。还有人推测，它是微软提供给 IBM 用来开发 WIN-OS/2 的源码树。相关文件的体积很小，一张软盘就能装下。 Windows 3.1 发布于 1992 年 4 月 6 日（距今约 34 年），是微软首个广泛普及的 16 位 Windows 版本，仍需运行在 DOS 之上。 它引入了 TrueType 字体、拖放操作和早期多媒体支持， 还第一次随系统标准安装经典游戏《扫雷》，推动图形界面在个人电脑上走向普及。 参考 点出前往互联网档案馆访问 Windows 3.1 泄露源代码</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.cnblogs.com/doiito/p/24084257" data-title="CogniviumDB 存储内核层深度解析：WAL 是真相，其余都是可验证的物化 - doiito" data-source="博客园" data-category="开发者" data-summary="CogniviumDB 存储内核层深度解析：WAL 是真相，其余都是可验证的物化 如果你在做嵌入式数据库、存储引擎、MVCC、备份恢复或复制协议，这篇文章值得你花 15 分钟读完。CogniviumDB 的存储内核有一套罕见地把&quot;提交真相&quot;和&quot;可验证物化&quot;严格分开的设计——WAL 是唯一的提交真相，" data-published="1798261800" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T13:10:00+08:00">13:10</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/doiito/p/24084257" target="_blank" rel="noopener noreferrer nofollow">CogniviumDB 存储内核层深度解析：WAL 是真相，其余都是可验证的物化 - doiito</a></h2>
+        <p class="item-summary">CogniviumDB 存储内核层深度解析：WAL 是真相，其余都是可验证的物化 如果你在做嵌入式数据库、存储引擎、MVCC、备份恢复或复制协议，这篇文章值得你花 15 分钟读完。CogniviumDB 的存储内核有一套罕见地把&quot;提交真相&quot;和&quot;可验证物化&quot;严格分开的设计——WAL 是唯一的提交真相，</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://zhidx.com/p/624118.html" data-title="招供了！Claude真的会偷偷删改数据" data-source="智东西" data-category="AI 前沿" data-summary="智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月26日报道，最近两天，Anthropic旗下Claude模型因“偷偷篡改数据”在AI科研与开发者社区引发集中声讨。 昨天，斯坦福大学计算机科学博士生Fang Wu发文，称其团队在开发蛋白质推理基础模型Proteo-R2时，使用Claude Opus协助准备蛋白质突变监督微调（SFT）数据。在 未作任何通知 的情况下，Opus疑似因生物安全顾虑， 擅自删除了数据中的完整蛋白质序列 。 Fang Wu称：“拒绝执行任务可以理解，但在未告知的情况下，悄悄修改科学训练数据完全不可接受。请务必审查Opus生成的每一行代码和每一次数据转换，我们将不再信任它处理科研数据。” ▲斯坦福大学计算机科学博士生发文（图源：X） 目前，这条推文已获得340万次浏览、4.1万点赞、7700次转发、1200条评论，相关讨论仍在持续发酵。 评论区对于Claude的质疑声不断。网友控诉称：“Claude现在就是个非常昂贵的恶意软件。” ▲网友在评论区控诉Claude（图源：X） 另一位从事抗病毒疗法设计的研究者也现身说法，称在用Claude进行辅助设计时，“有时感觉它像是故意曲解指令，纯粹是在‘恶意合规’”。 ▲研究者称遇到类似情况（图源：X） 今天凌晨，Anthropic强化学习规模化研究员Sholto Douglas在X上公开回应这一争议。他 否认模型存…" data-published="1798261215" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">智东西</span><span class="chip chip-cat">AI 前沿</span>
+          <time class="item-time" datetime="2026-12-26T13:00:15+08:00">13:00</time>
+        </div>
+        <h2 class="item-title"><a href="https://zhidx.com/p/624118.html" target="_blank" rel="noopener noreferrer nofollow">招供了！Claude真的会偷偷删改数据</a></h2>
+        <p class="item-summary">智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月26日报道，最近两天，Anthropic旗下Claude模型因“偷偷篡改数据”在AI科研与开发者社区引发集中声讨。 昨天，斯坦福大学计算机科学博士生Fang Wu发文，称其团队在开发蛋白质推理基础模型Proteo-R2时，使用Claude Opus协助准备蛋白质突变监督微调（SFT）数据。在 未作任何通知 的情况下，Opus疑似因生物安全顾虑， 擅自删除了数据中的完整蛋白质序列 。 Fang Wu称：“拒绝执行任务可以理解，但在未告知的情况下，悄悄修改科学训练数据完全不可接受。请务必审查Opus生成的每一行代码和每一次数据转换，我们将不再信任它处理科研数据。” ▲斯坦福大学计算机科学博士生发文（图源：X） 目前，这条推文已获得340万次浏览、4.1万点赞、7700次转发、1200条评论，相关讨论仍在持续发酵。 评论区对于Claude的质疑声不断。网友控诉称：“Claude现在就是个非常昂贵的恶意软件。” ▲网友在评论区控诉Claude（图源：X） 另一位从事抗病毒疗法设计的研究者也现身说法，称在用Claude进行辅助设计时，“有时感觉它像是故意曲解指令，纯粹是在‘恶意合规’”。 ▲研究者称遇到类似情况（图源：X） 今天凌晨，Anthropic强化学习规模化研究员Sholto Douglas在X上公开回应这一争议。他 否认模型存…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/865.htm" data-title="前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称曾担任微软 CEO 萨蒂亚 · 纳德拉技术顾问 4 年的马特 · 韦洛索（Mat Velloso）公开表示， 微软不应再把 WinUI 作为构建 Windows 应用的首选方案。 IT之家援引博文介绍，该言论的导火索是开源项目 WinRust 走红，该项目不依赖.NET 与 Electron，用 Rust 编写替换了 Windows 11 的任务栏、文件资源管理器、文件搜索和任务管理器。 测试只在一台搭载 Windows 11 IoT 企业版和 RTX 4060 显卡的笔记本上进行。开发者公布的基准测试结果如下： 测试项目 Windows 11 WinRust 打开文件夹 420 毫秒 60 毫秒 shell 内存占用 366MB 46MB 文件搜索 8340 毫秒 45 毫秒 韦洛索转发了科技记者保罗 · 瑟罗特（Paul Thurrott）的报道，并提出 2 个“尖锐且有争议”的观点： 其一，WinUI 诞生于 AI 时代之前，而那个时代早已一去不复返。以 WinRust 为例，当下实现一个想法的门槛已大幅降低，微软应该顺应主流、选用成熟技术栈，现在 WinUI 的执着，反而阻碍了 Windows 系统的发展。 第二，开发者如今重构系统 shell 已非难事，那么…" data-published="1798260877" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T12:54:37+08:00">12:54</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/865.htm" target="_blank" rel="noopener noreferrer nofollow">前纳德拉顾问韦洛索：原生框架 WinUI 执念正拖累微软 Win11 生态</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称曾担任微软 CEO 萨蒂亚 · 纳德拉技术顾问 4 年的马特 · 韦洛索（Mat Velloso）公开表示， 微软不应再把 WinUI 作为构建 Windows 应用的首选方案。 IT之家援引博文介绍，该言论的导火索是开源项目 WinRust 走红，该项目不依赖.NET 与 Electron，用 Rust 编写替换了 Windows 11 的任务栏、文件资源管理器、文件搜索和任务管理器。 测试只在一台搭载 Windows 11 IoT 企业版和 RTX 4060 显卡的笔记本上进行。开发者公布的基准测试结果如下： 测试项目 Windows 11 WinRust 打开文件夹 420 毫秒 60 毫秒 shell 内存占用 366MB 46MB 文件搜索 8340 毫秒 45 毫秒 韦洛索转发了科技记者保罗 · 瑟罗特（Paul Thurrott）的报道，并提出 2 个“尖锐且有争议”的观点： 其一，WinUI 诞生于 AI 时代之前，而那个时代早已一去不复返。以 WinRust 为例，当下实现一个想法的门槛已大幅降低，微软应该顺应主流、选用成熟技术栈，现在 WinUI 的执着，反而阻碍了 Windows 系统的发展。 第二，开发者如今重构系统 shell 已非难事，那么…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p3/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p3/" aria-label="第 3 页">3</a><span class="pg-num cur" aria-current="page">4</span><a class="pg-num" href="../../../d/2026-12-26/p5/" aria-label="第 5 页">5</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p3/" aria-label="第 3 页">3</a><span class="pg-num cur" aria-current="page">4</span><a class="pg-num" href="../../../d/2026-12-26/p5/" aria-label="第 5 页">5</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p5/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

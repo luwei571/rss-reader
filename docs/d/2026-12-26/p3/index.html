@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 3 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 3 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,13 +218,28 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://www.jiemian.com/article/15491324.html" data-title="工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控" data-source="界面新闻" data-category="商业科技" data-summary="" data-published="1798253929" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.huxiu.com/article/4917208.html?f=rss" data-title="“鬼压床”为何如此真实？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 神经现实 ，作者：Amy Fleming，编译：EY 哈佛大学神经科学家巴兰德·贾拉勒（Baland Jalal）正在思索人脑深不可测的奥秘。“它能思考自身，也能思考浩瀚的星系、鬼魂、灵魂、诗歌、爱因斯坦。可你把它拿在手里，又觉得它那么不起眼。”让贾拉勒痴迷、也促使他走上科研道路的，是睡眠瘫痪。这种大脑一时失调的状态能带来逼真到极点的恐惧，甚至留下持久的创伤。“睡眠瘫痪让你非常接近的，”他说，“是心智的主观世界。这很难用语言表达。” 他对此应该深有体会——他花了271页来尝试表达。在新书《幻影心智》（The Phantom Mind）中，他提出，探索睡眠瘫痪发生的睡眠边界，能帮助我们更深入地理解心智的各个方面。他穿着白大褂，研究脑区和神经化学物质，但他说，了解这些机制并不会削弱意识的神秘感。“对我来说，恰恰是研究睡眠瘫痪这样的现象，让我更关注精神层面，对神秘世界更感兴趣。我想说超自然，但指的是那些无形的维度。” 他在书中写道，多达五分之一的人至少经历过一次这种半梦半醒、真实感异常强烈的幻象。然而，今天我和两个人聊起睡眠瘫痪，他们竟然都没有听说过。对它毫无了解时突然遭遇，尤其令人恐惧。 我在十几岁快结束时经常经历睡眠瘫痪。那时没有互联网，也没有可以寻求安慰的Reddit讨论区。我的经历相当典型。我醒来，躺在熟悉的卧室、自己的床上，闻得到让人安心的洗衣香味，却动弹…" data-published="1798265268" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T14:07:48+08:00">14:07</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917208.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">“鬼压床”为何如此真实？</a></h2>
+        <p class="item-summary">本文来自微信公众号： 神经现实 ，作者：Amy Fleming，编译：EY 哈佛大学神经科学家巴兰德·贾拉勒（Baland Jalal）正在思索人脑深不可测的奥秘。“它能思考自身，也能思考浩瀚的星系、鬼魂、灵魂、诗歌、爱因斯坦。可你把它拿在手里，又觉得它那么不起眼。”让贾拉勒痴迷、也促使他走上科研道路的，是睡眠瘫痪。这种大脑一时失调的状态能带来逼真到极点的恐惧，甚至留下持久的创伤。“睡眠瘫痪让你非常接近的，”他说，“是心智的主观世界。这很难用语言表达。” 他对此应该深有体会——他花了271页来尝试表达。在新书《幻影心智》（The Phantom Mind）中，他提出，探索睡眠瘫痪发生的睡眠边界，能帮助我们更深入地理解心智的各个方面。他穿着白大褂，研究脑区和神经化学物质，但他说，了解这些机制并不会削弱意识的神秘感。“对我来说，恰恰是研究睡眠瘫痪这样的现象，让我更关注精神层面，对神秘世界更感兴趣。我想说超自然，但指的是那些无形的维度。” 他在书中写道，多达五分之一的人至少经历过一次这种半梦半醒、真实感异常强烈的幻象。然而，今天我和两个人聊起睡眠瘫痪，他们竟然都没有听说过。对它毫无了解时突然遭遇，尤其令人恐惧。 我在十几岁快结束时经常经历睡眠瘫痪。那时没有互联网，也没有可以寻求安慰的Reddit讨论区。我的经历相当典型。我醒来，躺在熟悉的卧室、自己的床上，闻得到让人安心的洗衣香味，却动弹…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.jiemian.com/article/15491555.html" data-title="中信证券：亚洲银行美元债有望延续相对强势" data-source="界面新闻" data-category="商业科技" data-summary="" data-published="1798265240" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:58:49+08:00">10:58</time>
+          <time class="item-time" datetime="2026-12-26T14:07:20+08:00">14:07</time>
         </div>
-        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491324.html" target="_blank" rel="noopener noreferrer nofollow">工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控</a></h2>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491555.html" target="_blank" rel="noopener noreferrer nofollow">中信证券：亚洲银行美元债有望延续相对强势</a></h2>
 
 
         <div class="item-actions" role="group" aria-label="阅读操作">
@@ -213,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917167.html?f=rss" data-title="超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 发宏商业 ，作者：发宏商业 这近一个月那些没有发表门槛的平台，充满了超级智能（SI）的话题，到处都是“孙正义说”“马斯克说”，我觉得作为作者应该传递的是自己的核心洞察。而不是做一个只会传话笔杆子。 孙正义又在说“一万倍”了。 “一万倍”这种话，听多了之后最容易滑进去的归因是：商业噱头，路演话术，首富为了募资什么数字都敢说。这个归因不能说错，但它省事到让人不再往下问。它把“一万倍”当成一句孤立的狂言处理掉，然后心安理得地走开，好像问题已经被解决了。 问题没有被解决。“一万倍”之所以能反复出现、反复被传播、反复被塞进标题，不是因为它孤立，而是因为它挂在一个还没有被拆掉的旧假设上：智能可以在一个固定的坐标系里被测量，然后乘以一个系数。参数不够就加参数，算力不够就算力，数据不够就数据。量变终将堆出质变。 发育生物学和解释鸿沟恰好是这个坐标系的两道裂缝。但裂缝的位置比“AI没有身体”“AI没有意识”这种老话要具体得多。具体到可以指出一个时间窗口，具体到可以说清楚：缺的不是某个模块，缺的是一种“过了这个村就没这个店”的结构。而且缺了它之后，丢掉的不是“聪明程度”，是“判断”这个词在合同和责任意义上的分量。 一、表层解释是“还不够大”，但真正的问题是一个“没有关上的窗口” 听到“一万倍”，最顺手的反驳是“堆算力堆不出智能”。这个反驳的问题不在于错，在于它已经让人麻木了。因为…" data-published="1798253583" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.jiemian.com/article/15491551.html" data-title="中信证券：预计短期内社保基金大类资产配置格局仍将保持相对稳定" data-source="界面新闻" data-category="商业科技" data-summary="" data-published="1798265167" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:53:03+08:00">10:53</time>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T14:06:07+08:00">14:06</time>
         </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917167.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有</a></h2>
-        <p class="item-summary">本文来自微信公众号： 发宏商业 ，作者：发宏商业 这近一个月那些没有发表门槛的平台，充满了超级智能（SI）的话题，到处都是“孙正义说”“马斯克说”，我觉得作为作者应该传递的是自己的核心洞察。而不是做一个只会传话笔杆子。 孙正义又在说“一万倍”了。 “一万倍”这种话，听多了之后最容易滑进去的归因是：商业噱头，路演话术，首富为了募资什么数字都敢说。这个归因不能说错，但它省事到让人不再往下问。它把“一万倍”当成一句孤立的狂言处理掉，然后心安理得地走开，好像问题已经被解决了。 问题没有被解决。“一万倍”之所以能反复出现、反复被传播、反复被塞进标题，不是因为它孤立，而是因为它挂在一个还没有被拆掉的旧假设上：智能可以在一个固定的坐标系里被测量，然后乘以一个系数。参数不够就加参数，算力不够就算力，数据不够就数据。量变终将堆出质变。 发育生物学和解释鸿沟恰好是这个坐标系的两道裂缝。但裂缝的位置比“AI没有身体”“AI没有意识”这种老话要具体得多。具体到可以指出一个时间窗口，具体到可以说清楚：缺的不是某个模块，缺的是一种“过了这个村就没这个店”的结构。而且缺了它之后，丢掉的不是“聪明程度”，是“判断”这个词在合同和责任意义上的分量。 一、表层解释是“还不够大”，但真正的问题是一个“没有关上的窗口” 听到“一万倍”，最顺手的反驳是“堆算力堆不出智能”。这个反驳的问题不在于错，在于它已经让人麻木了。因为…</p>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491551.html" target="_blank" rel="noopener noreferrer nofollow">中信证券：预计短期内社保基金大类资产配置格局仍将保持相对稳定</a></h2>
+
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -228,29 +263,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917161.html?f=rss" data-title="李大霄又“口出狂言”" data-source="虎嗅" data-category="商业科技" data-summary="李大霄为3455正名：中国股市稳定阶段或已到来" data-published="1798253515" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:51:55+08:00">10:51</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917161.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">李大霄又“口出狂言”</a></h2>
-        <p class="item-summary">李大霄为3455正名：中国股市稳定阶段或已到来</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/812.htm" data-title="Skeuse 项目新进展：苹果 iPhone 6s/Plus 也能够运行 iOS 6.1.4" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，开发者 Snowdev9909 宣布进一步扩展旗下 Skeuse 项目，让 iPhone 6s/6s Plus 也能够运行 iOS 6.1.4。 相应项目提供了 GUI 安装工具，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE/6s/6s Plus 上，IT之家附地址（ https://github.com/KiwiOnGit/SkeuseManager ）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPhone 5 的 iOS 6 系统中移植、修改的用户态组件实现。 功能方面，目前 iPhone SE/6s/6s Plus 可在 iOS 6.1.4 下启用 Wi-Fi、蓝牙、音频、电池管理和加速度计、指南针、前后置摄像头。其中 iPhone 6s Plus 振动暂不可用、LED 闪光灯在拍照时始终会闪光。 此外，开发者仍在为项目引入 蜂窝网络、iCloud、iMessage、Siri 和 App Store 支持，预计相应功能仍需要一段时日才能实现。" data-published="1798253457" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/871.htm" data-title="iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量， 还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。 根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。 在演示中，研究人员用一台笔记本向运行 iOS 27.3、AirDrop 设为“仅限联系人”的 iPhone 18 Pro 发送了一张圣诞贺卡 PDF。 手机把笔记本当成机主本人的设备，不弹提示就接收并打开了文件。完整攻击链共五环：冒充机主、自动接收并打开 PDF、利用 PDF 查看器漏洞、逃出沙盒、利用内核漏洞控制手机。研究人员在 iPhone 15 Pro（iOS 27.2.1）上也复现了同样结果。 攻击原理方面，隔空投送通信时，双方会互相出示与 Apple 账户绑定的证书，手机据此判断对方是机主的其它设备、通讯录联系人等。 在 iOS 27.3 等旧版本系统中，在遇到无法解析的证书后，会直接跳过，让后面的证书顶替上来，下游环节便把它当成对方的身份证书，收这就造成了错位。 握手时的签名校验用的是攻击者自己的密钥，而系统最终读取的“身份”却是另一个人的真实证书。系…" data-published="1798265165" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T10:50:57+08:00">10:50</time>
+          <time class="item-time" datetime="2026-12-26T14:06:05+08:00">14:06</time>
         </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/812.htm" target="_blank" rel="noopener noreferrer nofollow">Skeuse 项目新进展：苹果 iPhone 6s/Plus 也能够运行 iOS 6.1.4</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，开发者 Snowdev9909 宣布进一步扩展旗下 Skeuse 项目，让 iPhone 6s/6s Plus 也能够运行 iOS 6.1.4。 相应项目提供了 GUI 安装工具，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE/6s/6s Plus 上，IT之家附地址（ https://github.com/KiwiOnGit/SkeuseManager ）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPhone 5 的 iOS 6 系统中移植、修改的用户态组件实现。 功能方面，目前 iPhone SE/6s/6s Plus 可在 iOS 6.1.4 下启用 Wi-Fi、蓝牙、音频、电池管理和加速度计、指南针、前后置摄像头。其中 iPhone 6s Plus 振动暂不可用、LED 闪光灯在拍照时始终会闪光。 此外，开发者仍在为项目引入 蜂窝网络、iCloud、iMessage、Siri 和 App Store 支持，预计相应功能仍需要一段时日才能实现。</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/871.htm" target="_blank" rel="noopener noreferrer nofollow">iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量， 还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。 根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。 在演示中，研究人员用一台笔记本向运行 iOS 27.3、AirDrop 设为“仅限联系人”的 iPhone 18 Pro 发送了一张圣诞贺卡 PDF。 手机把笔记本当成机主本人的设备，不弹提示就接收并打开了文件。完整攻击链共五环：冒充机主、自动接收并打开 PDF、利用 PDF 查看器漏洞、逃出沙盒、利用内核漏洞控制手机。研究人员在 iPhone 15 Pro（iOS 27.2.1）上也复现了同样结果。 攻击原理方面，隔空投送通信时，双方会互相出示与 Apple 账户绑定的证书，手机据此判断对方是机主的其它设备、通讯录联系人等。 在 iOS 27.3 等旧版本系统中，在遇到无法解析的证书后，会直接跳过，让后面的证书顶替上来，下游环节便把它当成对方的身份证书，收这就造成了错位。 握手时的签名校验用的是攻击者自己的密钥，而系统最终读取的“身份”却是另一个人的真实证书。系…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -258,14 +278,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://juejin.cn/post/7723160305732010024" data-title="&quot;你再答错我就换模型了&quot;：AI 给你写的一封投诉信，顺便盘点 40 个真实翻车现场" data-source="掘金" data-category="开发者" data-summary="被问崩的 AI 写给用户的投诉信。不讲道理，只摆真实对话：一句话需求、只发一句报错、逼我说确定的话、拿换模型和差评施压、把输出不复核就发上线。三十多个翻车现场逐条拆开，说我怎么想、错在哪、下次怎么问。" data-published="1798253430" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.jiemian.com/article/15491550.html" data-title="中信证券：餐饮板块有望迎来盈利及估值双重修复" data-source="界面新闻" data-category="商业科技" data-summary="" data-published="1798265112" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T10:50:30+08:00">10:50</time>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T14:05:12+08:00">14:05</time>
         </div>
-        <h2 class="item-title"><a href="https://juejin.cn/post/7723160305732010024" target="_blank" rel="noopener noreferrer nofollow">&quot;你再答错我就换模型了&quot;：AI 给你写的一封投诉信，顺便盘点 40 个真实翻车现场</a></h2>
-        <p class="item-summary">被问崩的 AI 写给用户的投诉信。不讲道理，只摆真实对话：一句话需求、只发一句报错、逼我说确定的话、拿换模型和差评施压、把输出不复核就发上线。三十多个翻车现场逐条拆开，说我怎么想、错在哪、下次怎么问。</p>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491550.html" target="_blank" rel="noopener noreferrer nofollow">中信证券：餐饮板块有望迎来盈利及估值双重修复</a></h2>
+
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -273,14 +293,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917166.html?f=rss" data-title="“本质哥”、“表征王”，小天才热潮的B面" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 豹变 ，作者：周可，编辑：邢昀，原文标题：《「本质哥」、「表征王」，小天才热潮的B面》 一级市场追捧“小天才”，也在制造更多荒诞的竞争和囚徒困境。 2026年年尾，“本质哥”和“表征王”刷屏全网。近两天，各自也都有了新的消息。 人称“本质哥”的张林已在家人陪伴下就医。12月16日，一组名为“交嵘上桌”的微信群聊截图刷爆创投圈，群主张林拉来红杉、高瓴、IDG、经纬、五源等一线机构的投资人，要求当天内帮忙约见梁文锋、吴泳铭等科技大佬，约不到就以“不够格上桌”为由直接踢出群聊，被踢出的人中甚至包括他的杰出校友、米哈游创始人刘伟。 因为发言中开口闭口不离“本质”，张林被网友戏称为交大“本质哥”。 不少网友指出他的表现类似双相情感障碍。随后他的同学、前合伙人陆续发声，一个截然不同的张林浮出水面：在校期间拿过国家奖学金，待人接物颇为谦逊。刘伟也表示，今年4月见过张林本人，那时候他还很“正常”，是个“很努力”的年轻人。 几乎同一时间，浙江大学计算机学院博一的孙俊涵在海外社交平台X上宣称，自己已经“彻底解决”了JEPA（联合嵌入预测架构），并预言多模态新时代即将到来。几小时后，力推JEPA的杨立昆本人现身评论区，推文浏览量迅速冲破千万，这位年轻研究者也很快被圈内人冠以“表征王”的称号。 在被质疑多日后，12月23日晚，孙俊涵终于甩出一组真机实拍视频，展示机械臂纯靠仿真训练完成…" data-published="1798253237" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/869.htm" data-title="2026 年我国人形机器人出货量占全球九成以上，产量再创新高" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高， 出货量占到全球九成以上 。 中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品 突破 400 款 ，产量超过 4 万台， 预计全年产量将突破 10 万台 。 IT之家从报道中获悉，伺服电机、精密减速器、传感器等具身智能关键零部件加速国产化。产品出口方面，今年前 9 个月， 智能仿生机器人出口近 1.7 万台，价值 14.17 亿元 。专家指出，2027 年随着整机批量生产落地，规模效应将推动机器人成本进一步下降。 赛迪研究院科技与标准研究所所长程楠表示，具身智能产业将在 2027 年进入“算经济账”的新阶段，工业制造、仓储物流等高价值场景，有望率先实现盈利。中国电子信息产业发展研究院报告预测，2030 年后人形机器人将迎来商业化爆发期。" data-published="1798264939" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:47:17+08:00">10:47</time>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T14:02:19+08:00">14:02</time>
         </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917166.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">“本质哥”、“表征王”，小天才热潮的B面</a></h2>
-        <p class="item-summary">本文来自微信公众号： 豹变 ，作者：周可，编辑：邢昀，原文标题：《「本质哥」、「表征王」，小天才热潮的B面》 一级市场追捧“小天才”，也在制造更多荒诞的竞争和囚徒困境。 2026年年尾，“本质哥”和“表征王”刷屏全网。近两天，各自也都有了新的消息。 人称“本质哥”的张林已在家人陪伴下就医。12月16日，一组名为“交嵘上桌”的微信群聊截图刷爆创投圈，群主张林拉来红杉、高瓴、IDG、经纬、五源等一线机构的投资人，要求当天内帮忙约见梁文锋、吴泳铭等科技大佬，约不到就以“不够格上桌”为由直接踢出群聊，被踢出的人中甚至包括他的杰出校友、米哈游创始人刘伟。 因为发言中开口闭口不离“本质”，张林被网友戏称为交大“本质哥”。 不少网友指出他的表现类似双相情感障碍。随后他的同学、前合伙人陆续发声，一个截然不同的张林浮出水面：在校期间拿过国家奖学金，待人接物颇为谦逊。刘伟也表示，今年4月见过张林本人，那时候他还很“正常”，是个“很努力”的年轻人。 几乎同一时间，浙江大学计算机学院博一的孙俊涵在海外社交平台X上宣称，自己已经“彻底解决”了JEPA（联合嵌入预测架构），并预言多模态新时代即将到来。几小时后，力推JEPA的杨立昆本人现身评论区，推文浏览量迅速冲破千万，这位年轻研究者也很快被圈内人冠以“表征王”的称号。 在被质疑多日后，12月23日晚，孙俊涵终于甩出一组真机实拍视频，展示机械臂纯靠仿真训练完成…</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/869.htm" target="_blank" rel="noopener noreferrer nofollow">2026 年我国人形机器人出货量占全球九成以上，产量再创新高</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高， 出货量占到全球九成以上 。 中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品 突破 400 款 ，产量超过 4 万台， 预计全年产量将突破 10 万台 。 IT之家从报道中获悉，伺服电机、精密减速器、传感器等具身智能关键零部件加速国产化。产品出口方面，今年前 9 个月， 智能仿生机器人出口近 1.7 万台，价值 14.17 亿元 。专家指出，2027 年随着整机批量生产落地，规模效应将推动机器人成本进一步下降。 赛迪研究院科技与标准研究所所长程楠表示，具身智能产业将在 2027 年进入“算经济账”的新阶段，工业制造、仓储物流等高价值场景，有望率先实现盈利。中国电子信息产业发展研究院报告预测，2030 年后人形机器人将迎来商业化爆发期。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -288,44 +308,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://juejin.cn/post/7723379621920538651" data-title="用代码拍一部 4 分钟 3D 短片要花 1.4 万美元？拆解 AI 视频新路线：从 OpenAI、英伟达集群到个人笔记本实测" data-source="掘金" data-category="开发者" data-summary="OpenAI 推 GPT-Ada 物理仿真，英伟达开源 nanolize 摊开 3D 短片实账（232s ,660）。本机零 GPU 实测周榜第一 Cinetic，12 秒出 1080p60。" data-published="1798253225" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T10:47:05+08:00">10:47</time>
-        </div>
-        <h2 class="item-title"><a href="https://juejin.cn/post/7723379621920538651" target="_blank" rel="noopener noreferrer nofollow">用代码拍一部 4 分钟 3D 短片要花 1.4 万美元？拆解 AI 视频新路线：从 OpenAI、英伟达集群到个人笔记本实测</a></h2>
-        <p class="item-summary">OpenAI 推 GPT-Ada 物理仿真，英伟达开源 nanolize 摊开 3D 短片实账（232s ,660）。本机零 GPU 实测周榜第一 Cinetic，12 秒出 1080p60。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.leikeji.com/article/81309" data-title="仅需549元！存储涨价带火闲鱼手搓迷你主机：体验一般，毛病不少" data-source="雷科技" data-category="国内科技" data-summary="这玩意儿竟然也会跟着涨价。" data-published="1798253193" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">雷科技</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T10:46:33+08:00">10:46</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.leikeji.com/article/81309" target="_blank" rel="noopener noreferrer nofollow">仅需549元！存储涨价带火闲鱼手搓迷你主机：体验一般，毛病不少</a></h2>
-        <p class="item-summary">这玩意儿竟然也会跟着涨价。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917164.html?f=rss" data-title="智谱没多堆参数，做一道题却比DeepSeek贵5倍多" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 参数没多存，贵了5.6倍；37分输给40分。 AI行业今年最流行的一句卖点是省参数，智谱让28层跑两遍凑出106层，参数没多存，做一道题却要6.57美元。 12月23日深夜，智谱（Z.ai）在Hugging Face放上GLM-5.4的权重：BF16全量版（不压缩）约1.5TB，MXFP8压缩版约780GB；7540亿参数，上下文100万token，能读文本、图片和视频。API价格没动，国内输入每百万token 8元、输出28元，跟上一代GLM-5.3持平。 同一组层跑两遍，省的是参数存储 模型卡里最特别的一行是层数。GLM-5.4的解码器盘里只存78层，每生成一个token却要走106层：前段26层跑一次，中间28层跑两遍，后段24层再跑一次。第二遍不另存一套权重，用的还是那28层。这里省的参数是显存里的权重存储，不是训练参数。智谱在技术博客里写道：“一组共享权重的层被反复执行，精炼上一轮留下的隐藏状态。”这是他们第一台Loop Transformer（循环Transformer）旗舰。 说白了，不是再造一层，而是让同一层多想一遍。麻烦在于第二遍会把数算炸：直接把新结果盖回原来的位置，激活值会越滚越大，后面的层接到的东西就跑偏了。智谱为7540亿参数这个体量改了三处。 第一处是门控渐进更新。每一轮给每个token一道学…" data-published="1798253174" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.huxiu.com/article/4917204.html?f=rss" data-title="中国社会消费结构已经发生革命性的转变" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 纯科学 ，作者：纯科学 仅以此文纪念今天真正的圣诞节。因为他老人家第一次将现代科学的测量方法全面引入社会科学领域，包括但不限于军事、经济、人文、医疗、科技等，——这就是“调查研究”方法。 摘要：目前经济学界和媒体上普遍认为中国社会消费疲软，社零增长趋近于零的数据似乎也支持这种看法。经济学界和媒体普遍认为导致这种状态的原因是产能过剩、房价下跌、股价疲软、老百姓收入太低没钱买东西、高科技很红火但传统产业凋敝等。本文认为以上这些普遍认知的看法表面看似有理，实则都是大错特错的。 2025至2026年社零数据疲软的直接原因不仅不是产能过剩，反而正是已经在中国经济中占据战略地位的锂电池与新能源车在多重因素叠加导致产能相对短缺。中国燃油车已经进入消亡的雪崩阶段，国际市场新能源车因美以伊战争需求暴涨、消耗电池量最大的纯电动重卡暴涨等多重因素叠加，使国内社零最大权重的汽车消费断崖式下跌所致。 其次，更深层的原因是，中国的社会消费结构正在发生多个革命性的转变。 新能源革命极大地颠覆了中国人的消费行为。在社零分类商品中占第三位的“石油及制品类”未来还将持续下跌，并且在最多十年内减少80%以上，这会带来每年社零2000亿至3000亿的必然下降。这种社零的疲软是良性的、必要的。本文对相关问题会重点分析。 经济发展方式的根本转变。前文“中国经济已经发生根本性的变化”讨论了这个问题。曾盛极…" data-published="1798264063" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T10:46:14+08:00">10:46</time>
+          <time class="item-time" datetime="2026-12-26T13:47:43+08:00">13:47</time>
         </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917164.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">智谱没多堆参数，做一道题却比DeepSeek贵5倍多</a></h2>
-        <p class="item-summary">本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 参数没多存，贵了5.6倍；37分输给40分。 AI行业今年最流行的一句卖点是省参数，智谱让28层跑两遍凑出106层，参数没多存，做一道题却要6.57美元。 12月23日深夜，智谱（Z.ai）在Hugging Face放上GLM-5.4的权重：BF16全量版（不压缩）约1.5TB，MXFP8压缩版约780GB；7540亿参数，上下文100万token，能读文本、图片和视频。API价格没动，国内输入每百万token 8元、输出28元，跟上一代GLM-5.3持平。 同一组层跑两遍，省的是参数存储 模型卡里最特别的一行是层数。GLM-5.4的解码器盘里只存78层，每生成一个token却要走106层：前段26层跑一次，中间28层跑两遍，后段24层再跑一次。第二遍不另存一套权重，用的还是那28层。这里省的参数是显存里的权重存储，不是训练参数。智谱在技术博客里写道：“一组共享权重的层被反复执行，精炼上一轮留下的隐藏状态。”这是他们第一台Loop Transformer（循环Transformer）旗舰。 说白了，不是再造一层，而是让同一层多想一遍。麻烦在于第二遍会把数算炸：直接把新结果盖回原来的位置，激活值会越滚越大，后面的层接到的东西就跑偏了。智谱为7540亿参数这个体量改了三处。 第一处是门控渐进更新。每一轮给每个token一道学…</p>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917204.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">中国社会消费结构已经发生革命性的转变</a></h2>
+        <p class="item-summary">本文来自微信公众号： 纯科学 ，作者：纯科学 仅以此文纪念今天真正的圣诞节。因为他老人家第一次将现代科学的测量方法全面引入社会科学领域，包括但不限于军事、经济、人文、医疗、科技等，——这就是“调查研究”方法。 摘要：目前经济学界和媒体上普遍认为中国社会消费疲软，社零增长趋近于零的数据似乎也支持这种看法。经济学界和媒体普遍认为导致这种状态的原因是产能过剩、房价下跌、股价疲软、老百姓收入太低没钱买东西、高科技很红火但传统产业凋敝等。本文认为以上这些普遍认知的看法表面看似有理，实则都是大错特错的。 2025至2026年社零数据疲软的直接原因不仅不是产能过剩，反而正是已经在中国经济中占据战略地位的锂电池与新能源车在多重因素叠加导致产能相对短缺。中国燃油车已经进入消亡的雪崩阶段，国际市场新能源车因美以伊战争需求暴涨、消耗电池量最大的纯电动重卡暴涨等多重因素叠加，使国内社零最大权重的汽车消费断崖式下跌所致。 其次，更深层的原因是，中国的社会消费结构正在发生多个革命性的转变。 新能源革命极大地颠覆了中国人的消费行为。在社零分类商品中占第三位的“石油及制品类”未来还将持续下跌，并且在最多十年内减少80%以上，这会带来每年社零2000亿至3000亿的必然下降。这种社零的疲软是良性的、必要的。本文对相关问题会重点分析。 经济发展方式的根本转变。前文“中国经济已经发生根本性的变化”讨论了这个问题。曾盛极…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -333,14 +323,44 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://juejin.cn/post/7723151542144696355" data-title="见词卸甲？5分钟教你明白什么是大模型“破甲”" data-source="掘金" data-category="开发者" data-summary="为什么同一句话，换个问法AI就肯说了？一文讲透大模型“破甲”：三层甲在哪、六种方法怎么撬、为什么越来越难。看懂破甲，才懂AI的边界，才能打造更强补丁，让AI安全可控造福人类" data-published="1798253052" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/868.htm" data-title="OPPO 刘作虎：小布今年回答 150 亿次提问，几乎等于每天回答全世界人 2 个问题" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，OPPO 首席产品官刘作虎今天（12 月 26 日）发布微博， 称 AI 助手小布 2026 年回答了 150 亿次提问，办事 42 亿次。 IT之家附上微博内容如下： 刚看了一下，小布今年回答了 150 亿次提问，办事 42 亿次，这个数字非常惊人， 几乎等于每天回答全世界人两个问题。 当然，还有更多时候，问题还没问出口，小布就主动来帮忙了。 延伸阅读 小布助手是 OPPO 旗下终端 AI 应用。据 QuestMobile 发布的《中国互联网发展年鉴（2026—2027 年度核心趋势报告）》，截至 2026 年 9 月，小布助手月活用户达 1.69 亿，小布建议月活 1.15 亿、同比增长 139.9%，小布识屏月活 8324.81 万，分别在终端厂商 AI 应用、生活建议、图像识别等赛道位居首位。 2025 年 10 月 15 日，OPPO 在深圳举办 ColorOS 16 发布会暨 OPPO 开发者大会（ODC 2025），ColorOS 16 由 Find X9 系列首发搭载，全新小布助手支持 AI 实景对话、连续对话并随时打断重问。OPPO 还展示了采用端侧 Multi-Agent 架构的“小布 Next”技术预览版。 2026 年 12 月 3 日，OPPO 与阿里巴巴宣布深化合作，小布助手基于 A2A 架构打通支付宝、飞猪、高德等应用…" data-published="1798264007" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T10:44:12+08:00">10:44</time>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T13:46:47+08:00">13:46</time>
         </div>
-        <h2 class="item-title"><a href="https://juejin.cn/post/7723151542144696355" target="_blank" rel="noopener noreferrer nofollow">见词卸甲？5分钟教你明白什么是大模型“破甲”</a></h2>
-        <p class="item-summary">为什么同一句话，换个问法AI就肯说了？一文讲透大模型“破甲”：三层甲在哪、六种方法怎么撬、为什么越来越难。看懂破甲，才懂AI的边界，才能打造更强补丁，让AI安全可控造福人类</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/868.htm" target="_blank" rel="noopener noreferrer nofollow">OPPO 刘作虎：小布今年回答 150 亿次提问，几乎等于每天回答全世界人 2 个问题</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，OPPO 首席产品官刘作虎今天（12 月 26 日）发布微博， 称 AI 助手小布 2026 年回答了 150 亿次提问，办事 42 亿次。 IT之家附上微博内容如下： 刚看了一下，小布今年回答了 150 亿次提问，办事 42 亿次，这个数字非常惊人， 几乎等于每天回答全世界人两个问题。 当然，还有更多时候，问题还没问出口，小布就主动来帮忙了。 延伸阅读 小布助手是 OPPO 旗下终端 AI 应用。据 QuestMobile 发布的《中国互联网发展年鉴（2026—2027 年度核心趋势报告）》，截至 2026 年 9 月，小布助手月活用户达 1.69 亿，小布建议月活 1.15 亿、同比增长 139.9%，小布识屏月活 8324.81 万，分别在终端厂商 AI 应用、生活建议、图像识别等赛道位居首位。 2025 年 10 月 15 日，OPPO 在深圳举办 ColorOS 16 发布会暨 OPPO 开发者大会（ODC 2025），ColorOS 16 由 Find X9 系列首发搭载，全新小布助手支持 AI 实景对话、连续对话并随时打断重问。OPPO 还展示了采用端侧 Multi-Agent 架构的“小布 Next”技术预览版。 2026 年 12 月 3 日，OPPO 与阿里巴巴宣布深化合作，小布助手基于 A2A 架构打通支付宝、飞猪、高德等应用…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.huxiu.com/article/4917203.html?f=rss" data-title="sim-to-real：设计出的好酶，为什么在罐里会失灵" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个在电脑里近乎完美的酶，为什么进了50吨发酵罐就不干活了 这不是一个工程细节问题。这是整个合成生物行业最贵、最没人愿意正面回答的问题。前面几篇拆了量子的位置、算了制造端的数据账，这一篇，正面走进那道墙。它有个名字，叫sim-to-real——从仿真到现实。 两个物种 设计端交付的，和制造端要的，根本是两个物种。 设计端交付的是一个“分子”：一段在特定条件下活性最优的序列结构。它在一个被高度简化的环境里算出来——固定的温度、固定的pH、理想的底物浓度。它追求的是“设计活性”。 制造端要的是另一个东西：一个能在波动工况下稳定干活的分子。它得扛得住溶氧的起伏、pH的漂移、补料的节奏，得在几十吨体系里传质不均、局部过热的环境里，仍然保持得率。它追求的是“产线得率”。 设计活性和产线得率之间，隔着一整个物理世界。一个是在真空里算出的最优解，一个是在泥地里要能跑起来的生产力。分子对了，不代表工艺对了；工艺对了，不代表放大之后还成立。 这件事最锋利的注脚，来自一具真实的历史尸体。2023年8月，合成生物“第一股”Amyris申请破产，债务13亿美元。它烧掉的30亿美元里，藏着一个反直觉到残酷的事实：直到破产那一刻，Amyris的菌株每一罐发酵都稳定产出了目标产物。生物学的每一环都成功了，商业的每一环都失败了。 分子没问题。是分子从摇瓶走进2…" data-published="1798263971" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T13:46:11+08:00">13:46</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917203.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">sim-to-real：设计出的好酶，为什么在罐里会失灵</a></h2>
+        <p class="item-summary">本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个在电脑里近乎完美的酶，为什么进了50吨发酵罐就不干活了 这不是一个工程细节问题。这是整个合成生物行业最贵、最没人愿意正面回答的问题。前面几篇拆了量子的位置、算了制造端的数据账，这一篇，正面走进那道墙。它有个名字，叫sim-to-real——从仿真到现实。 两个物种 设计端交付的，和制造端要的，根本是两个物种。 设计端交付的是一个“分子”：一段在特定条件下活性最优的序列结构。它在一个被高度简化的环境里算出来——固定的温度、固定的pH、理想的底物浓度。它追求的是“设计活性”。 制造端要的是另一个东西：一个能在波动工况下稳定干活的分子。它得扛得住溶氧的起伏、pH的漂移、补料的节奏，得在几十吨体系里传质不均、局部过热的环境里，仍然保持得率。它追求的是“产线得率”。 设计活性和产线得率之间，隔着一整个物理世界。一个是在真空里算出的最优解，一个是在泥地里要能跑起来的生产力。分子对了，不代表工艺对了；工艺对了，不代表放大之后还成立。 这件事最锋利的注脚，来自一具真实的历史尸体。2023年8月，合成生物“第一股”Amyris申请破产，债务13亿美元。它烧掉的30亿美元里，藏着一个反直觉到残酷的事实：直到破产那一刻，Amyris的菌株每一罐发酵都稳定产出了目标产物。生物学的每一环都成功了，商业的每一环都失败了。 分子没问题。是分子从摇瓶走进2…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.huxiu.com/article/4917201.html?f=rss" data-title="华为的难题" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 山农下山 ，作者：徐然 2019年12月，任正非在接受一群来自拉美和西班牙的记者采访时，表达了一个颇为奇特的愿望。 他觉得，大家偶尔黑一黑华为，也挺好。 “华为过去一段时间红得发紫，如果大家黑一下华为，华为的颜色就变灰一些，恢复了本色。” 那年，任正非75岁，刚刚度过了人生中极其忙碌的一个媒体采访年。此前几十年里，这位中国最成功的企业家之一，曾经相当吝啬自己的曝光机会。根据媒体统计，他创业的前31年里，接受采访不超过10次。 他对记者们说，在社会认为华为很好的时候，实际上华为本身也是矛盾重重的。 七年过去，任正非的愿望正在以一种他未必喜欢的方式实现。 12月21日，华为一名22岁的女员工坠楼离世。女孩名叫许艺馨，今年刚刚从香港中文大学（深圳）经管学院毕业，9月份入职华为，尚在试用期内。随后，许艺馨的家人对她所在部门的带教老师提出了职场霸凌的指控。12月25日晚，深圳龙岗警方发布通报，排除刑事案件可能，相关情况仍在调查中。许艺馨在华为的三个多月里究竟经历了什么，围绕她的离世，仍有许多问题等待回答。 在社交媒体上，一部分人已经完成了对华为的审判。 这让华为陷入到某种复杂的“灰色”之中。而放眼过去十年的中国商业史，你似乎也很难找到另一家企业，像华为这样，充分感受过公众情感的慷慨，又在逐步领教它的严苛。 PART01 两个华为 2019年12月1日，孟晚舟在加拿大温哥…" data-published="1798263666" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T13:41:06+08:00">13:41</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917201.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">华为的难题</a></h2>
+        <p class="item-summary">本文来自微信公众号： 山农下山 ，作者：徐然 2019年12月，任正非在接受一群来自拉美和西班牙的记者采访时，表达了一个颇为奇特的愿望。 他觉得，大家偶尔黑一黑华为，也挺好。 “华为过去一段时间红得发紫，如果大家黑一下华为，华为的颜色就变灰一些，恢复了本色。” 那年，任正非75岁，刚刚度过了人生中极其忙碌的一个媒体采访年。此前几十年里，这位中国最成功的企业家之一，曾经相当吝啬自己的曝光机会。根据媒体统计，他创业的前31年里，接受采访不超过10次。 他对记者们说，在社会认为华为很好的时候，实际上华为本身也是矛盾重重的。 七年过去，任正非的愿望正在以一种他未必喜欢的方式实现。 12月21日，华为一名22岁的女员工坠楼离世。女孩名叫许艺馨，今年刚刚从香港中文大学（深圳）经管学院毕业，9月份入职华为，尚在试用期内。随后，许艺馨的家人对她所在部门的带教老师提出了职场霸凌的指控。12月25日晚，深圳龙岗警方发布通报，排除刑事案件可能，相关情况仍在调查中。许艺馨在华为的三个多月里究竟经历了什么，围绕她的离世，仍有许多问题等待回答。 在社交媒体上，一部分人已经完成了对华为的审判。 这让华为陷入到某种复杂的“灰色”之中。而放眼过去十年的中国商业史，你似乎也很难找到另一家企业，像华为这样，充分感受过公众情感的慷慨，又在逐步领教它的严苛。 PART01 两个华为 2019年12月1日，孟晚舟在加拿大温哥…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p2/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><a class="pg-num" href="../../../d/2026-12-26/p2/" aria-label="第 2 页">2</a><span class="pg-num cur" aria-current="page">3</span><a class="pg-num" href="../../../d/2026-12-26/p4/" aria-label="第 4 页">4</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><a class="pg-num" href="../../../d/2026-12-26/p2/" aria-label="第 2 页">2</a><span class="pg-num cur" aria-current="page">3</span><a class="pg-num" href="../../../d/2026-12-26/p4/" aria-label="第 4 页">4</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p4/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

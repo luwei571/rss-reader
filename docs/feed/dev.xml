@@ -35,6 +35,51 @@
       <source>InfoQ 中文</source>
     </item>
     <item>
+      <title>没想到CH32V203也有FT引脚 - lmn2005</title>
+      <link>https://www.cnblogs.com/jyxxkj/p/24084345</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/jyxxkj/p/24084345</guid>
+      <pubDate>Sat, 26 Dec 2026 13:34:00 +0800</pubDate>
+      <description>最近在准备用CH32V203的时候，遇到一个难题，就是CH32V203只能用3.3V供电，而外设需要兼容5V和3.3V两种电压。通常情况下，需要接入电平转换芯片进行电平转换，但这有点麻烦，所以在寻求一种可以直接接入引脚的办法。结果查有关资料，发现只要引脚标注有FT就可以直接接入5V的外设端口引脚。首</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>【高阶语法篇14-并发与异步编程】异步实战：`asyncio.gather` 批量并发请求与超时控制 - JasonCode编程</title>
+      <link>https://www.cnblogs.com/yinjia/p/24046526</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/yinjia/p/24046526</guid>
+      <pubDate>Sat, 26 Dec 2026 13:23:00 +0800</pubDate>
+      <description>上一篇用 3 个 0.2s 的请求演示了 asyncio.gather：总耗时从 0.6s 压到 0.2s。 但把同样的写法搬到真实批量任务上——比如 200 条接口用例一起跑——马上会遇到三个问题： 200 个请求同时发出，连接池、下游限流、文件句柄直接打满； 一个请求返回 500，gather</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>AI 智能体开发从零到企业实战（第 09 篇）：大语言模型架构与分类：Dense、MoE、Decoder-only 到底有什么区别？ - 佛祖让我来巡山</title>
+      <link>https://www.cnblogs.com/sun-10387834/p/24059534</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/sun-10387834/p/24059534</guid>
+      <pubDate>Sat, 26 Dec 2026 13:19:00 +0800</pubDate>
+      <description>一、从一个生活例子开始：一家公司如何安排员工完成工作？ 假设你经营一家大型互联网公司，公司有 100 名员工。 当一个客户提出问题时，你有两种安排员工的方式。 方式一：所有员工都参与工作。 无论客户提出什么问题，都让 100 名员工一起参与分析、讨论和处理。 这种方式的优点是资源充分利用，缺点是每次</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>CogniviumDB 存储内核层深度解析：WAL 是真相，其余都是可验证的物化 - doiito</title>
+      <link>https://www.cnblogs.com/doiito/p/24084257</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/doiito/p/24084257</guid>
+      <pubDate>Sat, 26 Dec 2026 13:10:00 +0800</pubDate>
+      <description>CogniviumDB 存储内核层深度解析：WAL 是真相，其余都是可验证的物化 如果你在做嵌入式数据库、存储引擎、MVCC、备份恢复或复制协议，这篇文章值得你花 15 分钟读完。CogniviumDB 的存储内核有一套罕见地把&quot;提交真相&quot;和&quot;可验证物化&quot;严格分开的设计——WAL 是唯一的提交真相，</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>抵制A/ 从Git Repo做起 - 东风微鸣</title>
+      <link>https://www.cnblogs.com/east4ming/p/24084168</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/east4ming/p/24084168</guid>
+      <pubDate>Sat, 26 Dec 2026 12:20:00 +0800</pubDate>
+      <description>A/ 真是不做人，反人类，丧心病狂。抵制A/ 从Git Repo做起，我的deClaude 实战：42 个 GitHub 仓库批量加盾</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
       <title>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</title>
       <link>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</link>
       <guid isPermaLink="true">https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</guid>

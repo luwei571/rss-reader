@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items active"><a class="feed-link" href="../../../source/it-69818635/" aria-current="page"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items active"><a class="feed-link" href="../../../source/it-69818635/" aria-current="page"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">IT之家</h1>
-          <p class="content-sub" id="page-sub">共 80 条 · 分类：国内科技 · 第 3 / 8 页</p>
+          <p class="content-sub" id="page-sub">共 86 条 · 分类：国内科技 · 第 3 / 9 页</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,6 +218,96 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
+      <article class="item" data-url="https://www.ithome.com/1/047/767.htm" data-title="马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。 推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。 普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网…" data-published="1798239589" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T06:59:49+08:00">2026-12-26 06:59</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/767.htm" target="_blank" rel="noopener noreferrer nofollow">马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。 推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。 普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/762.htm" data-title="AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。 此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。 这是 Colt 在印西市建设的第五个数据中心，规划功率为 32MW，项目选址位于 AEON Mall Chiba New Town 原停车场，距离千叶新城中央站步行约 5 分钟。 当地居民对项目选址和建筑规模表示担忧。54 岁的上班族谷川宗和（Munekazu Tanikawa）住在项目对面的一栋公寓楼内。他表示，数据中心建成后将高耸于自家阳台前方，并担心设施运行可能产生黑烟和废热。 此外，他还提到，俄乌冲突期间数据中心曾成为交战双方关注的目标。如果事先知道附近将建设数据中心，他根本不会选择搬到这里住。 目前，居民已就项目审批问题提起诉讼，要…" data-published="1798212332" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:25:32+08:00">2026-12-25 23:25</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/762.htm" target="_blank" rel="noopener noreferrer nofollow">AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。 此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。 这是 Colt 在印西市建设的第五个数据中心，规划功率为 32MW，项目选址位于 AEON Mall Chiba New Town 原停车场，距离千叶新城中央站步行约 5 分钟。 当地居民对项目选址和建筑规模表示担忧。54 岁的上班族谷川宗和（Munekazu Tanikawa）住在项目对面的一栋公寓楼内。他表示，数据中心建成后将高耸于自家阳台前方，并担心设施运行可能产生黑烟和废热。 此外，他还提到，俄乌冲突期间数据中心曾成为交战双方关注的目标。如果事先知道附近将建设数据中心，他根本不会选择搬到这里住。 目前，居民已就项目审批问题提起诉讼，要…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/761.htm" data-title="七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电； 配备独立时钟发生器芯片 ， 支持 10600+MT/s DDR5 内存超频 ；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。 其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4； 五个 M.2 PCIe 插槽中 2 个支持 Gen5 ×4 、3 个支持 Gen4 ×4；另有 2 个 SATA III。 其有线网卡为瑞昱 RTL8126-CG，支持 5GbE；无线网卡为联发科技 MT7927，支持 Wi-Fi 7；音频端为瑞昱 ALC1220 CODEC + ESS ES9219Q DAC ；提供 2 个后置 USB-C 40Gbps、1 个前置 USB-C 20Gbps。 京东 七彩虹 iGame X870E VULCAN X OC V14 主板 3999 元 直达链接" data-published="1798211986" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:19:46+08:00">2026-12-25 23:19</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/761.htm" target="_blank" rel="noopener noreferrer nofollow">七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其 定价为 3999 元 ，持平同配置的“白火神” iGame X870E VULCAN W OC V14。 该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电； 配备独立时钟发生器芯片 ， 支持 10600+MT/s DDR5 内存超频 ；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。 其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4； 五个 M.2 PCIe 插槽中 2 个支持 Gen5 ×4 、3 个支持 Gen4 ×4；另有 2 个 SATA III。 其有线网卡为瑞昱 RTL8126-CG，支持 5GbE；无线网卡为联发科技 MT7927，支持 Wi-Fi 7；音频端为瑞昱 ALC1220 CODEC + ESS ES9219Q DAC ；提供 2 个后置 USB-C 40Gbps、1 个前置 USB-C 20Gbps。 京东 七彩虹 iGame X870E VULCAN X OC V14 主板 3999 元 直达链接</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/757.htm" data-title="消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 作为对比， iQOO 16 手机于今年 9 月发布，零售价 5999 元起， 首批搭载第六代骁龙 8 超级至尊版 、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。 ▲ iQOO 16 关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。" data-published="1798211410" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:10:10+08:00">2026-12-25 23:10</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/757.htm" target="_blank" rel="noopener noreferrer nofollow">消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 作为对比， iQOO 16 手机于今年 9 月发布，零售价 5999 元起， 首批搭载第六代骁龙 8 超级至尊版 、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。 ▲ iQOO 16 关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/756.htm" data-title="全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了自主可控的技术路线和产品方案 ，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。 IT之家注：旋转导向钻井系统被誉为石油工程技术“ 皇冠上的明珠 ”，此前长期由少数几家国外油服公司主导。通俗地讲， 它相当于给钻头装上了“方向盘”和“眼睛” 。 也可以形象地把它 比作“贪吃蛇” ，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强，对大幅提升钻井效率，提高油气层“命中率”和油气田开发效益具有决定性意义。 这一系统此前长期由少数几家国外油服公司主导。中国石化经纬公司加大力度，提速技术攻关，成功研发了我国具有自主知识产权的全旋转近钻头导向系统， 仅用两年时间实现首套样机成功入井实钻 。 据介绍，和国际现役最为先进的全旋转近钻头地质导向钻井系统相比，它跳出了国外既有技术路线， 全球首创 了“稳定 + 捷联”复合式测控平台， “蛇头”响应时间由秒级缩至毫秒级、测量精度提高一倍 ，看得更清、反应更快；新系…" data-published="1798211319" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:08:39+08:00">2026-12-25 23:08</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/756.htm" target="_blank" rel="noopener noreferrer nofollow">全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了自主可控的技术路线和产品方案 ，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。 IT之家注：旋转导向钻井系统被誉为石油工程技术“ 皇冠上的明珠 ”，此前长期由少数几家国外油服公司主导。通俗地讲， 它相当于给钻头装上了“方向盘”和“眼睛” 。 也可以形象地把它 比作“贪吃蛇” ，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强，对大幅提升钻井效率，提高油气层“命中率”和油气田开发效益具有决定性意义。 这一系统此前长期由少数几家国外油服公司主导。中国石化经纬公司加大力度，提速技术攻关，成功研发了我国具有自主知识产权的全旋转近钻头导向系统， 仅用两年时间实现首套样机成功入井实钻 。 据介绍，和国际现役最为先进的全旋转近钻头地质导向钻井系统相比，它跳出了国外既有技术路线， 全球首创 了“稳定 + 捷联”复合式测控平台， “蛇头”响应时间由秒级缩至毫秒级、测量精度提高一倍 ，看得更清、反应更快；新系…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/755.htm" data-title="三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌 。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘 1TB 2TB 4TB 8TB 9100 PRO 1499 元 2999 元 5999 元 14999 元 存储卡 128GB 256GB 512GB 1TB T7 microSD 299 元 439 元 849 元 1699 元 T9 microSD 329 元 539 元 1049 元 \ P9 microSD Express \ \ 1079 元 \" data-published="1798210483" data-date="2026-12-25" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T22:54:43+08:00">2026-12-25 22:54</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/755.htm" target="_blank" rel="noopener noreferrer nofollow">三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌 。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘 1TB 2TB 4TB 8TB 9100 PRO 1499 元 2999 元 5999 元 14999 元 存储卡 128GB 256GB 512GB 1TB T7 microSD 299 元 439 元 849 元 1699 元 T9 microSD 329 元 539 元 1049 元 \ P9 microSD Express \ \ 1079 元 \</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
       <article class="item" data-url="https://www.ithome.com/1/047/753.htm" data-title="Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 Perplexity CEO 拉温德 · 斯里尼瓦斯（Aravind Srinivas）昨日在 X 上宣布了这项活动。最初公布的适用范围为使用 Perplexity Mac 应用和命令行界面（CLI）的付费用户，随后他进一步确认，Windows 应用用户也可以参与。 根据活动公布的信息，这批额外额度的使用截止时间为太平洋时间 2027 年 1 月 2 日 23 时 59 分（即北京时间 2027 年 1 月 3 日 15 时 59 分）。逾期后，未使用的活动额度将无法继续使用。 此次赠送额度对应的产品名为 Perplexity for Engineering。据 Perplexity 官方博客介绍，该产品于 12 月 17 日推出，面向 Pro、Max 和符合条件的企业版用户开放，无需单独购买编程智能体订阅。 Perplexity for Engineering 可以调用不同的前沿 AI 模型，帮助开发者编写和测试代码、审查代码变更以及准备拉取请求。用户还可以在本地开发环境…" data-published="1798209990" data-date="2026-12-25" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
@@ -258,106 +368,16 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/748.htm" data-title="完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。 IT之家附原文如下： 尊敬的 88 完美邮箱用户： 自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下： 一、关于 88 邮箱靓号用户退款 我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。 二、关于 88 邮箱数据导出 88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。 具体导出方式如下: 88 完美邮箱邮件导出操作指南（附文末） 88 完美邮箱停止运营后至 2027 年 3 月 18 日 24:00 期间：因 88.com 完美邮箱已停止运营，您无法自行导出邮箱数据。如您有数据导出需求，可通过我们后续发布的登录链接或客服渠道联系我们。我们将结合身份核验、数据留存状态及技术支持条件逐案处理。 2027 年 3 月 18 日 24:00 后：我们将无法继续提供数据导出服务。 三、其他问题 您反馈的其他问题，我们正在陆续处理中，请您耐心等待。 感谢您的理解与支持。 北京完美世界未来科技有限公司 2026 年 12 月 25 日 有任何问题，请联系我们，谢谢！ IT之家注意到…" data-published="1798207701" data-date="2026-12-25" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T22:08:21+08:00">2026-12-25 22:08</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/748.htm" target="_blank" rel="noopener noreferrer nofollow">完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据</a></h2>
-        <p class="item-summary">IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。 IT之家附原文如下： 尊敬的 88 完美邮箱用户： 自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注的退款及邮箱数据导出问题，现公告如下： 一、关于 88 邮箱靓号用户退款 我们将为 88 邮箱靓号用户办理全额退款。具体退款渠道、退款时间等安排，我们将另行发布详细公告，请您留意后续通知。 二、关于 88 邮箱数据导出 88 完美邮箱停止运营前：您可自行登录 88.com 邮箱导出数据。 具体导出方式如下: 88 完美邮箱邮件导出操作指南（附文末） 88 完美邮箱停止运营后至 2027 年 3 月 18 日 24:00 期间：因 88.com 完美邮箱已停止运营，您无法自行导出邮箱数据。如您有数据导出需求，可通过我们后续发布的登录链接或客服渠道联系我们。我们将结合身份核验、数据留存状态及技术支持条件逐案处理。 2027 年 3 月 18 日 24:00 后：我们将无法继续提供数据导出服务。 三、其他问题 您反馈的其他问题，我们正在陆续处理中，请您耐心等待。 感谢您的理解与支持。 北京完美世界未来科技有限公司 2026 年 12 月 25 日 有任何问题，请联系我们，谢谢！ IT之家注意到…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/747.htm" data-title="全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子， 构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。 IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国： 国际伊比利亚纳米技术实验室（INL，葡萄牙） 瑞士联邦材料科学与技术研究所（Empa，瑞士） 德累斯顿工业大学（TU Dresden，德国） 马克斯 · 普朗克微结构物理研究所（德国哈雷） 这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但碳原子在特定排列下也能产生磁场。 电子具有自旋这一量子属性，同一轨道上的两个电子自旋方向相反，磁性相互抵消。碳原子若排列成特定构型，就会留下没有配对的电子，它们的磁性可以叠加，让整个分子带有磁性。 在该领域研究中，上述四家机构尤其关注“三角烯”（triangulenes），是由碳环组成的三角形结构，三角形越大，磁性越强，在量子材料和量子计算领域有很高的研究价值。 但麻烦也出在这些电子上。未成对电子很“活跃”，容易与相邻分子的电子靠拢并成键，形成不需要的化学键，使分子难以保持独立和稳定。 为了让分子“各自安好”，研究人员尝试在其边缘加上碳环作为保护。就在这个过程中，他们发现，把其中一种设计的部分…" data-published="1798207598" data-date="2026-12-25" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T22:06:38+08:00">2026-12-25 22:06</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/747.htm" target="_blank" rel="noopener noreferrer nofollow">全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一</a></h2>
-        <p class="item-summary">IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子， 构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。 IT之家援引博文介绍，Christmascene 由四家机构联合完成，横跨葡萄牙、瑞士和德国： 国际伊比利亚纳米技术实验室（INL，葡萄牙） 瑞士联邦材料科学与技术研究所（Empa，瑞士） 德累斯顿工业大学（TU Dresden，德国） 马克斯 · 普朗克微结构物理研究所（德国哈雷） 这项工作的出发点是研究碳基材料的磁性。人们通常认为磁性来自铁、镍、钴等金属，但碳原子在特定排列下也能产生磁场。 电子具有自旋这一量子属性，同一轨道上的两个电子自旋方向相反，磁性相互抵消。碳原子若排列成特定构型，就会留下没有配对的电子，它们的磁性可以叠加，让整个分子带有磁性。 在该领域研究中，上述四家机构尤其关注“三角烯”（triangulenes），是由碳环组成的三角形结构，三角形越大，磁性越强，在量子材料和量子计算领域有很高的研究价值。 但麻烦也出在这些电子上。未成对电子很“活跃”，容易与相邻分子的电子靠拢并成键，形成不需要的化学键，使分子难以保持独立和稳定。 为了让分子“各自安好”，研究人员尝试在其边缘加上碳环作为保护。就在这个过程中，他们发现，把其中一种设计的部分…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/734.htm" data-title="亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行， 可协助用户规划旅行、采购生鲜和线上购物 ，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通过亚马逊 Shopping MCP（模型上下文协议）通信。 Instinct 的智能体不能代用户在亚马逊下单；用户须跳转至亚马逊 App 或网站完成结账，无需关联亚马逊账号；推荐结果中可能出现赞助商品，广告位仍由亚马逊掌控。双方未披露合作财务条款。 据 FT 援引知情人士消息， 亚马逊同时在与 Meta、OpenAI 讨论接入合作 ，两家分别拥有自研智能体 Muse、Dots。谈判进展缓慢，亚马逊管理层对与 Meta 合作持谨慎态度，顾虑包括数据共享，以及 Meta 未来可能收取交易佣金。截至发稿，Meta 拒绝置评，OpenAI 未回应置评请求。 IT之家注意到，此前一年多亚马逊曾屏蔽 Mu…" data-published="1798202623" data-date="2026-12-25" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T20:43:43+08:00">2026-12-25 20:43</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/734.htm" target="_blank" rel="noopener noreferrer nofollow">亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢</a></h2>
-        <p class="item-summary">IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行， 可协助用户规划旅行、采购生鲜和线上购物 ，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通过亚马逊 Shopping MCP（模型上下文协议）通信。 Instinct 的智能体不能代用户在亚马逊下单；用户须跳转至亚马逊 App 或网站完成结账，无需关联亚马逊账号；推荐结果中可能出现赞助商品，广告位仍由亚马逊掌控。双方未披露合作财务条款。 据 FT 援引知情人士消息， 亚马逊同时在与 Meta、OpenAI 讨论接入合作 ，两家分别拥有自研智能体 Muse、Dots。谈判进展缓慢，亚马逊管理层对与 Meta 合作持谨慎态度，顾虑包括数据共享，以及 Meta 未来可能收取交易佣金。截至发稿，Meta 拒绝置评，OpenAI 未回应置评请求。 IT之家注意到，此前一年多亚马逊曾屏蔽 Mu…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/733.htm" data-title="税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。 韩国政府强调，这些人员目前只是被列为追加核查对象，并不意味着已经确认存在作弊行为。 据韩国《朝鲜日报》今日报道，韩国雇佣劳动部近期向执政党共同民主党的“AI 作弊考试根除对策特别委员会”通报了专项调查的阶段性结果。此次调查涉及今年举行的 528 个国家资格考试项目。 此次排查源于韩国近期发生的 AI 辅助考试作弊事件。此前，韩国税务师考试一名最高分合格者承认利用 AI 实施作弊，引发社会关注。随后，韩国雇佣劳动部与韩国产业人力公团启动全面调查，对今年国家资格考试相关考生进行筛查。 根据韩国《中央日报》，8901 名追加核查对象中，8125 人涉及技师、初级技工（技能士）等国家技术资格考试，738 人涉及税务师、关税师、公认劳动师等国家专业资格考试，另外 38 人则因举报、媒体报道或网络社区披露的相关线索进入核查名单。 据韩联社，其具体筛查标准包括考试成绩与过去表现存在明显差异、成绩明显高于相关考试近 3 年平均水平、与相邻名次考生分差较大、个人不同科目成绩差距悬殊，以及网络社区等渠道出现质疑等。此外，各项考试中成绩排名靠前的考生也一并被纳入进一步核查范围。 韩国政府目前已对部分个案展开单独…" data-published="1798202382" data-date="2026-12-25" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T20:39:42+08:00">2026-12-25 20:39</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/733.htm" target="_blank" rel="noopener noreferrer nofollow">税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单</a></h2>
-        <p class="item-summary">IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。 韩国政府强调，这些人员目前只是被列为追加核查对象，并不意味着已经确认存在作弊行为。 据韩国《朝鲜日报》今日报道，韩国雇佣劳动部近期向执政党共同民主党的“AI 作弊考试根除对策特别委员会”通报了专项调查的阶段性结果。此次调查涉及今年举行的 528 个国家资格考试项目。 此次排查源于韩国近期发生的 AI 辅助考试作弊事件。此前，韩国税务师考试一名最高分合格者承认利用 AI 实施作弊，引发社会关注。随后，韩国雇佣劳动部与韩国产业人力公团启动全面调查，对今年国家资格考试相关考生进行筛查。 根据韩国《中央日报》，8901 名追加核查对象中，8125 人涉及技师、初级技工（技能士）等国家技术资格考试，738 人涉及税务师、关税师、公认劳动师等国家专业资格考试，另外 38 人则因举报、媒体报道或网络社区披露的相关线索进入核查名单。 据韩联社，其具体筛查标准包括考试成绩与过去表现存在明显差异、成绩明显高于相关考试近 3 年平均水平、与相邻名次考生分差较大、个人不同科目成绩差距悬殊，以及网络社区等渠道出现质疑等。此外，各项考试中成绩排名靠前的考生也一并被纳入进一步核查范围。 韩国政府目前已对部分个案展开单独…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/732.htm" data-title="中缅泰警方合作在缅甸妙瓦底抓获 478 名涉诈犯罪嫌疑人，解救多名失联人员" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据公安部官方，近日，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区， 成功抓获 478 名涉诈犯罪嫌疑人 。 IT之家从官方公告获悉，2025 年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK 园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。 公安部对此高度重视，立即派出工作组赴缅泰开展执法合作。在此基础上，中缅泰三国执法部门进一步深化联合打击清剿工作，抓获一批犯罪嫌疑人， 解救多名失联人员 。12 月 8 日至 9 日，公安部组织江西、广西公安机关将相关犯罪嫌疑人押解回国。 公安部有关负责人表示，国际打击电信网络诈骗联盟正在加速推进实体化运行，各方将围绕重点区域、重点案件稳步推进常态化执法合作。中方愿与各国一道，强化情报共享、深化务实合作，清剿诈骗窝点、缉捕涉诈嫌犯、追缴被骗钱款，携手应对跨国电信网络诈骗这一全球公共安全挑战。" data-published="1798202144" data-date="2026-12-25" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T20:35:44+08:00">2026-12-25 20:35</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/732.htm" target="_blank" rel="noopener noreferrer nofollow">中缅泰警方合作在缅甸妙瓦底抓获 478 名涉诈犯罪嫌疑人，解救多名失联人员</a></h2>
-        <p class="item-summary">IT之家 12 月 25 日消息，据公安部官方，近日，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区， 成功抓获 478 名涉诈犯罪嫌疑人 。 IT之家从官方公告获悉，2025 年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK 园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。 公安部对此高度重视，立即派出工作组赴缅泰开展执法合作。在此基础上，中缅泰三国执法部门进一步深化联合打击清剿工作，抓获一批犯罪嫌疑人， 解救多名失联人员 。12 月 8 日至 9 日，公安部组织江西、广西公安机关将相关犯罪嫌疑人押解回国。 公安部有关负责人表示，国际打击电信网络诈骗联盟正在加速推进实体化运行，各方将围绕重点区域、重点案件稳步推进常态化执法合作。中方愿与各国一道，强化情报共享、深化务实合作，清剿诈骗窝点、缉捕涉诈嫌犯、追缴被骗钱款，携手应对跨国电信网络诈骗这一全球公共安全挑战。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/731.htm" data-title="神舟二十四号载人飞行任务满一个月，朱杨柱正执行我国首次一年期在轨驻留试验" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据央视新闻报道，今天，航天员汤洪波、武毅进驻中国空间站已满 30 天，航天员朱杨柱正在执行我国首次 一年期在轨驻留试验 ，目前空间站各项工作进展顺利，多项科学实验和试验正高效推进。 IT之家从报道获悉，神舟二十四号任务期间计划开展 90 项实验和试验，其中首次在中国空间站开展的蓝藻、藜麦等 4 项中巴合作科学实验进展顺利，首批样品已随神舟二十三号飞船返回地球。 报道提到，入驻以来，航天员完成了首次医疗救护在轨训练和全系统压力应急演练，提升应急处置与天地协同能力；在空间微重力物理科学领域，空间材料科学、微重力流体与热物理微重力燃烧科学等实验项目按计划稳步推进。 截至今天，航天员朱杨柱连续驻留时间已达 215 天，打破了此前由神舟二十一号乘组保持的中国航天员连续 210 天在轨时长纪录，这也是空间科学研究取得的又一进步。 延伸阅读 据中国载人航天工程办公室介绍，朱杨柱是神舟二十三号载人飞行任务指令长，于 2026 年 5 月 24 日随神舟二十三号飞船进驻中国空间站。他是国防科技大学培养的首位博士航天员，也是中国首位非飞行员出身的职业航天员，此前曾作为航天飞行工程师执行神舟十六号任务，是中国首位出舱活动的航天飞行工程师。 2026 年 11 月 30 日，在轨驻留 189 天的神舟二十三号航天员张志远、黎家盈返回东风着陆场，朱杨柱继续留轨并加入神舟二十…" data-published="1798200750" data-date="2026-12-25" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T20:12:30+08:00">2026-12-25 20:12</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/731.htm" target="_blank" rel="noopener noreferrer nofollow">神舟二十四号载人飞行任务满一个月，朱杨柱正执行我国首次一年期在轨驻留试验</a></h2>
-        <p class="item-summary">IT之家 12 月 25 日消息，据央视新闻报道，今天，航天员汤洪波、武毅进驻中国空间站已满 30 天，航天员朱杨柱正在执行我国首次 一年期在轨驻留试验 ，目前空间站各项工作进展顺利，多项科学实验和试验正高效推进。 IT之家从报道获悉，神舟二十四号任务期间计划开展 90 项实验和试验，其中首次在中国空间站开展的蓝藻、藜麦等 4 项中巴合作科学实验进展顺利，首批样品已随神舟二十三号飞船返回地球。 报道提到，入驻以来，航天员完成了首次医疗救护在轨训练和全系统压力应急演练，提升应急处置与天地协同能力；在空间微重力物理科学领域，空间材料科学、微重力流体与热物理微重力燃烧科学等实验项目按计划稳步推进。 截至今天，航天员朱杨柱连续驻留时间已达 215 天，打破了此前由神舟二十一号乘组保持的中国航天员连续 210 天在轨时长纪录，这也是空间科学研究取得的又一进步。 延伸阅读 据中国载人航天工程办公室介绍，朱杨柱是神舟二十三号载人飞行任务指令长，于 2026 年 5 月 24 日随神舟二十三号飞船进驻中国空间站。他是国防科技大学培养的首位博士航天员，也是中国首位非飞行员出身的职业航天员，此前曾作为航天飞行工程师执行神舟十六号任务，是中国首位出舱活动的航天飞行工程师。 2026 年 11 月 30 日，在轨驻留 189 天的神舟二十三号航天员张志远、黎家盈返回东风着陆场，朱杨柱继续留轨并加入神舟二十…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../source/it-69818635/p2/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../source/it-69818635/" aria-label="第 1 页">1</a><a class="pg-num" href="../../../source/it-69818635/p2/" aria-label="第 2 页">2</a><span class="pg-num cur" aria-current="page">3</span><a class="pg-num" href="../../../source/it-69818635/p4/" aria-label="第 4 页">4</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../source/it-69818635/p8/" aria-label="第 8 页">8</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../source/it-69818635/" aria-label="第 1 页">1</a><a class="pg-num" href="../../../source/it-69818635/p2/" aria-label="第 2 页">2</a><span class="pg-num cur" aria-current="page">3</span><a class="pg-num" href="../../../source/it-69818635/p4/" aria-label="第 4 页">4</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../source/it-69818635/p9/" aria-label="第 9 页">9</a></span>
         <a class="pg-btn" href="../../../source/it-69818635/p4/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="8" data-url-first="../../../source/it-69818635/" data-url-pattern="../../../source/it-69818635/p{n}/">
+      <form class="pager-jump" data-total="9" data-url-first="../../../source/it-69818635/" data-url-pattern="../../../source/it-69818635/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="8" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 8 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="9" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 9 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

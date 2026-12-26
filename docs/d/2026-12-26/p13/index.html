@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 13 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 13 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,14 +218,14 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="http://www.geekpark.net/news/375912" data-title="29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道" data-source="极客公园" data-category="国内科技" data-summary="OpenAI 明年算力支出预计至少 900 亿美元，资金压力或迫使其加快 IPO 进程 12 月 24 日，据外媒报道，OpenAI 预计 2027 年算力支出将至少达到 900 亿美元，2028 年进一步升至 1200 亿至 1600 亿美元，截至 2030 年的计划算力总支出达 7500 亿美元。受收入增长放缓及巨额资金需求影响，公司或被迫加快 IPO 进程。 OpenAI 预计 2026 年及 2027 年营收分别为 350 亿美元和 1050 亿美元，同期现金消耗预计分别达 450 亿美元和 400 亿美元。其首席财务官 Sarah Friar 此前透露，公司目前持有约 1300 亿美元现金。 此外，OpenAI 最新一轮融资目标已由此前以 1.4 万亿美元估值融资 300 亿美元，下调至以 1.25 万亿美元估值融资 200 亿美元。公司已于今年 6 月向美国 SEC 秘密提交 S-1 注册声明草案，或于 2027 年上半年上市。（来源：Odaliy） OpenAI 展示 GPT-Ada 动画创作能力，可像修改代码一样反复调整画面 12 月 23 日，OpenAI 公布了一段 GPT-Ada 的动画创作演示。GPT-Ada 可以通过编写代码、调用专业 3D 工具，分别创建角色、环境、材质、灯光及摄影机运动等元素，再组合成完整的动画场景。 创作者可以通过对话单独修改其中某个…" data-published="1798157029" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.cnblogs.com/rrooyy/p/24080464" data-title="表间联动之二：依存联动模型 - 良村" data-source="博客园" data-category="开发者" data-summary="依存联动模型让目标记录随来源数据“同生共死”：来源满足条件则生成并刷新目标，不满足或删除则撤销；靠目标线索、补充线索定位，装填字段保持内容一致，并以唯一约束、加锁、幂等重放和批量补齐清理保障并发与存量数据一致。" data-published="1798211580" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">极客公园</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-25T08:03:49+08:00">12-25 08:03</time>
+          <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-25T23:13:00+08:00">12-25 23:13</time>
         </div>
-        <h2 class="item-title"><a href="http://www.geekpark.net/news/375912" target="_blank" rel="noopener noreferrer nofollow">29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道</a></h2>
-        <p class="item-summary">OpenAI 明年算力支出预计至少 900 亿美元，资金压力或迫使其加快 IPO 进程 12 月 24 日，据外媒报道，OpenAI 预计 2027 年算力支出将至少达到 900 亿美元，2028 年进一步升至 1200 亿至 1600 亿美元，截至 2030 年的计划算力总支出达 7500 亿美元。受收入增长放缓及巨额资金需求影响，公司或被迫加快 IPO 进程。 OpenAI 预计 2026 年及 2027 年营收分别为 350 亿美元和 1050 亿美元，同期现金消耗预计分别达 450 亿美元和 400 亿美元。其首席财务官 Sarah Friar 此前透露，公司目前持有约 1300 亿美元现金。 此外，OpenAI 最新一轮融资目标已由此前以 1.4 万亿美元估值融资 300 亿美元，下调至以 1.25 万亿美元估值融资 200 亿美元。公司已于今年 6 月向美国 SEC 秘密提交 S-1 注册声明草案，或于 2027 年上半年上市。（来源：Odaliy） OpenAI 展示 GPT-Ada 动画创作能力，可像修改代码一样反复调整画面 12 月 23 日，OpenAI 公布了一段 GPT-Ada 的动画创作演示。GPT-Ada 可以通过编写代码、调用专业 3D 工具，分别创建角色、环境、材质、灯光及摄影机运动等元素，再组合成完整的动画场景。 创作者可以通过对话单独修改其中某个…</p>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/rrooyy/p/24080464" target="_blank" rel="noopener noreferrer nofollow">表间联动之二：依存联动模型 - 良村</a></h2>
+        <p class="item-summary">依存联动模型让目标记录随来源数据“同生共死”：来源满足条件则生成并刷新目标，不满足或删除则撤销；靠目标线索、补充线索定位，装填字段保持内容一致，并以唯一约束、加锁、幂等重放和批量补齐清理保障并发与存量数据一致。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -213,14 +233,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tonybai.com/2026/12/25/the-gpl-46-modern-go-changes/" data-title="46 项变化！给 Go 语言圣经补上十年进化史" data-source="tonybai" data-category="资讯" data-summary="一本经典的 Go 语言教材，如何跟上十余年的语言演进？开源项目 the-gpl 给出了一个有趣的答案：按照原书章节，整理 Go 1.5 之后的 46 项重要变化，并通过可执行示例和 AI 助教构建现代 Go 学习入口。本文完整盘点这 46 项变化，带你重新认识现代 Go。" data-published="1798149600" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/757.htm" data-title="消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 作为对比， iQOO 16 手机于今年 9 月发布，零售价 5999 元起， 首批搭载第六代骁龙 8 超级至尊版 、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。 ▲ iQOO 16 关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。" data-published="1798211410" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">tonybai</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-25T06:00:00+08:00">12-25 06:00</time>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:10:10+08:00">12-25 23:10</time>
         </div>
-        <h2 class="item-title"><a href="https://tonybai.com/2026/12/25/the-gpl-46-modern-go-changes/" target="_blank" rel="noopener noreferrer nofollow">46 项变化！给 Go 语言圣经补上十年进化史</a></h2>
-        <p class="item-summary">一本经典的 Go 语言教材，如何跟上十余年的语言演进？开源项目 the-gpl 给出了一个有趣的答案：按照原书章节，整理 Go 1.5 之后的 46 项重要变化，并通过可执行示例和 AI 助教构建现代 Go 学习入口。本文完整盘点这 46 项变化，带你重新认识现代 Go。</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/757.htm" target="_blank" rel="noopener noreferrer nofollow">消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。 作为对比， iQOO 16 手机于今年 9 月发布，零售价 5999 元起， 首批搭载第六代骁龙 8 超级至尊版 、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。 ▲ iQOO 16 关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -228,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://rustcc.cn/article?id=a3aaa10b-a694-4253-94fa-f3fddb118f38" data-title="【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退" data-source="Rustcc" data-category="开发者" data-summary="【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget 是一组用 Rust 编写的库，用来处理复杂的闭式隐式曲面。它的主要目标是把一大段数学表达式快速、高效地求值：表达式常常包含成千上万次算术运算，变量通常是空间中的 X、Y、Z，也可以表示文字之类的形状。作者最近调整了推荐的表达式构建方式，GPU 字节码解释器的渲染性能因此回退了 37%。根因是多个子系统相互作用，文章从并集表达式树如何排布讲起。 模型常常由许多实体经并集合并而成。以 Prospero Challenge 为例，最终形状就是所有字母的并集；在 Fidget 采用的数学范式里，并集实现为 min。Fidget 不支持多元运算，要对多个表达式取 min，只能写成许多二元 min。这些子句可以排成平衡二叉树，也可以排成左偏或右偏的树。 Fidget 把树降低为指令带（instruction tape），更一般的输入是有向无环图。指令带相当于一个极简虚拟机的字节码，降低时有两种形式：SSA 带使用全局唯一的变量，寄存器分配后的带则复用一组可变寄存器。求值器在单次求值中不会短路，每个节点都会执行，因此平衡二叉树并不合适，同时存活的寄存器最多约为 O(log2(N))，寄存器压力较高。左偏和右偏的树降低之后都…" data-published="1798140775" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86258" data-title="肯德基日本 1700 万 App 会员信息泄漏" data-source="Solidot" data-category="国内科技" data-summary="肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。" data-published="1798211384" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">Rustcc</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-25T03:32:55+08:00">12-25 03:32</time>
+          <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:09:44+08:00">12-25 23:09</time>
         </div>
-        <h2 class="item-title"><a href="https://rustcc.cn/article?id=a3aaa10b-a694-4253-94fa-f3fddb118f38" target="_blank" rel="noopener noreferrer nofollow">【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退</a></h2>
-        <p class="item-summary">【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget 是一组用 Rust 编写的库，用来处理复杂的闭式隐式曲面。它的主要目标是把一大段数学表达式快速、高效地求值：表达式常常包含成千上万次算术运算，变量通常是空间中的 X、Y、Z，也可以表示文字之类的形状。作者最近调整了推荐的表达式构建方式，GPU 字节码解释器的渲染性能因此回退了 37%。根因是多个子系统相互作用，文章从并集表达式树如何排布讲起。 模型常常由许多实体经并集合并而成。以 Prospero Challenge 为例，最终形状就是所有字母的并集；在 Fidget 采用的数学范式里，并集实现为 min。Fidget 不支持多元运算，要对多个表达式取 min，只能写成许多二元 min。这些子句可以排成平衡二叉树，也可以排成左偏或右偏的树。 Fidget 把树降低为指令带（instruction tape），更一般的输入是有向无环图。指令带相当于一个极简虚拟机的字节码，降低时有两种形式：SSA 带使用全局唯一的变量，寄存器分配后的带则复用一组可变寄存器。求值器在单次求值中不会短路，每个节点都会执行，因此平衡二叉树并不合适，同时存活的寄存器最多约为 O(log2(N))，寄存器压力较高。左偏和右偏的树降低之后都…</p>
+        <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86258" target="_blank" rel="noopener noreferrer nofollow">肯德基日本 1700 万 App 会员信息泄漏</a></h2>
+        <p class="item-summary">肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -243,14 +263,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.iplaysoft.com/p/fences7" data-title="Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱" data-source="异次元软件" data-category="软件工具" data-summary="Windows 桌面时间用久了，各种文件、图片、应用的快捷方式等图标越堆越多，下载的文件随手一放，临时资料也不敢乱删，导致电脑桌面很容易变成“灾难现场”。 每次想找个东西，都得在一堆图标里翻半天。难道只能隔三差五手动整理，才能让桌面长期保持整洁吗？来试试 Fences 7 吧！这是一款专门…… 「 前往查看原文.... 」 异次元首页 | 微信公众号 | 关注微博 | 软件精选 | 软件激活码折扣" data-published="1798124658" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/756.htm" data-title="全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了自主可控的技术路线和产品方案 ，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。 IT之家注：旋转导向钻井系统被誉为石油工程技术“ 皇冠上的明珠 ”，此前长期由少数几家国外油服公司主导。通俗地讲， 它相当于给钻头装上了“方向盘”和“眼睛” 。 也可以形象地把它 比作“贪吃蛇” ，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强，对大幅提升钻井效率，提高油气层“命中率”和油气田开发效益具有决定性意义。 这一系统此前长期由少数几家国外油服公司主导。中国石化经纬公司加大力度，提速技术攻关，成功研发了我国具有自主知识产权的全旋转近钻头导向系统， 仅用两年时间实现首套样机成功入井实钻 。 据介绍，和国际现役最为先进的全旋转近钻头地质导向钻井系统相比，它跳出了国外既有技术路线， 全球首创 了“稳定 + 捷联”复合式测控平台， “蛇头”响应时间由秒级缩至毫秒级、测量精度提高一倍 ，看得更清、反应更快；新系…" data-published="1798211319" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">异次元软件</span><span class="chip chip-cat">软件工具</span>
-          <time class="item-time" datetime="2026-12-24T23:04:18+08:00">12-24 23:04</time>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T23:08:39+08:00">12-25 23:08</time>
         </div>
-        <h2 class="item-title"><a href="https://www.iplaysoft.com/p/fences7" target="_blank" rel="noopener noreferrer nofollow">Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱</a></h2>
-        <p class="item-summary">Windows 桌面时间用久了，各种文件、图片、应用的快捷方式等图标越堆越多，下载的文件随手一放，临时资料也不敢乱删，导致电脑桌面很容易变成“灾难现场”。 每次想找个东西，都得在一堆图标里翻半天。难道只能隔三差五手动整理，才能让桌面长期保持整洁吗？来试试 Fences 7 吧！这是一款专门…… 「 前往查看原文.... 」 异次元首页 | 微信公众号 | 关注微博 | 软件精选 | 软件激活码折扣</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/756.htm" target="_blank" rel="noopener noreferrer nofollow">全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了自主可控的技术路线和产品方案 ，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。 IT之家注：旋转导向钻井系统被誉为石油工程技术“ 皇冠上的明珠 ”，此前长期由少数几家国外油服公司主导。通俗地讲， 它相当于给钻头装上了“方向盘”和“眼睛” 。 也可以形象地把它 比作“贪吃蛇” ，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强，对大幅提升钻井效率，提高油气层“命中率”和油气田开发效益具有决定性意义。 这一系统此前长期由少数几家国外油服公司主导。中国石化经纬公司加大力度，提速技术攻关，成功研发了我国具有自主知识产权的全旋转近钻头导向系统， 仅用两年时间实现首套样机成功入井实钻 。 据介绍，和国际现役最为先进的全旋转近钻头地质导向钻井系统相比，它跳出了国外既有技术路线， 全球首创 了“稳定 + 捷联”复合式测控平台， “蛇头”响应时间由秒级缩至毫秒级、测量精度提高一倍 ，看得更清、反应更快；新系…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -258,14 +278,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://rustcc.cn/article?id=52eb1f21-6da5-4473-a0d3-d740e3d767d6" data-title="分享我开发的一个港股打新工具 hkipo.io，查新股日历、孖展和配售结果" data-source="Rustcc" data-category="开发者" data-summary="我做了一个港股新股数据网站 hkipo.io ，把从招股、申购到上市的常用数据整理到一起，方便日常查看。 新股日历 ：查看招股截止、中签公布、暗盘和上市日期。 孖展数据与中签预测 ：查看各家券商的融资认购情况，按预算估算不同申购档位的获配手数。 配售结果 ：查询一手中签率、公开认购倍数，以及甲组和乙组各档位的实际获配情况。 暗盘与上市表现 ：对比辉立、富途的暗盘走势和上市首日表现，也可以用历史数据回测不同申购和卖出方案。 如果你平时关注港股新股，欢迎试用。有哪些数据你经常要到几个地方才能查全，也欢迎留言告诉我。" data-published="1798123776" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.solidot.org/story?sid=86257" data-title="Solaris 11.4 将成为甲骨文唯一支持的版本" data-source="Solidot" data-category="国内科技" data-summary="甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 年的支持。从下个月开始，甲骨文将只维护 Solaris 11.4。" data-published="1798210756" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">Rustcc</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T22:49:36+08:00">12-24 22:49</time>
+          <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T22:59:16+08:00">12-25 22:59</time>
         </div>
-        <h2 class="item-title"><a href="https://rustcc.cn/article?id=52eb1f21-6da5-4473-a0d3-d740e3d767d6" target="_blank" rel="noopener noreferrer nofollow">分享我开发的一个港股打新工具 hkipo.io，查新股日历、孖展和配售结果</a></h2>
-        <p class="item-summary">我做了一个港股新股数据网站 hkipo.io ，把从招股、申购到上市的常用数据整理到一起，方便日常查看。 新股日历 ：查看招股截止、中签公布、暗盘和上市日期。 孖展数据与中签预测 ：查看各家券商的融资认购情况，按预算估算不同申购档位的获配手数。 配售结果 ：查询一手中签率、公开认购倍数，以及甲组和乙组各档位的实际获配情况。 暗盘与上市表现 ：对比辉立、富途的暗盘走势和上市首日表现，也可以用历史数据回测不同申购和卖出方案。 如果你平时关注港股新股，欢迎试用。有哪些数据你经常要到几个地方才能查全，也欢迎留言告诉我。</p>
+        <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86257" target="_blank" rel="noopener noreferrer nofollow">Solaris 11.4 将成为甲骨文唯一支持的版本</a></h2>
+        <p class="item-summary">甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果升级到 11.4，则将能继续获得 10 年的支持。从下个月开始，甲骨文将只维护 Solaris 11.4。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -273,14 +293,44 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://zhidx.com/p/623606.html" data-title="别“大睡”了！模型首发还打骨折，是时候在RunningHub“狂蹬”了" data-source="智东西" data-category="AI 前沿" data-summary="智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月24日报道，最近一个月， 国产视频大模型打得格外热闹 。Seedance 2.6、Kling 4.5 Preview、HappyWan、Vidu S3、PixVerse V7、MAGI-2等 新模型密集登场 。 今天，海马云旗下一站式全能内容创作平台RunningHub开启年终大促，把这批热门视频模型打到了 全网地板价 ：每秒视频低至5分钱，用Seedance 2.5 Flash生成一条45秒视频只要2.25元，可灵Kling 4.5更是比同行便宜超七成。 不光价格低，RunningHub上的 模型数量也足够多 。目前，RunningHub已接入 全球170余款主流模型 ，几乎囊括了国内外所有多模态模型的 首发 ，近期集中亮相的热门模型都能第一时间上手体验。 这刚好解开了不少创作者眼下的纠结。近期模型迭代快，很多人刚充完一家的会员，转头另一家又推出了更强的模型，想追新却不敢轻易买同一个平台的长期会员。而RunningHub既有模型全、上新快的优势，价格还足够低，适合创作者作为主力平台长期使用。 这轮大促到底能帮创作者省下多少成本？RunningHub背后又靠什么同时撑起新模型首发与全网底价？不妨先从这笔生成成本账算起。 一、年终大促打到全网地板价，2块钱就能生成45秒视频 此次年终大促中，RunningHub直接从会员时长与免…" data-published="1798120027" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/755.htm" data-title="三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌 。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘 1TB 2TB 4TB 8TB 9100 PRO 1499 元 2999 元 5999 元 14999 元 存储卡 128GB 256GB 512GB 1TB T7 microSD 299 元 439 元 849 元 1699 元 T9 microSD 329 元 539 元 1049 元 \ P9 microSD Express \ \ 1079 元 \" data-published="1798210483" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T22:54:43+08:00">12-25 22:54</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/755.htm" target="_blank" rel="noopener noreferrer nofollow">三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，继本周早些时候的《暗喻幻想：ReFantazio》合作后，三星电子今日宣布与另一款游戏展开联动，推出 《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒 。 本次联名围绕 9100 PRO 固态硬盘和多款存储卡展开， 礼盒附赠 8 款明信片、6 款书签、1 组贴纸、1 个杯垫、1 个行李牌 。 联名版存储设备定价与非联名版保持一致，具体如下： 固态硬盘 1TB 2TB 4TB 8TB 9100 PRO 1499 元 2999 元 5999 元 14999 元 存储卡 128GB 256GB 512GB 1TB T7 microSD 299 元 439 元 849 元 1699 元 T9 microSD 329 元 539 元 1049 元 \ P9 microSD Express \ \ 1079 元 \</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.cnblogs.com/SRE-0316-lph/p/24080384" data-title="202612_DAY25_01_测试运算符 - lph_SRE进阶" data-source="博客园" data-category="开发者" data-summary="文件测试 test -d /etc ; echo $? 0 [ -d /etc/passwd ];echo $? 0 [ -s /etc/passwd ];echo $? 0 [ -s a.txt ];echo $? 1 [ -f a.txt ];echo $? 0 [ -w a.txt ];ech" data-published="1798209600" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-25T22:40:00+08:00">12-25 22:40</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/SRE-0316-lph/p/24080384" target="_blank" rel="noopener noreferrer nofollow">202612_DAY25_01_测试运算符 - lph_SRE进阶</a></h2>
+        <p class="item-summary">文件测试 test -d /etc ; echo $? 0 [ -d /etc/passwd ];echo $? 0 [ -s /etc/passwd ];echo $? 0 [ -s a.txt ];echo $? 1 [ -f a.txt ];echo $? 0 [ -w a.txt ];ech</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://zhidx.com/p/623916.html" data-title="公开课：SAP商业AI和Physical AI解决方案创新与实践" data-source="智东西" data-category="AI 前沿" data-summary="智猩猩出品 策划：家祥 当AI从试点演示走向生产环境，企业的关注点也随之转向AI能否在核心业务流程中稳定运行，并产生可衡量的价值。 在实际场景中，企业的业务语义、主数据、权限与合规要求往往分散在多个系统中，而AI的输出必须与流程规则、人工决策及审计治理形成闭环。这意味着企业需要的不只是模型或工具，而是覆盖数据、开发、编排、治理与执行反馈的综合能力，使AI能够在安全可控的前提下融入企业运营逻辑，并支撑AI应用的规模化落地。 围绕“自主运营企业”这一愿景，SAP以商业AI平台为底座，将业务技术云平台、业务数据云与商业AI能力统一起来，打造了一套覆盖开发、运行与治理的完整体系。AI Core作为平台关键组件，承担着企业级模型的运行、编排与全生命周期管理，使客户能够在同一平台上快速构建和部署AI应用。目前，AI Core已在中国市场上线，并将阿里千问作为中国市场的首个大模型合作伙伴，企业可在本地化、安全合规的环境中，在不同业务场景中快速落地AI应用。同时，通过与自主型管理套件的配合，智能体被嵌入到企业的业务流程、数据和治理环节，使输出更加可控、可审计，并符合合规要求，进而推动AI实现从能力接入到规模化业务价值的跨越。 SAP Physical AI则更进一步，将上述链路延伸至物理世界。智能体将业务系统的指令拆解为机器人任务，执行结果再回传到SAP系统，从而在资产巡检、生产执行、仓储履约及受…" data-published="1798200119" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">智东西</span><span class="chip chip-cat">AI 前沿</span>
-          <time class="item-time" datetime="2026-12-24T21:47:07+08:00">12-24 21:47</time>
+          <time class="item-time" datetime="2026-12-25T20:01:59+08:00">12-25 20:01</time>
         </div>
-        <h2 class="item-title"><a href="https://zhidx.com/p/623606.html" target="_blank" rel="noopener noreferrer nofollow">别“大睡”了！模型首发还打骨折，是时候在RunningHub“狂蹬”了</a></h2>
-        <p class="item-summary">智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月24日报道，最近一个月， 国产视频大模型打得格外热闹 。Seedance 2.6、Kling 4.5 Preview、HappyWan、Vidu S3、PixVerse V7、MAGI-2等 新模型密集登场 。 今天，海马云旗下一站式全能内容创作平台RunningHub开启年终大促，把这批热门视频模型打到了 全网地板价 ：每秒视频低至5分钱，用Seedance 2.5 Flash生成一条45秒视频只要2.25元，可灵Kling 4.5更是比同行便宜超七成。 不光价格低，RunningHub上的 模型数量也足够多 。目前，RunningHub已接入 全球170余款主流模型 ，几乎囊括了国内外所有多模态模型的 首发 ，近期集中亮相的热门模型都能第一时间上手体验。 这刚好解开了不少创作者眼下的纠结。近期模型迭代快，很多人刚充完一家的会员，转头另一家又推出了更强的模型，想追新却不敢轻易买同一个平台的长期会员。而RunningHub既有模型全、上新快的优势，价格还足够低，适合创作者作为主力平台长期使用。 这轮大促到底能帮创作者省下多少成本？RunningHub背后又靠什么同时撑起新模型首发与全网底价？不妨先从这笔生成成本账算起。 一、年终大促打到全网地板价，2块钱就能生成45秒视频 此次年终大促中，RunningHub直接从会员时长与免…</p>
+        <h2 class="item-title"><a href="https://zhidx.com/p/623916.html" target="_blank" rel="noopener noreferrer nofollow">公开课：SAP商业AI和Physical AI解决方案创新与实践</a></h2>
+        <p class="item-summary">智猩猩出品 策划：家祥 当AI从试点演示走向生产环境，企业的关注点也随之转向AI能否在核心业务流程中稳定运行，并产生可衡量的价值。 在实际场景中，企业的业务语义、主数据、权限与合规要求往往分散在多个系统中，而AI的输出必须与流程规则、人工决策及审计治理形成闭环。这意味着企业需要的不只是模型或工具，而是覆盖数据、开发、编排、治理与执行反馈的综合能力，使AI能够在安全可控的前提下融入企业运营逻辑，并支撑AI应用的规模化落地。 围绕“自主运营企业”这一愿景，SAP以商业AI平台为底座，将业务技术云平台、业务数据云与商业AI能力统一起来，打造了一套覆盖开发、运行与治理的完整体系。AI Core作为平台关键组件，承担着企业级模型的运行、编排与全生命周期管理，使客户能够在同一平台上快速构建和部署AI应用。目前，AI Core已在中国市场上线，并将阿里千问作为中国市场的首个大模型合作伙伴，企业可在本地化、安全合规的环境中，在不同业务场景中快速落地AI应用。同时，通过与自主型管理套件的配合，智能体被嵌入到企业的业务流程、数据和治理环节，使输出更加可控、可审计，并符合合规要求，进而推动AI实现从能力接入到规模化业务价值的跨越。 SAP Physical AI则更进一步，将上述链路延伸至物理世界。智能体将业务系统的指令拆解为机器人任务，执行结果再回传到SAP系统，从而在资产巡检、生产执行、仓储履约及受…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -288,14 +338,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="http://www.geekpark.net/news/375911" data-title="有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程" data-source="极客公园" data-category="国内科技" data-summary="年底，有赞创始人兼 CEO 白鸦深度复盘了有赞的 AI 进化历程：从 AI 工具到 AI 员工，再到把公司改造成「智能组织」。我们也在这里看到不少品牌经营的真实卡点：品牌如何让 AI 替自己说话，AI 又如何在具体岗位上真正独立工作等。相信这份一手复盘，对正在推进 AI 转型的企业很有借鉴意义。以下为全文摘录。 我们 2022 年开始研究，2023 年开始做 AI 相关产品。中间做了很多次尝试，从助手（copilot）开始，到 AIGC、insight、到 Agent。 既看到了 AI 可以帮助我们解决很多业务问题： 比如，过去我们产品很大的障碍是商家用不好。因为 软件服务的客户越多就越通用，越通用就越复杂，越复杂就越需要学习，使用门槛也就越高 。卖出去后商家用不好，就不会来续费。 再比如，很多商家最后没有买我们的产品，是因为他们没有找到很厉害的人。而当我们看到 AI 时，首先看到的就是它不需要很厉害的人，就可以帮助商家把我们的产品用得更好。 后来，做着做着你会发现是不得不做。 因为软件只能提供一个过程工具，还需要人去操作，而 AI 可以直接交付结果。我们的 商家把 AI 的预算越来越多，但软件的预算越来越少 。 我们 一开始是拥抱 AI，觉得它能把软件变得更好；后来是不得不把 AI 做好，因为它在革软件的命 。 到现在我们开始发现，AI 不只是可以把软件变得更好，也不只是在革软件…" data-published="1798114447" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/" data-title="苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了" data-source="张鑫旭" data-category="开发者" data-summary="移动端开发，有个最烦人千古难题，就是iOS端，尤其fixed吸底定位的输入框，在软键盘呼起的时候，fixed定位会失效，导致布局怪怪的，现在终于有了终极解决方案，iOS和Android最新版本浏览器都已经支持了。" data-published="1798196095" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">极客公园</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-24T20:14:07+08:00">12-24 20:14</time>
+          <span class="chip">张鑫旭</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-25T18:54:55+08:00">12-25 18:54</time>
         </div>
-        <h2 class="item-title"><a href="http://www.geekpark.net/news/375911" target="_blank" rel="noopener noreferrer nofollow">有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程</a></h2>
-        <p class="item-summary">年底，有赞创始人兼 CEO 白鸦深度复盘了有赞的 AI 进化历程：从 AI 工具到 AI 员工，再到把公司改造成「智能组织」。我们也在这里看到不少品牌经营的真实卡点：品牌如何让 AI 替自己说话，AI 又如何在具体岗位上真正独立工作等。相信这份一手复盘，对正在推进 AI 转型的企业很有借鉴意义。以下为全文摘录。 我们 2022 年开始研究，2023 年开始做 AI 相关产品。中间做了很多次尝试，从助手（copilot）开始，到 AIGC、insight、到 Agent。 既看到了 AI 可以帮助我们解决很多业务问题： 比如，过去我们产品很大的障碍是商家用不好。因为 软件服务的客户越多就越通用，越通用就越复杂，越复杂就越需要学习，使用门槛也就越高 。卖出去后商家用不好，就不会来续费。 再比如，很多商家最后没有买我们的产品，是因为他们没有找到很厉害的人。而当我们看到 AI 时，首先看到的就是它不需要很厉害的人，就可以帮助商家把我们的产品用得更好。 后来，做着做着你会发现是不得不做。 因为软件只能提供一个过程工具，还需要人去操作，而 AI 可以直接交付结果。我们的 商家把 AI 的预算越来越多，但软件的预算越来越少 。 我们 一开始是拥抱 AI，觉得它能把软件变得更好；后来是不得不把 AI 做好，因为它在革软件的命 。 到现在我们开始发现，AI 不只是可以把软件变得更好，也不只是在革软件…</p>
+        <h2 class="item-title"><a href="https://www.zhangxinxu.com/wordpress/2026/12/interactive-widget-keyboard-inset-height/" target="_blank" rel="noopener noreferrer nofollow">苍天有眼，困扰了十几年的iOS键盘fixed定位问题终于有解了</a></h2>
+        <p class="item-summary">移动端开发，有个最烦人千古难题，就是iOS端，尤其fixed吸底定位的输入框，在软键盘呼起的时候，fixed定位会失效，导致布局怪怪的，现在终于有了终极解决方案，iOS和Android最新版本浏览器都已经支持了。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -303,44 +353,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://rustcc.cn/article?id=0f9ee423-3bca-4871-a6f0-3196807600d4" data-title="StateVec v1.0.0RC.2 发布 —— 基于 Rust 的高性能确定性事务处理引擎" data-source="Rustcc" data-category="开发者" data-summary="大家好，分享一下我最近一直在做的一个项目 StateVec，目前已经发布 RC.2 版本。 过去多年一直从事金融后台系统的研发，包括账户、交易、风控、支付和账务系统。在实际开发过程中，我发现很多业务系统在对性能、一致性和可靠性提出较高要求之后，基础设施相关的复杂度往往会远远超过业务逻辑本身。 于是开始思考，能否通过改变编程模型，将更多的复杂度下沉到运行时，让业务开发者专注于业务逻辑本身？ StateVec 就是基于这个想法开发的，底层使用 Rust 实现。 核心设计 Deterministic Execution：基于确定性状态机的事务执行模型。 Single-threaded Execution：单线程执行业务逻辑，简化并发控制。 In-memory State：以内存作为主要的业务状态存储。 Raft Replication：基于 Raft 的多副本复制与高可用。 Verified Execution：在集群中对多副本的执行结果进行一致性校验。 Snapshot &amp; Replay：支持快照、事务日志及确定性重放。 Read-only Projector：将查询、数据投影与核心事务处理解耦。 性能表现 目前在内部特定测试场景下： 单机银行转账模型约 150 万 TPS。 三节点 Raft 集群可稳定运行在 50 万 TPS 以上。 具体性能取决于业务逻辑、硬件配置及持久化策略。…" data-published="1798109983" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://zhidx.com/p/623948.html" data-title="面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活" data-source="智东西" data-category="AI 前沿" data-summary="智东西 作者 | 江宇 编辑｜漠影 一款大模型发布十个月后，还能有多大的影响力？ 今年9月，蚂蚁推出实时交互模型Realtime-Venus-Omni，腾讯混元团队发布全模态交互智能体Gander。两个月后，上海人工智能实验室又推出了Sage-Interaction。 三支团队，三款模型，指向了同一个起点——今年2月，面壁智能开源的 MiniCPM-o 4.5 。 在大模型迭代周期不断缩短的今天，这款问世近一年的国产“小钢炮”，仍在生长出新的技术分支。 而在12月23日，它的下一代来了。 在面壁智能与OpenBMB联合举办的TECHDAY 2026技术开放日上， 全球首个原生全双工全模态智能体的模型MiniCPM-o 5.5亮相。 这一次，面壁智能想把SkyDive和GPT-Live-1.2的范式，全都装进一个35B的模型。 而这款350亿参数的模型，已经在一台iPad上跑通了本地全双工全模态实时交互。 在全双工视听评测Omni-StreamingEval和全双工语音评测FDB v1.5中，MiniCPM-o 5.5分别以75.1分、88.3分 刷新开源SOTA ，领先字节豆包Doubao-Seed-Realtime-1.0与OpenAI GPT-Live-1。 与此同时，在新增音频与全模态能力后，MiniCPM-o 5.5的图文理解与语言推理能力较同尺寸的MiniCPM-V 4.…" data-published="1798195686" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">Rustcc</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T18:59:43+08:00">12-24 18:59</time>
+          <span class="chip">智东西</span><span class="chip chip-cat">AI 前沿</span>
+          <time class="item-time" datetime="2026-12-25T18:48:06+08:00">12-25 18:48</time>
         </div>
-        <h2 class="item-title"><a href="https://rustcc.cn/article?id=0f9ee423-3bca-4871-a6f0-3196807600d4" target="_blank" rel="noopener noreferrer nofollow">StateVec v1.0.0RC.2 发布 —— 基于 Rust 的高性能确定性事务处理引擎</a></h2>
-        <p class="item-summary">大家好，分享一下我最近一直在做的一个项目 StateVec，目前已经发布 RC.2 版本。 过去多年一直从事金融后台系统的研发，包括账户、交易、风控、支付和账务系统。在实际开发过程中，我发现很多业务系统在对性能、一致性和可靠性提出较高要求之后，基础设施相关的复杂度往往会远远超过业务逻辑本身。 于是开始思考，能否通过改变编程模型，将更多的复杂度下沉到运行时，让业务开发者专注于业务逻辑本身？ StateVec 就是基于这个想法开发的，底层使用 Rust 实现。 核心设计 Deterministic Execution：基于确定性状态机的事务执行模型。 Single-threaded Execution：单线程执行业务逻辑，简化并发控制。 In-memory State：以内存作为主要的业务状态存储。 Raft Replication：基于 Raft 的多副本复制与高可用。 Verified Execution：在集群中对多副本的执行结果进行一致性校验。 Snapshot &amp; Replay：支持快照、事务日志及确定性重放。 Read-only Projector：将查询、数据投影与核心事务处理解耦。 性能表现 目前在内部特定测试场景下： 单机银行转账模型约 150 万 TPS。 三节点 Raft 集群可稳定运行在 50 万 TPS 以上。 具体性能取决于业务逻辑、硬件配置及持久化策略。…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.cyzone.cn/article/858381.html" data-title="百度、光环新网等入股芯展速" data-source="创业邦" data-category="商业科技" data-summary="天眼查App显示，近日，深圳芯展速科技发展有限公司发生工商变更，新增百度在线网络技术（北京）有限公司、北京光环新网科技股份有限公司等为股东，同时，注册资本由约1051.2万人民币增至约1108.6万人民币。 该公司成立于2025年6月，法定代表人为孙丹，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等，现由Power Flash (Samoa) Limited、北京芯创启科技中心（有限合伙）及上述新增股东等共同持股。" data-published="1798098925" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">创业邦</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-24T15:55:25+08:00">12-24 15:55</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.cyzone.cn/article/858381.html" target="_blank" rel="noopener noreferrer nofollow">百度、光环新网等入股芯展速</a></h2>
-        <p class="item-summary">天眼查App显示，近日，深圳芯展速科技发展有限公司发生工商变更，新增百度在线网络技术（北京）有限公司、北京光环新网科技股份有限公司等为股东，同时，注册资本由约1051.2万人民币增至约1108.6万人民币。 该公司成立于2025年6月，法定代表人为孙丹，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等，现由Power Flash (Samoa) Limited、北京芯创启科技中心（有限合伙）及上述新增股东等共同持股。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/" data-title="在亚马逊云科技上训练与部署 Jev 式决策模型" data-source="AWS 中国博客" data-category="开发者" data-summary="决策模型读入一段状态和一道或多选择题（多选、是/否、打分），输出每个题目的答案及每个选项的校准概率。本文介绍如何在 Amazon SageMaker上通过LoRA微调开源大模型得到决策模型，以及如何用 SageMaker 实时端点或 AWS Trainium2（Amazon EC2 trn2.3xlarge + vLLM Neuron）部署它。我们基于Gemma-4-31B-it训练的决策模型在 OpenDecisions 上 Capability 为 88.9，在该排行榜上排名第二，仅比排名第一的 Jeff-1.1-Large（89.0）低0.1。此外，我们对模型在 H100、H200、RTX Pro 6000 和 Trainium2芯片上的推理速度和成本进行了对比：512 个 token 的输入下单次决策分别为 57、56、103 和 134 ms（两颗 Trainium2 为 82 ms）；按 EC2 价格折算，每百万次决策三种 GPU 按需为 $76–85，Trainium2 为 $63–80（Capacity Block），每次决策的成本Trainium2芯片与GPU相当。" data-published="1798096573" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">AWS 中国博客</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T15:16:13+08:00">12-24 15:16</time>
-        </div>
-        <h2 class="item-title"><a href="https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/" target="_blank" rel="noopener noreferrer nofollow">在亚马逊云科技上训练与部署 Jev 式决策模型</a></h2>
-        <p class="item-summary">决策模型读入一段状态和一道或多选择题（多选、是/否、打分），输出每个题目的答案及每个选项的校准概率。本文介绍如何在 Amazon SageMaker上通过LoRA微调开源大模型得到决策模型，以及如何用 SageMaker 实时端点或 AWS Trainium2（Amazon EC2 trn2.3xlarge + vLLM Neuron）部署它。我们基于Gemma-4-31B-it训练的决策模型在 OpenDecisions 上 Capability 为 88.9，在该排行榜上排名第二，仅比排名第一的 Jeff-1.1-Large（89.0）低0.1。此外，我们对模型在 H100、H200、RTX Pro 6000 和 Trainium2芯片上的推理速度和成本进行了对比：512 个 token 的输入下单次决策分别为 57、56、103 和 134 ms（两颗 Trainium2 为 82 ms）；按 EC2 价格折算，每百万次决策三种 GPU 按需为 $76–85，Trainium2 为 $63–80（Capacity Block），每次决策的成本Trainium2芯片与GPU相当。</p>
+        <h2 class="item-title"><a href="https://zhidx.com/p/623948.html" target="_blank" rel="noopener noreferrer nofollow">面壁智能再秀肌肉！原生全双工全模态智能体来了，边听边看边干活</a></h2>
+        <p class="item-summary">智东西 作者 | 江宇 编辑｜漠影 一款大模型发布十个月后，还能有多大的影响力？ 今年9月，蚂蚁推出实时交互模型Realtime-Venus-Omni，腾讯混元团队发布全模态交互智能体Gander。两个月后，上海人工智能实验室又推出了Sage-Interaction。 三支团队，三款模型，指向了同一个起点——今年2月，面壁智能开源的 MiniCPM-o 4.5 。 在大模型迭代周期不断缩短的今天，这款问世近一年的国产“小钢炮”，仍在生长出新的技术分支。 而在12月23日，它的下一代来了。 在面壁智能与OpenBMB联合举办的TECHDAY 2026技术开放日上， 全球首个原生全双工全模态智能体的模型MiniCPM-o 5.5亮相。 这一次，面壁智能想把SkyDive和GPT-Live-1.2的范式，全都装进一个35B的模型。 而这款350亿参数的模型，已经在一台iPad上跑通了本地全双工全模态实时交互。 在全双工视听评测Omni-StreamingEval和全双工语音评测FDB v1.5中，MiniCPM-o 5.5分别以75.1分、88.3分 刷新开源SOTA ，领先字节豆包Doubao-Seed-Realtime-1.0与OpenAI GPT-Live-1。 与此同时，在新增音频与全模态能力后，MiniCPM-o 5.5的图文理解与语言推理能力较同尺寸的MiniCPM-V 4.…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p12/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p12/" aria-label="第 12 页">12</a><span class="pg-num cur" aria-current="page">13</span><a class="pg-num" href="../../../d/2026-12-26/p14/" aria-label="第 14 页">14</a><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p12/" aria-label="第 12 页">12</a><span class="pg-num cur" aria-current="page">13</span><a class="pg-num" href="../../../d/2026-12-26/p14/" aria-label="第 14 页">14</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p14/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

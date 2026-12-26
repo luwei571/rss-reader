@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 8 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 8 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,14 +218,14 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://nicrosoft.net/blog/2355/" data-title="写在言泉输入法项目启动一周年 续" data-source="农码生涯" data-category="资讯" data-summary="上一篇《写在言泉输入法项目启动一周年》里，我写了这一年来 Vibe Coding 的感受，也谈了 AI 能力的 […]" data-published="1798221493" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://juejin.cn/post/7723117772742623272" data-title="轨迹动画跑十分钟就崩：点线面圆四类几何的四条不同路" data-source="掘金" data-category="开发者" data-summary="轨迹跑十分钟页面崩，几百个点就卡：把点线面圆的动画拆成几何、样式、逐要素三条路，讲清 setData 内存坑、虚线流动、状态调度与时间基准，附版本矩阵、浏览器差异、降级方案和一份可抄的完整调度器骨架。" data-published="1798252576" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">农码生涯</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-26T01:58:13+08:00">01:58</time>
+          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T10:36:16+08:00">10:36</time>
         </div>
-        <h2 class="item-title"><a href="https://nicrosoft.net/blog/2355/" target="_blank" rel="noopener noreferrer nofollow">写在言泉输入法项目启动一周年 续</a></h2>
-        <p class="item-summary">上一篇《写在言泉输入法项目启动一周年》里，我写了这一年来 Vibe Coding 的感受，也谈了 AI 能力的 […]</p>
+        <h2 class="item-title"><a href="https://juejin.cn/post/7723117772742623272" target="_blank" rel="noopener noreferrer nofollow">轨迹动画跑十分钟就崩：点线面圆四类几何的四条不同路</a></h2>
+        <p class="item-summary">轨迹跑十分钟页面崩，几百个点就卡：把点线面圆的动画拆成几何、样式、逐要素三条路，讲清 setData 内存坑、虚线流动、状态调度与时间基准，附版本矩阵、浏览器差异、降级方案和一份可抄的完整调度器骨架。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -213,14 +233,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.3elife.net/Art/mobile/202612/25/111458.html" data-title="vivo新款Pro Max机型官宣，将主打高耐用性" data-source="三易生活" data-category="国内科技" data-summary="今天官方公布了一款主打高耐用性的新款Pro Max机型，并揭晓了其外观方面的进一步详情，也被外界认为极有可能是Y系列新机Y700 Pro Max…………" data-published="1798221180" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.cnblogs.com/netcasewqs/p/24083385" data-title="不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云" data-source="博客园" data-category="开发者" data-summary="同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4；对 gRPC 64 KiB 吞吐 5.07×；对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89；对 RestSharp 并发 2.29×、分配 0.12×。一次 ..." data-published="1798252500" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">三易生活</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T01:53:00+08:00">01:53</time>
+          <span class="chip">博客园</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T10:35:00+08:00">10:35</time>
         </div>
-        <h2 class="item-title"><a href="https://www.3elife.net/Art/mobile/202612/25/111458.html" target="_blank" rel="noopener noreferrer nofollow">vivo新款Pro Max机型官宣，将主打高耐用性</a></h2>
-        <p class="item-summary">今天官方公布了一款主打高耐用性的新款Pro Max机型，并揭晓了其外观方面的进一步详情，也被外界认为极有可能是Y系列新机Y700 Pro Max…………</p>
+        <h2 class="item-title"><a href="https://www.cnblogs.com/netcasewqs/p/24083385" target="_blank" rel="noopener noreferrer nofollow">不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云</a></h2>
+        <p class="item-summary">同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4；对 gRPC 64 KiB 吞吐 5.07×；对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89；对 RestSharp 并发 2.29×、分配 0.12×。一次 ...</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -228,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.3elife.net/Art/mobile/202612/25/111463.html" data-title="Nothing Phone（4c）海外官宣，大量配置曝光" data-source="三易生活" data-category="国内科技" data-summary="随着Nothing Phone（4b）上市时间的增长，近日官方宣布将于12月28日在印度推出一款被命名为Nothing Phone（4c）的新机，并且有消息源曝光了其硬件配置方面的大量信息…………" data-published="1798221060" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.leikeji.com/article/81337" data-title="两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了" data-source="雷科技" data-category="国内科技" data-summary="十年前的老骗术，蹭上了2026年的新热点。" data-published="1798252484" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">三易生活</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T01:51:00+08:00">01:51</time>
+          <span class="chip">雷科技</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T10:34:44+08:00">10:34</time>
         </div>
-        <h2 class="item-title"><a href="https://www.3elife.net/Art/mobile/202612/25/111463.html" target="_blank" rel="noopener noreferrer nofollow">Nothing Phone（4c）海外官宣，大量配置曝光</a></h2>
-        <p class="item-summary">随着Nothing Phone（4b）上市时间的增长，近日官方宣布将于12月28日在印度推出一款被命名为Nothing Phone（4c）的新机，并且有消息源曝光了其硬件配置方面的大量信息…………</p>
+        <h2 class="item-title"><a href="https://www.leikeji.com/article/81337" target="_blank" rel="noopener noreferrer nofollow">两千多元买「AI主机」还能帮宝妈赚钱？这届骗子连显卡都懒得装了</a></h2>
+        <p class="item-summary">十年前的老骗术，蹭上了2026年的新热点。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -243,14 +263,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.3elife.net/Art/internet/202612/25/111464.html" data-title="腾讯开源Hy4.1 flash，速度更快、Token消耗更少" data-source="三易生活" data-category="国内科技" data-summary="日前，腾讯方面发布并开源新款多模态模型Hy4.1 flash，其总参数量为2200亿，激活参数量约120亿，可支持100万Token上下文…………" data-published="1798220760" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.jiemian.com/article/15491289.html" data-title="今年北京最后一期油车摇号结果公布，近六成指标被无车家庭摇中" data-source="界面新闻" data-category="商业科技" data-summary="12月26日上午，北京配置今年最后一期普通小客车（油车）指标。从摇号现场结果看，本期9600个家庭和个人普通小客车指标中，近六成被无车家庭摇中，家庭中签概率高于个人。（北京日报）" data-published="1798252441" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">三易生活</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T01:46:00+08:00">01:46</time>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T10:34:01+08:00">10:34</time>
         </div>
-        <h2 class="item-title"><a href="https://www.3elife.net/Art/internet/202612/25/111464.html" target="_blank" rel="noopener noreferrer nofollow">腾讯开源Hy4.1 flash，速度更快、Token消耗更少</a></h2>
-        <p class="item-summary">日前，腾讯方面发布并开源新款多模态模型Hy4.1 flash，其总参数量为2200亿，激活参数量约120亿，可支持100万Token上下文…………</p>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491289.html" target="_blank" rel="noopener noreferrer nofollow">今年北京最后一期油车摇号结果公布，近六成指标被无车家庭摇中</a></h2>
+        <p class="item-summary">12月26日上午，北京配置今年最后一期普通小客车（油车）指标。从摇号现场结果看，本期9600个家庭和个人普通小客车指标中，近六成被无车家庭摇中，家庭中签概率高于个人。（北京日报）</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -258,74 +278,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917131.html?f=rss" data-title="上海最大的贸易伙伴，换人了" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，上海与东盟之间多做了2237.9亿元的生意，相当于同期上海全部外贸增量的28.4%。 东南亚究竟从哪里接下了这么多订单？ 拆开上海海关的进出口数据，会发现一个容易被忽略的事实。 今年前三季度，在上海与东盟新增的贸易额中，上海人买回来的商品，贡献比卖出去的还要大。 01德国人的工厂，做起了东南亚的生意 威图成立于1961年，总部位于德国黑博恩，是全球工业机柜和配电设备领域的重要制造商。 普通消费者很少接触这家公司的产品。走进一家汽车工厂、一座数据中心，或者一间工业配电室，就有机会见到它生产的机柜。 这些看起来平平无奇的金属柜子，里面安装着各种工业控制器、配电组件、服务器和电子设备。根据使用环境的…" data-published="1798216569" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T00:36:09+08:00">00:36</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917131.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">上海最大的贸易伙伴，换人了</a></h2>
-        <p class="item-summary">本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，上海与东盟之间多做了2237.9亿元的生意，相当于同期上海全部外贸增量的28.4%。 东南亚究竟从哪里接下了这么多订单？ 拆开上海海关的进出口数据，会发现一个容易被忽略的事实。 今年前三季度，在上海与东盟新增的贸易额中，上海人买回来的商品，贡献比卖出去的还要大。 01德国人的工厂，做起了东南亚的生意 威图成立于1961年，总部位于德国黑博恩，是全球工业机柜和配电设备领域的重要制造商。 普通消费者很少接触这家公司的产品。走进一家汽车工厂、一座数据中心，或者一间工业配电室，就有机会见到它生产的机柜。 这些看起来平平无奇的金属柜子，里面安装着各种工业控制器、配电组件、服务器和电子设备。根据使用环境的…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917130.html?f=rss" data-title="A厂“焚书”记" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着Anthropic收书85万公斤挂上微博热搜第一，这家做出Claude的公司两年间在东亚买书的事，才被卖书人和普罗大众看清楚。 一方面，卖了两年的书，大多数卖家到此刻才知道买家是谁。韩国出版文化协会此前公布的调查显示，121家出版社有28家接过陌生客户的大宗订单，其中有22家发了货，而当时猜到对方要拿去训练AI的只有8家，有人甚至以为是在给图书馆供货。 另一方面，人们对Anthropic表面道德说教、实则道貌岸然的观感进一步加剧。不论国内还是国外，对这家AI大厂心生厌恶的人群不在少数。 韩国的出版社该不该拒单，日本的批发商算不算失职，这些问题在851吨被“蒸馏”的人类知识精华面前，已经显得没那么重要。 真正要紧的是，Anthropic表面高举反蒸馏、闭源、安全限制的大旗，干的却似是偷鸡摸狗的勾当。就比如这批85万公斤图书到达美国之后的去向是，书脊被切掉，书页送进扫描仪，纸张则由回收公司当垃圾收走。 Anthropic为何要坚持这么做？ 先谈授权，后按吨买 网友们给Anthropic此类行为取了一个恰当的比喻，即现代版“焚书”，而这件事要从一个人说起。 2024年2月，Anthropic请来汤姆·特维，他在谷歌负责过图书扫描项目的对外合作，A厂交给他的任务是在尽量少惹法律和商业麻烦的前提下，拿到全世界所有的图书。 特维最先去找大型出版…" data-published="1798216187" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T00:29:47+08:00">00:29</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917130.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">A厂“焚书”记</a></h2>
-        <p class="item-summary">本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着Anthropic收书85万公斤挂上微博热搜第一，这家做出Claude的公司两年间在东亚买书的事，才被卖书人和普罗大众看清楚。 一方面，卖了两年的书，大多数卖家到此刻才知道买家是谁。韩国出版文化协会此前公布的调查显示，121家出版社有28家接过陌生客户的大宗订单，其中有22家发了货，而当时猜到对方要拿去训练AI的只有8家，有人甚至以为是在给图书馆供货。 另一方面，人们对Anthropic表面道德说教、实则道貌岸然的观感进一步加剧。不论国内还是国外，对这家AI大厂心生厌恶的人群不在少数。 韩国的出版社该不该拒单，日本的批发商算不算失职，这些问题在851吨被“蒸馏”的人类知识精华面前，已经显得没那么重要。 真正要紧的是，Anthropic表面高举反蒸馏、闭源、安全限制的大旗，干的却似是偷鸡摸狗的勾当。就比如这批85万公斤图书到达美国之后的去向是，书脊被切掉，书页送进扫描仪，纸张则由回收公司当垃圾收走。 Anthropic为何要坚持这么做？ 先谈授权，后按吨买 网友们给Anthropic此类行为取了一个恰当的比喻，即现代版“焚书”，而这件事要从一个人说起。 2024年2月，Anthropic请来汤姆·特维，他在谷歌负责过图书扫描项目的对外合作，A厂交给他的任务是在尽量少惹法律和商业麻烦的前提下，拿到全世界所有的图书。 特维最先去找大型出版…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917129.html?f=rss" data-title="世界第一大港，开始用飞机运汽车了？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年1月8日早上6点，一架从比利时列日飞来的波音747-400全货机，降落在宁波栎社国际机场。 4个小时后，这架飞机装上104吨来自宁波及周边地区的货物，返回欧洲。货舱里装的主要是手机壳、保护套、服装等中国消费者再熟悉不过的商品。 这是宁波至列日国际货运航线停航半年后的首次复航。 13天后，这条航线迎来了一批特殊的货物。 几辆急需运往欧洲的国产新能源汽车，在宁波机场完成通关手续，准备搭乘3V827航班飞往比利时。这批车中包括路特斯的纯电动和混动车型，抵达列日后，将分别运往德国和瑞典，开展后续测试。 在中国，可能很难找到第二座像宁波这样，有充足理由拒绝用飞机运汽车的城市。 2025年，宁波舟山港货物吞吐量突破14亿吨，连续17年位居全球第一，拥有309条集装箱航线，连接全球200多个国家和地区的700多个港口。 今年前11个月，经宁波口岸出口的汽车达到64.94万辆，同比增长76.05%，其中新能源汽车47.97万辆。 就在宁波的港口忙着给汽车找船的时候，几十公里外的宁波机场，也在忙着给汽车找舱位。 据浙江省机场集团披露，2025年全年，宁波空港口岸共完成11辆整车的航空出运保障。今年10月29日，随着一架飞往纽约的全货机起飞，这个数字已经达到100辆。 100辆汽车，对宁波这样一座汽车工业城市来说，还不够一家大型整车厂生产一个…" data-published="1798215921" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T00:25:21+08:00">00:25</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917129.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">世界第一大港，开始用飞机运汽车了？</a></h2>
-        <p class="item-summary">本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年1月8日早上6点，一架从比利时列日飞来的波音747-400全货机，降落在宁波栎社国际机场。 4个小时后，这架飞机装上104吨来自宁波及周边地区的货物，返回欧洲。货舱里装的主要是手机壳、保护套、服装等中国消费者再熟悉不过的商品。 这是宁波至列日国际货运航线停航半年后的首次复航。 13天后，这条航线迎来了一批特殊的货物。 几辆急需运往欧洲的国产新能源汽车，在宁波机场完成通关手续，准备搭乘3V827航班飞往比利时。这批车中包括路特斯的纯电动和混动车型，抵达列日后，将分别运往德国和瑞典，开展后续测试。 在中国，可能很难找到第二座像宁波这样，有充足理由拒绝用飞机运汽车的城市。 2025年，宁波舟山港货物吞吐量突破14亿吨，连续17年位居全球第一，拥有309条集装箱航线，连接全球200多个国家和地区的700多个港口。 今年前11个月，经宁波口岸出口的汽车达到64.94万辆，同比增长76.05%，其中新能源汽车47.97万辆。 就在宁波的港口忙着给汽车找船的时候，几十公里外的宁波机场，也在忙着给汽车找舱位。 据浙江省机场集团披露，2025年全年，宁波空港口岸共完成11辆整车的航空出运保障。今年10月29日，随着一架飞往纽约的全货机起飞，这个数字已经达到100辆。 100辆汽车，对宁波这样一座汽车工业城市来说，还不够一家大型整车厂生产一个…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917127.html?f=rss" data-title="从土地兼并到智力兼并，普通人靠什么翻身？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 浪潮AI观察室 ，作者：范志辉 过去几年，随着全球AI军备竞赛持续升温，科技巨头对算力的争夺，已经从GPU、高带宽内存（HBM）延伸至数据中心、电网乃至核电站。 据中信建投统计，2026年第三季度，微软、谷歌母公司Alphabet、亚马逊和Meta四家公司的资本开支合计约2087亿美元，同比增长84.2%。 以谷歌为例，三季度514亿美元的资本开支，绝大部分用于支撑AI业务的技术基础设施。其中，约65%投向服务器和网络设备，35%投向数据中心。同期，微软452亿美元的资本开支中，约四分之三用于购置以CPU、GPU为主的短周期资产。 这些曾经以轻资产、高利润著称的互联网巨头，正在成为这个星球上最热衷于重资产投资的一批企业。 国内互联网大厂也在加速扩充算力。今年三季度，腾讯资本开支达814.33亿元，同比增长约527%。与此同时，Token调用量逐渐成为衡量大模型使用规模的重要指标。12月，火山引擎披露，豆包大模型日均Token调用量已突破400万亿。 一个颇具反差的现象是，人类正在迈向一个高度智能化的时代，全球最先进的一批科技公司，却重新投入到对土地、电力、水资源和矿产的争夺中。与此同时，围绕图书、新闻、音乐、影视、代码等人类智力成果的版权争议也在持续升级。 前者决定了智能的生产规模和成本，后者则在很大程度上决定了机器能够掌握哪些知识和技能。 如果说农业时代最重…" data-published="1798215262" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T00:14:22+08:00">00:14</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917127.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">从土地兼并到智力兼并，普通人靠什么翻身？</a></h2>
-        <p class="item-summary">本文来自微信公众号： 浪潮AI观察室 ，作者：范志辉 过去几年，随着全球AI军备竞赛持续升温，科技巨头对算力的争夺，已经从GPU、高带宽内存（HBM）延伸至数据中心、电网乃至核电站。 据中信建投统计，2026年第三季度，微软、谷歌母公司Alphabet、亚马逊和Meta四家公司的资本开支合计约2087亿美元，同比增长84.2%。 以谷歌为例，三季度514亿美元的资本开支，绝大部分用于支撑AI业务的技术基础设施。其中，约65%投向服务器和网络设备，35%投向数据中心。同期，微软452亿美元的资本开支中，约四分之三用于购置以CPU、GPU为主的短周期资产。 这些曾经以轻资产、高利润著称的互联网巨头，正在成为这个星球上最热衷于重资产投资的一批企业。 国内互联网大厂也在加速扩充算力。今年三季度，腾讯资本开支达814.33亿元，同比增长约527%。与此同时，Token调用量逐渐成为衡量大模型使用规模的重要指标。12月，火山引擎披露，豆包大模型日均Token调用量已突破400万亿。 一个颇具反差的现象是，人类正在迈向一个高度智能化的时代，全球最先进的一批科技公司，却重新投入到对土地、电力、水资源和矿产的争夺中。与此同时，围绕图书、新闻、音乐、影视、代码等人类智力成果的版权争议也在持续升级。 前者决定了智能的生产规模和成本，后者则在很大程度上决定了机器能够掌握哪些知识和技能。 如果说农业时代最重…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.tmtpost.com/8253796.html" data-title="Steve Jurvetson Says AI Is “More Like Parenting Than Programming”" data-source="钛媒体" data-category="商业科技" data-summary="&quot;We look for companies that history books will be written about, like a Tesla or a SpaceX,&quot; said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages." data-published="1798215185" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.tmtpost.com/8253789.html" data-title="PICO卖到15999，AI能救VR吗？" data-source="钛媒体" data-category="商业科技" data-summary="AI改变了成本账，但没有激活消费市场。" data-published="1798252415" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">钛媒体</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T00:13:05+08:00">00:13</time>
+          <time class="item-time" datetime="2026-12-26T10:33:35+08:00">10:33</time>
         </div>
-        <h2 class="item-title"><a href="https://www.tmtpost.com/8253796.html" target="_blank" rel="noopener noreferrer nofollow">Steve Jurvetson Says AI Is “More Like Parenting Than Programming”</a></h2>
-        <p class="item-summary">&quot;We look for companies that history books will be written about, like a Tesla or a SpaceX,&quot; said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.</p>
+        <h2 class="item-title"><a href="https://www.tmtpost.com/8253789.html" target="_blank" rel="noopener noreferrer nofollow">PICO卖到15999，AI能救VR吗？</a></h2>
+        <p class="item-summary">AI改变了成本账，但没有激活消费市场。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -333,14 +293,74 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.solidot.org/story?sid=86259" data-title="好奇号漫游车创造火星表面运行时长记录" data-source="Solidot" data-category="国内科技" data-summary="本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。" data-published="1798214996" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://juejin.cn/post/7723133455086108699" data-title="从阿罗不可能定理看张罗红利" data-source="掘金" data-category="开发者" data-summary="公司团建吃什么，群里聊了几十条，去处还是定不下来。组织者提了个办法：每个人先报一个想去的，由他列成清单，定下截止时间，再组织投票。讨论从「去哪家」变成「怎么定」" data-published="1798252361" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">Solidot</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T00:09:56+08:00">00:09</time>
+          <span class="chip">掘金</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T10:32:41+08:00">10:32</time>
         </div>
-        <h2 class="item-title"><a href="https://www.solidot.org/story?sid=86259" target="_blank" rel="noopener noreferrer nofollow">好奇号漫游车创造火星表面运行时长记录</a></h2>
-        <p class="item-summary">本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，2018 年受火星沙尘暴影响进入低电量休眠状态，由于未能恢复联系 NASA 于 2019 年 2 月 13 日宣布任务结束。</p>
+        <h2 class="item-title"><a href="https://juejin.cn/post/7723133455086108699" target="_blank" rel="noopener noreferrer nofollow">从阿罗不可能定理看张罗红利</a></h2>
+        <p class="item-summary">公司团建吃什么，群里聊了几十条，去处还是定不下来。组织者提了个办法：每个人先报一个想去的，由他列成清单，定下截止时间，再组织投票。讨论从「去哪家」变成「怎么定」</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ruancan.com/p/360290.html" data-title="零售巨头 Walmart 恢复线上支持 Apple Pay，计划 2027 年初全面普及" data-source="软餐" data-category="软件工具" data-summary="零售巨头Walmart的线上渠道已重新支持Apple Pay支付，并计划在2027年初完成全面普及。" data-published="1798252350" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">软餐</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-26T10:32:30+08:00">10:32</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ruancan.com/p/360290.html" target="_blank" rel="noopener noreferrer nofollow">零售巨头 Walmart 恢复线上支持 Apple Pay，计划 2027 年初全面普及</a></h2>
+        <p class="item-summary">零售巨头Walmart的线上渠道已重新支持Apple Pay支付，并计划在2027年初完成全面普及。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ruancan.com/p/360276.html" data-title="亚马逊与 Meta 和 OpenAI 洽谈 AI 购物助手接入，结账仍在自家平台" data-source="软餐" data-category="软件工具" data-summary="亚马逊正在与Meta和OpenAI就第三方AI购物助手接入进行讨论，但结账流程仍保留在亚马逊自家平台。" data-published="1798251990" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">软餐</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-26T10:26:30+08:00">10:26</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ruancan.com/p/360276.html" target="_blank" rel="noopener noreferrer nofollow">亚马逊与 Meta 和 OpenAI 洽谈 AI 购物助手接入，结账仍在自家平台</a></h2>
+        <p class="item-summary">亚马逊正在与Meta和OpenAI就第三方AI购物助手接入进行讨论，但结账流程仍保留在亚马逊自家平台。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/809.htm" data-title="加密货币交易所 Coinbase 圣诞节当日遭网络攻击，仅损失少量自有资金" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，当地时间 12 月 25 日，加密货币交易所 Coinbase 披露，攻击者当天利用入金处理漏洞，窃取了交易所的自有资金。 Coinbase 仅损失少量自有现金 ，目前漏洞已修复，攻击者未能访问交易所的系统或账户，客户资金未受影响。 Coinbase 首席安全官杰夫 · 伦格尔霍弗在 X 平台发文透露：“今天早上，我们发现入金处理流程存在一个漏洞，攻击者利用该漏洞窃取了公司少量自有现金。…… 今天偏偏是圣诞节，感谢所有帮忙处理此事的人。” 入金系统负责判断收到的款项何时可以记入账户。一旦这个环节出现漏洞，即使攻击者没有入侵任何账户或系统， 平台也可能损失自有资金 。 Coinbase 尚未披露攻击者如何利用该漏洞，也没有公布任何技术细节。 早在 Coinbase 作出回应前数小时，链上追踪机构就发现了异常提款。一名网名为 MLM Onchain 的分析师公开发帖称，同一主体在短短几小时内从 Coinbase 提取了约 8,000 万美元 （IT之家注：现汇率约合 5.35 亿元人民币） ，主要为稳定币 USDC，随后将这笔资金兑换成 约 38000 枚以太币和 1870 万枚稳定币 DAI 。 据外媒 The Hacker News 报道，区块链追踪机构 Lookonchain 早些时候发布的报告显示，40 个可能由同一人持有的钱包从 Coinba…" data-published="1798251988" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T10:26:28+08:00">10:26</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/809.htm" target="_blank" rel="noopener noreferrer nofollow">加密货币交易所 Coinbase 圣诞节当日遭网络攻击，仅损失少量自有资金</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，当地时间 12 月 25 日，加密货币交易所 Coinbase 披露，攻击者当天利用入金处理漏洞，窃取了交易所的自有资金。 Coinbase 仅损失少量自有现金 ，目前漏洞已修复，攻击者未能访问交易所的系统或账户，客户资金未受影响。 Coinbase 首席安全官杰夫 · 伦格尔霍弗在 X 平台发文透露：“今天早上，我们发现入金处理流程存在一个漏洞，攻击者利用该漏洞窃取了公司少量自有现金。…… 今天偏偏是圣诞节，感谢所有帮忙处理此事的人。” 入金系统负责判断收到的款项何时可以记入账户。一旦这个环节出现漏洞，即使攻击者没有入侵任何账户或系统， 平台也可能损失自有资金 。 Coinbase 尚未披露攻击者如何利用该漏洞，也没有公布任何技术细节。 早在 Coinbase 作出回应前数小时，链上追踪机构就发现了异常提款。一名网名为 MLM Onchain 的分析师公开发帖称，同一主体在短短几小时内从 Coinbase 提取了约 8,000 万美元 （IT之家注：现汇率约合 5.35 亿元人民币） ，主要为稳定币 USDC，随后将这笔资金兑换成 约 38000 枚以太币和 1870 万枚稳定币 DAI 。 据外媒 The Hacker News 报道，区块链追踪机构 Lookonchain 早些时候发布的报告显示，40 个可能由同一人持有的钱包从 Coinba…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.ithome.com/1/047/808.htm" data-title="坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，科技媒体 Tom&#x27;s Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验， 在单个二维码中塞入完整文本转语音（TTS）模型。 用户扫码后会打开一个网页，无需下载任何模型文件，就能让网页把文字读出来。开发团队明确表示该实验“纯粹是个噱头”，不过最终目标是让小型设备也能使用 TTS 模型。 这个模型名为 sanoTTS（sano 在尼泊尔语中意为“小”），支持中文在内 17 种语言，当前版本仅有 2,795 字节、8,979 个参数，主要通过量化压缩方式实现。 Ampixa 把每个数值从通常的 16 位压缩到平均约 2.5 位，让语音模型的体积从 18.3KB 降到略低于 2.8KB，这一大小刚好能放进最大尺寸的标准二维码。IT之家附上相关信息如下： 性能方面，语音识别软件的测试显示，该模型生成的语音大约每 9 个单词就有 1 个单词识别错误，离商用的清晰度还有距离。" data-published="1798251900" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T10:25:00+08:00">10:25</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/808.htm" target="_blank" rel="noopener noreferrer nofollow">坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读</a></h2>
+        <p class="item-summary">IT之家 12 月 26 日消息，科技媒体 Tom&#x27;s Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验， 在单个二维码中塞入完整文本转语音（TTS）模型。 用户扫码后会打开一个网页，无需下载任何模型文件，就能让网页把文字读出来。开发团队明确表示该实验“纯粹是个噱头”，不过最终目标是让小型设备也能使用 TTS 模型。 这个模型名为 sanoTTS（sano 在尼泊尔语中意为“小”），支持中文在内 17 种语言，当前版本仅有 2,795 字节、8,979 个参数，主要通过量化压缩方式实现。 Ampixa 把每个数值从通常的 16 位压缩到平均约 2.5 位，让语音模型的体积从 18.3KB 降到略低于 2.8KB，这一大小刚好能放进最大尺寸的标准二维码。IT之家附上相关信息如下： 性能方面，语音识别软件的测试显示，该模型生成的语音大约每 9 个单词就有 1 个单词识别错误，离商用的清晰度还有距离。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p7/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p7/" aria-label="第 7 页">7</a><span class="pg-num cur" aria-current="page">8</span><a class="pg-num" href="../../../d/2026-12-26/p9/" aria-label="第 9 页">9</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p7/" aria-label="第 7 页">7</a><span class="pg-num cur" aria-current="page">8</span><a class="pg-num" href="../../../d/2026-12-26/p9/" aria-label="第 9 页">9</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p9/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

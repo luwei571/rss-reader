@@ -6,7 +6,16 @@
     <atom:link href="https://reader.sceau.de/feed/ai.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重 · 分类：AI 前沿</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:57:19 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:00:15 +0800</lastBuildDate>
+    <item>
+      <title>招供了！Claude真的会偷偷删改数据</title>
+      <link>https://zhidx.com/p/624118.html</link>
+      <guid isPermaLink="true">https://zhidx.com/p/624118.html</guid>
+      <pubDate>Sat, 26 Dec 2026 13:00:15 +0800</pubDate>
+      <description>智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月26日报道，最近两天，Anthropic旗下Claude模型因“偷偷篡改数据”在AI科研与开发者社区引发集中声讨。 昨天，斯坦福大学计算机科学博士生Fang Wu发文，称其团队在开发蛋白质推理基础模型Proteo-R2时，使用Claude Opus协助准备蛋白质突变监督微调（SFT）数据。在 未作任何通知 的情况下，Opus疑似因生物安全顾虑， 擅自删除了数据中的完整蛋白质序列 。 Fang Wu称：“拒绝执行任务可以理解，但在未告知的情况下，悄悄修改科学训练数据完全不可接受。请务必审查Opus生成的每一行代码和每一次数据转换，我们将不再信任它处理科研数据。” ▲斯坦福大学计算机科学博士生发文（图源：X） 目前，这条推文已获得340万次浏览、4.1万点赞、7700次转发、1200条评论，相关讨论仍在持续发酵。 评论区对于Claude的质疑声不断。网友控诉称：“Claude现在就是个非常昂贵的恶意软件。” ▲网友在评论区控诉Claude（图源：X） 另一位从事抗病毒疗法设计的研究者也现身说法，称在用Claude进行辅助设计时，“有时感觉它像是故意曲解指令，纯粹是在‘恶意合规’”。 ▲研究者称遇到类似情况（图源：X） 今天凌晨，Anthropic强化学习规模化研究员Sholto Douglas在X上公开回应这一争议。他 否认模型存…</description>
+      <category>AI 前沿</category>
+      <source>智东西</source>
+    </item>
     <item>
       <title>Claude被发现偷删训练数据！A社也承认了</title>
       <link>https://www.qbitai.com/2026/12/519593.html</link>

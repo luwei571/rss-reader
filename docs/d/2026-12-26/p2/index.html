@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 2 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 2 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,14 +218,14 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html" data-title="让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践" data-source="美团技术团队" data-category="开发者" data-summary="本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。" data-published="1798254989" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://news.mydrivers.com/1/1176/1176213.htm" data-title="网友对比荣耀X10 Note、华为阔直板音质！荣耀高管：高下立判" data-source="快科技" data-category="国内科技" data-summary="快科技12月26日消息，今日，荣耀中国区全场景业务部部长“荣耀全场景利用哥”转发了一段荣耀平板X10 Note与华为阔直板手机的外放音质对比视频。 对于两款产品的外放表现，他直接评价称：“高下立判，吊打华为阔直板”。 视频中，两款设备播放同一首歌曲《月亮翻过小山坡》，博主通过录音设备分别收录两款产品的外放声音，并邀请网友评价哪款产品的音质更好。 据了解，荣耀平板X10 Note于昨日正式开启全款预售，售价1899元起，国补到手价1614.15元起。 荣耀将其定位为“小平板，更是大手机”，采用7.5英寸16:9比例LCD直屏，支持120Hz高刷新率，内置9000mAh超大电池，支持5G双卡双待及独立通话。 影音体验是该机的核心卖点之一，其配备双扬声器，支持400%大音量模式，主要面向追剧、刷短视频及长辈日常使用等场景。 此外，该机还支持IP69K满级防水、SGS五星抗跌耐摔认证，以及AI远程反诈、AI通话反诈和AI换脸检测等功能。 不过，荣耀平板X10 Note与华为Pura X View的产品定位并不相同，前者属于可独立通话的小尺寸平板，后者则是高端旗舰手机。 作为平板电脑，荣耀X10 Note拥有更大的机身体积，在扬声器单元尺寸、音腔容积等方面具备先天设计优势，更有利于提升外放响度、低频表现和声音饱满度。 需要提醒的是，此次对比仅为网友自行开展的测试，实际外放音质还受到硬件规格、…" data-published="1798280210" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">美团技术团队</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T11:16:29+08:00">11:16</time>
+          <span class="chip">快科技</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T18:16:50+08:00">18:16</time>
         </div>
-        <h2 class="item-title"><a href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html" target="_blank" rel="noopener noreferrer nofollow">让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</a></h2>
-        <p class="item-summary">本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。</p>
+        <h2 class="item-title"><a href="https://news.mydrivers.com/1/1176/1176213.htm" target="_blank" rel="noopener noreferrer nofollow">网友对比荣耀X10 Note、华为阔直板音质！荣耀高管：高下立判</a></h2>
+        <p class="item-summary">快科技12月26日消息，今日，荣耀中国区全场景业务部部长“荣耀全场景利用哥”转发了一段荣耀平板X10 Note与华为阔直板手机的外放音质对比视频。 对于两款产品的外放表现，他直接评价称：“高下立判，吊打华为阔直板”。 视频中，两款设备播放同一首歌曲《月亮翻过小山坡》，博主通过录音设备分别收录两款产品的外放声音，并邀请网友评价哪款产品的音质更好。 据了解，荣耀平板X10 Note于昨日正式开启全款预售，售价1899元起，国补到手价1614.15元起。 荣耀将其定位为“小平板，更是大手机”，采用7.5英寸16:9比例LCD直屏，支持120Hz高刷新率，内置9000mAh超大电池，支持5G双卡双待及独立通话。 影音体验是该机的核心卖点之一，其配备双扬声器，支持400%大音量模式，主要面向追剧、刷短视频及长辈日常使用等场景。 此外，该机还支持IP69K满级防水、SGS五星抗跌耐摔认证，以及AI远程反诈、AI通话反诈和AI换脸检测等功能。 不过，荣耀平板X10 Note与华为Pura X View的产品定位并不相同，前者属于可独立通话的小尺寸平板，后者则是高端旗舰手机。 作为平板电脑，荣耀X10 Note拥有更大的机身体积，在扬声器单元尺寸、音腔容积等方面具备先天设计优势，更有利于提升外放响度、低频表现和声音饱满度。 需要提醒的是，此次对比仅为网友自行开展的测试，实际外放音质还受到硬件规格、…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -213,14 +233,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html" data-title="从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践" data-source="美团技术团队" data-category="开发者" data-summary="美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。" data-published="1798254989" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://news.mydrivers.com/1/1176/1176212.htm" data-title="《人民日报》评上海打车新规：有司机流水翻倍活变多 乘客别再等一小时" data-source="快科技" data-category="国内科技" data-summary="快科技12月26日消息，《人民日报》客户端发文评上海打车新规。 新规12月20日施行后，司机和乘客的感受出现温差：有乘客称 “叫车叫了一个小时”，上海交通委承认合规运力、等候时长等指标出现阶段性波动；但合规司机的账本先热了。 据报道，大众出租李师傅称，以前跑14小时流水约五六百元，现在日均约800元，12月20日当天约1100元。 强生出租陈师傅接受采访时说，此前一天流水四五百元，近期约700元，12月19日约900元；多位司机称流水增幅在20%至100%。 温差背后，是巡游车和网约车被纳入同一套法规，车要有运输证、人要有从业资格证，无证营运、人车不符、拒载议价等行为将受罚。 不合规运力被持续整治后，订单向合规司机集中，但高峰、雨天和交通枢纽的供需波动，仍要靠动态调度、价格监管和运力投放缓解。 《人民日报》提醒，把 “偏门” 关上的同时，要把 “正门” 开大。上海已提出盘活闲置运力、动态优化运输证投放，并通过加开考试场次、鼓励企业优先招聘、加强转岗帮扶等方式，帮司机合规上岗。" data-published="1798279908" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">美团技术团队</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T11:16:29+08:00">11:16</time>
+          <span class="chip">快科技</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T18:11:48+08:00">18:11</time>
         </div>
-        <h2 class="item-title"><a href="https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html" target="_blank" rel="noopener noreferrer nofollow">从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践</a></h2>
-        <p class="item-summary">美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。</p>
+        <h2 class="item-title"><a href="https://news.mydrivers.com/1/1176/1176212.htm" target="_blank" rel="noopener noreferrer nofollow">《人民日报》评上海打车新规：有司机流水翻倍活变多 乘客别再等一小时</a></h2>
+        <p class="item-summary">快科技12月26日消息，《人民日报》客户端发文评上海打车新规。 新规12月20日施行后，司机和乘客的感受出现温差：有乘客称 “叫车叫了一个小时”，上海交通委承认合规运力、等候时长等指标出现阶段性波动；但合规司机的账本先热了。 据报道，大众出租李师傅称，以前跑14小时流水约五六百元，现在日均约800元，12月20日当天约1100元。 强生出租陈师傅接受采访时说，此前一天流水四五百元，近期约700元，12月19日约900元；多位司机称流水增幅在20%至100%。 温差背后，是巡游车和网约车被纳入同一套法规，车要有运输证、人要有从业资格证，无证营运、人车不符、拒载议价等行为将受罚。 不合规运力被持续整治后，订单向合规司机集中，但高峰、雨天和交通枢纽的供需波动，仍要靠动态调度、价格监管和运力投放缓解。 《人民日报》提醒，把 “偏门” 关上的同时，要把 “正门” 开大。上海已提出盘活闲置运力、动态优化运输证投放，并通过加开考试场次、鼓励企业优先招聘、加强转岗帮扶等方式，帮司机合规上岗。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -228,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html" data-title="从模仿到自我纠错：Keeta客服模型的RSI实践" data-source="美团技术团队" data-category="开发者" data-summary="一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。" data-published="1798254989" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://news.mydrivers.com/1/1176/1176211.htm" data-title="国内首家！原点星辉开源推理引擎：明确表态拒向Anthropic授权" data-source="快科技" data-category="国内科技" data-summary="快科技12月26日消息，近日，国内AI企业原点星辉（StartLux）正式发布 决策模型专用推理引擎StartLux-Prism v1.1 ，并在GitHub上公开源代码。 与以往不同的是， 此次发布的软件许可协议中，原点星辉专门加入了针对美国AI巨头Anthropic及其关联方的排除条款，由此成为国内首家公开表态反对Anthropic近期AI研究限制措施的AI企业 。 之所以如此，纯粹是因为Anthropic不干人事，遭到了包括马斯克、黄仁勋在内的多位业内大佬公开抵制。 12月18日，当天Anthropic宣布，将从下一代Opus模型开始，限制用户利用Claude开展大语言模型预训练研究，涉及训练数据、分词器、模型架构、优化器及规模扩展五大领域。 Anthropic称此举旨在防止AI自我迭代失控，同时也明确表示，不希望Claude帮助中国缩小AI技术差距，而其内部研发模型并不受上述限制。 这种“对内放行、对外设限”的双重标准引发开发者社区争议，随后，一份名为MITNC（MIT + NO CLAUDE）的软件许可协议应运而生。 原点星辉此次将该协议的核心排除条款纳入自家许可证，禁止Anthropic利用相关代码进行数据抓取、模型训练、知识蒸馏及性能评估等活动，也不允许第三方通过转授权等方式规避限制。 原点星辉表示，今天的AI产业建立在全球科研人员数十年来共同分享的成果之上，不能在受…" data-published="1798279417" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">美团技术团队</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T11:16:29+08:00">11:16</time>
+          <span class="chip">快科技</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-26T18:03:37+08:00">18:03</time>
         </div>
-        <h2 class="item-title"><a href="https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html" target="_blank" rel="noopener noreferrer nofollow">从模仿到自我纠错：Keeta客服模型的RSI实践</a></h2>
-        <p class="item-summary">一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。</p>
+        <h2 class="item-title"><a href="https://news.mydrivers.com/1/1176/1176211.htm" target="_blank" rel="noopener noreferrer nofollow">国内首家！原点星辉开源推理引擎：明确表态拒向Anthropic授权</a></h2>
+        <p class="item-summary">快科技12月26日消息，近日，国内AI企业原点星辉（StartLux）正式发布 决策模型专用推理引擎StartLux-Prism v1.1 ，并在GitHub上公开源代码。 与以往不同的是， 此次发布的软件许可协议中，原点星辉专门加入了针对美国AI巨头Anthropic及其关联方的排除条款，由此成为国内首家公开表态反对Anthropic近期AI研究限制措施的AI企业 。 之所以如此，纯粹是因为Anthropic不干人事，遭到了包括马斯克、黄仁勋在内的多位业内大佬公开抵制。 12月18日，当天Anthropic宣布，将从下一代Opus模型开始，限制用户利用Claude开展大语言模型预训练研究，涉及训练数据、分词器、模型架构、优化器及规模扩展五大领域。 Anthropic称此举旨在防止AI自我迭代失控，同时也明确表示，不希望Claude帮助中国缩小AI技术差距，而其内部研发模型并不受上述限制。 这种“对内放行、对外设限”的双重标准引发开发者社区争议，随后，一份名为MITNC（MIT + NO CLAUDE）的软件许可协议应运而生。 原点星辉此次将该协议的核心排除条款纳入自家许可证，禁止Anthropic利用相关代码进行数据抓取、模型训练、知识蒸馏及性能评估等活动，也不允许第三方通过转授权等方式规避限制。 原点星辉表示，今天的AI产业建立在全球科研人员数十年来共同分享的成果之上，不能在受…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -243,14 +263,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html" data-title="EMNLP 2026 | 美团技术团队学术论文精选" data-source="美团技术团队" data-category="开发者" data-summary="2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。" data-published="1798254989" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article" data-title="复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798279274" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">美团技术团队</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T11:16:29+08:00">11:16</time>
+          <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T18:01:14+08:00">18:01</time>
         </div>
-        <h2 class="item-title"><a href="https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html" target="_blank" rel="noopener noreferrer nofollow">EMNLP 2026 | 美团技术团队学术论文精选</a></h2>
-        <p class="item-summary">2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。</p>
+        <h2 class="item-title"><a href="https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践</a></h2>
+        <p class="item-summary">点击</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -258,14 +278,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html" data-title="《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践" data-source="美团技术团队" data-category="开发者" data-summary="本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。" data-published="1798254989" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article" data-title="GitHub 推出用于跨设备 AI 代理会话的代理主机协议" data-source="InfoQ 中文" data-category="开发者" data-summary="点击" data-published="1798279200" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">美团技术团队</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-26T11:16:29+08:00">11:16</time>
+          <span class="chip">InfoQ 中文</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-26T18:00:00+08:00">18:00</time>
         </div>
-        <h2 class="item-title"><a href="https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html" target="_blank" rel="noopener noreferrer nofollow">《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践</a></h2>
-        <p class="item-summary">本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。</p>
+        <h2 class="item-title"><a href="https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer nofollow">GitHub 推出用于跨设备 AI 代理会话的代理主机协议</a></h2>
+        <p class="item-summary">点击</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -273,14 +293,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917173.html?f=rss" data-title="潘石屹们的离岸信托，避风港起风了" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 打破的是“不分配不纳税”的默契，不是信托。 一份2005年设立、每年都写在招股书里的信托，握着SOHO中国63.93%的股份，从今年起要按年申报个税，钱没分到手也算你的。 12月23日，北京市朝阳区税务局呼家楼税务所的《税务事项通知书》挂上官网，文号京朝呼税通〔2026〕11001号，收件人一栏写着PAN ZHANG XIN MARITA，即张欣，SOHO中国联合创始人潘石屹的妻子。同批被公告的还有董方、刘岩、王书琴、何杰，一共5人。 通知书写的送达经过是：税务人员多次致电，潘张欣不接听，也没有联系过税务机关；她的丈夫潘石屹、SOHO中国的高管、她任职的公司以及该公司的财务负责人，都没能提供她的有效联系方式与地址。新华社12月23日的报道说，潘石屹那份通知已正常送达，税务部门已经联系上他。 改的是“分配”这两个字 很多网友把这件事读成“开始查离岸信托了”。要追的这笔税，7月就写好了。 离岸信托说白了，是把资产交给境外的受托人，按信托契约替你持有、分配。 7月24日，财政部、税务总局发布2026年第21号公告，把居民个人离岸信托从设到拆的规则写了一遍。第四条是核心：信托及其控制的境外实体，存续期间产生的收益，“无论是否实际分配”，都以该居民个人为纳税人，按年申报。 这一条拿掉的，正是旧做法里最值钱的那一环。过去钱留在信托里…" data-published="1798254669" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ruancan.com/p/360339.html" data-title="北京移动客服：目前不会主动为用户关闭境外来电或短信" data-source="软餐" data-category="软件工具" data-summary="北京移动公告称自12月24日起陆续关闭境外来电和短信接收，客服12月26日表示尚未接到通知，用户未主动要求不会关闭。" data-published="1798266942" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T11:11:09+08:00">11:11</time>
+          <span class="chip">软餐</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-26T14:35:42+08:00">14:35</time>
         </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917173.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">潘石屹们的离岸信托，避风港起风了</a></h2>
-        <p class="item-summary">本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 打破的是“不分配不纳税”的默契，不是信托。 一份2005年设立、每年都写在招股书里的信托，握着SOHO中国63.93%的股份，从今年起要按年申报个税，钱没分到手也算你的。 12月23日，北京市朝阳区税务局呼家楼税务所的《税务事项通知书》挂上官网，文号京朝呼税通〔2026〕11001号，收件人一栏写着PAN ZHANG XIN MARITA，即张欣，SOHO中国联合创始人潘石屹的妻子。同批被公告的还有董方、刘岩、王书琴、何杰，一共5人。 通知书写的送达经过是：税务人员多次致电，潘张欣不接听，也没有联系过税务机关；她的丈夫潘石屹、SOHO中国的高管、她任职的公司以及该公司的财务负责人，都没能提供她的有效联系方式与地址。新华社12月23日的报道说，潘石屹那份通知已正常送达，税务部门已经联系上他。 改的是“分配”这两个字 很多网友把这件事读成“开始查离岸信托了”。要追的这笔税，7月就写好了。 离岸信托说白了，是把资产交给境外的受托人，按信托契约替你持有、分配。 7月24日，财政部、税务总局发布2026年第21号公告，把居民个人离岸信托从设到拆的规则写了一遍。第四条是核心：信托及其控制的境外实体，存续期间产生的收益，“无论是否实际分配”，都以该居民个人为纳税人，按年申报。 这一条拿掉的，正是旧做法里最值钱的那一环。过去钱留在信托里…</p>
+        <h2 class="item-title"><a href="https://www.ruancan.com/p/360339.html" target="_blank" rel="noopener noreferrer nofollow">北京移动客服：目前不会主动为用户关闭境外来电或短信</a></h2>
+        <p class="item-summary">北京移动公告称自12月24日起陆续关闭境外来电和短信接收，客服12月26日表示尚未接到通知，用户未主动要求不会关闭。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -288,59 +308,59 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.huxiu.com/article/4917172.html?f=rss" data-title="马斯克要把画面写进盲人大脑，脑机接口非得开颅吗？" data-source="虎嗅" data-category="商业科技" data-summary="本文来自微信公众号： cBCI认知脑机接口 ，作者：cBCI编辑室 “ 瘫痪、无法说话和失明，丢掉的是具体的功能，值得考虑一次开颅手术；抑郁、失眠和日常疲惫，问题出在大脑的状态，更有希望隔着颅骨来调。本文系统对比侵入式与非侵入式两条路线，梳理它们各自的应用场景与产业路径。 12月22日，马斯克说，帮助失明者重获视觉的Blindsight已经准备好首例人体植入[1]，只等美国食品药品监督管理局（FDA）许可。第二天，Neuralink宣布，让瘫痪患者用大脑操作电脑的LINK关键性试验完成首例手术[2]。 这两个项目的进度差了一大截。操作电脑已经走到上市前最关键的一类试验，视觉重建连第一例人体植入都还没获批。 为什么会差这么多？弄清楚这一点，也就能回答一个更大的问题：哪些大脑疾病真的需要开颅，哪些在颅骨外面就有办法？ 一、先看Neuralink：一套技术，四条产品线 Neuralink的做法，是把比头发还细的柔性电极植入大脑皮层，在离神经元很近的地方记录它们的信号。电极又软又细，人手很难操作，所以它造了手术机器人。信号要传出来，所以有了无线植入芯片。信号还要变成动作，所以有了解码算法。 图1｜Neuralink植入系统构成：左侧R1手术机器人负责植入柔性电极丝，中间N1植入物采集并无线传输脑信号，右上为无线充电器，右下为将神经信号解码为操作指令的软件（来源：Neuralink）。 这套…" data-published="1798254387" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">虎嗅</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T11:06:27+08:00">11:06</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.huxiu.com/article/4917172.html?f=rss" target="_blank" rel="noopener noreferrer nofollow">马斯克要把画面写进盲人大脑，脑机接口非得开颅吗？</a></h2>
-        <p class="item-summary">本文来自微信公众号： cBCI认知脑机接口 ，作者：cBCI编辑室 “ 瘫痪、无法说话和失明，丢掉的是具体的功能，值得考虑一次开颅手术；抑郁、失眠和日常疲惫，问题出在大脑的状态，更有希望隔着颅骨来调。本文系统对比侵入式与非侵入式两条路线，梳理它们各自的应用场景与产业路径。 12月22日，马斯克说，帮助失明者重获视觉的Blindsight已经准备好首例人体植入[1]，只等美国食品药品监督管理局（FDA）许可。第二天，Neuralink宣布，让瘫痪患者用大脑操作电脑的LINK关键性试验完成首例手术[2]。 这两个项目的进度差了一大截。操作电脑已经走到上市前最关键的一类试验，视觉重建连第一例人体植入都还没获批。 为什么会差这么多？弄清楚这一点，也就能回答一个更大的问题：哪些大脑疾病真的需要开颅，哪些在颅骨外面就有办法？ 一、先看Neuralink：一套技术，四条产品线 Neuralink的做法，是把比头发还细的柔性电极植入大脑皮层，在离神经元很近的地方记录它们的信号。电极又软又细，人手很难操作，所以它造了手术机器人。信号要传出来，所以有了无线植入芯片。信号还要变成动作，所以有了解码算法。 图1｜Neuralink植入系统构成：左侧R1手术机器人负责植入柔性电极丝，中间N1植入物采集并无线传输脑信号，右上为无线充电器，右下为将神经信号解码为操作指令的软件（来源：Neuralink）。 这套…</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/814.htm" data-title="导热硅脂厂商跨界造反无人机装置：射程 500 米、成本约 270 美元" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，科技媒体 Tom&#x27;s Hardware 昨日（12 月 25 日）发布博文，报道称生产导热硅脂的小型企业 Tech Ingredients 跨界进入无人机防御领域， 展示了一套自制的反无人机微波装置。 这套装置射程约为 500 米（1,640 英尺），总成本约 270 美元 （IT之家注：现汇率约合 1,806 元人民币） 。在频道最新上传的视频中，花费了大量篇幅详细介绍这套微波装置的制作过程。 图源：视频截图 对想直接看实测效果的观众，视频约 1 小时 22 分 30 秒处有一段演示，装置在短时间内接连击落 4 架四旋翼无人机。 报道称这类系统还可以组合使用：多套装置并联，既能提供冗余备份，也能叠加功率。面对体型更大的目标，就可以“直接把它从天上打下来”。" data-published="1798254224" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T11:03:44+08:00">11:03</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/814.htm" target="_blank" rel="noopener noreferrer nofollow">导热硅脂厂商跨界造反无人机装置：射程 500 米、成本约 270 美元</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，科技媒体 Tom&#x27;s Hardware 昨日（12 月 25 日）发布博文，报道称生产导热硅脂的小型企业 Tech Ingredients 跨界进入无人机防御领域， 展示了一套自制的反无人机微波装置。 这套装置射程约为 500 米（1,640 英尺），总成本约 270 美元 （IT之家注：现汇率约合 1,806 元人民币） 。在频道最新上传的视频中，花费了大量篇幅详细介绍这套微波装置的制作过程。 图源：视频截图 对想直接看实测效果的观众，视频约 1 小时 22 分 30 秒处有一段演示，装置在短时间内接连击落 4 架四旋翼无人机。 报道称这类系统还可以组合使用：多套装置并联，既能提供冗余备份，也能叠加功率。面对体型更大的目标，就可以“直接把它从天上打下来”。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.ithome.com/1/047/813.htm" data-title="水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 26 日消息，水月雨现已为旗下「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增一款“京东定制黑色版本”，一对定价为 699.9 元。 京东 水月雨 MM3A 京东定制黑色 699.9 元 直达链接 该音箱外观使用原创低衍射多曲面造型，无任何平行面，有效消除内部驻波，整体紧凑小巧，适合桌面摆放。支持 USB、光纤、3.5mm AUX、蓝牙等多种输入方式，并通过 App 与 PC 端进行专业 PEQ 调试。 该音箱采用 3 英寸铝制锥盆中低音单元及丝膜球顶高音单元，匹配水平对置双无源辐射器，利用后腔声压增强低频下潜。音箱内置全数字 DSP 分频算法及动态增强算法，可优化低频表现。" data-published="1798254155" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-26T11:02:35+08:00">11:02</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.ithome.com/1/047/813.htm" target="_blank" rel="noopener noreferrer nofollow">水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元</a></h2>
-        <p class="item-summary">IT之家 12 月 26 日消息，水月雨现已为旗下「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增一款“京东定制黑色版本”，一对定价为 699.9 元。 京东 水月雨 MM3A 京东定制黑色 699.9 元 直达链接 该音箱外观使用原创低衍射多曲面造型，无任何平行面，有效消除内部驻波，整体紧凑小巧，适合桌面摆放。支持 USB、光纤、3.5mm AUX、蓝牙等多种输入方式，并通过 App 与 PC 端进行专业 PEQ 调试。 该音箱采用 3 英寸铝制锥盆中低音单元及丝膜球顶高音单元，匹配水平对置双无源辐射器，利用后腔声压增强低频下潜。音箱内置全数字 DSP 分频算法及动态增强算法，可优化低频表现。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="https://www.tmtpost.com/8253848.html" data-title="【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……" data-source="钛媒体" data-category="商业科技" data-summary="（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……" data-published="1798254148" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.tmtpost.com/8250663.html" data-title="造模型的人在劝大家睡大觉" data-source="钛媒体" data-category="商业科技" data-summary="“易通缩的事”与“抗通缩的事”。" data-published="1798266424" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">钛媒体</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-26T11:02:28+08:00">11:02</time>
+          <time class="item-time" datetime="2026-12-26T14:27:04+08:00">14:27</time>
         </div>
-        <h2 class="item-title"><a href="https://www.tmtpost.com/8253848.html" target="_blank" rel="noopener noreferrer nofollow">【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……</a></h2>
-        <p class="item-summary">（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……</p>
+        <h2 class="item-title"><a href="https://www.tmtpost.com/8250663.html" target="_blank" rel="noopener noreferrer nofollow">造模型的人在劝大家睡大觉</a></h2>
+        <p class="item-summary">“易通缩的事”与“抗通缩的事”。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/" data-title="34 年后，Windows 3.1 源代码突然现身互联网" data-source="小众软件" data-category="软件工具" data-summary="2026 年圣诞节，有人在互联网档案馆（Internet Archive）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一" data-published="1798265692" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">小众软件</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-26T14:14:52+08:00">14:14</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/" target="_blank" rel="noopener noreferrer nofollow">34 年后，Windows 3.1 源代码突然现身互联网</a></h2>
+        <p class="item-summary">2026 年圣诞节，有人在互联网档案馆（Internet Archive）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.jiemian.com/article/15491564.html" data-title="华南地区最长公路隧道建成通车" data-source="界面新闻" data-category="商业科技" data-summary="今天（26日），海南琼中什运至白沙高速公路鹦哥岭隧道及连接线工程建成通车。鹦哥岭隧道左线长8282米、右线长8260米，双洞合计16542米，是目前华南地区已建成通车的最长公路隧道。什运至白沙高速公路鹦哥岭隧道及连接线工程全长18.65公里，采用双向四车道标准建设，设计时速80公里，概算总投资32.99亿元。按设计时速测算，车辆穿行鹦哥岭隧道约需6分半钟。" data-published="1798265381" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T14:09:41+08:00">14:09</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491564.html" target="_blank" rel="noopener noreferrer nofollow">华南地区最长公路隧道建成通车</a></h2>
+        <p class="item-summary">今天（26日），海南琼中什运至白沙高速公路鹦哥岭隧道及连接线工程建成通车。鹦哥岭隧道左线长8282米、右线长8260米，双洞合计16542米，是目前华南地区已建成通车的最长公路隧道。什运至白沙高速公路鹦哥岭隧道及连接线工程全长18.65公里，采用双向四车道标准建设，设计时速80公里，概算总投资32.99亿元。按设计时速测算，车辆穿行鹦哥岭隧道约需6分半钟。</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.jiemian.com/article/15491557.html" data-title="中信证券：AI驱动下网安市场持续扩容，头部平台核心受益" data-source="界面新闻" data-category="商业科技" data-summary="" data-published="1798265315" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">界面新闻</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-26T14:08:35+08:00">14:08</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.jiemian.com/article/15491557.html" target="_blank" rel="noopener noreferrer nofollow">中信证券：AI驱动下网安市场持续扩容，头部平台核心受益</a></h2>
+
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-num cur" aria-current="page">2</span><a class="pg-num" href="../../../d/2026-12-26/p3/" aria-label="第 3 页">3</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-num cur" aria-current="page">2</span><a class="pg-num" href="../../../d/2026-12-26/p3/" aria-label="第 3 页">3</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p3/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

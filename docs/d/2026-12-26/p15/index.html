@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 15 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 15 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,14 +218,149 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://tonybai.com/2026/12/23/blood-language-open-source-systems-programming/" data-title="Blood 开源了！AI 时代，系统编程语言又来了新玩家" data-source="tonybai" data-category="资讯" data-summary="Blood 是一门新近开源的系统编程语言，主打内存安全、无 GC、类型化效应和内置程序验证。它既有 Rust 的内存安全追求，又在依赖管理、测试、模型检查和增量编译方面提出了自己的设计。与 Anthropic 的 Rattle 相比，Blood 走的又是另一条技术路线。本文从语言设计、代码示例和工程实现三个角度，带你初探这门尚处于 Pre-alpha 阶段的新语言。" data-published="1797987600" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://36kr.com/p/4126212773829120?f=rss" data-title="科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发" data-source="36氪" data-category="商业科技" data-summary="过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主人的话转换为模拟的猫狗叫声。 PettiChat创始人李景元告诉36氪，截至目前，这款宠物AI翻译器已累计售出约3万台。其海外标准售价为179美元，销售渠道包括品牌独立站、亚马逊及TikTok等。在国内，产品也已进入京东、淘宝等电商平台。从用户构成来看，养猫与养狗的用户比例接近1∶1，其中美国市场的…" data-published="1798190376" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">tonybai</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-23T09:00:00+08:00">12-23 09:00</time>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T17:19:36+08:00">12-25 17:19</time>
         </div>
-        <h2 class="item-title"><a href="https://tonybai.com/2026/12/23/blood-language-open-source-systems-programming/" target="_blank" rel="noopener noreferrer nofollow">Blood 开源了！AI 时代，系统编程语言又来了新玩家</a></h2>
-        <p class="item-summary">Blood 是一门新近开源的系统编程语言，主打内存安全、无 GC、类型化效应和内置程序验证。它既有 Rust 的内存安全追求，又在依赖管理、测试、模型检查和增量编译方面提出了自己的设计。与 Anthropic 的 Rattle 相比，Blood 走的又是另一条技术路线。本文从语言设计、代码示例和工程实现三个角度，带你初探这门尚处于 Pre-alpha 阶段的新语言。</p>
+        <h2 class="item-title"><a href="https://36kr.com/p/4126212773829120?f=rss" target="_blank" rel="noopener noreferrer nofollow">科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发</a></h2>
+        <p class="item-summary">过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。 36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。 这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主人的话转换为模拟的猫狗叫声。 PettiChat创始人李景元告诉36氪，截至目前，这款宠物AI翻译器已累计售出约3万台。其海外标准售价为179美元，销售渠道包括品牌独立站、亚马逊及TikTok等。在国内，产品也已进入京东、淘宝等电商平台。从用户构成来看，养猫与养狗的用户比例接近1∶1，其中美国市场的…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://36kr.com/p/4127277360454149?f=rss" data-title="36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告" data-source="36氪" data-category="商业科技" data-summary="从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习闭环能力，直接决定具身智能的应用边界与商业价值。 政策层面，2023年10月，工业和信息化部印发《人形机器人创新发展指导意见》（工信部科〔2023〕193号），聚焦大脑、小脑与肢体等关键环节推进技术攻关；2025年3月，具身智能首次写入政府工作报告；2026年3月，政府工作报告进一步提出培育发展具身智能等未来产业，“十五五”规划纲要提出推动具身智能等成为新的经济增长点。2026年6月，工业和信息化部与国务院国资委启动实景实训专项行动，目标到2026年底形成百个以上高价值应用场景和万台级规模落地能力；同年11月，工业和信息化部发布《人形机器人 智能化能力分级》（SJ/T 12355-2026）等5项行业标准，能力分级评价逐步走向标准化。政策重心正由关键环节技术攻关，延伸至场景实训、规模化落地与智能化能力分级，具身…" data-published="1798185525" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T15:58:45+08:00">12-25 15:58</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4127277360454149?f=rss" target="_blank" rel="noopener noreferrer nofollow">36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告</a></h2>
+        <p class="item-summary">从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习闭环能力，直接决定具身智能的应用边界与商业价值。 政策层面，2023年10月，工业和信息化部印发《人形机器人创新发展指导意见》（工信部科〔2023〕193号），聚焦大脑、小脑与肢体等关键环节推进技术攻关；2025年3月，具身智能首次写入政府工作报告；2026年3月，政府工作报告进一步提出培育发展具身智能等未来产业，“十五五”规划纲要提出推动具身智能等成为新的经济增长点。2026年6月，工业和信息化部与国务院国资委启动实景实训专项行动，目标到2026年底形成百个以上高价值应用场景和万台级规模落地能力；同年11月，工业和信息化部发布《人形机器人 智能化能力分级》（SJ/T 12355-2026）等5项行业标准，能力分级评价逐步走向标准化。政策重心正由关键环节技术攻关，延伸至场景实训、规模化落地与智能化能力分级，具身…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.landian.news/archives/156714.html" data-title="虚拟组网工具ZeroTier遭到黑客攻击泄露密钥 用户需立即重建网络并设置MFA" data-source="蓝点网" data-category="国内科技" data-summary="#安全资讯 虚拟组网工具 ZeroTier 遭到黑客攻击，用户需立即重建网络并修改 MFA 多因素认证。黑客窃取 ZeroTier 托管控制器密钥，该密钥可以修改用户网络设置，例如增加非用户设备。用户设置的密码、TOTP 多因素认证也受影响，建议用户立即修改密码并删除旧 MFA 设置、重新绑定。查看全文：https://ourl.co/156714" data-published="1798183800" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">蓝点网</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T15:30:00+08:00">12-25 15:30</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.landian.news/archives/156714.html" target="_blank" rel="noopener noreferrer nofollow">虚拟组网工具ZeroTier遭到黑客攻击泄露密钥 用户需立即重建网络并设置MFA</a></h2>
+        <p class="item-summary">#安全资讯 虚拟组网工具 ZeroTier 遭到黑客攻击，用户需立即重建网络并修改 MFA 多因素认证。黑客窃取 ZeroTier 托管控制器密钥，该密钥可以修改用户网络设置，例如增加非用户设备。用户设置的密码、TOTP 多因素认证也受影响，建议用户立即修改密码并删除旧 MFA 设置、重新绑定。查看全文：https://ourl.co/156714</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.landian.news/archives/156713.html" data-title="Proxmox VE发布安全更新修复高危漏洞 虚拟机可突破隔离控制宿主机节点" data-source="蓝点网" data-category="国内科技" data-summary="#安全资讯 PVE 出现虚拟机逃逸漏洞，虚拟机用户可以 root 权限在宿主机执行命令。该漏洞对使用 PVE 的 VPS 提供商来说危害程度非常高，恶意 VPS 用户可能会控制宿主机，进而访问节点上的各种资源。PVE 9.x 已经发布更新，7.x 和 8.x 已停止更新，没有补丁。查看全文：https://ourl.co/156713" data-published="1798182000" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">蓝点网</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T15:00:00+08:00">12-25 15:00</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.landian.news/archives/156713.html" target="_blank" rel="noopener noreferrer nofollow">Proxmox VE发布安全更新修复高危漏洞 虚拟机可突破隔离控制宿主机节点</a></h2>
+        <p class="item-summary">#安全资讯 PVE 出现虚拟机逃逸漏洞，虚拟机用户可以 root 权限在宿主机执行命令。该漏洞对使用 PVE 的 VPS 提供商来说危害程度非常高，恶意 VPS 用户可能会控制宿主机，进而访问节点上的各种资源。PVE 9.x 已经发布更新，7.x 和 8.x 已停止更新，没有补丁。查看全文：https://ourl.co/156713</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6" data-title="【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差" data-source="Rustcc" data-category="开发者" data-summary="【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Anthropic 以研究预览发布了类 Rust 语言 Rattle，以及用来编写其契约和证明的证明助手 AnTT。Rattle 的解析器经过形式化验证：证明它与一份写成可执行程序的语法规格一致，并且证明可以通过。 Modestas Valauskas 在这份规格里指出三处问题。解析器并没有违反证明，它做的就是规格所写的事，只是规格和作者很可能想要的语法并不一样。因此按定义解析器是正确的，被拒绝的程序在形式上也不算 Rattle；这些拒绝来自规格的写法，而不是有意的语言设计。例如，没有理由让 char 字面量前的一个 hint 破坏 match，或让名为 spec 的 supertrait 破坏 trait 声明。 三处问题各自配有一段对照程序，只差几个 token，却能被接受。其中一处是 hint：它类似 #[allow(unreachable_patterns)]，不改变程序含义，可以写在 match 分支、参数和语句前，解析时会被丢掉。检查 hint 的每个 token 是否越界时，连闭合 ] 后面的那个 token 也会被看进去；若该 token 是字…" data-published="1798181178" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Rustcc</span><span class="chip chip-cat">开发者</span>
+          <time class="item-time" datetime="2026-12-25T14:46:18+08:00">12-25 14:46</time>
+        </div>
+        <h2 class="item-title"><a href="https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6" target="_blank" rel="noopener noreferrer nofollow">【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差</a></h2>
+        <p class="item-summary">【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Anthropic 以研究预览发布了类 Rust 语言 Rattle，以及用来编写其契约和证明的证明助手 AnTT。Rattle 的解析器经过形式化验证：证明它与一份写成可执行程序的语法规格一致，并且证明可以通过。 Modestas Valauskas 在这份规格里指出三处问题。解析器并没有违反证明，它做的就是规格所写的事，只是规格和作者很可能想要的语法并不一样。因此按定义解析器是正确的，被拒绝的程序在形式上也不算 Rattle；这些拒绝来自规格的写法，而不是有意的语言设计。例如，没有理由让 char 字面量前的一个 hint 破坏 match，或让名为 spec 的 supertrait 破坏 trait 声明。 三处问题各自配有一段对照程序，只差几个 token，却能被接受。其中一处是 hint：它类似 #[allow(unreachable_patterns)]，不改变程序含义，可以写在 match 分支、参数和语句前，解析时会被丢掉。检查 hint 的每个 token 是否越界时，连闭合 ] 后面的那个 token 也会被看进去；若该 token 是字…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.landian.news/archives/156564.html" data-title="Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度" data-source="蓝点网" data-category="国内科技" data-summary="#AI Vercel Token Pass AI 订阅送上假期福利：重置用户已使用额度。不过 Vercel 的重置并非 100% 回满，是按照用户当前使用量 50% 计算的。例如已经用尽所有额度的情况下，当前恢复为 50%。用户可以前往 AI 网关检查重置后的剩余用量，此次重置也适用于 5 美元丐版订阅。查看全文：https://ourl.co/156564" data-published="1798180200" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">蓝点网</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T14:30:00+08:00">12-25 14:30</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.landian.news/archives/156564.html" target="_blank" rel="noopener noreferrer nofollow">Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度</a></h2>
+        <p class="item-summary">#AI Vercel Token Pass AI 订阅送上假期福利：重置用户已使用额度。不过 Vercel 的重置并非 100% 回满，是按照用户当前使用量 50% 计算的。例如已经用尽所有额度的情况下，当前恢复为 50%。用户可以前往 AI 网关检查重置后的剩余用量，此次重置也适用于 5 美元丐版订阅。查看全文：https://ourl.co/156564</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://36kr.com/p/4121576025231369?f=rss" data-title="可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测" data-source="36氪" data-category="商业科技" data-summary="引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。 视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation 此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。 10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒，支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。 表格：可灵4.0 vs 3.0 升级对比 但这次升级究竟有多少真正落到了成片上？ 为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。 先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但…" data-published="1798180197" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">36氪</span><span class="chip chip-cat">商业科技</span>
+          <time class="item-time" datetime="2026-12-25T14:29:57+08:00">12-25 14:29</time>
+        </div>
+        <h2 class="item-title"><a href="https://36kr.com/p/4121576025231369?f=rss" target="_blank" rel="noopener noreferrer nofollow">可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测</a></h2>
+        <p class="item-summary">引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。 视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation 此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。 10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒，支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。 表格：可灵4.0 vs 3.0 升级对比 但这次升级究竟有多少真正落到了成片上？ 为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。 先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.landian.news/archives/156563.html" data-title="谷歌反重力桌面客户端正式支持简体中文 另已重置额度庆祝假期" data-source="蓝点网" data-category="国内科技" data-summary="#AI 谷歌反重力桌面客户端正式支持简体中文，另已重置额度庆祝假期。早前已经有部分用户收到多语言灰度测试，现在多语言支持已经正式上线。用户可以在设置的外观里切换语言，更新后通常反重力也会根据系统语言自动切换。另反重力额度已在早晨重置，用户可以检查自己的配额是否回满。查看全文：https://ourl.co/156563" data-published="1798178400" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">蓝点网</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T14:00:00+08:00">12-25 14:00</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.landian.news/archives/156563.html" target="_blank" rel="noopener noreferrer nofollow">谷歌反重力桌面客户端正式支持简体中文 另已重置额度庆祝假期</a></h2>
+        <p class="item-summary">#AI 谷歌反重力桌面客户端正式支持简体中文，另已重置额度庆祝假期。早前已经有部分用户收到多语言灰度测试，现在多语言支持已经正式上线。用户可以在设置的外观里切换语言，更新后通常反重力也会根据系统语言自动切换。另反重力额度已在早晨重置，用户可以检查自己的配额是否回满。查看全文：https://ourl.co/156563</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://www.landian.news/archives/156562.html" data-title="DMIT送出假期福利：2张月流量重置卡 每次可以恢复套餐额度的20%" data-source="蓝点网" data-category="国内科技" data-summary="#服务器 DMIT 也推出假期福利：每台机器赠送 2 张流量重置卡，最多可以恢复月流量的 20%。例如 1,000GB 的机器，在消耗流量超过 50% 的情况下，可以使用重置卡获得 200GB 额外流量。重置卡到 2027 年 5 月 1 日才会到期，所以短时间内不急着使用。不过还是要吐槽一下：说好的假期促销没了，现在低价机都是缺货状态。查看全文：https://ourl.co/156562" data-published="1798176600" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">蓝点网</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T13:30:00+08:00">12-25 13:30</time>
+        </div>
+        <h2 class="item-title"><a href="https://www.landian.news/archives/156562.html" target="_blank" rel="noopener noreferrer nofollow">DMIT送出假期福利：2张月流量重置卡 每次可以恢复套餐额度的20%</a></h2>
+        <p class="item-summary">#服务器 DMIT 也推出假期福利：每台机器赠送 2 张流量重置卡，最多可以恢复月流量的 20%。例如 1,000GB 的机器，在消耗流量超过 50% 的情况下，可以使用重置卡获得 200GB 额外流量。重置卡到 2027 年 5 月 1 日才会到期，所以短时间内不急着使用。不过还是要吐槽一下：说好的假期促销没了，现在低价机都是缺货状态。查看全文：https://ourl.co/156562</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://wulujia.com/checklists/business-trip/" data-title="出差检查清单" data-source="Luca&#x27;s Blog" data-category="资讯" data-summary="适用：中国普通护照，新加坡工作准证，短期商务出行；规则核对于 2026-12-25 用法：每次先过第 1 层，出国加第 2 层，最后加目的地那一层 美国、英国、日本都要提前办签证，这一项最花时间，先查。去美国，十年期签证还要有有效的 EVUS；去英国，电子签证要关联现用护照；去日本，商务签先问签证中心。签证和费用会变，订票前再查一次官网。 第 1 层：每次都查 订票前 会议时间、地点、对方联系人已确认 日历已留出路上时间和时差 出发前一天 证件（国内用身份证，出国用护照） 机票、酒店、会议地址已存到手机，可离线查看 航班已值机，去机场的车已安排 电脑、充电器、手机、数据线、耳机 充电宝放随身行李，不托运 演示文件存一份在本地，转接头已带 两张不同的银行卡，分开放 小药包（见下方），眼镜、洗漱用品 按天数带衣服，查过当地天气，会议正装一套 家人知道行程和酒店 出门前一分钟 证件、手机、钱包、电脑、药 小药包（常备，用完就补） 驱风油：蚊子咬、提神、盖异味。液体，单瓶不超过 100 毫升，拧紧后装密封袋 润唇膏：干燥的地方、长途飞机上 黄连素、蒙脱石散：拉肚子。蒙脱石散会影响其他药吸收，要和其他药隔开吃 查一遍有效期，药品保留原包装 第 2 层：只要出国就加 提前 4 到 8 周 护照有效期超过 6 个月，有空白页 目的地签证有效，类型允许商务活动 转机地是否也要签证 新加坡准证在回程…" data-published="1798173053" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">Luca&#x27;s Blog</span><span class="chip chip-cat">资讯</span>
+          <time class="item-time" datetime="2026-12-25T12:30:53+08:00">12-25 12:30</time>
+        </div>
+        <h2 class="item-title"><a href="https://wulujia.com/checklists/business-trip/" target="_blank" rel="noopener noreferrer nofollow">出差检查清单</a></h2>
+        <p class="item-summary">适用：中国普通护照，新加坡工作准证，短期商务出行；规则核对于 2026-12-25 用法：每次先过第 1 层，出国加第 2 层，最后加目的地那一层 美国、英国、日本都要提前办签证，这一项最花时间，先查。去美国，十年期签证还要有有效的 EVUS；去英国，电子签证要关联现用护照；去日本，商务签先问签证中心。签证和费用会变，订票前再查一次官网。 第 1 层：每次都查 订票前 会议时间、地点、对方联系人已确认 日历已留出路上时间和时差 出发前一天 证件（国内用身份证，出国用护照） 机票、酒店、会议地址已存到手机，可离线查看 航班已值机，去机场的车已安排 电脑、充电器、手机、数据线、耳机 充电宝放随身行李，不托运 演示文件存一份在本地，转接头已带 两张不同的银行卡，分开放 小药包（见下方），眼镜、洗漱用品 按天数带衣服，查过当地天气，会议正装一套 家人知道行程和酒店 出门前一分钟 证件、手机、钱包、电脑、药 小药包（常备，用完就补） 驱风油：蚊子咬、提神、盖异味。液体，单瓶不超过 100 毫升，拧紧后装密封袋 润唇膏：干燥的地方、长途飞机上 黄连素、蒙脱石散：拉肚子。蒙脱石散会影响其他药吸收，要和其他药隔开吃 查一遍有效期，药品保留原包装 第 2 层：只要出国就加 提前 4 到 8 周 护照有效期超过 6 个月，有空白页 目的地签证有效，类型允许商务活动 转机地是否也要签证 新加坡准证在回程…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -216,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p14/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p14/" aria-label="第 14 页">14</a><span class="pg-num cur" aria-current="page">15</span></span>
-        <span class="pg-btn disabled" aria-disabled="true">下一页<span class="pg-arrow" aria-hidden="true">›</span></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p14/" aria-label="第 14 页">14</a><span class="pg-num cur" aria-current="page">15</span><a class="pg-num" href="../../../d/2026-12-26/p16/" aria-label="第 16 页">16</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
+        <a class="pg-btn" href="../../../d/2026-12-26/p16/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>

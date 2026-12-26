@@ -8,8 +8,10 @@
 <link rel="alternate" type="application/rss+xml" title="RSS 读报 RSS" href="../../../feed.xml">
 <link rel="alternate" type="application/atom+xml" title="RSS 读报 Atom" href="../../../atom.xml">
 <link rel="alternate" type="application/feed+json" title="RSS 读报 JSON Feed" href="../../../feed.json">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="../../../static/style.css?v=39059a3961">
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../static/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../static/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../static/style.css?v=9ea71a1972">
 <script>
 (function () {
   try {
@@ -26,12 +28,30 @@
 })();
 </script>
 </head>
-<body data-root="../../../" data-search-ver="6f2405369f" data-today-url="../../../data/2026-12-26.json">
+<body data-root="../../../" data-search-ver="e65db8058f" data-today-url="../../../data/2026-12-26.json">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-wrap">
-      <a class="brand" href="../../../index.html">Reader<span class="brand-pill">.de</span></a>
-      <span class="brand-sub">每日科技新闻 · 自动抓取去重</span>
+    <div class="brand-b">
+      <a class="brand-b-main" href="../../../index.html" aria-label="reader.sceau.de 首页">
+        <svg class="seal-b" viewBox="0 0 42 42" aria-hidden="true">
+          <defs>
+            <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5d6de8"/><stop offset=".55" stop-color="#4a59d9"/><stop offset="1" stop-color="#3542b4"/>
+            </linearGradient>
+            <linearGradient id="sealHi" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealGrad)"/>
+          <rect x="1" y="1" width="40" height="40" rx="12" fill="url(#sealHi)"/>
+          <rect x="1.5" y="1.5" width="39" height="39" rx="11.5" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1"/>
+          <rect x="5" y="5" width="32" height="32" rx="8.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.1"/>
+          <text x="21" y="28.4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" fill="#fff">R</text>
+        </svg>
+        <span class="bb-text"><span class="bb-top">reader</span><span class="bb-bottom">sceau.de</span></span>
+      </a>
+      <span class="bb-rule" aria-hidden="true"></span>
+      <span class="bb-sub">每日科技新闻 · 自动抓取去重</span>
     </div>
     <div class="topbar-right">
       <a class="top-link" href="../../../feed.xml">RSS 订阅</a>
@@ -45,29 +65,32 @@
     <div class="side-block">
       <h2 class="side-title">订阅源</h2>
       <ul class="feed-list">
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">21</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/it-69818635/"><span class="feed-dot"></span><span class="feed-name">IT之家</span><span class="feed-count">27</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-6b999bbf/"><span class="feed-dot"></span><span class="feed-name">量子位</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/solidot-7af97aab/"><span class="feed-dot"></span><span class="feed-name">Solidot</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">14</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">2</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-d1e09fd0/"><span class="feed-dot"></span><span class="feed-name">虎嗅</span><span class="feed-count">19</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-083bee9d/"><span class="feed-dot"></span><span class="feed-name">钛媒体</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/luca-s-blog-f329f697/"><span class="feed-dot"></span><span class="feed-name">Luca&#x27;s Blog</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-0b06f7c5/"><span class="feed-dot"></span><span class="feed-name">农码生涯</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
       </ul>
       <details class="feed-more">
         <summary><span class="feed-more-closed">展开其余 34 个源</span><span class="feed-more-open">收起</span></summary>
         <ul class="feed-list">
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bbf9c2b/"><span class="feed-dot"></span><span class="feed-name">愆伏</span><span class="feed-count">1</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/infoq-aab98ce1/"><span class="feed-dot"></span><span class="feed-name">InfoQ 中文</span><span class="feed-count">3</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-ad11debd/"><span class="feed-dot"></span><span class="feed-name">雷科技</span><span class="feed-count">3</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/tonybai-ed3f6be1/"><span class="feed-dot"></span><span class="feed-name">tonybai</span><span class="feed-count">6</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4323dfad/"><span class="feed-dot"></span><span class="feed-name">极客公园</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/36-a5a825a3/"><span class="feed-dot"></span><span class="feed-name">36氪</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">4</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">7</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c890edc9/"><span class="feed-dot"></span><span class="feed-name">界面新闻</span><span class="feed-count">9</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-05300158/"><span class="feed-dot"></span><span class="feed-name">快科技</span><span class="feed-count">12</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9a6c55e4/"><span class="feed-dot"></span><span class="feed-name">智东西</span><span class="feed-count">6</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-00d0bc1c/"><span class="feed-dot"></span><span class="feed-name">蓝点网</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-dd224138/"><span class="feed-dot"></span><span class="feed-name">创业邦</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-2940ab9c/"><span class="feed-dot"></span><span class="feed-name">软餐</span><span class="feed-count">7</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-c23f06a4/"><span class="feed-dot"></span><span class="feed-name">三易生活</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-9e92b93b/"><span class="feed-dot"></span><span class="feed-name">果核剥壳</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-a2489db6/"><span class="feed-dot"></span><span class="feed-name">异次元软件</span><span class="feed-count">3</span></a></li>
@@ -75,11 +98,8 @@
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/aws-766abe3d/"><span class="feed-dot"></span><span class="feed-name">AWS 中国博客</span><span class="feed-count">5</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4bde2b2b/"><span class="feed-dot"></span><span class="feed-name">张鑫旭</span><span class="feed-count">1</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/rustcc-b8ada903/"><span class="feed-dot"></span><span class="feed-name">Rustcc</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">5</span></a></li>
+        <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-4cd869a6/"><span class="feed-dot"></span><span class="feed-name">博客园</span><span class="feed-count">10</span></a></li>
         <li class="feed-row has-items"><a class="feed-link" href="../../../source/src-7992533c/"><span class="feed-dot"></span><span class="feed-name">掘金</span><span class="feed-count">5</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3dcb48ea/"><span class="feed-dot"></span><span class="feed-name">少数派</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-53665a7d/"><span class="feed-dot"></span><span class="feed-name">爱范儿</span><span class="feed-count">0</span></a></li>
-        <li class="feed-row"><a class="feed-link" href="../../../source/src-3790aa94/"><span class="feed-dot"></span><span class="feed-name">小众软件</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-55af3088/"><span class="feed-dot"></span><span class="feed-name">华立博客</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-a05671e7/"><span class="feed-dot"></span><span class="feed-name">林子浩的日记本</span><span class="feed-count">0</span></a></li>
         <li class="feed-row"><a class="feed-link" href="../../../source/src-f08d887e/"><span class="feed-dot"></span><span class="feed-name">不吐不快</span><span class="feed-count">0</span></a></li>
@@ -160,7 +180,7 @@
       <div class="content-head-main">
         <div class="content-title">
           <h1 id="page-heading">2026年12月26日 周六</h1>
-          <p class="content-sub" id="page-sub">共 141 条 · 订阅 44 个源 · 第 14 / 15 页 · 更新于 12-26 11:20</p>
+          <p class="content-sub" id="page-sub">共 176 条 · 订阅 44 个源 · 第 14 / 18 页 · 更新于 12-26 14:37</p>
         </div>
         <div class="content-actions">
           <form class="reader-search" id="reader-search" role="search">
@@ -198,14 +218,29 @@
     </div>
     <div id="reader-results" class="reader-results" hidden></div>
     <div id="digest-items">
-      <article class="item" data-url="https://aws.amazon.com/cn/blogs/china/kiro-iam-identity-center-approval-management/" data-title="Kiro 账号自助开通：用 IAM Identity Center 与飞书审批管理积分池" data-source="AWS 中国博客" data-category="开发者" data-summary="本文介绍一个开源示例方案：员工在门户自助申请 Kiro 账号，管理员在飞书卡片上审批，后台通过 AWS IAM Identity Center 和 Kiro 积分池自动完成开通、额度设置和台账登记，并在一个页面集中查看积分池的余额与消耗。" data-published="1798096273" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://zhidx.com/p/624044.html" data-title="阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲" data-source="智东西" data-category="AI 前沿" data-summary="智东西 作者 | 李水青 编辑 | 心缘 智东西12月25日报道，刚刚，阿里巴巴旗下 音乐生成大模型HappyShrimp （中文名：快乐虾米）发布 2.0 版本。 此次升级带来 人声精准模仿、全能参考、精细化编辑 和 10分钟长曲生成 四项核心能力。用户既可以通过自然语言描述 心情、故事，生成完整歌曲 ，也能进一步 调整人声、旋律、歌词 等细节，实现更精细的音乐创作。 此前8月中旬，阿里首发AI音乐模型HappyShrimp 1.0。该模型端到端整曲生成，用户用简单的自然语言，即可生成符合需求的作品；而后11月13日，基于该模型的AI音乐创作平台HappyShrimp正式上线App版本，同步登陆iOS与Android平台。 随着本次HappyShrimp 2.0的发布，阿里AI音乐模型开始 从随机生成到定向创作，试图让AI音乐具备更强的可控性。 智东西第一时间体验了HappyShrimp 2.0，发现该模型能够 准确定位修改区域，做到局部修改， 且修改前后 音色、伴奏和整体结构能保持一致。 比如我上传了一首AI生成的《感冒痊愈的早晨》歌曲，让HappyShrimp 2.0将前奏改为 竹笛 的声音，00:31的“大口呼吸，轻松得像一片云”，歌词改为“大口呼吸，闻到空气里的香气”。如下所示，HappyShrimp 2.0准确生成了新的音乐，替换后的 竹笛旋律动人 ，对应 歌词也进行了…" data-published="1798195170" data-date="2026-12-26" data-also="">
+        <div class="item-meta">
+          <span class="unread-dot" aria-label="未读"></span>
+          <span class="chip">智东西</span><span class="chip chip-cat">AI 前沿</span>
+          <time class="item-time" datetime="2026-12-25T18:39:30+08:00">12-25 18:39</time>
+        </div>
+        <h2 class="item-title"><a href="https://zhidx.com/p/624044.html" target="_blank" rel="noopener noreferrer nofollow">阿里快乐虾米2.0来了：支持翻唱、局部精修，可生成10分钟长曲</a></h2>
+        <p class="item-summary">智东西 作者 | 李水青 编辑 | 心缘 智东西12月25日报道，刚刚，阿里巴巴旗下 音乐生成大模型HappyShrimp （中文名：快乐虾米）发布 2.0 版本。 此次升级带来 人声精准模仿、全能参考、精细化编辑 和 10分钟长曲生成 四项核心能力。用户既可以通过自然语言描述 心情、故事，生成完整歌曲 ，也能进一步 调整人声、旋律、歌词 等细节，实现更精细的音乐创作。 此前8月中旬，阿里首发AI音乐模型HappyShrimp 1.0。该模型端到端整曲生成，用户用简单的自然语言，即可生成符合需求的作品；而后11月13日，基于该模型的AI音乐创作平台HappyShrimp正式上线App版本，同步登陆iOS与Android平台。 随着本次HappyShrimp 2.0的发布，阿里AI音乐模型开始 从随机生成到定向创作，试图让AI音乐具备更强的可控性。 智东西第一时间体验了HappyShrimp 2.0，发现该模型能够 准确定位修改区域，做到局部修改， 且修改前后 音色、伴奏和整体结构能保持一致。 比如我上传了一首AI生成的《感冒痊愈的早晨》歌曲，让HappyShrimp 2.0将前奏改为 竹笛 的声音，00:31的“大口呼吸，轻松得像一片云”，歌词改为“大口呼吸，闻到空气里的香气”。如下所示，HappyShrimp 2.0准确生成了新的音乐，替换后的 竹笛旋律动人 ，对应 歌词也进行了…</p>
+
+        <div class="item-actions" role="group" aria-label="阅读操作">
+          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
+          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
+          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>
+      </article>
+      <article class="item" data-url="https://aws.amazon.com/cn/blogs/china/aws-agentcore-entra-id-authentication-practice-using-application/" data-title="AWS 中国区域 AgentCore 与世纪互联 Entra ID 认证实践：（二）使用应用身份调用 AgentCore 工具" data-source="AWS 中国博客" data-category="开发者" data-summary="本文以“后台任务读取零件库存”为例，介绍 AWS 中国区域的三种配置：让 AWS 工作负载使用 IAM 角色调用 Gateway，让企业程序使用 Entra 应用身份调用 Gateway，以及让 AgentCore Identity 保管下游 OAuth 凭据、供 Gateway 调用工具时使用。实践沿用第一篇的只读库存接口，通过控制台和 Postman 完成。读者可以按任务所在的平台选择调用方式，再单独配置 Gateway 访问下游时使用的身份。" data-published="1798193647" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">AWS 中国博客</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T15:11:13+08:00">12-24 15:11</time>
+          <time class="item-time" datetime="2026-12-25T18:14:07+08:00">12-25 18:14</time>
         </div>
-        <h2 class="item-title"><a href="https://aws.amazon.com/cn/blogs/china/kiro-iam-identity-center-approval-management/" target="_blank" rel="noopener noreferrer nofollow">Kiro 账号自助开通：用 IAM Identity Center 与飞书审批管理积分池</a></h2>
-        <p class="item-summary">本文介绍一个开源示例方案：员工在门户自助申请 Kiro 账号，管理员在飞书卡片上审批，后台通过 AWS IAM Identity Center 和 Kiro 积分池自动完成开通、额度设置和台账登记，并在一个页面集中查看积分池的余额与消耗。</p>
+        <h2 class="item-title"><a href="https://aws.amazon.com/cn/blogs/china/aws-agentcore-entra-id-authentication-practice-using-application/" target="_blank" rel="noopener noreferrer nofollow">AWS 中国区域 AgentCore 与世纪互联 Entra ID 认证实践：（二）使用应用身份调用 AgentCore 工具</a></h2>
+        <p class="item-summary">本文以“后台任务读取零件库存”为例，介绍 AWS 中国区域的三种配置：让 AWS 工作负载使用 IAM 角色调用 Gateway，让企业程序使用 Entra 应用身份调用 Gateway，以及让 AgentCore Identity 保管下游 OAuth 凭据、供 Gateway 调用工具时使用。实践沿用第一篇的只读库存接口，通过控制台和 Postman 完成。读者可以按任务所在的平台选择调用方式，再单独配置 Gateway 访问下游时使用的身份。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -213,14 +248,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/" data-title="用 OpenSearch MCP Apps 在 AI 对话中查数据、看交互图表" data-source="AWS 中国博客" data-category="开发者" data-summary="一次 Agent 会话用了 6 分多钟，时间花在了模型响应上，还是在等某个工具返回？本文以 Codex 为例，介绍如何配置 OpenSearch MCP Apps，用自然语言查询 OpenSearch 中的数据，直接在对话里展开调用瀑布图，核对每一步的耗时。我们也用同样的方式分析 VPC 流日志，从凌晨的两个高峰入手，区分放行和拒绝记录，再追查入站拒绝集中在哪块网卡、哪几分钟。" data-published="1798095974" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ghxi.com/mp3tag.html" data-title="Mp3tag(音乐标签编辑器) v3.37.2 便携汉化版" data-source="果核剥壳" data-category="软件工具" data-summary="Mp3tag是一个功能强大且易于使用的工具，用于编辑音频文件的元数据。 它支持批量标签编辑ID3v1，ID3v […]" data-published="1798192789" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">AWS 中国博客</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T15:06:14+08:00">12-24 15:06</time>
+          <span class="chip">果核剥壳</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-25T17:59:49+08:00">12-25 17:59</time>
         </div>
-        <h2 class="item-title"><a href="https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/" target="_blank" rel="noopener noreferrer nofollow">用 OpenSearch MCP Apps 在 AI 对话中查数据、看交互图表</a></h2>
-        <p class="item-summary">一次 Agent 会话用了 6 分多钟，时间花在了模型响应上，还是在等某个工具返回？本文以 Codex 为例，介绍如何配置 OpenSearch MCP Apps，用自然语言查询 OpenSearch 中的数据，直接在对话里展开调用瀑布图，核对每一步的耗时。我们也用同样的方式分析 VPC 流日志，从凌晨的两个高峰入手，区分放行和拒绝记录，再追查入站拒绝集中在哪块网卡、哪几分钟。</p>
+        <h2 class="item-title"><a href="https://www.ghxi.com/mp3tag.html" target="_blank" rel="noopener noreferrer nofollow">Mp3tag(音乐标签编辑器) v3.37.2 便携汉化版</a></h2>
+        <p class="item-summary">Mp3tag是一个功能强大且易于使用的工具，用于编辑音频文件的元数据。 它支持批量标签编辑ID3v1，ID3v […]</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -228,14 +263,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-build/" data-title="基于 Amazon Bedrock AgentCore 中国区构建多宠识别与萌宠 Vlog Agent" data-source="AWS 中国博客" data-category="开发者" data-summary="本文介绍在亚马逊云科技宁夏区（cn-northwest-1）落地的多宠识别与萌宠 Vlog Agent 方案：用 AWS Lambda 承载多宠识别与素材入库，用 Amazon S3 Vectors 做片段检索，用 Amazon Bedrock AgentCore Runtime 托管选段与剪辑两个 Agent，并以 Mem0 + Amazon Aurora Serverless PostgreSQL 构建 Agent 长期记忆，将宠物摄像头的海量事件视频自动剪成带第一人称字幕的短片。" data-published="1798095737" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ghxi.com/anddlg.html" data-title="Android 多邻国 v6.110.2 高级版" data-source="果核剥壳" data-category="软件工具" data-summary="多邻国Duolingo是一款零基础轻松学习多国语言的软件，每天只需几分钟,人人都可免费使用多邻国的网站和移动应 […]" data-published="1798192276" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">AWS 中国博客</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T15:02:17+08:00">12-24 15:02</time>
+          <span class="chip">果核剥壳</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-25T17:51:16+08:00">12-25 17:51</time>
         </div>
-        <h2 class="item-title"><a href="https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-build/" target="_blank" rel="noopener noreferrer nofollow">基于 Amazon Bedrock AgentCore 中国区构建多宠识别与萌宠 Vlog Agent</a></h2>
-        <p class="item-summary">本文介绍在亚马逊云科技宁夏区（cn-northwest-1）落地的多宠识别与萌宠 Vlog Agent 方案：用 AWS Lambda 承载多宠识别与素材入库，用 Amazon S3 Vectors 做片段检索，用 Amazon Bedrock AgentCore Runtime 托管选段与剪辑两个 Agent，并以 Mem0 + Amazon Aurora Serverless PostgreSQL 构建 Agent 长期记忆，将宠物摄像头的海量事件视频自动剪成带第一人称字幕的短片。</p>
+        <h2 class="item-title"><a href="https://www.ghxi.com/anddlg.html" target="_blank" rel="noopener noreferrer nofollow">Android 多邻国 v6.110.2 高级版</a></h2>
+        <p class="item-summary">多邻国Duolingo是一款零基础轻松学习多国语言的软件，每天只需几分钟,人人都可免费使用多邻国的网站和移动应 […]</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -243,14 +278,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://rustcc.cn/article?id=07c7e549-683b-4bb6-851c-8f8b7cf2a3c4" data-title="把一款长线运营的 3D MMORPG 客户端搬到 Bevy 上：12 个已发布的开源 crate、双后端 Wasm 和一个离线演示" data-source="Rustcc" data-category="开发者" data-summary="为什么用 Bevy 服务端是 .NET 写的权威服，存档在 Redis，客户端与服务端之间走 WebSocket 二进制帧。 客户端这边要的是同一套代码同时产出原生桌面构建和浏览器构建。Bevy 提供了 ECS、渲染管线、 蒙皮网格、UI 节点和资产加载，MMO 客户端特有的部分都得自己在上面写。 仓库跟随 Bevy 主线（main），不锁版本。这件事带来一个现实约束：crates.io 不接受 git 依赖， 所以开源部分要做&quot;稳定版 + 主线&quot;双轨，同一份源码对两个 Bevy 版本都成立。 引擎怎么分层：12 个 crate 已经发布 引擎里大约 60 个模块，按职责归成 12 个 crate，与游戏无关的那部分已经以 bevy_mmo_* 发布到 crates.io， 许可证 MIT OR Apache-2.0，跟随 Bevy 0.20： crate 最新稳定版 覆盖 bevy_mmo_core 0.1.2 ASTC 4×4 与 BC7 贴图载入、线性数据贴图、mip 生成、关键帧曲线采样 bevy_mmo_terrain 0.1.20 分块高度场、最多 12 层地表、烘焙光照、地物合批、风动植被、支撑面与机关门 bevy_mmo_render 0.4.1 水面倒影与折射、体积雾、后处理、离屏抓帧 bevy_mmo_environment 0.1.6 世界时钟、季节天气、日月…" data-published="1798086505" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ghxi.com/andadmpor.html" data-title="Android ADM Pro v14.0.45 专业直装版" data-source="果核剥壳" data-category="软件工具" data-summary="高级下载专业版 Advanced Download Manager Pro，简称ADM，是一款很强大的下载工具 […]" data-published="1798191841" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">Rustcc</span><span class="chip chip-cat">开发者</span>
-          <time class="item-time" datetime="2026-12-24T12:28:25+08:00">12-24 12:28</time>
+          <span class="chip">果核剥壳</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-25T17:44:01+08:00">12-25 17:44</time>
         </div>
-        <h2 class="item-title"><a href="https://rustcc.cn/article?id=07c7e549-683b-4bb6-851c-8f8b7cf2a3c4" target="_blank" rel="noopener noreferrer nofollow">把一款长线运营的 3D MMORPG 客户端搬到 Bevy 上：12 个已发布的开源 crate、双后端 Wasm 和一个离线演示</a></h2>
-        <p class="item-summary">为什么用 Bevy 服务端是 .NET 写的权威服，存档在 Redis，客户端与服务端之间走 WebSocket 二进制帧。 客户端这边要的是同一套代码同时产出原生桌面构建和浏览器构建。Bevy 提供了 ECS、渲染管线、 蒙皮网格、UI 节点和资产加载，MMO 客户端特有的部分都得自己在上面写。 仓库跟随 Bevy 主线（main），不锁版本。这件事带来一个现实约束：crates.io 不接受 git 依赖， 所以开源部分要做&quot;稳定版 + 主线&quot;双轨，同一份源码对两个 Bevy 版本都成立。 引擎怎么分层：12 个 crate 已经发布 引擎里大约 60 个模块，按职责归成 12 个 crate，与游戏无关的那部分已经以 bevy_mmo_* 发布到 crates.io， 许可证 MIT OR Apache-2.0，跟随 Bevy 0.20： crate 最新稳定版 覆盖 bevy_mmo_core 0.1.2 ASTC 4×4 与 BC7 贴图载入、线性数据贴图、mip 生成、关键帧曲线采样 bevy_mmo_terrain 0.1.20 分块高度场、最多 12 层地表、烘焙光照、地物合批、风动植被、支撑面与机关门 bevy_mmo_render 0.4.1 水面倒影与折射、体积雾、后处理、离屏抓帧 bevy_mmo_environment 0.1.6 世界时钟、季节天气、日月…</p>
+        <h2 class="item-title"><a href="https://www.ghxi.com/andadmpor.html" target="_blank" rel="noopener noreferrer nofollow">Android ADM Pro v14.0.45 专业直装版</a></h2>
+        <p class="item-summary">高级下载专业版 Advanced Download Manager Pro，简称ADM，是一款很强大的下载工具 […]</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -258,14 +293,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tonybai.com/2026/12/24/nvidia-noca-open-computer-agent/" data-title="NVIDIA 开源 NOCA：让 AI Agent 安全地接管一台计算机" data-source="tonybai" data-category="资讯" data-summary="NVIDIA 开源 NOCA（NVIDIA Open Computer Agent），探索让 AI Agent 安全操作桌面、浏览器和终端的新路径。文章深入解析 NOCA 的整体架构、Go 与 Python 的技术分工，以及权限分离、观察状态绑定、异常操作协调、精确调用审批和证据门控完成五项安全控制机制，揭示 AI Agent 从工具调用走向真实计算机操作时，如何通过模型之外的工程基础设施建立安全边界。" data-published="1798084800" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://zhidx.com/p/623748.html" data-title="用Claude三小时手搓“吃鸡”游戏，实测丝滑超预期，外媒给出4.5/5高分" data-source="智东西" data-category="AI 前沿" data-summary="智东西 作者 | 孙小雯 编辑 | 云鹏 从零制作一款3D射击游戏，Opus 5.6花3小时搞定？ 智东西12月25日报道，昨日，AI视频生成平台Higgsfield晒出了一款利用 Claude Opus 5.6和自家MCP工具开发的3v3射击游戏Tordam 。 该游戏拥有完整的3D城镇地图、三种技能各异的角色，还有AI机器人队友陪玩。据Higgsfield称， 整个开发过程仅耗时约3小时 。 玩家打开浏览器就能直接开玩，在城镇街道和屋顶间穿梭，背上喷气背包飞上半空，再用钩索快速移动，与AI机器人展开枪战、争夺据点。 ▲Higgsfield展示Tordam游戏画面 游戏发布后，AI游戏评测平台VibeCodeReviewer实际试玩并打出 4.5/5分 ，认为这是其体验过的 完成度最高的AI生成游戏之一 。 不过，由于Higgsfield 尚未公开完整的开发过程和提示词 ，也引来了不少网友质疑。 有网友认为3小时“掺水”：任何真正用过AI制作游戏的人都知道，这玩意儿根本不可能3小时就做出来。 ▲网友质疑游戏开发仅耗时3小时（图源：X） 还有网友怀疑，官方宣传片并非实机演示，而是AI生成的视频套上了虚假的游戏界面。 ▲网友怀疑宣传片由AI生成（图源：X） 那么，这款号称3小时搓出来的射击游戏， 究竟能不能玩？实际效果又如何？ 智东西也上手体验了一把。实际玩下来， 该游戏的操作流畅度…" data-published="1798191419" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">tonybai</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-24T12:00:00+08:00">12-24 12:00</time>
+          <span class="chip">智东西</span><span class="chip chip-cat">AI 前沿</span>
+          <time class="item-time" datetime="2026-12-25T17:36:59+08:00">12-25 17:36</time>
         </div>
-        <h2 class="item-title"><a href="https://tonybai.com/2026/12/24/nvidia-noca-open-computer-agent/" target="_blank" rel="noopener noreferrer nofollow">NVIDIA 开源 NOCA：让 AI Agent 安全地接管一台计算机</a></h2>
-        <p class="item-summary">NVIDIA 开源 NOCA（NVIDIA Open Computer Agent），探索让 AI Agent 安全操作桌面、浏览器和终端的新路径。文章深入解析 NOCA 的整体架构、Go 与 Python 的技术分工，以及权限分离、观察状态绑定、异常操作协调、精确调用审批和证据门控完成五项安全控制机制，揭示 AI Agent 从工具调用走向真实计算机操作时，如何通过模型之外的工程基础设施建立安全边界。</p>
+        <h2 class="item-title"><a href="https://zhidx.com/p/623748.html" target="_blank" rel="noopener noreferrer nofollow">用Claude三小时手搓“吃鸡”游戏，实测丝滑超预期，外媒给出4.5/5高分</a></h2>
+        <p class="item-summary">智东西 作者 | 孙小雯 编辑 | 云鹏 从零制作一款3D射击游戏，Opus 5.6花3小时搞定？ 智东西12月25日报道，昨日，AI视频生成平台Higgsfield晒出了一款利用 Claude Opus 5.6和自家MCP工具开发的3v3射击游戏Tordam 。 该游戏拥有完整的3D城镇地图、三种技能各异的角色，还有AI机器人队友陪玩。据Higgsfield称， 整个开发过程仅耗时约3小时 。 玩家打开浏览器就能直接开玩，在城镇街道和屋顶间穿梭，背上喷气背包飞上半空，再用钩索快速移动，与AI机器人展开枪战、争夺据点。 ▲Higgsfield展示Tordam游戏画面 游戏发布后，AI游戏评测平台VibeCodeReviewer实际试玩并打出 4.5/5分 ，认为这是其体验过的 完成度最高的AI生成游戏之一 。 不过，由于Higgsfield 尚未公开完整的开发过程和提示词 ，也引来了不少网友质疑。 有网友认为3小时“掺水”：任何真正用过AI制作游戏的人都知道，这玩意儿根本不可能3小时就做出来。 ▲网友质疑游戏开发仅耗时3小时（图源：X） 还有网友怀疑，官方宣传片并非实机演示，而是AI生成的视频套上了虚假的游戏界面。 ▲网友怀疑宣传片由AI生成（图源：X） 那么，这款号称3小时搓出来的射击游戏， 究竟能不能玩？实际效果又如何？ 智东西也上手体验了一把。实际玩下来， 该游戏的操作流畅度…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -273,29 +308,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.cyzone.cn/article/858380.html" data-title="丝芭传媒起诉华人文化等五位股东" data-source="创业邦" data-category="商业科技" data-summary="天眼查App显示，近期，上海丝芭文化传媒集团有限公司相关新增一则开庭公告，原告为该公司，被告为该公司的五位股东方，分别是华人文化有限责任公司、招银成长陆号投资（深圳）合伙企业（有限合伙）、江苏招银现代产业股权投资基金一期（有限合伙）、深圳市招银共赢股权投资合伙企业（有限合伙）、苏州骏赐股权投资中心（有限合伙），涉及申请撤销仲裁裁决案件，该案将于2027年1月14日在上海金融法院开庭审理。 该公司成立于2010年5月，法定代表人为王靖，注册资本约8927.1万人民币，经营范围包括礼仪服务、会议及展览服务、企业形象策划等，由王靖、上海星澈创业投资合伙企业（有限合伙）、北京创新方舟科技有限公司等共同持股。" data-published="1798080166" data-date="2026-12-26" data-also="">
-        <div class="item-meta">
-          <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">创业邦</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-24T10:42:46+08:00">12-24 10:42</time>
-        </div>
-        <h2 class="item-title"><a href="https://www.cyzone.cn/article/858380.html" target="_blank" rel="noopener noreferrer nofollow">丝芭传媒起诉华人文化等五位股东</a></h2>
-        <p class="item-summary">天眼查App显示，近期，上海丝芭文化传媒集团有限公司相关新增一则开庭公告，原告为该公司，被告为该公司的五位股东方，分别是华人文化有限责任公司、招银成长陆号投资（深圳）合伙企业（有限合伙）、江苏招银现代产业股权投资基金一期（有限合伙）、深圳市招银共赢股权投资合伙企业（有限合伙）、苏州骏赐股权投资中心（有限合伙），涉及申请撤销仲裁裁决案件，该案将于2027年1月14日在上海金融法院开庭审理。 该公司成立于2010年5月，法定代表人为王靖，注册资本约8927.1万人民币，经营范围包括礼仪服务、会议及展览服务、企业形象策划等，由王靖、上海星澈创业投资合伙企业（有限合伙）、北京创新方舟科技有限公司等共同持股。</p>
-
-        <div class="item-actions" role="group" aria-label="阅读操作">
-          <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
-          <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
-          <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
-        </div>
-      </article>
-      <article class="item" data-url="http://www.geekpark.net/news/375855" data-title="雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道" data-source="极客公园" data-category="国内科技" data-summary="八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。 《实施方案》要求，坚持「两个毫不动摇」，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下， 引导符合条件的民营企业参与国家重大项目建设 ，支持民营企业融入和服务国家重大战略。 《实施方案》提出： 明确民营企业参与重点，严禁违法违规设置参与障碍 ，扩大基础设施领域重大项目参与范围，推动深度参与新兴产业和未来产业重大项目，支持牵头承担科技创新和应用基础研究重大任务，鼓励参与国家发展规划重大工程项目。 健全民营企业参与机制，完善国家重大项目信息分类分级发布机制，落实支持民营企业参与要求，丰富民营企业参与方式， 支持民营企业主动发起重大项目 。 保障民营企业合法权益，依法保障项目股东权利，明确相关方履约责任。 加强规范监管，引导民营企业规范参与项目建设，加强全过…" data-published="1798073156" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="http://www.geekpark.net/news/375949" data-title="技术普惠如何接住老年人？拼多多重估平台服务" data-source="极客公园" data-category="国内科技" data-summary="近期，拼多多客服热线推出一项面向老年用户的新服务。年满 60 周岁并在拼多多 App 完成实名认证且账号信用正常的用户，拨打电话后会被系统自动识别，语音导航随之简化，人工客服优先接入。在线客服也缩短了人工入口，聊天场景支持语音转文字。 此前，天津一位老人误把饲料玉米面当成食用玉米粉，24.96 元的订单在几次沟通后仍没有解决。热线升级后，她在 10 秒内接通人工，客服协助完成退款。 拼多多的生意建立在大量普通用户持续完成交易之上，平台需要降低每一次购物的阻力。对不熟悉智能手机的老人来说，人工客服也可以构成技术效率。系统处理标准化信息，人工帮助用户把问题说清楚，原本可能中断的售后得以完成。 过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。对于已经跨越下载和支付门槛的老年用户，购物之后的服务决定了他们能否成为长期的平台用户，技术普惠由此进入用户经营。 中国互联网络信息中心发布的《互联网助力数字消费发展蓝皮书》显示，全国 60 周岁以上网民的网购使用率达到 69.8%。老人已经成为网络消费的重要参与者，平台覆盖用户的方式也随之改变。 下载应用和完成支付，都不等于平台已经覆盖了老年用户。人工客服进入适老化服务，关系到拼多多能否继续扩大有效用户范围，也关系到这些用户是否愿意持续交易。 01 适老化开始影响交易完成 南昌一位老人第一次在…" data-published="1798191301" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">极客公园</span><span class="chip chip-cat">国内科技</span>
-          <time class="item-time" datetime="2026-12-24T08:45:56+08:00">12-24 08:45</time>
+          <time class="item-time" datetime="2026-12-25T17:35:01+08:00">12-25 17:35</time>
         </div>
-        <h2 class="item-title"><a href="http://www.geekpark.net/news/375855" target="_blank" rel="noopener noreferrer nofollow">雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道</a></h2>
-        <p class="item-summary">八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。 《实施方案》要求，坚持「两个毫不动摇」，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下， 引导符合条件的民营企业参与国家重大项目建设 ，支持民营企业融入和服务国家重大战略。 《实施方案》提出： 明确民营企业参与重点，严禁违法违规设置参与障碍 ，扩大基础设施领域重大项目参与范围，推动深度参与新兴产业和未来产业重大项目，支持牵头承担科技创新和应用基础研究重大任务，鼓励参与国家发展规划重大工程项目。 健全民营企业参与机制，完善国家重大项目信息分类分级发布机制，落实支持民营企业参与要求，丰富民营企业参与方式， 支持民营企业主动发起重大项目 。 保障民营企业合法权益，依法保障项目股东权利，明确相关方履约责任。 加强规范监管，引导民营企业规范参与项目建设，加强全过…</p>
+        <h2 class="item-title"><a href="http://www.geekpark.net/news/375949" target="_blank" rel="noopener noreferrer nofollow">技术普惠如何接住老年人？拼多多重估平台服务</a></h2>
+        <p class="item-summary">近期，拼多多客服热线推出一项面向老年用户的新服务。年满 60 周岁并在拼多多 App 完成实名认证且账号信用正常的用户，拨打电话后会被系统自动识别，语音导航随之简化，人工客服优先接入。在线客服也缩短了人工入口，聊天场景支持语音转文字。 此前，天津一位老人误把饲料玉米面当成食用玉米粉，24.96 元的订单在几次沟通后仍没有解决。热线升级后，她在 10 秒内接通人工，客服协助完成退款。 拼多多的生意建立在大量普通用户持续完成交易之上，平台需要降低每一次购物的阻力。对不熟悉智能手机的老人来说，人工客服也可以构成技术效率。系统处理标准化信息，人工帮助用户把问题说清楚，原本可能中断的售后得以完成。 过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。对于已经跨越下载和支付门槛的老年用户，购物之后的服务决定了他们能否成为长期的平台用户，技术普惠由此进入用户经营。 中国互联网络信息中心发布的《互联网助力数字消费发展蓝皮书》显示，全国 60 周岁以上网民的网购使用率达到 69.8%。老人已经成为网络消费的重要参与者，平台覆盖用户的方式也随之改变。 下载应用和完成支付，都不等于平台已经覆盖了老年用户。人工客服进入适老化服务，关系到拼多多能否继续扩大有效用户范围，也关系到这些用户是否愿意持续交易。 01 适老化开始影响交易完成 南昌一位老人第一次在…</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -303,14 +323,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://tonybai.com/2026/12/24/blood-vs-rust-compilation-speed-build-artifacts/" data-title="Rust 编译慢、产物多，Blood 实测结果如何？" data-source="tonybai" data-category="资讯" data-summary="Rust 长期面临编译慢与 target 目录空间膨胀两大工程痛点，刚开源的无 GC 系统级新语言 Blood 能否打破僵局？本文在纯净的 Ubuntu Linux 裸机环境下对两者展开同等逻辑的多轮基准实测，深入拆解冷启动构建、增量检查、缓存膨胀与可执行文件体积等关键数据。实测显示：Blood 在冷启动和完整重建上依然落后，但重复检查与局部增量反馈快 44%，最终二进制更缩小至 Rust 的几分之一。本文用详实数据探讨“高频增量短反馈”在 AI 时代的真正工程价值。" data-published="1798063200" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ithome.com/1/047/614.htm" data-title="Prciz GMA-I 微动热插拔鼠标上市：nRF54L15 + PAW3955，369 元" data-source="IT之家" data-category="国内科技" data-summary="IT之家 12 月 25 日消息，新兴外设品牌 Prciz 即将于今晚 20:00 开始销售其首款鼠标产品 GMA-I。这一型号 采用中小尺寸对称模具 ，主键微动支持热插拔更换，实际到手价 369 元。 GMA-I 三维 114.5 × 61.5 × 38.3 (mm)，腰宽 55mm，拥有框架式全镂空底壳，内置 300mAh 电池， 质量 43g 。 其 主控采用 Nordic nRF54L15 SoC ，支持 USB-C / 2.4GHz 双模连接，轮询率可达 8kHz； 光学编码器选用原相 PAW3955 ，主键原装欧姆龙 100M 机械微动，滚轮结合铝合金单辐轮毂和 TTC 防尘金编码器，随附 1.4m“零感”线材。" data-published="1798191038" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">tonybai</span><span class="chip chip-cat">资讯</span>
-          <time class="item-time" datetime="2026-12-24T06:00:00+08:00">12-24 06:00</time>
+          <span class="chip">IT之家</span><span class="chip chip-cat">国内科技</span>
+          <time class="item-time" datetime="2026-12-25T17:30:38+08:00">12-25 17:30</time>
         </div>
-        <h2 class="item-title"><a href="https://tonybai.com/2026/12/24/blood-vs-rust-compilation-speed-build-artifacts/" target="_blank" rel="noopener noreferrer nofollow">Rust 编译慢、产物多，Blood 实测结果如何？</a></h2>
-        <p class="item-summary">Rust 长期面临编译慢与 target 目录空间膨胀两大工程痛点，刚开源的无 GC 系统级新语言 Blood 能否打破僵局？本文在纯净的 Ubuntu Linux 裸机环境下对两者展开同等逻辑的多轮基准实测，深入拆解冷启动构建、增量检查、缓存膨胀与可执行文件体积等关键数据。实测显示：Blood 在冷启动和完整重建上依然落后，但重复检查与局部增量反馈快 44%，最终二进制更缩小至 Rust 的几分之一。本文用详实数据探讨“高频增量短反馈”在 AI 时代的真正工程价值。</p>
+        <h2 class="item-title"><a href="https://www.ithome.com/1/047/614.htm" target="_blank" rel="noopener noreferrer nofollow">Prciz GMA-I 微动热插拔鼠标上市：nRF54L15 + PAW3955，369 元</a></h2>
+        <p class="item-summary">IT之家 12 月 25 日消息，新兴外设品牌 Prciz 即将于今晚 20:00 开始销售其首款鼠标产品 GMA-I。这一型号 采用中小尺寸对称模具 ，主键微动支持热插拔更换，实际到手价 369 元。 GMA-I 三维 114.5 × 61.5 × 38.3 (mm)，腰宽 55mm，拥有框架式全镂空底壳，内置 300mAh 电池， 质量 43g 。 其 主控采用 Nordic nRF54L15 SoC ，支持 USB-C / 2.4GHz 双模连接，轮询率可达 8kHz； 光学编码器选用原相 PAW3955 ，主键原装欧姆龙 100M 机械微动，滚轮结合铝合金单辐轮毂和 TTC 防尘金编码器，随附 1.4m“零感”线材。</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -318,14 +338,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.iplaysoft.com/rustyfiles.html" data-title="Rustyfiles - 速度吊打系统自带的开源文件管理器！飞快不卡顿、提升10倍+" data-source="异次元软件" data-category="软件工具" data-summary="如果你经常 整理 文件，那么 Windows 自带的资源管理器或 Mac 的访达大概都让你吐过血了。打开大量文件的文件夹老是转圈圈；复制一堆小文件，进度条来回跳，也不知是否卡死。 Rustyfiles 是一款号称性能“吊打”系统自带的高效开源免费 文件管理器 ，用 Rust 开发，支持 Win/Mac/Linux，目标是彻底解决卡顿，用 10 倍以上的速度替代 Win11 的管理器和 Finder 来日常管理文件。并支持快速预览、秒搜索、直接浏览 压缩 包内容、双窗格、多标签页等等…… 「 前往查看原文.... 」 异次元还有这些值得一看： Tessoa - 极致性能的 Win / Mac / Linux 跨平台文件管理器 (分栏/分屏/键盘/文件标签) Directory Opus 13 - 比微软自带强大百倍！全面碾压的增强文件管理器 XYplorer - 碾压微软自带资源管理器！强大好用的 Win 多窗格分栏文件管理器 Path Finder - 全方位加强版 Mac 访达文件管理器 (分栏/批量/对比/同步) 异次元首页 | 微信公众号 | 关注微博 | 软件精选 | 软件激活码折扣" data-published="1798047180" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ghxi.com/360jsllqxbxb.html" data-title="360极速浏览器X v23.1.1341.64 便携版" data-source="果核剥壳" data-category="软件工具" data-summary="360极速浏览器X官方版是一款功能强大的网页浏览器软件，能够帮助用户轻松快速的浏览各种页面，提高大家的工作效率 […]" data-published="1798190788" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">异次元软件</span><span class="chip chip-cat">软件工具</span>
-          <time class="item-time" datetime="2026-12-24T01:33:00+08:00">12-24 01:33</time>
+          <span class="chip">果核剥壳</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-25T17:26:28+08:00">12-25 17:26</time>
         </div>
-        <h2 class="item-title"><a href="https://www.iplaysoft.com/rustyfiles.html" target="_blank" rel="noopener noreferrer nofollow">Rustyfiles - 速度吊打系统自带的开源文件管理器！飞快不卡顿、提升10倍+</a></h2>
-        <p class="item-summary">如果你经常 整理 文件，那么 Windows 自带的资源管理器或 Mac 的访达大概都让你吐过血了。打开大量文件的文件夹老是转圈圈；复制一堆小文件，进度条来回跳，也不知是否卡死。 Rustyfiles 是一款号称性能“吊打”系统自带的高效开源免费 文件管理器 ，用 Rust 开发，支持 Win/Mac/Linux，目标是彻底解决卡顿，用 10 倍以上的速度替代 Win11 的管理器和 Finder 来日常管理文件。并支持快速预览、秒搜索、直接浏览 压缩 包内容、双窗格、多标签页等等…… 「 前往查看原文.... 」 异次元还有这些值得一看： Tessoa - 极致性能的 Win / Mac / Linux 跨平台文件管理器 (分栏/分屏/键盘/文件标签) Directory Opus 13 - 比微软自带强大百倍！全面碾压的增强文件管理器 XYplorer - 碾压微软自带资源管理器！强大好用的 Win 多窗格分栏文件管理器 Path Finder - 全方位加强版 Mac 访达文件管理器 (分栏/批量/对比/同步) 异次元首页 | 微信公众号 | 关注微博 | 软件精选 | 软件激活码折扣</p>
+        <h2 class="item-title"><a href="https://www.ghxi.com/360jsllqxbxb.html" target="_blank" rel="noopener noreferrer nofollow">360极速浏览器X v23.1.1341.64 便携版</a></h2>
+        <p class="item-summary">360极速浏览器X官方版是一款功能强大的网页浏览器软件，能够帮助用户轻松快速的浏览各种页面，提高大家的工作效率 […]</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -333,14 +353,14 @@
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
         </div>
       </article>
-      <article class="item" data-url="https://www.cyzone.cn/article/858232.html" data-title="建元信托接手威马汽车旗下厦门销售公司" data-source="创业邦" data-category="商业科技" data-summary="天眼查App显示，近日，晖马合远新能源汽车销售（厦门）有限公司发生工商变更，原股东威马汽车制造温州有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司。 该公司成立于2021年6月，法定代表人为周晨，注册资本1000万人民币，经营范围包括新能源汽车整车销售、汽车零配件零售、互联网销售等。" data-published="1797998065" data-date="2026-12-26" data-also="">
+      <article class="item" data-url="https://www.ghxi.com/playerfabultrahdplayer.html" data-title="PlayerFab Ultra HD Player(蓝光高清播放器) v7.0.7.0 高级版" data-source="果核剥壳" data-category="软件工具" data-summary="PlayerFab Ultra HD Player（以前称为 DVDFab Player Ultra）是一流的 […]" data-published="1798190461" data-date="2026-12-26" data-also="">
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
-          <span class="chip">创业邦</span><span class="chip chip-cat">商业科技</span>
-          <time class="item-time" datetime="2026-12-23T11:54:25+08:00">12-23 11:54</time>
+          <span class="chip">果核剥壳</span><span class="chip chip-cat">软件工具</span>
+          <time class="item-time" datetime="2026-12-25T17:21:01+08:00">12-25 17:21</time>
         </div>
-        <h2 class="item-title"><a href="https://www.cyzone.cn/article/858232.html" target="_blank" rel="noopener noreferrer nofollow">建元信托接手威马汽车旗下厦门销售公司</a></h2>
-        <p class="item-summary">天眼查App显示，近日，晖马合远新能源汽车销售（厦门）有限公司发生工商变更，原股东威马汽车制造温州有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司。 该公司成立于2021年6月，法定代表人为周晨，注册资本1000万人民币，经营范围包括新能源汽车整车销售、汽车零配件零售、互联网销售等。</p>
+        <h2 class="item-title"><a href="https://www.ghxi.com/playerfabultrahdplayer.html" target="_blank" rel="noopener noreferrer nofollow">PlayerFab Ultra HD Player(蓝光高清播放器) v7.0.7.0 高级版</a></h2>
+        <p class="item-summary">PlayerFab Ultra HD Player（以前称为 DVDFab Player Ultra）是一流的 […]</p>
 
         <div class="item-actions" role="group" aria-label="阅读操作">
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
@@ -351,13 +371,13 @@
     <nav class="pager" aria-label="分页导航">
       <div class="pager-pages">
         <a class="pg-btn" href="../../../d/2026-12-26/p13/" rel="prev" aria-label="上一页"><span class="pg-arrow" aria-hidden="true">‹</span>上一页</a>
-        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p13/" aria-label="第 13 页">13</a><span class="pg-num cur" aria-current="page">14</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a></span>
+        <span class="pager-nums"><a class="pg-num" href="../../../d/2026-12-26/" aria-label="第 1 页">1</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p13/" aria-label="第 13 页">13</a><span class="pg-num cur" aria-current="page">14</span><a class="pg-num" href="../../../d/2026-12-26/p15/" aria-label="第 15 页">15</a><span class="pg-ellipsis" aria-hidden="true">…</span><a class="pg-num" href="../../../d/2026-12-26/p18/" aria-label="第 18 页">18</a></span>
         <a class="pg-btn" href="../../../d/2026-12-26/p15/" rel="next" aria-label="下一页">下一页<span class="pg-arrow" aria-hidden="true">›</span></a>
       </div>
-      <form class="pager-jump" data-total="15" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
+      <form class="pager-jump" data-total="18" data-url-first="../../../d/2026-12-26/" data-url-pattern="../../../d/2026-12-26/p{n}/">
         <label for="pg-input">前往第</label>
-        <input id="pg-input" type="number" inputmode="numeric" min="1" max="15" step="1" placeholder="页码" aria-label="输入页码">
-        <span class="pg-total">页 / 共 15 页</span>
+        <input id="pg-input" type="number" inputmode="numeric" min="1" max="18" step="1" placeholder="页码" aria-label="输入页码">
+        <span class="pg-total">页 / 共 18 页</span>
         <button type="submit">跳转</button>
       </form>
     </nav>
