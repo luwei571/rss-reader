@@ -54,6 +54,8 @@ CATEGORY_SLUGS = {
     "开发者": "dev",
     "海外科技": "world",
     "经济财经": "economy",
+    "个人博客": "blogs",
+    "经典博客": "classic-blogs",
 }
 
 CST = timezone(timedelta(hours=8))
@@ -2175,6 +2177,128 @@ def discover_all_articles(url: str, max_articles: int, summary_limit: int):
     return merged, mode
 
 
+def load_backfill_state():
+    """读取 docs/data 中已有日报，并建立 URL -> (日期, 条目) 索引。"""
+    days = {}
+    existing = {}
+    if DATA_DIR.exists():
+        for path in sorted(DATA_DIR.glob("????-??-??.json")):
+            day = load_json(path, None)
+            if not day or not isinstance(day.get("items"), list):
+                continue
+            d = day.get("date") or path.stem
+            day["date"] = d
+            days[d] = day
+            for it in day["items"]:
+                nu = norm_url(it.get("url", ""))
+                if nu:
+                    existing[nu] = (d, it)
+    return days, existing
+
+
+def merge_backfill_articles(days: dict, existing: dict, name: str, category: str,
+                            articles: list, now_dt: datetime) -> tuple:
+    """把单个来源的全量文章合并进内存中的日期数据。
+
+    返回 (新增数, 更新摘要数, 跳过数, 受影响日期集合, 导入的 URL 列表)。
+    """
+    now_ts = int(now_dt.timestamp())
+    added = updated = skipped = 0
+    changed_days = set()
+    imported_urls = []
+    for art in articles:
+        link = art.get("url") or ""
+        nu = norm_url(link)
+        if not nu:
+            continue
+        imported_urls.append(nu)
+        if nu in existing:
+            d, it = existing[nu]
+            new_summary = art.get("summary") or ""
+            if new_summary and len(new_summary) > len(it.get("summary") or ""):
+                it["summary"] = new_summary
+                it.pop("summary_zh", None)
+                updated += 1
+                changed_days.add(d)
+            else:
+                skipped += 1
+            continue
+
+        pub = int(art.get("published") or 0)
+        if pub > now_ts + 86400:
+            pub = now_ts
+        if pub < 315532800:  # 1980 年以前视为无效日期，归到抓取当天
+            pub = now_ts
+        day_date = datetime.fromtimestamp(pub, CST).strftime("%Y-%m-%d")
+        if day_date not in days:
+            days[day_date] = {"date": day_date, "items": []}
+        item = {
+            "title": art.get("title") or "（无标题）",
+            "url": link,
+            "source": name,
+            "category": category,
+            "summary": art.get("summary") or "",
+            "published": pub,
+            "also": [],
+        }
+        days[day_date]["items"].append(item)
+        existing[nu] = (day_date, item)
+        changed_days.add(day_date)
+        added += 1
+    return added, updated, skipped, changed_days, imported_urls
+
+
+def save_backfill_days(days: dict, changed_days: set, now_dt: datetime) -> None:
+    for d in sorted(changed_days):
+        day = days[d]
+        day["items"].sort(key=lambda it: it.get("published", 0), reverse=True)
+        day["generated_at"] = now_dt.isoformat(timespec="seconds")
+        save_json(DATA_DIR / f"{d}.json", day)
+
+
+def save_backfill_seen(imported_urls: list, now_ts: int) -> None:
+    """把已全量抓取到的 URL 记入 seen，避免当天日更重复抓入。"""
+    if not imported_urls:
+        return
+    seen = load_json(SEEN_FILE, {"urls": {}, "titles": []})
+    seen_urls = seen.setdefault("urls", {})
+    for nu in imported_urls:
+        if nu:
+            seen_urls[nu] = now_ts
+    cutoff = now_ts - SEEN_DAYS * 86400
+    seen["urls"] = {k: v for k, v in seen_urls.items() if v >= cutoff}
+    seen["titles"] = [t for t in seen.get("titles", []) if t.get("ts", 0) >= cutoff]
+    save_json(SEEN_FILE, seen)
+
+
+def discover_source_articles(src: dict, max_articles: int, summary_limit: int):
+    """优先从博客首页做全站发现（WordPress REST / sitemap / 归档页），失败再回退到 RSS。
+
+    直接读 Feed 往往只能拿到最近 10~20 篇；首页发现才能补齐全部历史文章。
+    """
+    name = src.get("name") or ""
+    feed_url = (src.get("url") or "").strip()
+    home_url = homepage_from_feed_url(feed_url) if feed_url else ""
+    candidates = []
+    for u in (home_url, feed_url):
+        if u and u not in candidates:
+            candidates.append(u)
+    last_err = None
+    for cand in candidates:
+        try:
+            print(f"[info] 从 {cand} 尝试全量发现：{name}")
+            articles, mode = discover_all_articles(cand, max_articles, summary_limit)
+            if articles:
+                print(f"[info] {name} 从 {cand} 发现 {len(articles)} 篇（{mode}）")
+                return articles, mode
+        except Exception as exc:
+            last_err = exc
+            print(f"[warn] {name} 从 {cand} 发现失败：{exc}")
+    if last_err:
+        raise last_err
+    return [], "unknown"
+
+
 def backfill_source(config: dict, source_name: str, source_url: str,
                     category: str, max_articles: int = MAX_BACKFILL_ARTICLES) -> None:
     sources = config.get("sources") or []
@@ -2197,96 +2321,107 @@ def backfill_source(config: dict, source_name: str, source_url: str,
     max_articles = max(1, min(int(max_articles or MAX_BACKFILL_ARTICLES), MAX_BACKFILL_ARTICLES))
 
     print(f"[info] 全量抓取开始：{name} -> {url}（规则：自动适配，最多 {max_articles} 篇）")
-    articles, mode = discover_all_articles(url, max_articles, summary_limit)
+    articles, mode = discover_source_articles({"name": name, "url": url}, max_articles, summary_limit)
     if not articles:
         raise ValueError("没有发现任何文章：该站点可能没有公开的 RSS / sitemap / 归档页，或站点阻止了抓取")
     print(f"[info] 自动适配方式：{mode}，共发现 {len(articles)} 篇文章")
 
     now_dt = now_cst()
     now_ts = int(now_dt.timestamp())
-    run_date = now_dt.strftime("%Y-%m-%d")
-
-    days = {}
-    existing = {}
-    if DATA_DIR.exists():
-        for path in sorted(DATA_DIR.glob("????-??-??.json")):
-            day = load_json(path, None)
-            if not day or not isinstance(day.get("items"), list):
-                continue
-            d = day.get("date") or path.stem
-            day["date"] = d
-            days[d] = day
-            for it in day["items"]:
-                nu = norm_url(it.get("url", ""))
-                if nu:
-                    existing[nu] = (d, it)
-
-    added = updated = skipped = 0
-    changed_days = set()
-    for art in articles:
-        link = art.get("url") or ""
-        nu = norm_url(link)
-        if not nu:
-            continue
-        if nu in existing:
-            d, it = existing[nu]
-            new_summary = art.get("summary") or ""
-            changed = False
-            if new_summary and len(new_summary) > len(it.get("summary") or ""):
-                it["summary"] = new_summary
-                changed = True
-            if changed:
-                updated += 1
-                changed_days.add(d)
-            else:
-                skipped += 1
-            continue
-
-        pub = int(art.get("published") or 0)
-        if pub > now_ts + 86400:
-            pub = now_ts
-        if pub < 315532800:  # 1980 年以前视为无效日期，归到抓取当天
-            pub = now_ts
-        day_date = datetime.fromtimestamp(pub, CST).strftime("%Y-%m-%d")
-        if day_date not in days:
-            days[day_date] = {"date": day_date, "items": []}
-        item = {
-            "title": art.get("title") or "（无标题）",
-            "url": link,
-            "source": name,
-            "category": cat,
-            "summary": art.get("summary") or "",
-            "published": pub,
-            "also": [],
-        }
-        days[day_date]["items"].append(item)
-        existing[nu] = (day_date, item)
-        changed_days.add(day_date)
-        added += 1
-
-    for d in sorted(changed_days):
-        day = days[d]
-        day["items"].sort(key=lambda it: it.get("published", 0), reverse=True)
-        day["generated_at"] = now_dt.isoformat(timespec="seconds")
-        save_json(DATA_DIR / f"{d}.json", day)
-
-    # 把已全量抓取到的 URL 记入 seen，避免当天日更重复抓入
-    seen = load_json(SEEN_FILE, {"urls": {}, "titles": []})
-    seen_urls = seen.setdefault("urls", {})
-    for art in articles:
-        nu = norm_url(art.get("url") or "")
-        if nu:
-            seen_urls[nu] = now_ts
-    cutoff = now_ts - SEEN_DAYS * 86400
-    seen["urls"] = {k: v for k, v in seen_urls.items() if v >= cutoff}
-    seen["titles"] = [t for t in seen.get("titles", []) if t.get("ts", 0) >= cutoff]
-    save_json(SEEN_FILE, seen)
-
+    days, existing = load_backfill_state()
+    added, updated, skipped, changed_days, imported_urls = merge_backfill_articles(
+        days, existing, name, cat, articles, now_dt
+    )
+    save_backfill_days(days, changed_days, now_dt)
+    save_backfill_seen(imported_urls, now_ts)
     render_site(config)
     print(
         f"[ok] 全量抓取完成：发现 {len(articles)} 篇；新增 {added} 篇，"
         f"更新摘要 {updated} 篇，已存在跳过 {skipped} 篇，影响 {len(changed_days)} 个日期"
     )
+
+
+def backfill_sources(config: dict, categories: list, max_articles: int = MAX_BACKFILL_ARTICLES) -> None:
+    """按分类批量全量抓取多个来源的历史文章，最后只渲染一次站点。"""
+    wanted = {c.strip() for c in (categories or []) if c and c.strip()}
+    if not wanted:
+        raise ValueError("未指定要全量抓取的分类")
+    selected = [
+        s for s in enabled_sources(config)
+        if (s.get("category") or "资讯") in wanted
+    ]
+    if not selected:
+        raise ValueError(f"没有找到启用中的来源，分类：{', '.join(sorted(wanted))}")
+
+    summary_limit = int((config.get("site") or {}).get("summary_limit", SUMMARY_LIMIT) or SUMMARY_LIMIT)
+    max_articles = max(1, min(int(max_articles or MAX_BACKFILL_ARTICLES), MAX_BACKFILL_ARTICLES))
+
+    now_dt = now_cst()
+    now_ts = int(now_dt.timestamp())
+    days, existing = load_backfill_state()
+    all_imported_urls = []
+    stats = []
+    failures = []
+    batch_t0 = time.perf_counter()
+
+    print(f"[info] 批量全量抓取开始：分类 {', '.join(sorted(wanted))}，共 {len(selected)} 个来源，每源最多 {max_articles} 篇")
+    for idx, src in enumerate(selected, 1):
+        name = src.get("name") or ""
+        url = src.get("url") or ""
+        cat = src.get("category") or "资讯"
+        t0 = time.perf_counter()
+        try:
+            print(f"\n[info] === [{idx}/{len(selected)}] {name} ===")
+            print(f"[info] 全量抓取开始：{name} -> {url}（规则：自动适配，最多 {max_articles} 篇）")
+            articles, mode = discover_source_articles(src, max_articles, summary_limit)
+            if not articles:
+                raise ValueError("没有发现任何文章：该站点可能没有公开的 RSS / sitemap / 归档页，或站点阻止了抓取")
+            print(f"[info] 自动适配方式：{mode}，共发现 {len(articles)} 篇文章")
+            added, updated, skipped, changed_days, imported_urls = merge_backfill_articles(
+                days, existing, name, cat, articles, now_dt
+            )
+            # 每个来源完成后先落盘，避免后续某个源失败影响已完成结果
+            save_backfill_days(days, changed_days, now_dt)
+            all_imported_urls.extend(imported_urls)
+            elapsed = time.perf_counter() - t0
+            stats.append({
+                "name": name, "found": len(articles), "added": added,
+                "updated": updated, "skipped": skipped, "days": len(changed_days),
+                "seconds": elapsed, "mode": mode,
+            })
+            print(
+                f"[ok] {name} 全量抓取完成：发现 {len(articles)} 篇；新增 {added} 篇，"
+                f"更新摘要 {updated} 篇，已存在跳过 {skipped} 篇，"
+                f"影响 {len(changed_days)} 个日期，耗时 {elapsed:.1f}s"
+            )
+        except Exception as exc:
+            elapsed = time.perf_counter() - t0
+            failures.append({"name": name, "url": url, "error": str(exc), "seconds": elapsed})
+            print(f"[fail] {name} 全量抓取失败（{elapsed:.1f}s）：{exc}")
+
+    save_backfill_seen(all_imported_urls, now_ts)
+    if any(s.get("added") or s.get("updated") for s in stats):
+        render_site(config)
+
+    total_added = sum(s["added"] for s in stats)
+    total_updated = sum(s["updated"] for s in stats)
+    total_found = sum(s["found"] for s in stats)
+    total_seconds = time.perf_counter() - batch_t0
+    print("\n[info] ===== 批量全量抓取汇总 =====")
+    for s in stats:
+        print(
+            f"[ok] {s['name']}: 发现 {s['found']}，新增 {s['added']}，"
+            f"更新 {s['updated']}，跳过 {s['skipped']}（{s['mode']}，{s['seconds']:.1f}s）"
+        )
+    for f in failures:
+        print(f"[fail] {f['name']}: {f['error']}（{f['seconds']:.1f}s）")
+    print(
+        f"[info] 合计：{len(stats)} 个源成功，{len(failures)} 个源失败；"
+        f"发现 {total_found} 篇，新增 {total_added} 篇，更新摘要 {total_updated} 篇；"
+        f"总耗时 {total_seconds:.1f}s"
+    )
+    if not stats:
+        raise ValueError("所有来源的全量抓取都失败了，请查看上方日志")
 
 
 # --------------------------------------------------------------------------
@@ -3660,6 +3795,8 @@ def main() -> None:
     parser.add_argument("--render-only", action="store_true", help="不抓取，仅按 docs/data 重新渲染页面")
     parser.add_argument("--backfill-source", default="", help="全量抓取：sources.json 中的来源名")
     parser.add_argument("--backfill-url", default="", help="全量抓取：来源地址（RSS 或博客首页，自动适配）")
+    parser.add_argument("--backfill-category", default="",
+                        help="批量全量抓取：按分类抓取该分类下全部启用源的历史文章，多个分类用英文逗号分隔")
     parser.add_argument("--category", default="", help="全量抓取：分类（可选，默认取 sources.json）")
     parser.add_argument("--max-articles", type=int, default=MAX_BACKFILL_ARTICLES,
                         help=f"全量抓取最多收录文章数（默认 {MAX_BACKFILL_ARTICLES}）")
@@ -3678,6 +3815,15 @@ def main() -> None:
 
     if args.translate_only:
         translate_existing_days(config, args.translate_days)
+        return
+
+    if args.backfill_category:
+        categories = [c.strip() for c in args.backfill_category.split(",") if c.strip()]
+        try:
+            backfill_sources(config, categories, args.max_articles)
+        except Exception as exc:
+            print(f"[error] 批量全量抓取失败: {exc}", file=sys.stderr)
+            sys.exit(1)
         return
 
     if args.backfill_source or args.backfill_url:

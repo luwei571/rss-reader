@@ -72,6 +72,9 @@ python news.py --refill-today   # 补抓今天：忽略每源 limit，抓取全�
 
 # 全量抓取某个来源的历史文章（URL 可以是 RSS 地址，也可以是博客首页）
 python news.py --backfill-source "华立博客" --backfill-url "https://www.renhuali.cn/rss" --max-articles 3000
+
+# 按分类批量全量抓取（多个分类用英文逗号分隔；优先从博客首页发现 WordPress REST / sitemap / 归档页）
+python news.py --backfill-category "个人博客,经典博客" --max-articles 3000
 ```
 
 打开 `docs/index.html` 即可预览。`docs/` 下除 `docs/data/` 外都是可再生的构建产物，已在 `.gitignore` 中忽略，不需要提交。
