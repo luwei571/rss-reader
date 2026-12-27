@@ -1,0 +1,53 @@
+name: Bootstrap Translation Feature
+
+on:
+  push:
+    paths:
+      - '.github/workflows/bootstrap-translation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download patched files
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://aka.doubaocdn.com/s/Ya5jLF04WR" -o news.py
+          curl -fsSL "https://aka.doubaocdn.com/s/zg81d5U7ns" -o templates/reader.js
+          curl -fsSL "https://aka.doubaocdn.com/s/M0DH3FLReK" -o README.md
+          python -m py_compile news.py
+          node --check templates/reader.js
+          wc -l news.py templates/reader.js
+
+      - name: Translate recent English items
+        run: python news.py --translate-only --translate-days 3
+
+      - name: Commit and push changes
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.py templates/reader.js README.md docs/data
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "feat: add free English-to-Chinese translation for RSS items"
+          git push origin HEAD:main
