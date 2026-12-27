@@ -163,6 +163,8 @@
       url: el.getAttribute("data-url") || "",
       title: el.getAttribute("data-title") || "",
       summary: el.getAttribute("data-summary") || "",
+      titleOriginal: el.getAttribute("data-title-original") || "",
+      summaryOriginal: el.getAttribute("data-summary-original") || "",
       source: el.getAttribute("data-source") || "",
       category: el.getAttribute("data-category") || "",
       date: el.getAttribute("data-date") || "",
@@ -176,6 +178,8 @@
       url: x.u || "",
       title: x.t || "",
       summary: x.s || "",
+      titleOriginal: x.to || "",
+      summaryOriginal: x.so || "",
       source: x.src || "",
       category: x.c || "",
       date: x.d || "",
@@ -185,13 +189,7 @@
   }
 
   function itemMatches(item, qTerms, incTerms, excTerms) {
-    var hay = [
-      item.title || "",
-      item.summary || "",
-      item.source || "",
-      item.category || "",
-      (item.also || []).join(" ")
-    ].join(" ").toLowerCase();
+    var hay = itemHaystack(item);
     var i;
     for (i = 0; i < qTerms.length; i++) if (hay.indexOf(qTerms[i]) === -1) return false;
     for (i = 0; i < incTerms.length; i++) if (hay.indexOf(incTerms[i]) === -1) return false;
@@ -209,6 +207,8 @@
     return [
       item.title || "",
       item.summary || "",
+      item.titleOriginal || "",
+      item.summaryOriginal || "",
       item.source || "",
       item.category || "",
       (item.also || []).join(" ")
@@ -254,10 +254,14 @@
       .then(function (day) {
         var date = (day && day.date) || "";
         todayItems = ((day && day.items) || []).map(function (it) {
+          var hasTitleZh = !!(it.title_zh && String(it.title_zh).trim());
+          var hasSummaryZh = !!(it.summary_zh && String(it.summary_zh).trim());
           return {
             url: it.url || "",
-            title: it.title || "",
-            summary: it.summary || "",
+            title: hasTitleZh ? it.title_zh : (it.title || ""),
+            summary: hasSummaryZh ? it.summary_zh : (it.summary || ""),
+            titleOriginal: hasTitleZh ? (it.title || "") : "",
+            summaryOriginal: hasSummaryZh ? (it.summary || "") : "",
             source: it.source || "",
             category: it.category || "",
             date: date,
@@ -639,9 +643,11 @@
     el.className = "item";
     el.setAttribute("data-url", item.url);
     el.setAttribute("data-title", item.title);
+    if (item.titleOriginal) el.setAttribute("data-title-original", item.titleOriginal);
     el.setAttribute("data-source", item.source);
     el.setAttribute("data-category", item.category || "");
     el.setAttribute("data-summary", item.summary || "");
+    if (item.summaryOriginal) el.setAttribute("data-summary-original", item.summaryOriginal);
     el.setAttribute("data-published", String(item.published || 0));
     el.setAttribute("data-date", item.date || "");
     el.setAttribute("data-also", (item.also || []).join("、"));
@@ -680,6 +686,7 @@
     a.href = item.url;
     a.target = "_blank";
     a.rel = "noopener noreferrer nofollow";
+    if (item.titleOriginal && item.titleOriginal !== item.title) a.title = item.titleOriginal;
     highlightInto(a, item.title, terms);
     h2.appendChild(a);
     el.appendChild(h2);
@@ -687,6 +694,7 @@
     if (item.summary) {
       var p = document.createElement("p");
       p.className = "item-summary";
+      if (item.summaryOriginal && item.summaryOriginal !== item.summary) p.title = item.summaryOriginal;
       highlightInto(p, item.summary, terms);
       el.appendChild(p);
     }

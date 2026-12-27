@@ -76,6 +76,13 @@ MAX_BACKFILL_ARTICLES = 3000      # 单次全量抓取最多收录的文章数�
 MAX_SITEMAP_FILES = 60            # 最多展开的 sitemap 文件数
 MAX_SITEMAP_URLS = 20000          # 从 sitemap 读到的 URL 上限
 BACKFILL_WORKERS = 4              # 回填时并发抓取文章的线程数
+TRANSLATION_CACHE_FILE = DATA_DIR / "translation-cache.json"
+TRANSLATION_GOOGLE_URL = "https://translate.googleapis.com/translate_a/single"
+TRANSLATION_MYMEMORY_URL = "https://api.mymemory.translated.net/get"
+TRANSLATION_TIMEOUT = 12          # 单次翻译请求超时（秒）
+TRANSLATION_SUMMARY_LIMIT = 150   # 只翻译摘要前 N 个字符
+TRANSLATION_CACHE_DAYS = 60       # 翻译缓存保留天数
+TRANSLATION_CACHE_MAX = 8000      # 翻译缓存最多保留条数
 
 FEED_PATHS = [
     "feed/", "feed", "rss.xml", "rss", "atom.xml", "index.xml",
@@ -252,6 +259,56 @@ def clean_summary(entry, limit: int = SUMMARY_LIMIT) -> str:
     return truncate_summary(html_to_text(raw), limit)
 
 
+# --------------------------------------------------------------------------
+# 英文条目免费翻译（免 Key 公共端点；失败一律回退英文原文）
+# --------------------------------------------------------------------------
+
+CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
+LATIN_RE = re.compile(r"[A-Za-z]")
+
+
+def translation_settings(config: dict) -> dict:
+    """读取 site.translation 配置；未配置时默认开启。"""
+    site = config.get("site") if isinstance(config, dict) else {}
+    raw = (site or {}).get("translation")
+    if not isinstance(raw, dict):
+        raw = {}
+    try:
+        summary_limit = int(raw.get("summary_limit", TRANSLATION_SUMMARY_LIMIT) or TRANSLATION_SUMMARY_LIMIT)
+    except (TypeError, ValueError):
+        summary_limit = TRANSLATION_SUMMARY_LIMIT
+    summary_limit = max(40, min(300, summary_limit))
+    return {
+        "enabled": raw.get("enabled", True) is not False,
+        "summary_limit": summary_limit,
+    }
+
+
+def is_english_text(text: str) -> bool:
+    """判断是否英文文本：有中文则跳过，避免翻译中文/中英混排新闻。"""
+    value = (text or "").strip()
+    if not value:
+        return False
+    cjk = len(CJK_RE.findall(value))
+    latin = len(LATIN_RE.findall(value))
+    if cjk >= 2 or latin < 4:
+        return False
+    compact = re.sub(r"\s+", "", value)
+    if not compact:
+        return False
+    return (latin / len(compact)) >= 0.45
+
+
+def display_title(item: dict) -> str:
+    """展示用标题：有中文译文用译文，否则用原文。"""
+    return ((item or {}).get("title_zh") or (item or {}).get("title") or "").strip()
+
+
+def display_summary(item: dict) -> str:
+    """展示用摘要：有中文译文用译文，否则用原文。"""
+    return ((item or {}).get("summary_zh") or (item or {}).get("summary") or "").strip()
+
+
 def entry_published(entry, fallback: float) -> float:
     for key in ("published_parsed", "updated_parsed"):
         st = entry.get(key)
@@ -347,6 +404,213 @@ def load_json(path: Path, default):
 def save_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def new_translation_state() -> dict:
+    return {
+        "failures": 0,
+        "disabled": False,
+        "new": 0,
+        "cache_hits": 0,
+    }
+
+
+def _translation_key(text: str, target: str = "zh-CN") -> str:
+    return hashlib.sha1((target + "\n" + text).encode("utf-8")).hexdigest()
+
+
+def load_translation_cache() -> dict:
+    raw = load_json(TRANSLATION_CACHE_FILE, {})
+    entries = raw.get("entries") if isinstance(raw, dict) else {}
+    clean = {}
+    if isinstance(entries, dict):
+        for key, value in entries.items():
+            if isinstance(value, dict) and isinstance(value.get("zh"), str) and value["zh"].strip():
+                clean[str(key)] = {"zh": value["zh"].strip(), "ts": int(value.get("ts") or 0)}
+            elif isinstance(value, str) and value.strip():
+                clean[str(key)] = {"zh": value.strip(), "ts": 0}
+    return {"version": 1, "entries": clean}
+
+
+def save_translation_cache(cache: dict) -> None:
+    """紧凑写入翻译缓存，并按时间/数量裁剪，避免长期膨胀。"""
+    entries = cache.get("entries") if isinstance(cache, dict) else None
+    if not isinstance(entries, dict):
+        entries = {}
+    now_ts = int(time.time())
+    cutoff = now_ts - TRANSLATION_CACHE_DAYS * 86400
+    kept = [
+        (key, value) for key, value in entries.items()
+        if isinstance(value, dict) and value.get("zh") and int(value.get("ts") or 0) >= cutoff
+    ]
+    if len(kept) > TRANSLATION_CACHE_MAX:
+        kept.sort(key=lambda pair: int(pair[1].get("ts") or 0), reverse=True)
+        kept = kept[:TRANSLATION_CACHE_MAX]
+    payload = {
+        "version": 1,
+        "updated_at": now_cst().isoformat(timespec="seconds"),
+        "entries": dict(kept),
+    }
+    TRANSLATION_CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    TRANSLATION_CACHE_FILE.write_text(
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+
+def _translate_google_free(text: str, timeout: int = TRANSLATION_TIMEOUT) -> str:
+    """Google 翻译免 Key 公共端点（gtx）。"""
+    resp = requests.get(
+        TRANSLATION_GOOGLE_URL,
+        params={"client": "gtx", "sl": "en", "tl": "zh-CN", "dt": "t", "q": text},
+        headers={"User-Agent": UA, "Accept": "application/json,text/plain,*/*"},
+        timeout=timeout,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    if not isinstance(data, list) or not data or not isinstance(data[0], list):
+        return ""
+    parts = []
+    for segment in data[0]:
+        if isinstance(segment, list) and segment and isinstance(segment[0], str):
+            parts.append(segment[0])
+    return "".join(parts).strip()
+
+
+def _translate_mymemory_free(text: str, timeout: int = TRANSLATION_TIMEOUT) -> str:
+    """MyMemory 免 Key 兜底端点（匿名有每日字符额度，失败返回空）。"""
+    resp = requests.get(
+        TRANSLATION_MYMEMORY_URL,
+        params={"q": text, "langpair": "en|zh-CN"},
+        headers={"User-Agent": UA, "Accept": "application/json"},
+        timeout=timeout,
+    )
+    if resp.status_code != 200:
+        return ""
+    data = resp.json()
+    out = (((data or {}).get("responseData") or {}).get("translatedText") or "").strip()
+    if not out or "MYMEMORY WARNING" in out.upper():
+        return ""
+    return out
+
+
+def translate_text_free(text: str, cache: dict, state: dict) -> str:
+    """翻译一段英文；优先缓存 → Google → MyMemory，全部失败返回空字符串。"""
+    value = re.sub(r"\s+", " ", (text or "")).strip()
+    if not value:
+        return ""
+    key = _translation_key(value)
+    cached = cache.setdefault("entries", {}).get(key)
+    if isinstance(cached, dict) and cached.get("zh"):
+        state["cache_hits"] = int(state.get("cache_hits") or 0) + 1
+        return cached["zh"]
+    if state.get("disabled"):
+        return ""
+
+    last_error = ""
+    for label, func in (("google", _translate_google_free), ("mymemory", _translate_mymemory_free)):
+        try:
+            out = func(value)
+            if out:
+                cache["entries"][key] = {"zh": out, "ts": int(time.time())}
+                state["new"] = int(state.get("new") or 0) + 1
+                return out
+            last_error = f"{label}: empty response"
+        except Exception as exc:
+            last_error = f"{label}: {exc}"
+
+    state["failures"] = int(state.get("failures") or 0) + 1
+    if state["failures"] == 1:
+        print(f"[warn] 在线翻译失败，暂保留英文原文: {last_error[:160]}")
+    if state["failures"] >= 2:
+        state["disabled"] = True
+        print("[warn] 在线翻译连续失败，本次运行停止继续翻译（页面仍正常输出英文）")
+    return ""
+
+
+def translate_item(item: dict, config: dict, cache: dict, state: dict) -> bool:
+    """为单条英文条目补充 title_zh / summary_zh；不覆盖原文。"""
+    settings = translation_settings(config)
+    if not settings.get("enabled"):
+        return False
+    title = (item.get("title") or "").strip()
+    if not title or not is_english_text(title):
+        return False
+
+    changed = False
+    if not (item.get("title_zh") or "").strip():
+        zh_title = translate_text_free(title, cache, state)
+        if zh_title and zh_title.strip() != title:
+            item["title_zh"] = zh_title.strip()
+            changed = True
+
+    summary_src = truncate_summary(item.get("summary") or "", settings["summary_limit"])
+    if summary_src and is_english_text(summary_src):
+        summary_key = truncate_summary(item.get("summary") or "", settings["summary_limit"])
+        if not (item.get("summary_zh") or "").strip():
+            zh_summary = translate_text_free(summary_key, cache, state)
+            if zh_summary and zh_summary.strip() != summary_src:
+                item["summary_zh"] = zh_summary.strip()
+                changed = True
+    return changed
+
+
+def translate_items(items: list, config: dict, cache: dict | None = None, state: dict | None = None) -> int:
+    """给一批条目补翻译，返回发生变化的条目数。"""
+    settings = translation_settings(config)
+    if not settings.get("enabled") or not items:
+        return 0
+    if cache is None:
+        cache = load_translation_cache()
+    own_state = state is None
+    if state is None:
+        state = new_translation_state()
+    changed = 0
+    for item in items:
+        try:
+            if translate_item(item, config, cache, state):
+                changed += 1
+        except Exception as exc:
+            print(f"[warn] 翻译条目失败: {exc}")
+    if own_state and state.get("new"):
+        save_translation_cache(cache)
+    return changed
+
+
+def translate_existing_days(config: dict, limit_days: int = 3) -> int:
+    """补翻最近 N 天已有数据中的英文条目，写入 title_zh / summary_zh。"""
+    settings = translation_settings(config)
+    if not settings.get("enabled"):
+        print("[i18n] 翻译已在 sources.json 中关闭")
+        return 0
+    limit_days = max(1, min(int(limit_days or 3), 30))
+    days = load_days()[:limit_days]
+    if not days:
+        print("[i18n] 没有可翻译的日期数据")
+        return 0
+    cache = load_translation_cache()
+    state = new_translation_state()
+    total_changed = 0
+    for day in days:
+        date_str = day.get("date") or ""
+        if not date_str:
+            continue
+        path = DATA_DIR / f"{date_str}.json"
+        raw = load_json(path, None)
+        if not raw or not isinstance(raw.get("items"), list):
+            continue
+        changed = translate_items(raw["items"], config, cache=cache, state=state)
+        if changed:
+            save_json(path, raw)
+            total_changed += changed
+            print(f"[ok] 翻译 {date_str}: {changed} 条")
+    if state.get("new"):
+        save_translation_cache(cache)
+    print(
+        f"[i18n] 补翻完成：更新 {total_changed} 条"
+        f"（新译 {state.get('new', 0)} 段，缓存命中 {state.get('cache_hits', 0)} 段）"
+    )
+    return total_changed
 
 
 # --------------------------------------------------------------------------
@@ -1096,9 +1360,22 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
         better = fresh_summaries.get(norm_url(it.get("url", "")))
         if better and len(better) > len(it.get("summary") or ""):
             it["summary"] = better
+            it.pop("summary_zh", None)
             refreshed += 1
     if refreshed:
         print(f"[ok] 摘要更新 {refreshed} 条")
+
+    # 英文条目标题与摘要翻译（免费端点，失败自动保留英文原文）
+    t_cache = load_translation_cache()
+    t_state = new_translation_state()
+    t_changed = translate_items(items, config, cache=t_cache, state=t_state)
+    if t_state.get("new"):
+        save_translation_cache(t_cache)
+    if t_changed or t_state.get("new") or t_state.get("cache_hits"):
+        print(
+            f"[ok] 翻译更新 {t_changed} 条"
+            f"（新译 {t_state.get('new', 0)} 段，缓存命中 {t_state.get('cache_hits', 0)} 段）"
+        )
 
     items.sort(key=lambda it: it.get("published", 0), reverse=True)
     day["items"] = items
@@ -2027,18 +2304,29 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
         if s and s != it["source"] and s not in also:
             also.append(s)
     also_html = f'        <p class="item-also">其他来源：{esc("、".join(also))}</p>' if also else ""
-    summary_html = f'        <p class="item-summary">{esc(it["summary"])}</p>' if it.get("summary") else ""
+    title = display_title(it)
+    summary = display_summary(it)
+    original_title = (it.get("title") or "").strip()
+    original_summary = (it.get("summary") or "").strip()
+    original_attrs = ""
+    if original_title and original_title != title:
+        original_attrs += f' data-title-original="{esc(original_title)}"'
+    if original_summary and original_summary != summary:
+        original_attrs += f' data-summary-original="{esc(original_summary)}"'
+    title_tip = f' title="{esc(original_title)}"' if original_title and original_title != title else ""
+    summary_tip = f' title="{esc(original_summary)}"' if original_summary and original_summary != summary else ""
+    summary_html = f'        <p class="item-summary"{summary_tip}>{esc(summary)}</p>' if summary else ""
     cat = it.get("category", "")
     cat_html = f'<span class="chip chip-cat">{esc(cat)}</span>' if cat else ""
     reports_html = f'<span class="chip chip-reports">共 {len(also) + 1} 家报道</span>' if also else ""
     item_date = day_date or dt.strftime("%Y-%m-%d")
-    return f"""      <article class="item" data-url="{esc(it["url"])}" data-title="{esc(it["title"])}" data-source="{esc(it["source"])}" data-category="{esc(cat)}" data-summary="{esc(it.get("summary", ""))}" data-published="{int(it.get("published") or 0)}" data-date="{esc(item_date)}" data-also="{esc("、".join(also))}">
+    return f"""      <article class="item" data-url="{esc(it["url"])}" data-title="{esc(title)}" data-source="{esc(it["source"])}" data-category="{esc(cat)}" data-summary="{esc(summary)}" data-published="{int(it.get("published") or 0)}" data-date="{esc(item_date)}" data-also="{esc("、".join(also))}"{original_attrs}>
         <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">{esc(it["source"])}</span>{cat_html}{reports_html}
           <time class="item-time" datetime="{esc(dt.isoformat())}">{esc(time_str)}</time>
         </div>
-        <h2 class="item-title"><a href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer nofollow">{esc(it["title"])}</a></h2>
+        <h2 class="item-title"><a href="{esc(it["url"])}" target="_blank" rel="noopener noreferrer nofollow"{title_tip}>{esc(title)}</a></h2>
 {summary_html}
 {also_html}
         <div class="item-actions" role="group" aria-label="阅读操作">
@@ -2304,11 +2592,11 @@ def _rss_xml(site: dict, base: str, feed_url: str, title: str, description: str,
     for it in items:
         dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
         also = [s for s in (it.get("also") or []) if s and s != it.get("source")]
-        desc = it.get("summary") or ""
+        desc = display_summary(it)
         if also:
             desc = (desc + " " if desc else "") + f"（共 {len(also) + 1} 家报道）"
         entries.append(f"""    <item>
-      <title>{esc(it.get("title", ""))}</title>
+      <title>{esc(display_title(it))}</title>
       <link>{esc(it.get("url", ""))}</link>
       <guid isPermaLink="true">{esc(it.get("url", ""))}</guid>
       <pubDate>{esc(dt.strftime("%a, %d %b %Y %H:%M:%S %z"))}</pubDate>
@@ -2335,11 +2623,11 @@ def _atom_xml(site: dict, base: str, feed_url: str, title: str, description: str
     entries = []
     for it in items:
         dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
-        summary = it.get("summary") or ""
+        summary = display_summary(it)
         also = [s for s in (it.get("also") or []) if s and s != it.get("source")]
         entries.append(f"""  <entry>
     <id>{esc(it.get("url", ""))}</id>
-    <title>{esc(it.get("title", ""))}</title>
+    <title>{esc(display_title(it))}</title>
     <link href="{esc(it.get("url", ""))}"/>
     <updated>{esc(dt.isoformat())}</updated>
     <published>{esc(dt.isoformat())}</published>
@@ -2369,9 +2657,9 @@ def _json_feed(site: dict, base: str, feed_url: str, title: str, description: st
         rows.append({
             "id": it.get("url", ""),
             "url": it.get("url", ""),
-            "title": it.get("title", ""),
-            "summary": it.get("summary", ""),
-            "content_text": it.get("summary", ""),
+            "title": display_title(it),
+            "summary": display_summary(it),
+            "content_text": display_summary(it),
             "date_published": dt.isoformat(),
             "authors": [{"name": it.get("source", "")}],
             "tags": [t for t in [it.get("category", ""), it.get("source", "")] if t],
@@ -2568,16 +2856,23 @@ def build_search_index(days: list) -> str:
             if not url:
                 continue
             also = [s for s in it.get("also", []) if s and s != it.get("source")]
-            parts.setdefault(bucket, []).append({
+            title_text = display_title(it)
+            summary_text = display_summary(it)
+            row = {
                 "u": url,
-                "t": it.get("title") or "",
-                "s": it.get("summary") or "",
+                "t": title_text,
+                "s": summary_text,
                 "src": it.get("source") or "",
                 "c": it.get("category") or "",
                 "d": d,
                 "ts": int(it.get("published") or 0),
                 "a": also,
-            })
+            }
+            if (it.get("title") or "") != title_text:
+                row["to"] = it.get("title") or ""
+            if (it.get("summary") or "") != summary_text:
+                row["so"] = it.get("summary") or ""
+            parts.setdefault(bucket, []).append(row)
             total += 1
 
     manifest_parts = []
@@ -3140,14 +3435,14 @@ def render_site(config) -> None:
             dt = datetime.fromtimestamp(int(it.get("published") or 0), CST)
             also = [s for s in (it.get("also") or []) if s and s != it.get("source")]
             also_text = f' · 其他来源：{esc("、".join(also))}' if also else ""
-            summary = truncate_summary(it.get("summary") or "", 150)
+            summary = truncate_summary(display_summary(it), 150)
             summary_html = f'<p class="digest-item-summary">{esc(summary)}</p>' if summary else ""
             lis.append(
                 f'        <li class="digest-article">'
                 f'<div class="digest-item-meta"><span class="chip">{esc(it.get("source", ""))}</span>'
                 f'<span class="chip chip-cat">{esc(it.get("category", ""))}</span>'
                 f'<time>{esc(dt.strftime("%m-%d %H:%M"))}</time>{also_text}</div>'
-                f'<a class="digest-item-title" href="{esc(it.get("url", ""))}" target="_blank" rel="noopener noreferrer nofollow">{esc(it.get("title", ""))}</a>'
+                f'<a class="digest-item-title" href="{esc(it.get("url", ""))}" target="_blank" rel="noopener noreferrer nofollow">{esc(display_title(it))}</a>'
                 f'{summary_html}</li>'
             )
         return '        <ul class="digest-article-list">\n' + "\n".join(lis) + '\n        </ul>'
@@ -3346,12 +3641,20 @@ def main() -> None:
     parser.add_argument("--category", default="", help="全量抓取：分类（可选，默认取 sources.json）")
     parser.add_argument("--max-articles", type=int, default=MAX_BACKFILL_ARTICLES,
                         help=f"全量抓取最多收录文章数（默认 {MAX_BACKFILL_ARTICLES}）")
+    parser.add_argument("--translate-only", action="store_true",
+                        help="不抓取，只补翻最近 N 天已有数据里的英文条目")
+    parser.add_argument("--translate-days", type=int, default=3,
+                        help="配合 --translate-only：补翻最近几天（默认 3，最多 30）")
     args = parser.parse_args()
 
     config = load_json(SOURCES_FILE, None)
     if not config or not config.get("sources"):
         print("sources.json 缺失或没有配置 sources", file=sys.stderr)
         sys.exit(1)
+
+    if args.translate_only:
+        translate_existing_days(config, args.translate_days)
+        return
 
     if args.backfill_source or args.backfill_url:
         try:

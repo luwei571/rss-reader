@@ -185,6 +185,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 ## 自定义
 
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），提交后 `Deploy Pages`（或后台触发的抓取/维护工作流）会重新构建并部署；本地可运行 `python news.py --render-only` 预览。
+- **英文 RSS 中文翻译（彻底免费、无需 API Key）**：默认开启，由 GitHub Actions 在执行 `news.py` 时调用免 Key 的 Google 翻译公共端点（`translate.googleapis.com`，失败时用 MyMemory 兜底），只翻译新增英文条目的标题和摘要前 150 字；中文源自动跳过。译文保存在条目字段 `title_zh` / `summary_zh`，原文字段 `title` / `summary` 不覆盖；翻译结果缓存在 `docs/data/translation-cache.json`，失败自动回退英文，不影响抓取和页面发布。前端、站内搜索与 RSS/Atom/JSON Feed 优先输出中文；英文原标题保留在页面 `title` 提示、`data-title-original` 与搜索索引中，仍可搜索英文。关闭或调整摘要长度：编辑 `sources.json` 的 `site.translation`（`enabled` / `summary_limit`）。手动补翻最近几天：`python news.py --translate-only --translate-days 3`。
 - **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。不用时点「清除本机 Token」。
   - **订阅源管理**：在线增删改订阅源、来源启用 / 停用、上移 / 下移排序、改站名 / 每页条数 / 摘要长度 / 归档逐日保留天数；支持 **OPML 导出** 和 **OPML 导入**（按 RSS 地址去重合并，确认后点「保存并立即更新」生效）；点「保存并立即更新」提交 `sources.json` 并触发一次抓取。
   - **站内规则**：读写仓库 `rules.json`，可增删改规则名、包含词、屏蔽词、分类、启用状态，并展示 `docs/rules.json` 的命中统计；仅后台可见，保存后自动触发 `Site Maintenance` 的 `render` 任务。
