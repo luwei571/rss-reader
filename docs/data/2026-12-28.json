@@ -1,0 +1,625 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "title": "老外被中国高铁硬控 列车飞驰而过：游客秒变“人形向日葵”",
+   "url": "https://news.mydrivers.com/1/1176/1176379.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月27日消息，近日，一段外国游客在海南三亚站观看高铁的视频在网络上引发关注。 列车从站台旁飞驰而过，候车的外国游客纷纷举起手机拍摄，视线也随着列车移动，头部齐刷刷转向一侧，画面被网友调侃像一排“人形向日葵”。 从视频画面看，吸引游客注意的并不是什么特别的表演，而是列车高速通过站台时带来的直观冲击。 对于不少第一次近距离体验中国高铁的外国游客来说，列车进站、通过时的速度感，以及站台上有序的乘车环境，都成为值得记录的旅行片段。 这段视频出现的背景，是海南入境旅游热度持续上升。海南铁路海口车务段公布的数据显示，截至12月18日， 三亚站今年已接待外籍团体710个、共计6.29万人次，接待人数达到2025年全年的2.5倍。 外籍游客增加，也让海南环岛高铁成为不少境外游客体验当地的重要交通方式。 海南环岛高铁串联海口、文昌、博鳌、三亚等沿海城市，线路全长约653公里，动车组绕岛一圈约需4.5小时。 为方便外籍旅客出行，三亚站在服务台和售票厅配备了支持多种语言的翻译设备，并通过优化运力、增开安检通道等方式应对客流变化。 铁路部门还与旅行社、出入境管理部门建立联动机制，协助外籍团队办理购票、证件核验等事项。",
+   "published": 1798415966,
+   "also": []
+  },
+  {
+   "title": "丰田主动找日产谈合作！发动机和混动技术都要共享",
+   "url": "https://news.mydrivers.com/1/1176/1176378.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月27日消息，据路透社报道， 丰田汽车已主动接触日产汽车，讨论发动机领域的合作，并提 出向日产提供混合动力技术。 面对中国电动汽车品牌在东南亚、欧洲等市场持续扩大份额，日本车企正加快寻找共享零部件、降低成本的办法。 这次谈判的重点之一，是丰田向日产供应混动技术。丰田长期深耕油电混合动力，在全球市场积累了成熟的技术和供应链；日产则拥有自己的e-Power混动系统，但在美国等市场，混动车型布局落后于丰田和本田。 若双方合作落地，日产有望借助丰田的技术补充产品阵容，同时减少独立研发和采购成本。 对丰田来说，与日产扩大合作也有规模效益。丰田目前已向马自达等车企供应混动系统，如果再增加日产这一客户，可以扩大零部件供应规模，摊薄研发和生产成本。 双方若进一步在发动机及相关零部件上展开协作，也有助于稳定供应链。 需要注意的是，丰田并未考虑通过此次接触收购日产股份。 路透社援引知情人士称，丰田目前没有入股日产的计划；据此前报道，丰田方面表示不考虑资本联盟，日产则称不对相关猜测置评。 日产近年持续承受经营压力，销量下滑、现金流和债务偿付都令其需要进一步控制成本。 公司此前已推进裁员、关厂等重组措施，并计划于明年2月公布新的中期经营计划。 除了丰田，日产也在与本田推进软件开发合作，日系车企之间的关系正在发生变化。 不过，双方合作仍有现实障碍。日产长期将自家的e-Power视为核心技术之一，是…",
+   "published": 1798414850,
+   "also": []
+  },
+  {
+   "title": "仅4.1MB图片塞进整个系统！改个后缀就能开机：还能用来玩游戏",
+   "url": "https://news.mydrivers.com/1/1176/1176377.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月27日消息，开发者ProgrammingAllar发布了一款名为Dope OS的项目， 将可以启动的Linux系统、虚拟机以及经典游戏《毁灭战士》，全部塞进了一张仅4.1MB大小的PNG图片。 这张图片用普通看图软件打开，与其他PNG图片没有区别，但如果将扩展名改为.html，再用浏览器打开，就会启动一个可以交互操作的Linux系统。 更有意思的是，同一份文件还能作为ZIP压缩包解压，或作为DMG磁盘镜像在macOS中挂载，一份数据兼具图片、网页、压缩包和磁盘镜像四种格式。 开发者利用了不同文件格式各自的读取规则，PNG图片通过不同类型的数据块保存信息，其他文件格式则有各自的结构。通过让这些结构共存于同一文件，不同程序就能按照各自的规则解释其中的数据。 对于解压缩和磁盘挂载功能，Dope OS也没有额外存入两份相同的文件，而是让磁盘镜像利用ZIP中的压缩数据，尽可能减少重复内容所占的空间。 Linux本身运行在开发者自制的浏览器虚拟机中，无需在电脑上安装系统， 启动后看到系统使用Linux 7.3.10内核，虚拟硬件包含一颗64位Arm处理器以及约97MB内存。 除了《毁灭战士》， 系统 内还集成了贪吃蛇、康威生命游戏、文本编辑器，以及可以直接用键盘弹奏的钢琴程序。开发者同时提供4.0MB的普通网页版本和6.4MB的GIF动图版本，并专门制作了仅2.9MB的游戏网页。…",
+   "published": 1798414764,
+   "also": []
+  },
+  {
+   "title": "AMD速龙单核CPU还能战：搭配AGP显卡跑Windows 11！还是27H2",
+   "url": "https://news.mydrivers.com/1/1176/1176376.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月27日消息，开源工具WinPOPBit近日升级至1.1版， Bob Pony已经成功用一颗20多年前的AMD速龙64 3400+单核处理器启动Windows 11 27H2预览版，系统版本号为Build 29728。 这颗处理器属于2003年问世的速龙64系列，具体型号于2004年推出，测试时运行在2.4GHz，采用Socket 754接口，与之搭配的还是一张仅有256MB显存的NVIDIA GeForce 6200 AGP显卡。 微软给Windows 11设定的最低配置包括至少两个CPU核心、4GB内存及支持DirectX 12的显卡， 而在Windows 11 24H2中，微软又进一步提高了CPU指令集要求，增加了对POPCNT指令的依赖。 这和以往单纯绕过安装程序的硬件检测不同，即使老电脑能够完成系统安装，CPU碰到不认识的指令，Windows仍然无法正常启动。 WinPOPBit 1.1的解决办法是直接修改系统文件，在CPU遇到不支持的指令时，通过软件模拟或替代方式完成相应操作。 目前工具可以针对POPCNT、CMPXCHG16B、LAHF/SAHF、PREFETCHW等指令进行兼容性处理。 为了避免影响性能，工具会在启动时检测CPU具备哪些指令，能够由硬件直接执行的部分就不再模拟。 对于连SSE4.1都不支持的处理器，工具还需要使用Windows 11 23H…",
+   "published": 1798413886,
+   "also": []
+  },
+  {
+   "title": "五个人一起飞上天！国产飞行汽车开始挑战高难度动作：启动倾转飞行",
+   "url": "https://news.mydrivers.com/1/1176/1176375.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月27日消息， 国内eVTOL企业蜻蜓翼行近日完成数千万元Pre-A+轮融资，中关村资本、航投集团和顺德科创联合投资。 与此同时，公司旗下五座全倾转旋翼飞行器QT2000已从垂直起降测试推进至倾转过渡试飞，开始验证从空中悬停切换到前向飞行的关键环节。 本轮资金将用于技术研发、人才引进、QT2000样机迭代和关键科目试飞，并支持适航验证体系建设。 蜻蜓翼行成立于2024年，团队自2010年起开展倾转飞行器技术研究，创始人兼CEO陶国权来自北京航空航天大学，中国工程院院士刘大响担任首席科学家。 QT2000采用五座全倾转旋翼构型，可搭载一名飞行员和四名乘客。起飞和降落时，旋翼朝上提供升力；进入巡航阶段后，旋翼向前倾转，飞行器依靠机翼产生升力并向前飞行。 相比多旋翼方案，全倾转构型有望兼顾垂直起降能力与固定翼飞机的巡航效率，但倾转机构、飞控算法和飞行稳定性也面临更高要求。 其中，倾转过渡是全倾转飞行器最关键的技术关口之一。旋翼改变方向时，飞行器必须平稳完成升力来源和控制方式的切换，避免气动力变化影响姿态与操控。 蜻蜓翼行此前已完成QT2000首飞及第一阶段整机特性验证，目前试飞进入飞行包线扩展阶段，高速平飞等性能还需继续验证。 按照公司公布的产品指标，QT2000提供纯电和增程两种版本，纯电版目标巡航速度为240公里/小时、航程约200公里；增程版目标巡航速度为350公里/小时…",
+   "published": 1798413494,
+   "also": []
+  },
+  {
+   "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+   "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "开发者",
+   "summary": "点击",
+   "published": 1798403161,
+   "also": []
+  },
+  {
+   "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+   "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中文",
+   "category": "开发者",
+   "summary": "点击",
+   "published": 1798402903,
+   "also": []
+  },
+  {
+   "title": "《鸣潮》走进Apple静安：当苹果开始认真“打游戏”",
+   "url": "https://www.3elife.net/Art/mobile/202612/27/111478.html",
+   "source": "三易生活",
+   "category": "国内科技",
+   "summary": "2026年12月26日下午，上海的Apple静安店比以往更热闹些。长桌一字排开，桌上摆着体验机，屏幕上跑着同一款游戏，也就是刚刚更新的《鸣潮》4.0…………",
+   "published": 1798396080,
+   "also": []
+  },
+  {
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": 1798387200,
+   "also": [],
+   "title_zh": "Disrupt Startup Battlefield 评选的 21 家顶级消费者、教育科技和社会影响力初创公司",
+   "summary_zh": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。以下是消费者、教育科技和社交媒体的完整列表……"
+  },
+  {
+   "title": "九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起",
+   "url": "https://www.ithome.com/1/048/265.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 27 日消息，九号电动今晚推出 N3 90 闪骑，九号闪骑系列自 2026 年推出以来，累计出货已突破 30 万台。 据官方介绍，新车搭载 2.3kW 高性能电机， 最高车速可达 65km/h ，具备 20 度爬坡能力；采用与 M1 同平台的高强度围栏式车架，扭转刚度达到 380N·m/deg，并通过 300 万次振动测试，进一步提升车辆结构可靠性。 同时配备双层云感舒压座垫与 46L 分体式加深座桶，在动力、安全、舒适与收纳方面进一步满足日常使用需求。双层云感舒压座垫专为高频骑行而生，高抓地晴雨轮胎湿地抓地力提升 14%。 IT之家从官方海报获悉，新品建议零售价 4299 元起， 首发优惠价 4299 元起 ，至高享 3 期分期免息，12 月 27 日 19:00 新品预约正式开启。",
+   "published": 1798384847,
+   "also": []
+  },
+  {
+   "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+   "url": "https://www.ithome.com/1/048/264.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。 这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据每日经济新闻报道，12 月 27 日， 多家支付机构证实，近日确实受到了攻击 。有机构人士表示，“确实有攻击，不只一天了，尤其集中在某一时间段。”另有机构人士称，“12 月以来，我们的确受到了攻击，但通过系统防控和安全认证，确保了资金和信息安全。” 据悉，银企直联业务的网银接口多通过金蝶等 ERP 系统对接。日前，金蝶软件（中国）有限公司在其紧急通知中提及，“近期，网络安全风险严峻，接最新金融监管机构及多家银行发出的风险提示，建议银企直联客户在银行端增加二次确认。” IT之家注意到，自 2026 年 9 月末以来，AI 辅助网络攻击潮已波及韩国、拉美、欧洲、加拿大、美国、肯尼亚和希腊等全球等地的银行、支付、保险及养老金机构。网络安全公司 Group-IB 统计显示，2026 年 8 月至 12 月初其监测到 AI 驱动入侵活动波及全球 54 家金融机构，而上半年仅 1 家。 相关阅读： 《 曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元 》",
+   "published": 1798384824,
+   "also": []
+  },
+  {
+   "title": "研究人员实现 37 步与 38 步 SHA-512 实际碰撞攻击，完整 80 步版未受威胁",
+   "url": "https://www.ruancan.com/p/360729.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "清华大学研究人员首次实现37步与38步SHA-512的实际碰撞攻击，此前实际纪录为36步；完整80步SHA-512未被攻破。",
+   "published": 1798384440,
+   "also": []
+  },
+  {
+   "title": "新字体 Slop Sans 上线，可像拼写检查一样标出 AI 味套话",
+   "url": "https://www.ruancan.com/p/360663.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "数据初创公司Context.dev成员Michael Chomsky在X平台推出免费字体Slop Sans，它能像拼写检查那样，在用户输入“Let that sink in”等AI常用套话或机器人腔调时给出红色下划线。这款字体大小为697K",
+   "published": 1798384080,
+   "also": []
+  },
+  {
+   "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+   "url": "https://www.ithome.com/1/048/262.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。 近期相关技术进展推动美国国家安全局、网络安全和基础设施安全局、国家网络总监办公室于 12 月 2 日发布联合公告，呼吁加速向后量子加密迁移。谷歌联合另外 7 家 AI 实验室与互联网企业共同发布承诺，全力支持这一关键转型。 经过与安全防御方充分研讨、并与美国政府相关部门沟通后，谷歌对现有《生成式 AI 禁用政策》进行更新，延续此前对网络攻击、化学 / 生物 / 放射 / 核（CBRN）滥用风险的限制规则，进一步明确禁止使用其模型削弱广泛部署的加密体系安全性。 作为政策落地的配套措施，谷歌已在最新一代 Gemini 模型（当前为 Carbon 与 Neon）上分批推出防护机制， 目标是阻止模型被用于破解主流加密方案、动摇密码学底层的困难性假设，或以影响密码学安全的方式缩小计算复杂度类之间的差距。 谷歌表示，开发者与研究人员能够不受干扰地使用 Gemini 十分重要，因此新防护措施经过精细调校，尽可能降低对防御安全、教育及其他科学研究场景的影响，预计护栏仅会拦截数量有限的特定请求。 从事网络安全防御工作的人…",
+   "published": 1798383929,
+   "also": []
+  },
+  {
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 21 # Comments: 1",
+   "published": 1798383927,
+   "also": [],
+   "title_zh": "Model_Citizens：第 40 届混沌通信大会",
+   "summary_zh": "文章网址：https://events.ccc.de/congress/2026/infos/startpage.html 评论网址：https://news.ycombinator.com/item?id=51074580 积分：21 # 评论…"
+  },
+  {
+   "title": "[技巧] 安卓通知历史可保存 24 小时误清通知，冷却功能减少打扰",
+   "url": "https://www.ruancan.com/p/360661.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "安卓系统的“通知历史记录”可保存24小时内错过或已清除的通知，但小米、Redmi和POCO等部分厂商定制界面将其省略，且该功能不会追溯生效，需提前手动开启。谷歌Pixel设备在“设置-通知”中开启，三星设备在“设置-通知-高级设置-通知历史",
+   "published": 1798383720,
+   "also": []
+  },
+  {
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 66 # Comments: 68",
+   "published": 1798383667,
+   "also": [],
+   "title_zh": "Gemini 的专用密码分析保护措施",
+   "summary_zh": "文章网址：https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ 评论网址：https://news.ycombinator.com/item?id=51074534 P…"
+  },
+  {
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": 1798383600,
+   "also": [],
+   "title_zh": "Disrupt Startup Battlefield 中的 38 家顶级生物技术、制药、健康和保健初创公司",
+   "summary_zh": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。以下是生物技术和健康初创公司的完整列表……"
+  },
+  {
+   "title": "[技巧] 退订后仍收到营销邮件，可查偏好设置并举报垃圾邮件",
+   "url": "https://www.ruancan.com/p/360656.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "退订后短期内仍收到营销邮件并不少见。按美国《CAN-SPAM法案》，公司最多有10个工作日的处理期限，邮件系统更新通常也需要24到48小时，已排期的营销邮件仍可能发出。部分公司还有多个独立邮件列表，取消订阅“热门优惠”后仍可能收到“为您精选",
+   "published": 1798383360,
+   "also": []
+  },
+  {
+   "title": "深交所决定终止高标科技创业板IPO审核",
+   "url": "https://www.jiemian.com/article/15492880.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798383166,
+   "also": []
+  },
+  {
+   "title": "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制",
+   "url": "https://www.jiemian.com/article/15492878.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798383139,
+   "also": []
+  },
+  {
+   "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+   "url": "https://www.jiemian.com/article/15492874.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "经查，辛晓瑞身为党员领导干部，丧失理想信念，背弃初心使命，无视中央八项规定精神，违规收受可能影响公正执行公务的礼品、礼金、消费卡，长期借用管理服务对象车辆；身为组工部门领导干部，践踏组织原则，不按规定报告个人有关事项，在干部职工录用、职务职级晋升、岗位调整中违规为他人谋取利益并收受财物；廉洁底线失守，违规收受礼金、消费卡，通过民间借贷获取大额回报；践踏党纪国法，将公权力异化为谋取私利的工具，利用职务上的便利，在工程承揽、工程款拨付、职务职级晋升等方面为他人谋取利益，并非法收受巨额财物。",
+   "published": 1798383108,
+   "also": []
+  },
+  {
+   "title": "数字滑雪教练 Carv 发布 Stelvio 更新，带来地形识别优化与全新界面",
+   "url": "https://www.ruancan.com/p/360249.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "数字滑雪教练应用Carv推出Stelvio更新，带来底层地形识别优化与界面重构。更新提升了系统对雪面状况的识别准确度，蘑菇雪包（moguls）检测精度较以往提升1.25倍，粉雪（powder）检测精度提升1.5倍，并引入全新的短弯（shor",
+   "published": 1798383000,
+   "also": []
+  },
+  {
+   "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+   "url": "https://www.ithome.com/1/048/260.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 27 日消息，继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想（包含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。 根据仓库更新日志，OpenAI 于 12 月 25 日上传了多篇数学手稿，其中包括阿贝尔簇版本论文《The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields》，以及同期上传的《Synthetic arithmetic cohomology》（I–IV）和《Artin holomorphy and positive interpolation》等配套系列论文，并附带了 Lean 形式化证明文件。 发布说明中概括道：“对于数域上的任意阿贝尔簇，我们证明了其 L 函数在 1 处的首项系数，恰好等于伯奇和斯温纳顿-戴尔所预测的数值。其零点阶数等于莫德尔-韦伊秩。”如果这些论文无误，那么在这一猜想提出 60 多年后，数论领域的一个核心难题将得到彻底解决。 此外，OpenAI 还对其 12 月 19 日发布的一篇论文做出了一处单句更正，修正了证明中的某个细节，但并未改变定理本身。…",
+   "published": 1798382528,
+   "also": []
+  },
+  {
+   "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
+   "url": "https://www.ithome.com/1/048/259.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标， 就是手机重返一亿台到两亿台（发货） 。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，但是现在由于大家换机周期拉长，加上最近一年的内存涨价，整个空间都在下降，因此这两亿可能是一个虚值，但至少是一亿到二亿之间的一个数。但自己心中还是想挑战两亿这一目标。 他还提到，华为之前最高的发货量是在 2019 年，印象里是 2.4 亿台。由于被制裁，发货量又降下来了， 但是自己心目中一直有个目标 —— 手机重返两亿台的发货量 。 何刚认为，这是一个阶段点，可以证明整个产业链竞争力又达到了行业领先的水平。同时， 这个量又支撑了第二个目标 —— 鸿蒙走向全球 。他表示，如果不解决生态问题，不走向全球，不可能到两亿。而鸿蒙走向全球，如何去破题、如何去解决，也要一步一步地探索。 参考IT之家此前报道，2020 年 3 月，华为发布了 2019 年年报。年报显示，华为 2019 年全年营收 8588 亿元人民币，净利润 627 亿元人民币。 智能手机发货量超 2.4 亿台 ，PC、平板、智能穿戴、智慧屏等全场景智慧生态布局进一步完善，实现…",
+   "published": 1798381856,
+   "also": []
+  },
+  {
+   "title": "Rust's LLM policy doesn't work",
+   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 13 # Comments: 5",
+   "published": 1798381792,
+   "also": [],
+   "title_zh": "Rust 的 LLM 政策不起作用",
+   "summary_zh": "文章网址：https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ 评论网址：https://news.ycombinator.com/item?id=51074176 积分：13 # 评论：5"
+  },
+  {
+   "title": "上海警方通报女生索要动漫周边未果伤人",
+   "url": "https://www.jiemian.com/article/15492866.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "2026年12月27日16时许，青浦公安分局接报警称，国家会展中心一展台有人被划伤。民警迅速到场处置，当场控制嫌疑人周某（女，16岁）。经初步调查，来沪观展的周某因索要动漫周边产品未果，与展商工作人员侯某发生争执，后用随身携带的美工刻刀将侯某头面部表皮划伤。经送医治疗，伤者无大碍。目前，案件正在进一步办理中。",
+   "published": 1798381262,
+   "also": []
+  },
+  {
+   "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+   "published": 1798380000,
+   "also": [],
+   "title_zh": "最新的 Yoto Mini 是我孩子最喜欢（也是唯一）的小工具",
+   "summary_zh": "Yoto Mini 是我在生孩子之前想有借口尝试的设备之一。我的意思是，看看它。好吧，我现在几乎有三……"
+  },
+  {
+   "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
+   "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but there were actually some pretty big highlights this year and, as we look on to a rough 2027, let’s look back at some of the good things. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender deliv…",
+   "published": 1798380000,
+   "also": [],
+   "title_zh": "Android 的 2026 年并不全是糟糕的，尽管很容易就有这样的感觉",
+   "summary_zh": "“最新”和“最伟大”将于 2026 年正式分裂，至少在科技界是如此，因为人工智能时代的影响超出了文学中持久的聊天机器人……"
+  },
+  {
+   "title": "张高兴的大模型开发实战：（十）使用 Middleware 为智能体添加重试、模型切换与人工审批 - 张高兴",
+   "url": "https://www.cnblogs.com/zhanggaoxing/p/24079186",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "目录基础概念什么是 Middleware什么是 Human-in-the-Loop环境搭建与配置下载模型安装 LangChain定义工具创建智能体添加工具重试添加模型重试与切换添加人工审批完整程序 智能体通过调用工具，可以完成查询数据、读写文件等各种操作。在实际使用中，工具和模型的调用并不总是成功的",
+   "published": 1798379640,
+   "also": []
+  },
+  {
+   "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+   "url": "https://www.jiemian.com/article/15492863.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "12月27日，总台新闻频道《每周质量报告》栏目曝光了海口市南北通物流园存在消防安全隐患：该物流园违规改变仓储用途，违规开展产生可燃粉尘的作业活动，存在重大粉尘爆炸风险；企业应对检查弄虚作假，提前关停规避督查，安全主体责任严重落空；监管发现查处机制存在短板。节目播出后，海南省省长刘小明带队赴现场督查，对隐患排查整改工作提出明确要求。海口市第一时间部署核查处置，组织秀英区应急、消防、交通等有关部门成立联合专班，针对报道涉及的问题，严格标准，严查细查，启动行刑衔接调查。（央视新闻）",
+   "published": 1798379259,
+   "also": []
+  },
+  {
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 78 # Comments: 13",
+   "published": 1798379112,
+   "also": [],
+   "title_zh": "Tinyapps.org：适用于 Windows 和 Mac 的 <1.44MB 软件目录",
+   "summary_zh": "文章网址：https://tinyapps.org/ 评论网址：https://news.ycombinator.com/item?id=51073734 积分：78 # 评论：13"
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 70 # Comments: 30",
+   "published": 1798378164,
+   "also": [],
+   "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+   "summary_zh": "文章网址：https://epoch.ai/data-insights/nvidia-euv-capacity-share 评论网址：https://news.ycombinator.com/item?id=51073598 积分：70 # 评论..."
+  },
+  {
+   "title": "玩了这个「千禧年模型」，治愈了我的 AI 焦虑",
+   "url": "http://www.geekpark.net/news/375976",
+   "source": "极客公园",
+   "category": "国内科技",
+   "summary": "过去这一周，全球互联网上最火热的除了 OpenAI 和 Anthropic 的新模型之外，还有另外一个模型。 有人认认真真把 2026 年的世界讲给它听，点开思考过程一看，它写的是，这显然是虚构的设定，自己只是配合对方演下去。 承载它的聊天网站叫 ChatY2K，12 月 17 日上线，帖子在 X 上拿到了超过 157 万次浏览。打开网页就能聊，满屏都是拨号上网年代的味道：建议用网景 4.7 浏览器和 800x600 分辨率访问，底栏标着 56.6 kbps 网速，摆着访客计数器、留言簿和跳舞的仓鼠，顶上挂着一行字：「距离 2000 年还有 8 小时」。 连跳舞仓鼠和访客计数器都复刻了｜图片来源：ChatY2K 这有点像是走进了另一条世界线，那个世界线上的人类在 1999 年就开发出了大型语言模型，体验会是如何？我敲下第一个问题确认它眼里的日期，回答只有一行，「1999 年 12 月 31 日」。 表面上看，大家都在拿它当一个千禧年怀旧玩具玩。但造出它的其实并不是一群复古极客，而是伦敦的 AI 初创公司 General Reasoning，创始人 Ross Taylor，此前是 Meta AI 的推理负责人。 他们只用 2000 年前的文字 ， 从头训练出开源模型 Relic-Y2K-20B-Chat，检索也只接 2000 年前的旧网页存档 ，目的不是怀旧，而是给今天的大模型设一场…",
+   "published": 1798377944,
+   "also": []
+  },
+  {
+   "title": "zerorgb：用 Rust + Luau 沙盒插件寫的 RGB/風扇/LCD 控制工具，剛發 0.4.0（Linux + 背景服務）",
+   "url": "https://rustcc.cn/article?id=d5d7e3fe-a59c-4d81-8381-d102c2b1346f",
+   "source": "Rustcc",
+   "category": "开发者",
+   "summary": "我機箱裡的燈來自好幾家，主板一套軟件、風扇一套、鍵盤又一套。開機全掛在後台，又卡又吃記憶體，這點我最受不了。我電腦潔癖症啊!!! 後來換 OpenRGB，但有幾個地方一直用不順: 它只管燈。風扇和水冷上的 LCD 屏，廠商那套軟件還是甩不掉。 加新設備要寫 C++ 控制器。自己編譯麻煩，等合主線又慢；正式版 0.9 到 1.0 隔了快三年。 音樂律動這類燈效要另裝插件，插件還得跟版本對上。 WLED 要手動填 IP 和燈珠數；Zigbee2MQTT 這類 MQTT 燈泡燈條沒有內建支援。 所以我自己寫了一個，Rust + Tauri。架構上幾個我覺得值得講的點： 設備支持全走 Luau 沙盒插件，商店裡裝，不用編譯；插件只能碰自己聲明過的設備。OpenRGB 的控制器是編譯進主程式的，設備越多程式越肥；插件按需安裝，閒置大小不會隨設備數長大。 0.4.0 剛把背景服務拆出來：關視窗燈效照跑，鎖定/螢幕休眠自動關燈，App 本體只是薄薄一層。 機箱外的燈也能一起管：內建 MQTT broker，ESP32、Tasmota、WLED 直接連上來；Zigbee2MQTT 的燈泡燈條能自動發現。Home Assistant 也有整合。 還有 CLI、HTTP/WebSocket API 和 OpenRGB SDK 相容伺服器。 0.4.0 今天發布，新增 Linux 支援（deb/rpm/…",
+   "published": 1798377621,
+   "also": []
+  },
+  {
+   "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+   "url": "https://www.solidot.org/story?sid=86270",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。",
+   "published": 1798376772,
+   "also": []
+  },
+  {
+   "title": "蚂蚁、声湃等中国公司限制 Claude 爬取；传新款小米 SU7 Ultra 明年二季度上市；25% 游戏玩家拒绝 AI 生成游戏",
+   "url": "http://www.geekpark.net/news/375975",
+   "source": "极客公园",
+   "category": "国内科技",
+   "summary": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。 中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。 此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（来源：IT 之家） 传新款小米 SU7 Ultra 预计 2027 年第二季度发布 12 月 26 日消息，小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。 据博主 @ 苏黎世贝勒爷 分享，小米汽车副总裁李肖爽今晚宣布，小米 SU7 Ultra 2027 年预计第二季度发布。 新款小米 SU7 Ultra 已完成申报；车长区间为 5086mm - 5315mm，车宽为 1970mm…",
+   "published": 1798376395,
+   "also": []
+  },
+  {
+   "title": "Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二",
+   "url": "https://www.appinn.com/obsidian-2026/",
+   "source": "小众软件",
+   "category": "软件工具",
+   "summary": "Obsidian 官方发布了2026 年度用户调查结果。 今年 10 月，Obsidian 问了大家平时用什么设备记笔记、装了多少个插件、有没有用上 AI。报告里一共展示了 3785 人的回答。 Ob",
+   "published": 1798373840,
+   "also": []
+  },
+  {
+   "title": "离谱！一张脸就能预测死亡风险，AI看照片比医院评分还准？",
+   "url": "https://www.leikeji.com/article/81404",
+   "source": "雷科技",
+   "category": "国内科技",
+   "summary": "医生的 “第二双眼睛”。",
+   "published": 1798373829,
+   "also": []
+  },
+  {
+   "title": "HandBrake 官方绿色中文版 - 开源免费视频格式转换/压缩转码压制工具 (跨平台)",
+   "url": "https://www.iplaysoft.com/handbrake.html",
+   "source": "异次元软件",
+   "category": "软件工具",
+   "summary": "无论是下载高清 电影 ，还是用手机录制的 视频 ，很多时候文件体积都非常巨大。收藏保存或分享时会比较麻烦，因此常备一款真正好用的 免费视频压缩压制/格式转换软件 是很有必要的。 网上视频处理工具非常繁多，收费免费的一大堆，很多人根本不知道怎么选。而在尝试过的软件中，我认为 Handbrake 可能是最好的 开源 免费跨平台视频压缩和格式 转换 软件了！作为一 款万能视频转码压制工具 (压片/转换格式)，它不仅免费，还跨平台支持 Win、 Mac 、 Linux 系统…… 「 前往查看原文.... 」 异次元还有这些值得一看： Apowersoft 视频编辑王 - 快速分割/剪辑/合并/缩放/裁剪/加马赛克等多轨道编辑器 GiliSoft Video Editor 强大易用的视频编辑器工具软件中文版 (视频截取/合并/加水印/字幕等) 剪映专业版 - 免费好用强大的全平台视频剪辑神器，你让那些付费工具怎么活？ GiliSoft 万能视频格式转换器软件中文版下载 - 可截取/旋转视频，简单给视频加水印/字幕等 异次元首页 | 微信公众号 | 关注微博 | 软件精选 | 软件激活码折扣",
+   "published": 1798373408,
+   "also": []
+  },
+  {
+   "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+   "url": "https://www.solidot.org/story?sid=86269",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。",
+   "published": 1798373249,
+   "also": []
+  },
+  {
+   "title": "How China’s EVs became an existential threat to the US",
+   "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+   "published": 1798372800,
+   "also": [],
+   "title_zh": "中国的电动汽车如何成为美国的生存威胁",
+   "summary_zh": "很少有人能像迈克尔·邓恩（Michael Dunne）那样近距离观察全球汽车行业的转变。传奇《大众机械》汽车间谍吉姆·杜的儿子……"
+  },
+  {
+   "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+   "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+   "published": 1798372800,
+   "also": [],
+   "title_zh": "XGody Gimbal N8 投影仪评测：在竞争中脱颖而出",
+   "summary_zh": "这款廉价投影仪使用起来令人沮丧，而且成本与 Element 和 Soundcore 的更好替代品相同。"
+  },
+  {
+   "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+   "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
+   "published": 1798372800,
+   "also": [],
+   "title_zh": "沃尔玛在商店推出触碰支付后，在应用程序中添加了 Google Pay",
+   "summary_zh": "在坚持这项技术多年后，沃尔玛今年终于在商店推出了 NFC 触碰支付支持，现在，它还添加了 Google Pay 功能……"
+  },
+  {
+   "title": "老外开始组团来中国看病了",
+   "url": "https://www.tmtpost.com/8254413.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+   "published": 1798371560,
+   "also": []
+  },
+  {
+   "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+   "url": "https://www.tmtpost.com/8238826.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+   "published": 1798371554,
+   "also": []
+  },
+  {
+   "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
+   "url": "https://www.tmtpost.com/8254202.html",
+   "source": "钛媒体",
+   "category": "商业科技",
+   "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
+   "published": 1798371514,
+   "also": []
+  },
+  {
+   "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+   "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+   "published": 1798371000,
+   "also": [],
+   "title_zh": "冷聚变的梦想正试图起死回生",
+   "summary_zh": "科学丑闻扼杀了冷聚变的短暂承诺，但一些物理学家在寻找新的自然基本定律时正在复兴这个想法……"
+  },
+  {
+   "title": "从中国操作系统到一代人的机会，鸿蒙的故事才刚开始",
+   "url": "https://www.leikeji.com/article/81403",
+   "source": "雷科技",
+   "category": "国内科技",
+   "summary": "「黑土地」最有价值的地方。",
+   "published": 1798370668,
+   "also": []
+  },
+  {
+   "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+   "url": "https://www.wired.com/story/best-air-quality-monitors/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+   "published": 1798369500,
+   "also": [],
+   "title_zh": "2026 年最佳室外和室内空气质量监测仪",
+   "summary_zh": "这些经过 WIRED 测试的室内和室外空气质量监测仪可让您深入了解家中的空气质量，警告潜在有害的污染物水平……"
+  },
+  {
+   "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+   "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+   "published": 1798369200,
+   "also": [],
+   "title_zh": "特朗普的联邦调查局一直过度使用专门传票。现在轮到国会了",
+   "summary_zh": "经过两年行政部门展示其调查权后，国会终于有机会展示自己的调查权。特朗普的时代到了……"
+  },
+  {
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source": "Wired",
+   "category": "海外科技",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "published": 1798369200,
+   "also": [],
+   "title_zh": "Vibe 打印是制造业的未来",
+   "summary_zh": "中国制造？不再。今年，一项新运动利用人工智能聊天机器人和 3D 打印机在家中制作玩具、道具和家居用品。"
+  },
+  {
+   "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+   "url": "https://www.solidot.org/story?sid=86267",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 21 日，股价跌至 0.76 美元。到 2026 年 12 月 23 日，施乐的股价涨至 1.27 美元。",
+   "published": 1798367586,
+   "also": []
+  },
+  {
+   "title": "如何看待 OpenAI 连发 8 篇数学手稿，声称通过新的上同调理论证明完整 BSD 猜想？",
+   "url": "https://www.zhihu.com/question/2120539458550358185",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "北京时间 2026 年 12 月 27 日，OpenAI 更新其官方数学研究仓库，发布了 8 篇新手稿，声称证明完整的 Birch–Swinnerton-Dyer（BSD）猜想，并将结论推广至任意数域上的阿贝尔簇。 与 12 月 19 日公布的秩猜想证明不同，此次成果进一步给出了 L 函数在中心点的首个非零泰勒系数。 值得关注的是，此次研究系统性地引入了一套名为 Synthetic Arithmetic Cohomology（合成算术上同调）的数学理论，并围绕这一理论发布了四篇手稿，分别涉及：上同调的构造与 Riemann–Roch 定理；与 Galois 上同调的比较；周期、高度与调节子；阿贝尔簇的 L 函数。 其证明思路涉及通过上同调刻画 Artin L 函数的零点，以及通过算术体积和行列式公式建立 L 函数首项系数与算术不变量之间的联系。 继此前的算术张量几何之后，OpenAI 再次尝试通过构建新的数学理论解决长期悬而未决的经典猜想。 如何评价这套新理论的数学思想、原创性及潜在价值？如果相关证明最终成立，这是否意味着人工智能已经开始具备系统性构建数学理论的能力？ 目前相关成果仍有待数学界独立审查。 OpenAI 官方更新记录",
+   "published": 1798356004,
+   "also": []
+  },
+  {
+   "title": "娃哈哈下沙基地通知员工返岗，逾期未返按旷工处理，降薪问题未解决，能以旷工为由开除吗？员工能拒绝返岗吗？",
+   "url": "https://www.zhihu.com/question/2120515237803775123",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "红星资本局12月27日消息 娃哈哈集团12月26日下发通知，娃哈哈下沙基地将于2026年12月28日复工复产，通知要求下沙基地的全体员工须于2026年12月28日（星期一）到岗上班。通知同时明确，员工应当按时返岗，逾期未返岗的，自12月28日起按旷工处理。员工连续或累计旷工达到公司规章制度规定天数的，属于严重违反公司规章制度的情形，公司有权依据《中华人民共和国劳动合同法》第三十九条第（二）项规定，单方解除劳动合同，且不支付经济补偿。 ▲资料配图 图据视觉中国 据中国新闻周刊报道，通知发布前，下沙基地员工还在与公司相关负责人交涉。员工认为，在此前降薪、停产等问题尚未解决的情况下，不宜仓促复工。他们的核心诉求是：要么恢复正常工资待遇，保障持续生产；要么给予合理补偿，协商离职。 针对0.6N离职补偿方案，一名在娃哈哈工作了30年的下沙基地员工表示，他并未签署相关协议，是希望依法获得合理补偿即N倍补偿。一名下沙基地的员工说：“你要复工复产，那你要把工资先做好，员工绝对不能同意强制复工。” 对于员工提出的诉求，公司相关负责人在现场表示，将向公司反馈并协调处理，但未给出具体解决方案。 此外，12月26日，娃哈哈巢湖工厂一名生产主管向媒体证实，该工厂已经在12月24日关停，绝大多数员工签署了0.6N的离职补偿协议，部分员工的补偿款已经到账。 (本文不构成任何投资建议，据此操作风险自担) 编辑 杨…",
+   "published": 1798350229,
+   "also": []
+  },
+  {
+   "title": "DeepSeek Harness 0.4.0首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？",
+   "url": "https://www.zhihu.com/question/2120502745593671812",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "【环球网科技综合报道】12月27日消息，DeepSeek Harness 0.4.0系列首个候选版本 0.4.0-rc.1近日上线官方GitHub。该版本新增会话全文搜索、辅助模型配置和多目录工作区等功能，并优化了长会话操作体验。 会话搜索功能可检索会话标题、消息正文、思考内容及工具调用记录。官方说明称，模型使用的搜索工具也接入了同一索引，用户可从侧边栏查找历史对话内容。 新版本还支持为不同辅助任务单独配置模型，包括标题生成、翻译、时间线和自动审查。工作区则可同时配置多个本地目录，便于在同一环境中管理不同文件夹。 此外，官方更新说明提到，0.4.0-rc.1改善了长会话在加载、滚动、输入、内容生成和切换时的流畅度。（青山）DeepSeek Harness 0.4.0首个候选版本发布，新增会话全文搜索等功能",
+   "published": 1798347251,
+   "also": []
+  },
+  {
+   "title": "TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？",
+   "url": "https://www.zhihu.com/question/2120501725870167058",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "虎扑12月27日讯 2022年与2025年，我们曾两度向大家宣布与JackeyLove选手续约的消息。两份相隔三年的公告，开篇一字不差——“我们非常高兴地向大家宣布…” 时至今日，重读旧文，依然能体会那时落笔的欣喜——纵使关于新赛季尚有诸多未知，至少有一件事，我们可以满怀期待地告诉大家： 来年，TES的下路依然有你。 第一次向大家介绍胸前印着滔搏红的你，是在2020年的春天。 那年的喻文波意气风发，踏浪而来。彼时，你已见过世界之巅的风景，而我们尚在等待队史的第一座银龙杯。关于未来，我们有诸多雄心壮志，那时我们时常畅想，有了JackeyLove的TES，究竟能走多远。 多年以后，再回忆起与你相遇的那个春天，最先浮现在眼前的，却是输掉春决后的那个晚上。 那天，我们与JDG鏖战五局，最终与冠军失之交臂。面对沮丧的队友，你讲起自己初登职业赛场时，同样失意的往事。 世人提起你的十七岁，总会想起仁川那个举世瞩目的秋夜。而你却用那年春天的遗憾，宽慰着两年后失意的队员。 那时，你来到TES尚不满一个月；那天，你也才不到二十岁。 我们曾试着回忆，究竟是从什么时候起，你接受，成为了大家口中的“哥哥”，消解掉背后的戏谑，肩负起那些被视作理所当然的兄长责任。 细细想来，在TES的故事里，哥哥好像从一开始就是哥哥。 登场以前，许多人都在等你到十七岁。可等你真的到了十七岁，站在无数人梦寐以求的顶峰后，似乎就很…",
+   "published": 1798347008,
+   "also": []
+  },
+  {
+   "title": "原神7.3结束了，如何给七国八地主线质量排序？",
+   "url": "https://www.zhihu.com/question/2120497886219724517",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "现在已经至冬主线结束了，女皇塑造也定型了。可以给整个原神质量主线排序了，你会怎么排呢？",
+   "published": 1798346093,
+   "also": []
+  },
+  {
+   "title": "面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？",
+   "url": "https://www.zhihu.com/question/2120468740366262283",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "参考消息网12月27日报道据埃菲社12月26日报道，古巴国家主席米格尔·迪亚斯-卡内尔26日在古巴比亚克拉拉省圣克拉拉市举行的一场市级议会会议上说：“我们非常清楚当前面临的挑战，也深知国家遭受侵略的潜在危险。为应对这种情况，我们一直在做准备，因为古巴绝不会投降，也不会措手不及。” 据报道，迪亚斯-卡内尔说，对于美国的种种敌对行动，包括今年1月实施的能源封锁以及自5月以来实施的次级制裁，还有“对国家未来的种种揣测”，古巴都在“以智慧和冷静”应对。 24日，一艘邮轮上的乘客拍摄并录下了美国海军“赫谢尔·伍迪·威廉姆斯”号远征海上基地舰出现在科瓦鲁维亚斯海滩附近的画面，当时这艘军舰距离海岸约12公里，距哈瓦那约700公里。 针对这段在社交媒体和多家媒体上传播的视频，美军南方司令部一名官员表示，美军正在加勒比地区开展“一系列海上和两栖训练演习”，演习区域包括古巴关塔那摩湾美军基地附近海域。 近几天来，古巴与美国之间的紧张局势进一步升级。美国总统特朗普24日表示，他将在“未来几周内”决定是否批准对古巴采取军事行动。不过，他也明确表示，与委内瑞拉相比，他对古巴的兴趣较小，因为古巴“没有石油”。 报道说，古巴政府通过加强每周举行的国防准备演习作出回应。迪亚斯-卡内尔本人此前曾表示，要让古巴成为任何侵略者“真正的地狱”。（编译/张微雨）https://baijiahao.baidu.com/s?i…",
+   "published": 1798339144,
+   "also": []
+  },
+  {
+   "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+   "url": "https://daily.zhihu.com/story/9794936",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "企鹅当然也会怕冷了，更何况哈尔滨极地公园的企鹅多是巴布亚企鹅。 首先不同企鹅之间的耐寒能力差异很大。 比如以耐寒著称的帝企鹅 [1] ，在低于零下 10℃的环境中，也需要增加自身的能量消耗来维持体温。 抗冻的帝企鹅 以耐寒著称的帝企鹅 而 哈尔滨极地公园参与巡游的企鹅，主要是巴布亚企鹅，也叫白眉企鹅，这种企鹅的耐寒能力，比帝企鹅还要弱些 。下图就是巴布亚企鹅。 巴布亚企鹅，也叫白眉企鹅，是哈尔滨极地公园参与巡游的主要企鹅 哈尔滨极地公园的企鹅 - 巴布亚企鹅 大家可以看到，哈尔滨极地公园的企鹅，眼睛上方有一条非常明显的白色条带，嘴和脚呈橘红色，这是巴布亚企鹅非常典型的外观特征。 而巴布亚企鹅主要分布在南极半岛及亚南极地区的岛屿上，包括马尔维纳斯群岛（福克兰群岛）、南乔治亚岛等地 [2] 。 这些地方虽然也很冷，但气候与南极大陆腹地完全是两个概念。 下图就是巴布亚企鹅在野外的生活环境 [3] 。你甚至可以看到大片绿色的草地，而不是我们想象中一望无际的冰川。 巴布亚企鹅在野外的生活环境 巴布亚企鹅在野外的生活环境 1994 年，研究人员在《American Journal of Physiology》上发表过一篇论文 [4] ，专门研究了巴布亚企鹅在不同温度下的生理反应。 研究人员将成年和幼年巴布亚企鹅分别置于零下 30℃至零上 30℃的空气环境中，测量它们的体温、皮肤温度、代谢率和隔…",
+   "published": 1798300800,
+   "also": []
+  },
+  {
+   "title": "范进中举那么风光，为什么贾雨村是举人却连进京赶考的钱都没?",
+   "url": "https://daily.zhihu.com/story/9794938",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "因为时代变了，明朝的举人和清朝的举人是两回事。一言以蔽之，满清是伪装成科举制的买官制，所以一个满清穷举人不值钱。 这和其他答案里扯的曹雪芹不懂行恰恰相反，他是太懂行了，才设计了贾雨村这个境遇。 明朝的时候，考上进士，除非你不想当官，否则保底一个知县。考上举人，就有资格拣选，选去当官，虽然前途比不上进士，但也是一方老爷。就算实在没挑上，也能在本地当个乡绅，执掌当地类似公账之类的公益机构，日子过得也不错，所以身份贵重。 可在清朝的时候，别说举人，考上进士连官都当不上的多的是。一个举人混的差了点，落到贾雨村的地步也不奇怪。曹公这么写，反而说明他懂行，知道清朝的情况。 我举个例子，清代有一个叫杜凤治的官，就下了巨多的日记，是研究清代官场的重要资料。 杜凤治就是典型的举人入仕，在杜凤治的日记里，杜凤治中举之后，整整十一年，什么官都没有，穷的给人教书和写信为生，他完全是靠家族里祖传的二百亩土地接济过日子，如果没有家族，他和贾雨村没啥区别。 他最后，是他家族卖了土地，又借了一笔高利贷，去疏通关系，上下打点才得了个官，没等上任就欠了一点二万两。 这样一个举人，你觉得能有什么贵重的？真正贵重的是他家族背后的钱。 在清朝，别说举人，连进士当不上官的也大有人在。考上进士只是第一步，接下来是漫长的排队等待。曹雪芹写《红楼梦》的乾隆朝，一个进士没有等七八年别想当官，这还是最快的，一般都要等个十几年，一不小心…",
+   "published": 1798300800,
+   "also": []
+  },
+  {
+   "title": "为什么很多文化都把「一起吃饭」当成关系变近的标志？",
+   "url": "https://daily.zhihu.com/story/9794946",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "其实这个问题能够产生，本身也代表着现代社会的生产力，让大家忽视了一件事，就是食物本身是一个与水、矿物质和庇护所同样重要的生存资源。 没有饭人会饿死这是生死存亡的大事，而分享食物在极端情况下就是一种善意和互助，而且是相当纯粹的善意。 分享这种重要资源的行为就是宴席共食产生的原型，所以我们还会看到许多民族有分享面包与盐来表示接纳的习惯，由此而来的宾客权庇护之类的习惯也是由此而来。 我们今天说商务饭局吃什么并不重要关键是坐下来面对面交流，有一个谈话和促进进一步接触的环境最重要，但这是现代社会才会产生的场景，是在我们今天社会买椟还珠的现象。 在人类文明早期阶段，一群人面对食物尤其是丰盛的食物时，选择与谁分享有限的食物，谁对食物有主导和分配权力，以及食物的不同部分、不同烹饪方式分别分配给谁，尤其是鱼肉朝向和敬酒顺序这类直接表明上下级关系的行为，这都是最原始的政治博弈与党同伐异。 这样的义务关系不止存在于正餐，像是贝都因人饮咖啡的场景也经常被用于印证这种宾客义务，接受对方的咖啡意味着接受秩序，而拒绝则是一种冒犯 但同时，分享的食物提供给对方的营养与卡路里总量又难以计算总量，这意味着共食这一行为本质上跟交易还不一样。 交易是等价交换，交易双方会尽可能让利益置换时保持平等并且要避免欠债，而分享食物则是互惠，与交易不同互惠产生的义务无法被清晰界定与还清。 为了维系这种互惠平衡，那么接受邀请的客人就要…",
+   "published": 1798300800,
+   "also": []
+  },
+  {
+   "title": "有哪些城市历史上是府、市级，现在降成县级？",
+   "url": "https://daily.zhihu.com/story/9794953",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "邺城应该是历史上降级数最多的城市。 从六朝古都，到只剩下两个土台，残存于田边、河畔。 邺城遗址，宫城西门俯瞰 邺城遗址发掘前，现场勘查的老照片 是真正的“宫阙万间都做了土”。 邺城在太行山南段东麓的山前平原上，现在的河北省邯郸市与河南省安阳市的交界处，在邯郸市临漳县境内。 它在太行八陉之一的滏口陉出口处，现在的漳河河道横贯遗址。 历史上，它是曹魏、后赵、冉魏、前燕、东魏和北齐六朝国都，有“三国故地，六朝古都”之称。 邺城始于春秋战国，西门豹治邺，就是在这里。 曹魏时期，按王都规制大规模修建并天下知名，著名的三台：铜雀台，金凤台，冰井台，就是这时期建设的。 邺城最辉煌的时期，是公元六世纪，作为东魏（534—550 年）和北齐（550—577 年）的国都，同时拥有北城，南城，城市规模达近百平方公里，与盛唐时期的长安规模相当。人口百万人以上，是当时东亚规模最大，最繁华的都城。 到 577 年，北周攻克邺城，北齐灭亡，邺城不再是国都，改为相州治所，相当于现在的省会城市。 这是邺城的第一次降级。 在这一时期，虽然邺城拆毁了宫殿与寺院，但城市仍存。 580 年，相州总管起兵反抗杨坚，兵败，邺城被破。 事后，杨坚为永绝后患，防止河北再次反叛，下令焚毁邺城，将邺城百姓以及相州治所迁移到安阳县。邺城所在地设置灵芝县。 这一次不仅仅是降级，而是邺城作为大都会的毁灭。 之后，邺城原址虽然还有县一级别的小…",
+   "published": 1798300800,
+   "also": []
+  },
+  {
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "IEEE Spectrum",
+   "category": "海外科技",
+   "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles , where fast, low-power inference is of the essence. Low a…",
+   "published": 1798297202,
+   "also": [],
+   "title_zh": "高耗能数据中心将于 2027 年迎来模拟芯片",
+   "summary_zh": "2027 年，芯片制造商 Mythic AI 将推出 Vanguard，这是一款专为大型语言模型的繁重工作负载而设计的数据处理设备。人工智能加速器..."
+  },
+  {
+   "title": "两个95后，估值468亿",
+   "url": "https://zhidx.com/p/621870.html",
+   "source": "智东西",
+   "category": "AI 前沿",
+   "summary": "智东西 作者 | 王涵 编辑 | 心缘 成立5年，融资近9亿美元，估值飙升至70亿美元！ 最近，一家由两个哈佛95后创办的AI搜索创企Exa，正站在聚光灯下。 这家公司的来头不小，创始人是哈佛校友，技术团队里还聚集了清华大学姚班、哈佛大学、卡内基梅隆大学等名校背景的华人技术人才。 Exa瞄准的市场更有意思，它专门为大模型和AI Agent提供搜索能力，让AI能够自己上网找资料、筛选信息。 2026年12月9日，Exa宣布完成 5亿美元 （约合人民币33.5亿元）D轮融资，估值达到 70亿美元 （约合人民币468.4亿元）。就在7个月前，该公司刚完成2.5亿美元（约合人民币16.7亿元）C轮融资，当时估值为22亿美元（约合人民币147.2亿元）， 增长超过3倍 。 截至目前，自成立以来，Exa已经完成了 5轮 融资，累计融资金额 约8.57亿美元（约合人民币57.35亿元） ： ▲Exa融资时间线（智东西制图） 据外媒The Information报道，Exa近期年化收入已超过2.5亿美元（约合人民币16.7亿元），毛利率超过60%。 Exa成立于2021年，创始人Will Bryk和Jeff Wang最初想做的，是一款能够理解用户真实意图、摆脱关键词匹配局限的新型搜索引擎。 彼时，生成式AI尚未成为行业主流，他们或许也没有想到，几年后，这家公司会从改造传统搜索起步，逐渐走向AI时代…",
+   "published": 1798203638,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-28T00:09:58+08:00"
+}
