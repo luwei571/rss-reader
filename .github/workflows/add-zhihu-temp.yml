@@ -1,0 +1,122 @@
+name: Add Zhihu Feeds (Temporary)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/add-zhihu-temp.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  add-zhihu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Sync latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Apply updated config and code
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/0ZrtT7B2WG" -o news.py
+          curl -fsSL "https://aka.doubaocdn.com/s/IpVdN4wljl" -o sources.json
+          python -m py_compile news.py
+          python - <<'PY'
+          import json
+          cfg = json.load(open('sources.json', encoding='utf-8'))
+          zhihu = [s for s in cfg['sources'] if s.get('category') == '知乎']
+          print('total sources:', len(cfg['sources']))
+          print('zhihu sources:', len(zhihu))
+          for s in zhihu:
+              print(' -', s['name'], '|', s['url'])
+          assert len(zhihu) == 2
+          PY
+
+      - name: Commit source changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.py sources.json
+          if git diff --cached --quiet; then
+            echo "No source changes to commit"
+          else
+            git commit -m "feat: add Zhihu hot list and daily RSS feeds"
+            git push origin main
+          fi
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch news including Zhihu feeds
+        run: |
+          set -o pipefail
+          python news.py 2>&1 | tee /tmp/fetch.log
+
+      - name: Publish fetch summary
+        if: always()
+        run: |
+          {
+            echo '## Zhihu feeds fetch summary'
+            echo '```'
+            grep -E '知乎|失败|错误|done:|新增|更新' /tmp/fetch.log | tail -80 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit fetched data
+        run: |
+          git fetch origin main
+          git reset --soft origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data seen.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit"
+          else
+            git commit -m "data: fetch Zhihu hot list and daily feeds [skip ci]"
+            for attempt in 1 2 3; do
+              if ! git pull --rebase origin main; then
+                git rebase --abort 2>/dev/null || true
+                echo "拉取远端 main 失败"; exit 1
+              fi
+              if git push; then
+                exit 0
+              fi
+              if [ "$attempt" = "3" ]; then
+                echo "推送失败"; exit 1
+              fi
+              sleep 5
+            done
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
+        with:
+          path: docs
+          retention-days: 1
+          include-hidden-files: true
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
