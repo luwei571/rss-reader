@@ -1,0 +1,121 @@
+name: Bootstrap Personal Blogs Backfill
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Sync latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Apply updated reader code and sources
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/2XOtal0CA5" -o news.py
+          curl -fsSL "https://aka.doubaocdn.com/s/zFCIsqlxnB" -o sources.json
+          curl -fsSL "https://aka.doubaocdn.com/s/FcBmO7dPRp" -o README.md
+          python -m py_compile news.py
+          python - <<'PY'
+          import json
+          cfg = json.load(open('sources.json', encoding='utf-8'))
+          blogs = [s for s in cfg['sources'] if s.get('category') in ('个人博客', '经典博客')]
+          print('total sources:', len(cfg['sources']))
+          print('blog sources:', len(blogs))
+          for s in blogs:
+              print(' -', s['category'], '|', s['name'], '|', s['url'])
+          PY
+
+      - name: Commit reader code and sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md news.py sources.json
+          if git diff --cached --quiet; then
+            echo "No code changes to commit"
+          else
+            git commit -m "feat: add personal blogs and batch historical backfill"
+            git push origin main
+          fi
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Full historical backfill for personal blogs
+        run: |
+          set -o pipefail
+          python news.py --backfill-category "个人博客,经典博客" --max-articles 3000 2>&1 | tee /tmp/blog-backfill.log
+
+      - name: Publish backfill summary
+        if: always()
+        run: |
+          {
+            echo '## Personal blogs backfill summary'
+            echo '```'
+            grep -E '^\[(ok|fail)\] |^\[info\] 合计|^\[info\] =====' /tmp/blog-backfill.log || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit backfill results
+        run: |
+          git fetch origin main
+          git reset --soft origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data seen.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit"
+          else
+            git commit -m "data: full historical backfill for personal blogs [skip ci]"
+            for attempt in 1 2 3; do
+              if ! git pull --rebase origin main; then
+                git rebase --abort 2>/dev/null || true
+                echo "拉取远端 main 时出现冲突，请手动查看"; exit 1
+              fi
+              if git push; then
+                exit 0
+              fi
+              if [ "$attempt" = "3" ]; then
+                echo "推送多次失败"; exit 1
+              fi
+              echo "推送失败，5 秒后重试（${attempt}/3）"
+              sleep 5
+            done
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
+        with:
+          path: docs
+          retention-days: 1
+          include-hidden-files: true
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
