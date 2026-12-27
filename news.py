@@ -244,6 +244,18 @@ def html_to_text(raw: str) -> str:
     return text
 
 
+def clean_title(raw: str) -> str:
+    """清理 RSS 标题里偶发的 CDATA 包装/HTML 标签，避免原文标签直接显示。"""
+    text = str(raw or "").strip()
+    for _ in range(2):
+        m = re.match(r"^<!\[CDATA\[(.*?)\]\]>$", text, flags=re.S)
+        if not m:
+            break
+        text = m.group(1).strip()
+    text = re.sub(r"<!\[CDATA\[|\]\]>", "", text).strip()
+    return html_to_text(text) or html.unescape(text).strip()
+
+
 def truncate_summary(text: str, limit: int) -> str:
     if limit and len(text) > limit:
         return text[:limit].rstrip() + "…"
@@ -1289,7 +1301,7 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
                 # 这样同一天重复运行是幂等的——不会把更早的旧文回填进来，
                 # 但当天新发布的文章会进入最新 N 条并被追加。
                 for entry in entries[:limit]:
-                    title = (entry.get("title") or "").strip()
+                    title = clean_title(entry.get("title") or "")
                     link = (entry.get("link") or "").strip()
                     if not title or not link:
                         continue
@@ -1516,7 +1528,7 @@ def articles_from_feed_entries(entries, summary_limit: int) -> list:
         nu = norm_url(link)
         if nu in seen:
             continue
-        title = html_to_text(entry.get("title") or "")
+        title = clean_title(entry.get("title") or "")
         if not title:
             continue
         seen.add(nu)
@@ -1596,7 +1608,7 @@ def discover_wordpress(page_url: str, html_text: str, headers: dict,
                 if not link or not is_safe_url(link):
                     continue
                 title_html = it.get("title", {}).get("rendered", "") if isinstance(it.get("title"), dict) else it.get("title", "")
-                title = html_to_text(title_html or "")
+                title = clean_title(title_html or "")
                 if not title:
                     continue
                 nu = norm_url(link)
