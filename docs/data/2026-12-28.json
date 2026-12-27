@@ -2,6 +2,51 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "北京移动千卡级“京芯”智算中心投运 摩尔线程MTT S5000提供算力底座",
+   "url": "https://news.mydrivers.com/1/1176/1176394.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月28日消息， 北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程MTTS5000训推一体全功能GPU为算力底座，一期部署1500P AI算力，每日可产出近100亿GLM-5.4类型大模型词元。 截至目前，依托该集群的全国产算力，上线首月业务即快速饱和，配套弹性资源保障体系可实现持续稳定交付，已完成上万个主流模型适配，强化训练任务负载占比达65%，支撑教育、能源、电力等多个重点行业客户在平台上稳定开展业务，成为北京区域国产智算基础设施规模化商用的重要里程碑。 摩尔线程自研国产全功能GPU与移动云MoMA智算平台实现深度融合。MoMA智算平台作为移动云自研的一站式智算底座，具备万卡级资源弹性调度、异构算力统一纳管与训推解耦等核心能力。 通过与摩尔线程MUSA软件栈的深度适配，智算平台充分释放了MTTS5000的算力性能，实现从资源池化、任务调度到模型部署的全链路国产化打通。 整套系统支持内存级检查点与断点续训，可保障千卡级集群长时间稳定运行，为客户提供高可靠、高性能的智算服务。 依托MUSA统一架构与对CUDA生态的良好兼容性，摩尔线程在模型适配上持续保持行业领先速度，目前已完成10000个主流模型的全流程适配，覆盖语言生成、多模态理解、代码开发、语音识别等多元场景。 从GLM、Qwen、DeepSeek、Kimi、MiniMax等头部基座模型，到细分领域的行业模…",
+   "published": 1798442397,
+   "also": []
+  },
+  {
+   "title": "插座倒装隐患极大上热搜：为走线反着装 真会短路进水吗？",
+   "url": "https://news.mydrivers.com/1/1176/1176393.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月28日消息，据国家应急广播提示，“插座倒装隐患极大” 相关内容引发关注。 消防部门提醒，不要为了走线方便把三孔插座倒着装，否则插头和电线长期受力，可能出现松动、虚接；若面板破损、安全门失效或接线裸露，金属物掉落、水汽顺线流入也可能增加短路风险。 需要说清楚的是，插座方向不是判断安全的唯一标准，合格产品不会仅因安装方向就必然起火。 但按建筑电气施工验收要求，面对插座应 “左零右火”，保护接地孔应位于上方，接地端子也不能与零线混接；厨卫、阳台等潮湿场所还应使用防溅型插座。 真正危险的是这些信号：插头明显下坠、插不紧，面板发黄发黑、变形开裂，插座或电源线发烫，出现焦糊味、打火、频繁跳闸。 应急管理部此前提示，插座接触不良、温度过高或插头过松过紧时，应停止使用并及时更换。 日常处理也简单：电线不够长、走线别扭，应请专业人员改插座位置或加装线槽，不要靠倒装让插头硬受力；厨卫插座加装防溅盒，空调、电热水器等大功率电器尽量专插专用，排插不要串联 “一拖再拖”。 更换面板前先断电，带电故障不要自行拆修。若插座冒烟起火，先切断电源，不能直接用水浇。",
+   "published": 1798442106,
+   "also": []
+  },
+  {
+   "title": "安卓手机玩Steam游戏有新招：无需模拟X86 性能大幅提升",
+   "url": "https://news.mydrivers.com/1/1176/1176392.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月28日消息， 开源安卓游戏工具DroidDeck近日发布0.9.0版本，带来了一项颇为有趣的功能：无需模拟Windows，即可在安卓设备上运行部分Mac版Steam游戏。 DroidDeck是一款免费开源应用，能够在安卓设备上运行Steam客户端，并利用手机或掌机自身的硬件性能运行游戏，无需电脑串流，也无需购买云游戏服务。 新版本集成了开源项目Machlator，利用苹果Apple Silicon芯片与安卓手机处理器同为ARM架构的特点，直接运行原本为苹果Mac开发的ARM64游戏代码。 相比传统方案，这种方式无需将x86指令转换为ARM指令，从而减少处理器的额外负担，同时将苹果Metal图形接口转换为安卓设备支持的Vulkan接口。 从开发者公布的实测数据来看，性能提升相当明显。 在搭载Adreno 722 GPU的Retroid Pocket Duo安卓掌机上，以720P分辨率运行《空洞骑士》，Windows版平均帧率为46FPS，Mac版则达到59.4FPS，提升约29%。 1% Low帧率更是从18.4FPS提升至47.4FPS，游戏启动时间也从约3分钟缩短至40秒。 另一款游戏《渔帆暗涌》虽然平均帧率基本维持在38FPS，但1% Low帧率从16.5FPS提升至30.3FPS，卡顿现象得到明显改善。 目前，DroidDeck的Machlator功能支持高通骁龙…",
+   "published": 1798441987,
+   "also": []
+  },
+  {
+   "title": "余承东力排众议！曝华为Pura X View曾遭内部否决：上市后爆火 出货量突破200万台",
+   "url": "https://news.mydrivers.com/1/1176/1176391.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月28日消息，上市100天出货量突破200万台，华为首款阔直板手机Pura X View的市场表现，或许连华为内部都没有预料到。 日前，数码博主“馮偉文”透露， 华为内部起初并不看好Pura X View项目，多次内部评审均未通过，最终由华为常务董事、产品投资评审委员会主任、终端BG董事长余承东直接拍板推进。 冯伟文表示，由于初期备货规模较为保守，原本计划销售两三个月的首批备货，仅用两天便全部售罄。 据数码博主“数码闲聊站”此前公布的数据，截至12月18日， 华为Pura X View上市100天出货量已突破200万台，平均每天出货超2万台。 此外，博主“WHYLAB”援引第三方统计数据称，该机激活量已达150万台左右，连续11周位居国产旗舰单机型销量第一，周均增量接近10万台。 据了解，华为Pura X View于今年9月7日发布，售价5999元起，采用6.39英寸16:9.5阔屏设计，搭载麒麟9030S处理器及HarmonyOS 7。 相比传统直板手机，阔直板拥有更充裕的横向显示空间，在浏览网页、阅读文档、观看视频等场景中更具优势。 随着Pura X View热销， 华为也在加速推动阔直板手机普及，nova系列首款阔直板手机nova 17 View将于2027年1月5日正式发布。 据供应链消息，华为nova 17 View首批生产规模预计达100万至200万台。",
+   "published": 1798441621,
+   "also": []
+  },
+  {
+   "title": "AI用多了可能让人变笨 顶级数学家陶哲轩发出警告",
+   "url": "https://news.mydrivers.com/1/1176/1176390.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月28日消息， 据《商业内幕》报道，世界顶级数学家、菲尔兹奖得主陶哲轩近日在接受韩国教育广播机构EBSCulture采访时表示，过度依赖人工智能，可能会让人类陷入一种新的困境——“认知肥胖”。 陶哲轩认为，随着AI越来越强大，人们正在将原本需要自己完成的思考过程交给AI，大脑可能因此得不到足够的锻炼。 他将这一现象与20世纪食物供应日益充足进行类比。 过去，人类需要消耗大量体力才能获得食物，而现代社会获取食物变得更加容易，人们不得不通过专门的体育运动来保持身体健康。 如今，AI正在让获取答案变得同样容易。 无论是学习、工作，还是制定旅行计划、安排日常生活，人们只需要向AI提出问题，就能迅速获得答案。 陶哲轩指出，这些答案可能帮助我们解决了问题，却并没有让我们变得更加聪明。 他预测，未来益智游戏可能会变得更加流行，甚至可能出现专门用于锻炼思维能力的“数学健身房”。 目前，关于长期使用AI对人类认知能力影响的研究仍然有限，但已有研究发现了值得警惕的现象。 2025年，宾夕法尼亚大学等机构的研究人员对近1000名高中生开展了一项数学学习实验。 结果显示，使用普通GPT-4辅助工具的学生，练习成绩比对照组高出48%。然而，当AI工具被撤掉后，他们的独立考试成绩反而比对照组低17%。 相比之下，使用专门设计的AI辅导工具、主要获得解题提示而非直接答案的学生，则基本避免了这种负面影响…",
+   "published": 1798441258,
+   "also": []
+  },
+  {
    "title": "老外被中国高铁硬控 列车飞驰而过：游客秒变“人形向日葵”",
    "url": "https://news.mydrivers.com/1/1176/1176379.htm",
    "source": "快科技",
@@ -47,6 +92,325 @@
    "also": []
   },
   {
+   "title": "职场“好学生思维”的困境",
+   "url": "https://www.huxiu.com/article/4917439.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "你没有义务在每一张牌桌上，都竭尽全力证明自己是一个优秀的牌手",
+   "published": 1798413324,
+   "also": []
+  },
+  {
+   "title": "巴西人会买第二辆中国车吗？",
+   "url": "https://www.huxiu.com/article/4917472.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：张南，作者：推动新汽车向前进，原文标题：《中国汽车产业的巴西考验⑨｜巴西人会买第二辆中国车吗？》 编者按 2026年7月28日下午，在圣保罗，长城汽车巴西团队告诉轩辕巴西汽车产业考察团，截至前一天，哈弗H9当月在巴西比丰田SW4多卖了4辆。那天下午，我们还记下了他们的另一句话，“大幅度的降价或者是非常激进的商务政策，在我们这是不会有的。” 中国汽车出海，不能把国内的“内卷”也带出去。我们要鼓励长城这样的车企。新车一降再降，厂家多卖了几辆车，月底的销量表上看得见。老车主手里的车跟着贬了多少钱，这张表上看不见。 “中国汽车产业的巴西考验”第九篇，关心的是另外一个数字。 今天买了中国车的巴西人，等到换车那一天，有多少还愿意再买一辆中国车？ “中国汽车产业的巴西考验”系列前八篇 ①《我们是否应该去巴西》 ②《通往本地制造之路》 ③《一家工厂应该落在哪里》 ④《比亚迪的巴西“拓荒”》 ⑤《必须要面对哪些税》 ⑥《巴西需要怎样的汽车》 ⑦《为什么供得越多，亏得越多》 ⑧《在巴西雇一名工人，一年要花多少钱？》 2026年7月下旬，在圣保罗，一位在跨国汽车零部件企业工作的巴西籍高管给我们讲了一件他身边的事。 他的一个朋友原来开一辆奇瑞瑞虎7 Pro，后来换了一辆比亚迪宋PLUS。 为了让他买这辆新车，比亚迪经销商给他的旧车开了一个让这位巴西高管颇为吃惊的…",
+   "published": 1798413069,
+   "also": []
+  },
+  {
+   "title": "雷军去了趟黑河",
+   "url": "https://www.huxiu.com/article/4917471.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 2022年年底，雷军第一次去黑河参加小米汽车的冬测。 当地气温零下三四十摄氏度。小米的工程车头一回过冬，雷军把这当作造车以来的第一次大考，带着管理团队去了现场。 雷军后来在年度演讲中回忆，负责冬测的同事见了他很惊讶。干了20多年，头一回见董事长来参加冬测。 那天晚上，食堂特意加了个菜。 四年后，雷军又去了黑河。这回，他把食堂的菜单发到了微博上。 红烧鲟鳇鱼、干炸黄瓜香、油豆角炖排骨、锅包肉、俄罗斯肠拼，还有一道东北蘸酱菜。主食是大家自己包的饺子。 “包得这么难看的水饺，谁包的？”雷军在微博上点了小米集团副总裁、汽车部首席技术官胡峥楠的名。 一个多小时后，胡峥楠回话了。“上海不太吃饺子，家里包馄饨比较多，包饺子手法有点生。” 他还报了三种馅儿，黄蘑菇猪肉、酸菜猪肉、素三鲜虾仁。 吃上这顿晚饭之前，雷军在车里坐了六个多小时。 2026年12月25日上午10点10分，一辆换好雪地胎的小米澎程N70 Max从哈尔滨出发，前往黑河的小米冬测基地。 车上坐了4个人，出发时加满油、充满电，打算中途既不加油也不充电，看看跑到黑河还剩多少续航里程。 雷军临时拿了部小米手机开直播，忘了关掉送礼功能。网友接连送礼，他在屏幕上一会儿穿上了东北大棉袄，一会儿又长出一对兔耳朵。 他不时抽张纸巾擤鼻涕。直播间里有人担心，车里是不是太冷，把雷军冻感冒了？ 雷军解释，自…",
+   "published": 1798413024,
+   "also": []
+  },
+  {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 15 # Comments: 4",
+   "published": 1798412755,
+   "also": [],
+   "title_zh": "人类工程师认为克劳德应该拥有有条件的致命权",
+   "summary_zh": "文章网址：https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20 评论网址：https://news.ycombinator.com/item?id=5107..."
+  },
+  {
+   "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
+   "url": "https://www.ithome.com/1/048/272.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 28 日消息，据外媒 Automaton 报道，尽管《GTA 6》游戏实体盒装版本不附带实体光盘，仅提供数字兑换码。然而相应版本游戏在日本市场甚至出现价格大幅上涨的情况，部分商品售价达到标准定价的两倍，部分收藏者愿意为游戏包装盒和附赠海报加钱买单。 据报道，《GTA 6》PS5 和 XBOX Series X｜S 实体盒装版本在日本的首发售价均为 9,800 日元 （IT之家注：现汇率约合 404.7 元人民币） ，约合 60.5 美元 （现汇率约合 404.8 元人民币） 。 游戏于 11 月 19 日发售一个多月后，在雅虎、Mercari 和乐天等二手交易平台上，部分二手商品售价已经达到 1.5 万日元 （现汇率约合 619.5 元人民币） 。与此同时，亚马逊等零售商的全新版本库存也日渐紧张，部分商品标价甚至达到 2 万日元 （现汇率约合 826 元人民币） 。 Automaton 还指出，即使包装盒内的数字兑换码已经被使用， 部分商品仍能在二手交易平台上以 1,000 至 2,000 日元 （现汇率约合 41.3 至 82.6 元人民币） 的价格成交 。这表明，尽管包装内不再附带 PS5 实体光盘，但游戏包装本身依然具有一定收藏价值。此外，Rockstar 附赠的双面海报，也是吸引收藏者购买的重要因素。 此外，日本玩家面临的另一项问题是《GTA 6》盒装数…",
+   "published": 1798412706,
+   "also": []
+  },
+  {
+   "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+   "url": "https://www.ithome.com/1/048/271.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及各类敏感凭据。 IT之家从原报道获悉，此次事件涉及 Vibe Code 和 Vibe Work 的部分功能，这两款工具允许用户将编程和文档处理等任务交给 AI 智能体完成。任务执行时，系统会使用云端托管的沙盒环境，让 AI 操作文件、修改代码，并与用户提供的各类资源进行交互。 Mistral AI 于 12 月 24 日发送邮件通知客户，承认身份不明的攻击者成功访问了部分环境： 我们的调查刚刚证实，一名身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒，这些沙盒创建于 2026 年 11 月 3 日和 4 日。 Mistral AI 称，只有攻击期间处于活跃状态的沙盒环境才有可能受到影响，上述日期之前或之后的沙盒是否涉及此事件，该公司未提及。 且 Mistral AI 无法确认遭到入侵环境的具体存储内容 ， 也无法确认黑客获取了哪些信息 。 根据受影响客户的使用方式， 可能泄露的数据包括托管在 GitHub 的项目源码 、上传至 Vibe 的文档、与 AI 会话的聊天记录、 个人信息或工作信…",
+   "published": 1798412659,
+   "also": []
+  },
+  {
+   "title": "大睡理论破产：3月同岗降薪1万，AI导演不再吃香",
+   "url": "https://www.huxiu.com/article/4917420.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "薪资真相：不是全行业普降，而是K型重估下的“富的越富、穷的越穷”",
+   "published": 1798412577,
+   "also": []
+  },
+  {
+   "title": "FuriLabs 推出第四代 Linux 手机 FLX1X：升级 USB-C 3.1 接口、天玑 900 + 8G + 128G 售 550 美元",
+   "url": "https://www.ithome.com/1/048/270.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 28 日消息，FuriLabs 正式推出第四代 Linux 手机 FLX1X，新机接替此前售罄的 FLX1s+，在延续原有机身设计和核心配置的基础上，升级 USB-C 3.1 接口、Asahi Dragontrail 玻璃、立体声扬声器及机身结构，并首次推出限量白色版本。其中黑色版和限量白色版售价均为 550 美元 （IT之家注：现汇率约合 3,680 元人民币） 。 该机主打基于 Debian 的 FuriOS 操作系统，支持原生 Linux 应用和 Android 应用运行，并保留摄像头、麦克风以及基带 / GPS 三个实体硬件开关，用户可以通过物理方式断开相关硬件连接。 具体升级方面，FLX1X 采用经过钢化处理的 Asahi Dragontrail 玻璃，并通过新的制造工艺提升外壳的整体坚固感。新机还更换了双扬声器中的两枚驱动单元，并将接口从 USB-C 2.0 升级至 USB-C 3.1，以提升数据传输速度和接口耐用性。 该机厚度为 8 毫米，重量 201 克，正面配备一块 6.67 英寸 1600 × 720 分辨率 90Hz LCD 屏幕，前置 1,300 万像素索尼摄像头；手机后置 4800 万像素索尼主摄和 200 万像素微距镜头。 该机搭载联发科天玑 900 处理器、8GB RAM 内存和 128GB UFS 存储空间，内置 5000mAh…",
+   "published": 1798412291,
+   "also": []
+  },
+  {
+   "title": "一油轮在霍尔木兹海峡遭不明抛射物击中",
+   "url": "https://www.jiemian.com/article/15492997.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "当地时间12月27日晚，英国海上贸易行动办公室发布通报称，一艘油轮在阿曼海塞卜东北约18海里处遭遇袭击。据船长报告，该油轮在经霍尔木兹海峡驶入波斯湾途中，被不明抛射物击中。目前所有船员均安全，尚无环境污染报告。（央视新闻）",
+   "published": 1798412273,
+   "also": []
+  },
+  {
+   "title": "普京：希望乌克兰实现和平，俄方愿恢复与欧洲全面关系",
+   "url": "https://www.jiemian.com/article/15492990.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "当地时间12月27日，俄罗斯总统普京在当日播出的一档电视节目中表示，希望乌克兰实现和平，越快越好。他说，俄方愿恢复与欧洲的全面关系，恢复程度和时机取决于欧洲方面的意愿。普京还表示，他与美国总统特朗普之间存在“某种化学反应”，他信任特朗普，希望对方也信任他；与特朗普及美国政府、国务院在各方向的合作有望取得预期的积极成果，但许多问题无法像双方期望的那样迅速解决。（央视新闻）",
+   "published": 1798412155,
+   "also": []
+  },
+  {
+   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
+   "url": "https://www.jiemian.com/article/15492985.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "当地时间12月27日，“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。此次总统选举共有3名候选人，分别为“学生再次获胜”公民团体推举的贝尔格莱德大学化学教授拉多米尔·萨伊契奇、塞尔维亚社会党主席伊维察·达契奇和塞尔维亚力量运动领导人博戈柳布·卡里奇。（央视新闻）",
+   "published": 1798412130,
+   "also": []
+  },
+  {
+   "title": "今起全国铁路运行新图 T（特）K（快）高铁开跑",
+   "url": "https://www.jiemian.com/article/15492978.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更。按照2026版《列车车次编排规定》确定新图车次编码，其中安排最高运行时速300公里的T（读“特”）字头动车组列车4271列，最高运行时速200公里（含）至250公里（含）的K（读“快”）字头动车组列车2766列。",
+   "published": 1798412098,
+   "also": []
+  },
+  {
+   "title": "格陵兰岛自治政府总理称曾四次拒绝与特朗普通话",
+   "url": "https://www.jiemian.com/article/15492970.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798411972,
+   "also": []
+  },
+  {
+   "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+   "url": "https://www.ithome.com/1/048/269.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 28 日消息，谷歌宣布，将于 2027 年 1 月停止 Gmail 旗下“检查其他账户的邮件（Check mail from other accounts）”和 Gmailify 两项涉及第三方邮箱账号的功能。 其中，“检查其他账户的邮件”功能可以自动将其他邮箱账户收到的邮件导入 Gmail 网页版。该功能停用后，第三方邮箱仍会正常接收新邮件，但 Gmail 将不再自动抓取和导入这些邮件。此前已经导入 Gmail 的邮件则会继续保留，不受此次调整影响。 而“Gmailify”功能允许用户在 Gmail 中关联雅虎邮箱、Outlook 等第三方邮箱，并使用 Gmail 提供的垃圾邮件过滤、收件箱分类等功能。 用户可以通过 Gmail 网页版检查自己的账户是否受到影响。具体方法是打开 Gmail，点击右上角齿轮图标进入「查看所有设置」，随后在「账户和导入」或「账户」选项卡中，查找「检查其他账户的邮件」栏目。如果其中列出了第三方邮箱地址，说明该账户正在使用即将停用的功能。 对于受到影响的用户， 谷歌建议在第三方邮箱的设置中启用自动转发功能 ，将收到的新邮件直接转发至 Gmail。不过，部分邮件服务商可能会对此功能收费。例如，雅虎邮箱要求用户订阅 Yahoo Mail Plus 才能使用相关服务。 值得一提的是，谷歌此前还计划停用通过其他邮箱地址发送邮件的功能，但在收到…",
+   "published": 1798411770,
+   "also": []
+  },
+  {
+   "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+   "url": "https://www.ithome.com/1/048/268.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 28 日消息，据科技媒体 SammyGuru 昨天报道，三星可能将在 Galaxy Z Fold 9 和 Z Fold 9 Ultra 折叠屏手机上重新引入 S Pen 手写笔支持，三星笔记（Samsung Notes）应用近期的代码变动说明，三星正在为即将推出的机型适配手写输入功能。 该媒体拆解 4.4.51.9 版本的三星笔记后发现，该应用包含一份支持笔迹预测功能的设备列表，具体机型为 F92、F93、F94、F95、F98。前四项对应 Z Fold 3 至 Z Fold 6，这四代机型均支持 S Pen，而代表 Z Fold 7 和 Z Fold 8 的 F96、F97 则未出现在列表中，这两代产品均不支持手写笔。 我们可以看到， 这份列表还出现了 F98 机型 ， 似乎对应 Galaxy Z Fold 9 系列两款机型 ，分别是 SM-F981B（Galaxy Z Fold 9）、SM-F986B（IT之家注：Z Fold 9 Ultra）。 作为参考，三星从 Galaxy Z Fold 7 开始取消折叠屏机型的 S Pen 支持，后续的 Z Fold 8 也未能重新加入该功能。 同时，三星的 UBD（无缓冲触控事件分发）功能列表中也出现了 F98 机型，分别是 S938、S948、S958 和 F98，前三台分别是 Galaxy S25 Ultra、S…",
+   "published": 1798411675,
+   "also": []
+  },
+  {
+   "title": "《GTA 6》配音演员透露 Rockstar 严格保密规定：发售当天晒动作捕捉自拍照被勒令删除",
+   "url": "https://www.ithome.com/1/048/267.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 28 日消息，随着《GTA 6》上市，参与本作开发的演员和工作人员也陆续获准公开自己的参与经历。不过，为角色 Cal Hampton 配音的演员 Bobby Moynihan 似乎因为发售当天过于兴奋，违反了 Rockstar 的保密规定。 据报道，Bobby Moynihan 在接受 Lil Wayne 和 Craig Carton 主持的《Joint Venture》播客采访时透露，自己此前在社交媒体发布一张自拍照后，便遭到了开发团队提醒。 Bobby Moynihan：「我在那里工作了六年，只拍过一次照片，就那么一次。我穿着动作捕捉服给自己拍了一张自拍照，但公司不允许这么做。游戏发售当晚，我把照片发了出去，五分钟后他们就联系我说：赶紧删掉。」 Moynihan 最为人熟知的经历是在《周六夜现场》（Saturday Night Live）担任演员。在《GTA 6》中，他为 Cal Hampton 配音，将这名阳光、懒散的角色塑造得颇具辨识度。 在同一期播客节目中，Moynihan 还透露，游戏发售后，自己几乎接到了所有男性熟人的电话。这些人纷纷向他聊起自己在游戏中与 Cal 一起钓鱼的经历。 在《GTA 6》漫长的开发周期中，Rockstar 对游戏内部几乎所有细节都实施了严格的保密管理。这种高度封闭的开发模式也进一步增加了外界对游戏的好奇心，从游戏内电台播…",
+   "published": 1798411306,
+   "also": []
+  },
+  {
+   "title": "[软件更新播报] RapidRAW 、 OrcaSlicer 等 2 款",
+   "url": "https://www.ruancan.com/p/360857.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "RapidRAW 1.7.5新增Match Camera Look与本地AI物体移除，OrcaSlicer 2.5.5修复崩溃、预设丢失与填充、支撑问题。",
+   "published": 1798411301,
+   "also": []
+  },
+  {
+   "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+   "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "The Chinese leaker known as \" Fixed Focus Digital \" is increasingly confident that the second-generation iPhone Duo will feature a rear camera module similar to that of the iPhone 18 Pro . \"The ‌iPhone Duo‌ 2's camera module is expected to follow that of the ‌iPhone 18 Pro‌,\" Fixed Focus Digital wrote in a new post on Weibo, via machine translation. \"Confidence in this has increased,\" they added. Two days earlier, Fixed Focus Digital limited the comparison to the appearance of the rear camera plateau on an ‌iPhone Duo‌ 2 prototype. At the time, the leaker cautioned that the device was still at…",
+   "published": 1798411213,
+   "also": [],
+   "title_zh": "泄密者“自信”iPhone Duo 2 将配备 iPhone 18 Pro 风格的相机",
+   "summary_zh": "这位被称为“Fixed Focus Digital”的中国泄密者越来越有信心第二代 iPhone Duo 将配备后置摄像头模块……"
+  },
+  {
+   "title": "微软 Copilot Cowork 模型列表有五款 Claude，却没有自家 MAI 模型",
+   "url": "https://www.ruancan.com/p/360850.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "微软12月25日更新的Copilot Cowork模型列表列有五款Claude模型、两款OpenAI模型、一款Grok和一款Mistral模型，微软自家的MAI模型一款也没有。",
+   "published": 1798411073,
+   "also": []
+  },
+  {
+   "title": "My framework for AI-free game dev",
+   "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://www.joelotter.com/posts/2026/12/ai-free-dev/ Comments URL: https://news.ycombinator.com/item?id=51078967 Points: 18 # Comments: 2",
+   "published": 1798410882,
+   "also": [],
+   "title_zh": "我的无 AI 游戏开发框架",
+   "summary_zh": "文章网址：https://www.joelotter.com/posts/2026/12/ai-free-dev/ 评论网址：https://news.ycombinator.com/item?id=51078967 积分：18 # 评论：2"
+  },
+  {
+   "title": "[下载] 苹果日本商店上线五款 2027 年新年达摩壁纸，免费下载",
+   "url": "https://www.ruancan.com/p/360743.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "苹果在日本在线商店上线五款免费的2027年新年Daruma（达摩）壁纸，无需购买商品或登录账号即可下载。",
+   "published": 1798410713,
+   "also": []
+  },
+  {
+   "title": "[技巧] Mac 点击桌面自动隐藏窗口，修改系统设置可恢复",
+   "url": "https://www.ruancan.com/p/360811.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "macOS点击桌面背景会自动移开所有窗口，修改“点击壁纸以显示桌面”设置即可恢复旧版行为。",
+   "published": 1798410353,
+   "also": []
+  },
+  {
+   "title": "[技巧] ChatGPT 七项隐私设置，关闭记忆、位置与个性化广告",
+   "url": "https://www.ruancan.com/p/360798.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "ChatGPT提供临时聊天、个性化广告、位置、记忆、模型训练、第三方应用授权与聊天记录等七项隐私设置，可逐项关闭或管理。",
+   "published": 1798409993,
+   "also": []
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "published": 1798409700,
+   "also": [],
+   "title_zh": "特朗普警告共和党人芯片出口法案将使对台湾的攻击“不可避免”",
+   "summary_zh": "据报道，代表唐纳德·特朗普总统发送的一条信息警告国会共和党人，新的芯片出口管制“实际上可能最终......"
+  },
+  {
+   "title": "责任的重新中心化：AI智能体时代的组织治理",
+   "url": "https://www.huxiu.com/article/4917470.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 清华管理评论 ，责编：高菁阳，作者：胡海波、周洁 AI智能体实现了知识获取与行动执行的双重去中心化，任何员工均可输出看似专业完备的业务成果。当产出与理解不再必然绑定，传统以个体为核心的责任链条逐步断裂。责任由谁承担、如何实现有效担责，成为AI智能体时代最为紧迫的管理命题。本文提出“责任的重新中心化”，以回应上述问题。 管理的历史，从某个角度看，就是责任配置方式的历史。工业时代，知识向上集中，责任沿层级上移。信息时代，知识开始横向流动，但责任的走向没有发生根本变化。智能时代带来了新的现实：AI智能体让知识流动不再具有方向性，知识获取的去中心化已然发生。当一份完整的交付成果可由AI智能体在数分钟内独立生成，传统的“产出—理解—负责”链条便被打破。责任难以追溯，风险却向最终签字的管理层积聚。这种断裂无法通过提升个人责任心或强化培训予以弥合，要求组织必须从制度层面作出回应。 将这一管理命题推向更复杂层面的，是AI智能体相较于生成式AI的差异化能力。生成式AI遵循“输入指令—输出内容”的逻辑，输出方案、代码、文案等成果后，交由人类作出判断决策。AI智能体则遵循“输入目标—自主执行”的逻辑，除内容生成之外，还可自主规划行动步骤、调用外部工具，并在数字空间开展持续性作业。生成式AI带来的是内容黑箱，AI智能体将风险延伸至行动黑箱。当执行环节也随技术实现去中心化，组织需要解决…",
+   "published": 1798409344,
+   "also": []
+  },
+  {
+   "title": "Gmail to Lose Two Features in January",
+   "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers. The first is \"Check mail from other accounts,\" which automatically imports messages from another email account into Gmail on the web. Once Google removes the feature, new messages will still arrive in the original inbox, but Gmail will stop importing them. Previously imported messages will remain in Gmail. Google is also discontinuing Gmailify, which applies Gmail's spam filters and inbox categories to linked accounts such as Yahoo Mail and Outlook. Google h…",
+   "published": 1798408812,
+   "also": [],
+   "title_zh": "Gmail 将在一月份失去两项功能",
+   "summary_zh": "2027 年 1 月，Google 将停止两项允许 Gmail 用户接收和组织来自其他电子邮件提供商的邮件的功能。第一个是……"
+  },
+  {
+   "title": "Go 1.28 编译提速 20%？我拿真实项目测了一下",
+   "url": "https://tonybai.com/2026/12/28/go-1-28-early-export-build-benchmark/",
+   "source": "tonybai",
+   "category": "资讯",
+   "summary": "Go 1.28 宣称构建速度通常提升约 20%，但真实项目中的表现可能因项目依赖结构、缓存状态和构建场景而有所不同。本文以 Hugo 为实验对象，在 Ubuntu Linux 环境中对比 Go 1.27.3 与 Go 1.28 RC1，分别测试冷构建、热构建和增量构建，并记录构建耗时及最终二进制文件大小，尝试回答一个实际问题：Go 1.28 的编译提速，我们究竟能不能感受到？",
+   "published": 1798408800,
+   "also": []
+  },
+  {
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+   "published": 1798408800,
+   "also": [],
+   "title_zh": "厌倦了末日卷轴？尝试这些应用程序",
+   "summary_zh": "打破末日滚动的循环很难，但是有很多应用程序可以帮助您将更多时间花在有吸引力和高效的内容上......"
+  },
+  {
+   "title": "Everything Wrong With Anubis('s default configuration)",
+   "url": "https://hackerdude.tech/vault/Anubis/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 20 # Comments: 1",
+   "published": 1798407103,
+   "also": [],
+   "title_zh": "Anubis 一切都不对劲（默认配置）",
+   "summary_zh": "文章网址：https://hackerdude.tech/vault/Anubis/ 评论网址：https://news.ycombinator.com/item?id=51078422 积分：20 # 评论：1"
+  },
+  {
+   "title": "US AI Compute to More Than Quintuple by 2028",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 37 # Comments: 31",
+   "published": 1798406668,
+   "also": [],
+   "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
+   "summary_zh": "文章网址：https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 评论网址：https://news...."
+  },
+  {
+   "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+   "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \" Fixed Focus Digital .\" The leaker provided the information in a new post on Weibo . In the United States, the iPhone 18 Pro is 71.9 mm wide and has a 4,288 mAh battery, while the ‌iPhone 18 Pro‌ Max is 78 mm wide and has a 5,567 mAh battery. The extra width could make room for larger displays. In August, the leaker known as \"Digital Chat Station\" said Apple was testing a 6.4-inch display for the iPhone 20 Pro and a 7-inch dis…",
+   "published": 1798406650,
+   "also": [],
+   "title_zh": "传 iPhone 20 Pro 型号将更宽、电池更大",
+   "summary_zh": "据中国媒体报道，苹果的 iPhone 20 Pro 和 iPhone 20 Pro Max 型号将比前代产品稍宽，并配备更大的电池。"
+  },
+  {
+   "title": "Elizabeth Holmes has a new legal team",
+   "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+   "published": 1798404397,
+   "also": [],
+   "title_zh": "伊丽莎白·霍尔姆斯组建了新的法律团队",
+   "summary_zh": "伊丽莎白·霍尔姆斯 (Elizabeth Holmes) 的长期律师事务所表示，将不再担任 Theranos 创始人的法律顾问。"
+  },
+  {
+   "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+   "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each \"blind box\" containing one of six designs at random. For its annual New Year sale , Apple has partnered with accessory manufacturer Native Union on a zippered case shaped like a Daruma doll, a traditional Japanese symbol of good luck. The doll has a different expression for each color. Apple says the gold version, which features a winking Daruma and a matching gold clip, is rare. While the cases are exclusive to Japan, anyone can download Apple's matching Daruma wallpapers for free. There are versions for th…",
+   "published": 1798404325,
+   "also": [],
+   "title_zh": "苹果将​​在“盲盒”中销售限量版 AirTag 保护盒",
+   "summary_zh": "苹果将​​于 1 月 2 日开始在日本销售限量版 AirTag 盒子，每个“盲盒”随机包含六种设计中的一种。因为它的…"
+  },
+  {
    "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
    "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
    "source": "InfoQ 中文",
@@ -65,12 +429,74 @@
    "also": []
   },
   {
+   "title": "The anime girl blocking bots from websites",
+   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 92 # Comments: 101",
+   "published": 1798400040,
+   "also": [],
+   "title_zh": "阻止网站机器人的动漫女孩",
+   "summary_zh": "文章网址：https://www.keyspace.blog/p/the-anime-girl-protecting-websites 评论网址：https://news.ycombinator.com/item?id=51077295 积分：92 # C…"
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": 1798399942,
+   "also": [],
+   "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+   "summary_zh": "对于科技公司来说，以安全的名义限制人工智能模型的功能可能是一个令人担忧的决定。"
+  },
+  {
+   "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+   "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+   "published": 1798396544,
+   "also": [],
+   "title_zh": "谷歌为 Gemini Neon 和 Carbon 添加“密码分析保护措施”",
+   "summary_zh": "周日上午（太平洋时间），谷歌宣布正在进行两项与后量子密码学（PQC）相关的 Gemini 更新。更多的…"
+  },
+  {
    "title": "《鸣潮》走进Apple静安：当苹果开始认真“打游戏”",
    "url": "https://www.3elife.net/Art/mobile/202612/27/111478.html",
    "source": "三易生活",
    "category": "国内科技",
    "summary": "2026年12月26日下午，上海的Apple静安店比以往更热闹些。长桌一字排开，桌上摆着体验机，屏幕上跑着同一款游戏，也就是刚刚更新的《鸣潮》4.0…………",
    "published": 1798396080,
+   "also": []
+  },
+  {
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "published": 1798391929,
+   "also": [],
+   "title_zh": "沃达丰表示网络攻击影响了“一些客户的有限信息”",
+   "summary_zh": "移动运营商沃达丰 (Vodafone) 宣布，12 月 22 日的一次网络攻击泄露了“部分客户的有限信息”。"
+  },
+  {
+   "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
+   "url": "https://www.oschina.net/news/504567",
+   "source": "开源中国",
+   "category": "开发者",
+   "summary": "Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux。新版 v0.31.0-beta.2 为测试版，默认正式版仍是 v0.30.0。 0.31 系列新增功能 全局工作中心。按 Ctrl+Shift+K，集中查看各项目等待输入、待审批、失败与待验收事项，跳转处理后可以返回原分屏和阅读位置。 项目记忆与工作现场。在...",
+   "published": 1798390979,
+   "also": []
+  },
+  {
+   "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+   "url": "https://www.oschina.net/news/504566",
+   "source": "开源中国",
+   "category": "开发者",
+   "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-desk 多轮对话历史上下文丢失问题，并修正错误提示重复包装与中止轮次状态误置的问题。ISSUE-21； 3、...",
+   "published": 1798389962,
    "also": []
   },
   {
@@ -83,6 +509,51 @@
    "also": [],
    "title_zh": "Disrupt Startup Battlefield 评选的 21 家顶级消费者、教育科技和社会影响力初创公司",
    "summary_zh": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。以下是消费者、教育科技和社交媒体的完整列表……"
+  },
+  {
+   "title": "花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫「椒房之宠」呢？",
+   "url": "https://daily.zhihu.com/story/9794960",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫“椒房之宠”呢？ 我父亲是木匠，而我父亲的师傅，木工手艺一绝，民国那时候给大户人家干活，是县里面手艺最好的师傅，木架土坯房那个年代，高级木工师傅的地位普遍比较高，接触到的东西和我们普通老百姓也不一样。以前听他老人家讲，大户人家新房（以前我老家主要是土基房）盖好之后，不会直接入住； 先要以艾草熏场，熏法不是现在搞中医养生那样点燃去熏，那他大爷的是 pm2.5。把艾绒仔细剔出来，捏成一团，埋在草木灰里面，上面放少量燃烧的木炭，利用木炭温度计慢慢激发出里面的挥发油，温度要控制好，不能让艾草冒烟，更不能燃起来，要连续温养 5~7 天，昼夜不停。因为以前的人认为，艾草秉纯阳之性，通过艾熏，土坯房原本的阴性就能被去除，变成适合人居住的空间； 但是土房的墙体里面，可能还会散发一些泥土味，不够平和，所以要进一步净化。这时候就要用到大红花椒，取油脂高的优质红花椒，阴干后把籽去掉，一定要阴干，不能暴晒，否则会损失一定的挥发油，捣成粗末。然后灰下埋炭，取适量花椒粉放在瓦片上，放置在灰上，炭火慢慢激发出花椒的香味，用椒香净化整个屋子。 我用电熏香炉试过，花椒粉放电熏炉上，开 140~200 度，散发出来的味道很清新，伴随着一种类似柠檬的香味，没有辛味和麻味，但是气味这东西取决于个人感受，只能说，我个人觉得很好闻，是一种非常高级的香味。 熏椒要在农历的单日进行…",
+   "published": 1798387200,
+   "also": []
+  },
+  {
+   "title": "自然界是否存在捕食者被被捕食者反杀的案例？",
+   "url": "https://daily.zhihu.com/story/9794965",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "这海豚跳出水面的时候，背上还趴着一只章鱼。 海豚腾空跃出水面时，背鳍前方仍贴着一只章鱼。 等到海豚脑袋都扎进水里了，这只章鱼还是稳稳贴在原地，一点没有被甩开的意思。 海豚一头扎回水里，背上的章鱼依然没有松手。 这组照片是野生动物摄影师乔迪·洛在 2017 年 3 月拍下的，地点在澳大利亚东海岸的黑斯廷斯河。 游船上的工作人员都认得这头瓶鼻海豚，它是当地海豚群里的一位长辈，大家管它叫“奶奶”。 从水面上看，几条腕摊开，紧贴着“奶奶”的背。 当时有篇报道说，乍一看，还以为这只章鱼搭了海豚的顺风车。 [1] 这天，“奶奶”接连跃出水面，好不容易才把背上的章鱼甩掉。后来游船公司证实，“奶奶”把这只章鱼吃了。 至于章鱼是怎么爬到“奶奶”背上去的，乔迪没拍到。 另一头瓶鼻海豚的吻部上方也趴着一只章鱼。 西澳大利亚的护林员和游船工作人员倒是见过这么一幕。海豚嘴里还叼着章鱼，章鱼的腕就已经顺着海豚的脑袋，朝头顶的呼吸孔伸了过去。 海豚还衔着章鱼，几条腕已经搭到了它的头顶。 碰上这样的猎物，海豚恐怕巴不得赶紧把它甩出去。 在西澳大利亚的班伯里，研究人员就拍到一头成年雄海豚这么干。它叼着章鱼探出水面，猛地一甩头，嘴一张，章鱼就飞出去好几米远。 [2] 海豚探出水面一甩头，章鱼飞出了它的嘴。 可接下来，海豚 又游过去把章鱼捡了回来 ，再扔出去。 有时它也不松口，弓起身子，叼着章鱼往水面上摔。研究人员数了…",
+   "published": 1798387200,
+   "also": []
+  },
+  {
+   "title": "一个地名的由来有多少种？",
+   "url": "https://daily.zhihu.com/story/9794971",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "第一种是战争或者军事征服之后改定的名字 ，这种往往包含安、定、平、宁、镇、绥等字眼，分布也往往在边疆和少数民族地区，以至于看上去非常的不团结，所以 49 年之后基本都给改了。比如云南东北的平夷卫，这是明朝在洪武二十三年开设的卫所，扼守湖广经贵州前往云南的必经之路上，位置十分重要，定名‘平夷’，本身也说明了这个卫当时的任务。 然后这里就牵扯到了 第二种地名由来——避讳 。平夷卫这地方在清代因为忌讳夷字而改为平彝，卫所也改成了县，所以叫平彝县。1954 年，县人大代表龚兴安提出‘平彝’二字有碍民族团结，涉嫌侮辱少数民族彝族，所以改名富源县。 因为避讳而改名的现象在中国非常多，而且从古至今都有，河北恒山因为避讳汉文帝刘恒改成了常山，赵子龙的常山；河南豫州因为避讳唐代宗李豫改成了蔡州，雪夜入蔡州的蔡州，这都是避讳帝王；河北丘县、安徽霍邱因为雍正帝下令避讳孔子改成了邱县、霍邱县，这都避讳圣贤；辽宁丹东本来叫安东，广西友谊关本来叫镇南关，这是为了避讳大国主义。而且，有些地名往往因为时间过于久远以至于都快忘了这地方曾经因为避讳谁而过名了。比如说红旗渠所在的河南林州市，如果按照它的名字来源，它现在应该叫隆州市才对，之所以叫林州，是因为在一千九百年前，它需要避讳当时的皇帝的名字——汉殇帝刘隆。那会儿它叫隆虑县，虽然汉殇帝即位的时候不过百天，在位几个月死的时候还不到一岁，可再年轻的皇帝也是皇帝，于是隆…",
+   "published": 1798387200,
+   "also": []
+  },
+  {
+   "title": "瞎扯 · 如何正确地吐槽",
+   "url": "https://daily.zhihu.com/story/9794979",
+   "source": "知乎日报",
+   "category": "知乎",
+   "summary": "瞎扯 · 网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？ Q： 网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？ @江带带师兄 ：高中时考英语听力，听力题当时都只有 ABC 三个选项。 如果整个考场大家都齐刷刷写了一笔，那很简单，说明这题就是选 C 。 如果大家的笔迹有短有长，那说明这题选 B 。因为有的人会写两笔，一笔短一笔长，有的人会一笔写完 B 字。 如果大家的笔迹杂乱不堪，那说明这题选 A ，因为各种人写 A 的写法都不一样。 Q： 如果你的超能力是自己的测量 / 制造误差永远是 19 毫米，你会如何应用？ @不爱吃鳕鱼 ：得到此能力的天文学家 belike 、 Q： 为什么人类没有发展出攻击性的器官？ @曹操 ：兄弟，你的物品栏里放不了武器吗？ Q： 你知道的最冷最冷的冷知识是啥？ @KKKKK ： 安那其 的吉祥物是一只哈气基米（ Sabo-Tabby ），由卓别林（拉尔夫·卓别林）设计。 Q： 如何评价维吾尔族博主 「 路西法 Lusiferr 」 ？ @鱼先生 ：如果上帝不允许他模仿，那就不会让他长成这个样子了。 ✨恭喜你发现了（即将成为）知乎最好笑的地方，加入「扯点好笑的」圈子，每天看点段子梗图神回复，一起一本正经地胡说八道吧！ 扯点好笑的",
+   "published": 1798387200,
+   "also": []
+  },
+  {
+   "title": "单U盘单EFI下双证书启动盘的启动技术原理 - 吕了了",
+   "url": "https://www.cnblogs.com/swodni/p/24092936",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "单U盘单EFI下双证书启动盘的启动技术原理 本文为原理介绍类文章。适合喜欢学习深究的同学阅读。 背景 2026年，电脑系统维护界需要面对的一个共同的问题是：UEFI安全启动证书失效与换血风暴。 包含旧证书的U盘启动盘已经逐渐无法应对新证书下UEFI固件安全启动的审查了。因此，有人开发出了一种新的启动",
+   "published": 1798385040,
+   "also": []
   },
   {
    "title": "九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起",
@@ -134,11 +605,11 @@
    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
    "source": "Hacker News",
    "category": "海外科技",
-   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 21 # Comments: 1",
+   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 202 # Comments: 97",
    "published": 1798383927,
    "also": [],
    "title_zh": "Model_Citizens：第 40 届混沌通信大会",
-   "summary_zh": "文章网址：https://events.ccc.de/congress/2026/infos/startpage.html 评论网址：https://news.ycombinator.com/item?id=51074580 积分：21 # 评论…"
+   "summary_zh": "文章网址：https://events.ccc.de/congress/2026/infos/startpage.html 评论网址：https://news.ycombinator.com/item?id=51074580 积分：202 # 评论…"
   },
   {
    "title": "[技巧] 安卓通知历史可保存 24 小时误清通知，冷却功能减少打扰",
@@ -299,22 +770,22 @@
    "url": "https://tinyapps.org/",
    "source": "Hacker News",
    "category": "海外科技",
-   "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 78 # Comments: 13",
+   "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 290 # Comments: 56",
    "published": 1798379112,
    "also": [],
    "title_zh": "Tinyapps.org：适用于 Windows 和 Mac 的 <1.44MB 软件目录",
-   "summary_zh": "文章网址：https://tinyapps.org/ 评论网址：https://news.ycombinator.com/item?id=51073734 积分：78 # 评论：13"
+   "summary_zh": "文章网址：https://tinyapps.org/ 评论网址：https://news.ycombinator.com/item?id=51073734 积分：290 # 评论：56"
   },
   {
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "source": "Hacker News",
    "category": "海外科技",
-   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 70 # Comments: 30",
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 329 # Comments: 249",
    "published": 1798378164,
    "also": [],
    "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
-   "summary_zh": "文章网址：https://epoch.ai/data-insights/nvidia-euv-capacity-share 评论网址：https://news.ycombinator.com/item?id=51073598 积分：70 # 评论..."
+   "summary_zh": "文章网址：https://epoch.ai/data-insights/nvidia-euv-capacity-share 评论网址：https://news.ycombinator.com/item?id=51073598 积分：329 # 评论…"
   },
   {
    "title": "玩了这个「千禧年模型」，治愈了我的 AI 焦虑",
@@ -332,6 +803,15 @@
    "category": "开发者",
    "summary": "我機箱裡的燈來自好幾家，主板一套軟件、風扇一套、鍵盤又一套。開機全掛在後台，又卡又吃記憶體，這點我最受不了。我電腦潔癖症啊!!! 後來換 OpenRGB，但有幾個地方一直用不順: 它只管燈。風扇和水冷上的 LCD 屏，廠商那套軟件還是甩不掉。 加新設備要寫 C++ 控制器。自己編譯麻煩，等合主線又慢；正式版 0.9 到 1.0 隔了快三年。 音樂律動這類燈效要另裝插件，插件還得跟版本對上。 WLED 要手動填 IP 和燈珠數；Zigbee2MQTT 這類 MQTT 燈泡燈條沒有內建支援。 所以我自己寫了一個，Rust + Tauri。架構上幾個我覺得值得講的點： 設備支持全走 Luau 沙盒插件，商店裡裝，不用編譯；插件只能碰自己聲明過的設備。OpenRGB 的控制器是編譯進主程式的，設備越多程式越肥；插件按需安裝，閒置大小不會隨設備數長大。 0.4.0 剛把背景服務拆出來：關視窗燈效照跑，鎖定/螢幕休眠自動關燈，App 本體只是薄薄一層。 機箱外的燈也能一起管：內建 MQTT broker，ESP32、Tasmota、WLED 直接連上來；Zigbee2MQTT 的燈泡燈條能自動發現。Home Assistant 也有整合。 還有 CLI、HTTP/WebSocket API 和 OpenRGB SDK 相容伺服器。 0.4.0 今天發布，新增 Linux 支援（deb/rpm/…",
    "published": 1798377621,
+   "also": []
+  },
+  {
+   "title": "几个 JSAPI 4.0 地图显示问题的排查过程 - beyondma",
+   "url": "https://www.cnblogs.com/beyondma/p/24092689",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "百度地图 JSAPI 4.0 开发中几类常见的异常现象，每一个都在本地真实复现并截图：容器高度为 0 导致白屏、地图停在北京、setTheme 后底图仍是浅色、file:// 下个性化样式下载失败、在隐藏 Tab 中创建地图导致中心偏移，以及滚轮和小数级别带来的行为变化。按现象查原因和处理方法。",
+   "published": 1798377060,
    "also": []
   },
   {
@@ -368,6 +848,15 @@
    "category": "国内科技",
    "summary": "医生的 “第二双眼睛”。",
    "published": 1798373829,
+   "also": []
+  },
+  {
+   "title": "上海警方通报 CP33 漫展伤人事件，一未成年因索要周边未果持刀砍摊主，涉事人将面临哪些处罚？",
+   "url": "https://www.zhihu.com/question/2120614204596151377",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "2026年12月27日16时许，青浦公安分局接报警称，国家会展中心一展台有人被划伤。民警迅速到场处置，当场控制嫌疑人周某（女，16岁）。 经初步调查，来沪观展的周某因索要动漫周边产品未果，与展商工作人员侯某发生争执，后用随身携带的美工刻刀将侯某头面部表皮划伤。经送医治疗，伤者无大碍。 目前，案件正在进一步办理中。",
+   "published": 1798373825,
    "also": []
   },
   {
@@ -565,6 +1054,15 @@
    "also": []
   },
   {
+   "title": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
+   "url": "https://www.zhihu.com/question/2120446047357101411",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "12月24日，吴女士因网约车难约，在上海铁路大厦酒店南门附近选择强生出租车，双方因上车位置起争执，司机陈某情绪激动出言辱骂，并下车抢夺吴女士手机。 吴女士投诉司机辱骂并抢夺其手机，事后双方先到天目西路派出所，后由上海铁路公安处上海站派出所介入，并出具了对“陈某侮辱案”行政案件立案告知书。 新规落地前后，上海市交通委披露，全市合规网约车10.2万辆、巡游出租车2.2万辆，出租汽车日均订单约200万单，超八成通过网络预约完成。按全部合规运力粗略测算，单车日均约16单。强生交通集团数智运营中心主任汤健介绍，旗下巡游出租车日均订单从新规前12单至13单提升至23单上下，日营收由500多元增至800至900元，公里利用率从45%升至60%以上。（来源：都市现场、海报新闻 编辑：古月）女子在上海打车和司机发生冲突遭辱骂，拿出手机拍摄时被抢夺，警方已立案",
+   "published": 1798333733,
+   "also": []
+  },
+  {
    "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
    "url": "https://daily.zhihu.com/story/9794936",
    "source": "知乎日报",
@@ -619,7 +1117,16 @@
    "summary": "智东西 作者 | 王涵 编辑 | 心缘 成立5年，融资近9亿美元，估值飙升至70亿美元！ 最近，一家由两个哈佛95后创办的AI搜索创企Exa，正站在聚光灯下。 这家公司的来头不小，创始人是哈佛校友，技术团队里还聚集了清华大学姚班、哈佛大学、卡内基梅隆大学等名校背景的华人技术人才。 Exa瞄准的市场更有意思，它专门为大模型和AI Agent提供搜索能力，让AI能够自己上网找资料、筛选信息。 2026年12月9日，Exa宣布完成 5亿美元 （约合人民币33.5亿元）D轮融资，估值达到 70亿美元 （约合人民币468.4亿元）。就在7个月前，该公司刚完成2.5亿美元（约合人民币16.7亿元）C轮融资，当时估值为22亿美元（约合人民币147.2亿元）， 增长超过3倍 。 截至目前，自成立以来，Exa已经完成了 5轮 融资，累计融资金额 约8.57亿美元（约合人民币57.35亿元） ： ▲Exa融资时间线（智东西制图） 据外媒The Information报道，Exa近期年化收入已超过2.5亿美元（约合人民币16.7亿元），毛利率超过60%。 Exa成立于2021年，创始人Will Bryk和Jeff Wang最初想做的，是一款能够理解用户真实意图、摆脱关键词匹配局限的新型搜索引擎。 彼时，生成式AI尚未成为行业主流，他们或许也没有想到，几年后，这家公司会从改造传统搜索起步，逐渐走向AI时代…",
    "published": 1798203638,
    "also": []
+  },
+  {
+   "title": "索辰科技：实控人提议公司5000万元—1亿元回购股份 - 第一财经",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xZWstUER1SVJ6VncyekhGRjNibVg0R0l2TjJPSVlybzNucVFqbVc0YzRmUURONndDV3hISzRORjc2ZURjcjFvYWJRZ2JPaVhiOVBB?oc=5",
+   "source": "第一财经",
+   "category": "经济财经",
+   "summary": "索辰科技：实控人提议公司5000万元—1亿元回购股份 第一财经",
+   "published": 1798189020,
+   "also": []
   }
  ],
- "generated_at": "2026-12-28T00:09:58+08:00"
+ "generated_at": "2026-12-28T07:30:30+08:00"
 }
