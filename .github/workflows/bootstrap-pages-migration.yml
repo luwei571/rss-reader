@@ -21,7 +21,19 @@ jobs:
       - name: Apply Pages migration and dispatch deploy
         env:
           GH_TOKEN: ${{ github.token }}
-          MIGRATION_URL: https://aka.doubaocdn.com/s/R8oZcPoj7L
+          MIGRATION_URL: https://aka.doubaocdn.com/s/JVzXp5KGFc
         run: |
-          curl -fsSL "$MIGRATION_URL" -o /tmp/migrate_pages.py
-          python3 /tmp/migrate_pages.py
+          set +e
+          curl -fsSL "$MIGRATION_URL" -o /tmp/migrate_pages_v2.py
+          python3 /tmp/migrate_pages_v2.py 2>&1 | tee /tmp/migrate.log
+          exit ${PIPESTATUS[0]}
+      - name: Publish migration log on failure
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B migration-log
+          cp /tmp/migrate.log .migration-log.txt 2>/dev/null || echo "no log" > .migration-log.txt
+          git add -f .migration-log.txt
+          git commit -m "chore: migration log [skip ci]" || true
+          git push -f origin migration-log || true
