@@ -642,6 +642,20 @@
       "category": "经典博客",
       "limit": 3,
       "enabled": true
+    },
+    {
+      "name": "知乎热榜",
+      "url": "https://rsshub.screw-hand.com/zhihu/hot",
+      "category": "知乎",
+      "limit": 6,
+      "enabled": true
+    },
+    {
+      "name": "知乎日报",
+      "url": "https://rsshub.screw-hand.com/zhihu/daily",
+      "category": "知乎",
+      "limit": 6,
+      "enabled": true
     }
   ]
 }

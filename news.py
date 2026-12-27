@@ -56,6 +56,7 @@ CATEGORY_SLUGS = {
     "经济财经": "economy",
     "个人博客": "blogs",
     "经典博客": "classic-blogs",
+    "知乎": "zhihu",
 }
 
 CST = timezone(timedelta(hours=8))
