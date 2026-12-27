@@ -6,7 +6,16 @@
     <atom:link href="https://reader.sceau.de/feed/news.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重 · 分类：资讯</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:36:21 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:00:00 +0800</lastBuildDate>
+    <item>
+      <title>没有生命周期的 Rust？Blood 语言到底特别在哪？</title>
+      <link>https://tonybai.com/2026/12/27/blood-vs-rust-core-differences/</link>
+      <guid isPermaLink="true">https://tonybai.com/2026/12/27/blood-vs-rust-core-differences/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0800</pubDate>
+      <description>Rust 已经证明，所有权和借用检查可以让系统编程在没有垃圾回收的情况下实现内存安全。Blood 则在这一基础上进行了新的探索：减少显式生命周期标注，将外部服务依赖和错误纳入类型系统，并把属性测试、模型检查等验证能力融入语言工具链。本文通过完整、可执行的代码示例，带 Rust 开发者理解 Blood 的设计思路，以及它可能代表的下一代系统编程语言方向。</description>
+      <category>资讯</category>
+      <source>tonybai</source>
+    </item>
     <item>
       <title>求测知识星球桌面版是否顺手</title>
       <link>https://wulujia.com/notes/sp-note-20261226-123621/</link>
@@ -537,15 +546,6 @@
       <description>ARTEX 是一个采用 Go 构建的 AI 自主渗透测试系统。它通过 Planner/Worker 多 Agent 协作、双图知识模型、事件驱动执行循环和证据绑定机制，将大模型的推理能力与真实安全工具结合起来。本文从 Go 工程视角拆解 ARTEX 的核心架构，并结合防守者拆解报告，分析 AI Agent 如何改变传统网络攻防的执行速度，以及未来 Agent 系统应该如何设计。</description>
       <category>资讯</category>
       <source>tonybai</source>
-    </item>
-    <item>
-      <title>安全日清单</title>
-      <link>https://wulujia.com/checklists/security-day/</link>
-      <guid isPermaLink="true">https://wulujia.com/checklists/security-day/</guid>
-      <pubDate>Sun, 20 Dec 2026 11:47:19 +0800</pubDate>
-      <description>适用：30 到 200 人的小团队；设备：手机、笔记本、公司 SaaS；用时 2 到 3 小时 用法：每人做“所有人”一节，再做自己岗位的一节。标了“必做”的当天做完，做不完的当面告诉负责人 2025 到 2026 年的几起公开大案，入口都是人： Bybit 从一台开发者电脑上运行的恶意程序开始， 币安 从一台 DevOps 笔记本开始，新加坡假高管案从一条 WhatsApp 消息开始。 每一条是一个操作，写了在哪里点或敲什么命令。清查只在系统里做：发现问题当场删、当场改。不把密码、管理员名单、权限分布抄到纸上、文档或群里，这类记录一旦泄露，就是一张现成的攻击地图。 菜单路径以 2026 年 11 月的 iOS、macOS、Windows 和各产品网页版为准。版本不同时，在设置里搜关键词。 一、所有人 1.1 手机和电脑 手机和电脑装上系统更新，打开自动更新。 （必做） iPhone： 设置 → 通用 → 软件更新 → 自动更新 。Mac： 系统设置 → 通用 → 软件更新 。Windows： 设置 → Windows 更新 。 浏览器、WhatsApp、微信、会议软件更新到最新。 （…</description>
-      <category>资讯</category>
-      <source>Luca&#x27;s Blog</source>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,88 @@
     <atom:link href="https://reader.sceau.de/feed/dev.xml" rel="self" type="application/rss+xml"/>
     <description>每日科技新闻 · 自动抓取去重 · 分类：开发者</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:54:43 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Cloudsmith 发布面向智能体技能治理的 AI 技能注册表</title>
+      <link>https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0800</pubDate>
+      <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
+    </item>
+    <item>
+      <title>AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险</title>
+      <link>https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article</link>
+      <guid isPermaLink="true">https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 +0800</pubDate>
+      <description>点击</description>
+      <category>开发者</category>
+      <source>InfoQ 中文</source>
+    </item>
+    <item>
+      <title>02 · 镜像分层与存储：为什么镜像大、构建慢、磁盘涨 - diligently</title>
+      <link>https://www.cnblogs.com/luo12828-foxmail/p/24042736</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/luo12828-foxmail/p/24042736</guid>
+      <pubDate>Sun, 27 Dec 2026 10:53:00 +0800</pubDate>
+      <description>一句话结论：镜像是一摞只读层，容器在最上面加一层可写层；层会共享、会被缓存，所以&quot;镜像大、构建慢、磁盘涨&quot;几乎都能用同一套方法算清楚。 一、镜像是什么：一摞叠起来的只读层 Dockerfile 里的每一条会改动文件系统的指令（RUN、COPY、ADD）都会生成一层。ENV、CMD、LABEL、EXP</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>它的答案先报覆盖范围，再报不能数的两项</title>
+      <link>https://juejin.cn/post/7723431735726243890</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723431735726243890</guid>
+      <pubDate>Sun, 27 Dec 2026 10:29:51 +0800</pubDate>
+      <description>12-24 晚上，我把一份三千多字符的判词切成八段发给一个 AI。它没有直接答题，先回了一段「这次到了什么、没到什么」，然后才答它能答的部分。这段前置声明比我见过的多数完整答案都有用，值得拆开看。 一</description>
+      <category>开发者</category>
+      <source>掘金</source>
+    </item>
+    <item>
+      <title>抵制A/ 从个人网站做起 - 东风微鸣</title>
+      <link>https://www.cnblogs.com/east4ming/p/24090151</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/east4ming/p/24090151</guid>
+      <pubDate>Sun, 27 Dec 2026 10:23:00 +0800</pubDate>
+      <description>A/ 真是不做人，反人类，丧心病狂。抵制A/ 从个人网站做起，我的deClaude 实战：部署在腾讯云和Cloudflare上的个人博客站加盾</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 - doiito</title>
+      <link>https://www.cnblogs.com/doiito/p/24090118</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/doiito/p/24090118</guid>
+      <pubDate>Sun, 27 Dec 2026 10:22:00 +0800</pubDate>
+      <description>CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 大多数数据库把内存和 I/O 治理写成配置字段，然后祈祷运行时别爆。CogniviumDB 的资源治理与基础层走了一条更硬核的路：把 retained memory、设备 I/O 与设备容量变成可准入、可</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>删除一个 Jenkins 节点，整个队列卡了 15 秒？一次 Docker 插件异步化排查实录</title>
+      <link>https://juejin.cn/post/7723473633914011686</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723473633914011686</guid>
+      <pubDate>Sun, 27 Dec 2026 09:51:35 +0800</pubDate>
+      <description>删除一个 Docker 节点，Jenkins 队列卡了 15 秒。一次从 WSL 复现、`Queue.lock` 定位、参考 docker-plugin / kubernetes-plugin 实现，</description>
+      <category>开发者</category>
+      <source>掘金</source>
+    </item>
+    <item>
+      <title>MQTT 订阅体系 | Topic × QoS 联合设计表 - IT规划师</title>
+      <link>https://www.cnblogs.com/hugogoos/p/24018266</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/hugogoos/p/24018266</guid>
+      <pubDate>Sun, 27 Dec 2026 09:49:00 +0800</pubDate>
+      <description>配置下发第一次上线，是给一批网关做远程调参。主题按命名规范写成 down/config，QoS 那一列顺手抄了遥测的 0。上线一周，运维过来说有几台设备重启后参数还是旧的：设备侧最后生效的配置版本停在前一版，平台日志里那条新配置却明明显示已发出。翻订阅日志才看清，设备订阅时请求的就是 QoS 0，S</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
+    <item>
+      <title>训练模型不是把资料丢进去等奇迹 - wang_yb</title>
+      <link>https://www.cnblogs.com/wang_yb/p/24089981</link>
+      <guid isPermaLink="true">https://www.cnblogs.com/wang_yb/p/24089981</guid>
+      <pubDate>Sun, 27 Dec 2026 09:39:00 +0800</pubDate>
+      <description>工作里常听到一句话：「我这儿有份数据，你帮我训个模型。」听上去很像把菜丢进锅里，开火等熟就行。 但训练到底在干嘛、数据要先过什么坎、epoch 和学习率这些词又说的是啥，很多人其实没概念。 下面就拿一份 1096 天的门店经营明细，从头到尾聊一遍。 数字都是真跑出来的。那份原始表故意做得很糙——格式</description>
+      <category>开发者</category>
+      <source>博客园</source>
+    </item>
     <item>
       <title>复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash</title>
       <link>https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article</link>
@@ -107,6 +188,15 @@
       <source>博客园</source>
     </item>
     <item>
+      <title>中兴 ZXHN E2628 刷 OpenWrt 走通了：串口在哪四个焊盘、引导程序怎么选槽、怎么给自己留退路</title>
+      <link>https://juejin.cn/post/7723399333562957878</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723399333562957878</guid>
+      <pubDate>Sat, 26 Dec 2026 22:10:55 +0800</pubDate>
+      <description>中兴 ZXHN E2628 刷 OpenWrt：串口四个焊盘怎么接、引导程序按版本头选槽、版本头为什么必须最后写、备份与回原厂，以及 7 个实测的坑。</description>
+      <category>开发者</category>
+      <source>掘金</source>
+    </item>
+    <item>
       <title>【轻量化复刻大模型 / π0.7】（3）Memory - 罗西的思考</title>
       <link>https://www.cnblogs.com/rossiXYZ/p/23959587</link>
       <guid isPermaLink="true">https://www.cnblogs.com/rossiXYZ/p/23959587</guid>
@@ -116,6 +206,15 @@
       <source>博客园</source>
     </item>
     <item>
+      <title>用 tldraw + Hono + 乐观锁状态机设计开源 AI 创作画布：Berryon 架构实践</title>
+      <link>https://juejin.cn/post/7723236085778513962</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723236085778513962</guid>
+      <pubDate>Sat, 26 Dec 2026 20:35:04 +0800</pubDate>
+      <description>先展示 4 个真实双画布与 Flow Agent 运行实例，再深入拆解 Berryon 的双运行形态架构、tldraw 空间 Agent 资源引用解耦闭环与 6 态乐观锁异步状态机。</description>
+      <category>开发者</category>
+      <source>掘金</source>
+    </item>
+    <item>
       <title>Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包</title>
       <link>https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article</link>
       <guid isPermaLink="true">https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article</guid>
@@ -123,6 +222,15 @@
       <description>点击</description>
       <category>开发者</category>
       <source>InfoQ 中文</source>
+    </item>
+    <item>
+      <title>Redis 内存管理 | 热 Key 检测与分散</title>
+      <link>https://juejin.cn/post/7723229376104398883</link>
+      <guid isPermaLink="true">https://juejin.cn/post/7723229376104398883</guid>
+      <pubDate>Sat, 26 Dec 2026 18:44:02 +0800</pubDate>
+      <description>集群整体 CPU 只有 20%，某一个分片却打满 100%；接口 P99 从 8 ms 抬到 900 ms，随后数据库连接池被打穿。运维把分片从 4 个加到 8 个，延迟纹丝不动——压力还留在原来那个</description>
+      <category>开发者</category>
+      <source>掘金</source>
     </item>
     <item>
       <title>复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践</title>
@@ -438,114 +546,6 @@
       <description>ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上。新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件。在迁移前支持预检和迁移中加密等功能。 我们就从大家...</description>
       <category>开发者</category>
       <source>开源中国</source>
-    </item>
-    <item>
-      <title>攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令</title>
-      <link>https://www.oschina.net/news/504555</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504555</guid>
-      <pubDate>Fri, 25 Dec 2026 16:43:53 +0800</pubDate>
-      <description>BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。 研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex、...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>Go Learning &amp;amp; Documentation Translations 简体中文版 v2 正式上线</title>
-      <link>https://www.oschina.net/news/504553</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504553</guid>
-      <pubDate>Fri, 25 Dec 2026 16:22:49 +0800</pubDate>
-      <description>Go Learning &amp; Documentation Translations（Go 学习与文档多语言本地化项目）于 2026 年 12 月 17 日正式上线简体中文 Site v2 版本。 该项目是一个社区维护的非官方开源本地化项目，旨在降低语言带来的学习门槛，帮助全球开发者使用自己熟悉的语言学习 Go 编程语言及查阅技术文档。 目前项目已覆盖 66 个语言及地区版本...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话</title>
-      <link>https://www.oschina.net/news/504550</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504550</guid>
-      <pubDate>Fri, 25 Dec 2026 15:08:40 +0800</pubDate>
-      <description>uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 40+ 种协议与 50 余种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.3 最重要的更新：WinRM 终端与 WebDAV 本地服务——Windows 主机管理与本地目录共享各...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差</title>
-      <link>https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6</link>
-      <guid isPermaLink="true">https://rustcc.cn/article?id=19ffddee-231a-448f-af58-5a20183b62c6</guid>
-      <pubDate>Fri, 25 Dec 2026 14:46:18 +0800</pubDate>
-      <description>【Rust日报】2026-12-24 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Rattle - Anthropic 的类 Rust 语言虽有已验证解析器，规格仍有三处偏差 Anthropic 以研究预览发布了类 Rust 语言 Rattle，以及用来编写其契约和证明的证明助手 AnTT。Rattle 的解析器经过形式化验证：证明它与一份写成可执行程序的语法规格一致，并且证明可以通过。 Modestas Valauskas 在这份规格里指出三处问题。解析器并没有违反证明，它做的就是规格所写的事，只是规格和作者很可能想要的语法并不一样。因此按定义解析器是正确的，被拒绝的程序在形式上也不算 Rattle；这些拒绝来自规格的写法，而不是有意的语言设计。例如，没有理由让 char 字面量前的一个 hint 破坏 match，或让名为 spec 的 supertrait 破坏 trait 声明。 三处问题各自配有一段对照程序，只差几个 token，却能被接受。其中一处是 hint：它类似 #[allow(unreachable_patterns)]，不改变程序含义，可以写在 match 分支、参数和语句前，解析时会被丢掉。检查 hint 的每个 token 是否越界时，连闭合 ] 后面的那个 token 也会被看进去；若该 token 是字…</description>
-      <category>开发者</category>
-      <source>Rustcc</source>
-    </item>
-    <item>
-      <title>🔥ApiGo 接口发布平台 v5.6.3 发布</title>
-      <link>https://www.oschina.net/news/504547</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504547</guid>
-      <pubDate>Fri, 25 Dec 2026 11:49:28 +0800</pubDate>
-      <description>ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。 可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。 支持数据脱敏、数据转换、数据加密、协...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>主数据平台1.9.0发布，专注解决单点登录和开放平台</title>
-      <link>https://www.oschina.net/news/504542</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504542</guid>
-      <pubDate>Fri, 25 Dec 2026 09:54:29 +0800</pubDate>
-      <description>MDP 主数据平台 V1.9.0 升级日志 更新周期：2026-11-23 ~ 2026-12-24，后端 20 次提交、前端 22 次提交、移动端 2 次提交 1. 新增统一事件机制与可切换的消息队列 在 mdp-base 下新增 md-event 模块组，业务代码只依赖 md-event-api 提供的 EventPublisher，不再直接调用 Spring 工具类发布事件 事件统一封装为带事件 ID...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段</title>
-      <link>https://www.oschina.net/news/504541</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504541</guid>
-      <pubDate>Fri, 25 Dec 2026 09:47:41 +0800</pubDate>
-      <description>2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式。 两年半来，我们的工...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复</title>
-      <link>https://www.oschina.net/news/504540</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504540</guid>
-      <pubDate>Fri, 25 Dec 2026 07:30:34 +0800</pubDate>
-      <description>Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题。 新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退</title>
-      <link>https://rustcc.cn/article?id=a3aaa10b-a694-4253-94fa-f3fddb118f38</link>
-      <guid isPermaLink="true">https://rustcc.cn/article?id=a3aaa10b-a694-4253-94fa-f3fddb118f38</guid>
-      <pubDate>Fri, 25 Dec 2026 03:32:55 +0800</pubDate>
-      <description>【Rust日报】2026-12-23 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget - 表达式树偏置与 GPU 字节码求值性能回退 Fidget 是一组用 Rust 编写的库，用来处理复杂的闭式隐式曲面。它的主要目标是把一大段数学表达式快速、高效地求值：表达式常常包含成千上万次算术运算，变量通常是空间中的 X、Y、Z，也可以表示文字之类的形状。作者最近调整了推荐的表达式构建方式，GPU 字节码解释器的渲染性能因此回退了 37%。根因是多个子系统相互作用，文章从并集表达式树如何排布讲起。 模型常常由许多实体经并集合并而成。以 Prospero Challenge 为例，最终形状就是所有字母的并集；在 Fidget 采用的数学范式里，并集实现为 min。Fidget 不支持多元运算，要对多个表达式取 min，只能写成许多二元 min。这些子句可以排成平衡二叉树，也可以排成左偏或右偏的树。 Fidget 把树降低为指令带（instruction tape），更一般的输入是有向无环图。指令带相当于一个极简虚拟机的字节码，降低时有两种形式：SSA 带使用全局唯一的变量，寄存器分配后的带则复用一组可变寄存器。求值器在单次求值中不会短路，每个节点都会执行，因此平衡二叉树并不合适，同时存活的寄存器最多约为 O(log2(N))，寄存器压力较高。左偏和右偏的树降低之后都…</description>
-      <category>开发者</category>
-      <source>Rustcc</source>
-    </item>
-    <item>
-      <title>分享我开发的一个港股打新工具 hkipo.io，查新股日历、孖展和配售结果</title>
-      <link>https://rustcc.cn/article?id=52eb1f21-6da5-4473-a0d3-d740e3d767d6</link>
-      <guid isPermaLink="true">https://rustcc.cn/article?id=52eb1f21-6da5-4473-a0d3-d740e3d767d6</guid>
-      <pubDate>Thu, 24 Dec 2026 22:49:36 +0800</pubDate>
-      <description>我做了一个港股新股数据网站 hkipo.io ，把从招股、申购到上市的常用数据整理到一起，方便日常查看。 新股日历 ：查看招股截止、中签公布、暗盘和上市日期。 孖展数据与中签预测 ：查看各家券商的融资认购情况，按预算估算不同申购档位的获配手数。 配售结果 ：查询一手中签率、公开认购倍数，以及甲组和乙组各档位的实际获配情况。 暗盘与上市表现 ：对比辉立、富途的暗盘走势和上市首日表现，也可以用历史数据回测不同申购和卖出方案。 如果你平时关注港股新股，欢迎试用。有哪些数据你经常要到几个地方才能查全，也欢迎留言告诉我。</description>
-      <category>开发者</category>
-      <source>Rustcc</source>
-    </item>
-    <item>
-      <title>JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘</title>
-      <link>https://www.oschina.net/news/504539</link>
-      <guid isPermaLink="true">https://www.oschina.net/news/504539</guid>
-      <pubDate>Thu, 24 Dec 2026 22:34:48 +0800</pubDate>
-      <description>项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。分三大模块：JimuReport 主攻复杂报表与打印，JimuBI 专注数据大屏与仪表盘可视化，JimuChatBI 提供对话式智能数据分析。 AI 智能生成：...</description>
-      <category>开发者</category>
-      <source>开源中国</source>
-    </item>
-    <item>
-      <title>StateVec v1.0.0RC.2 发布 —— 基于 Rust 的高性能确定性事务处理引擎</title>
-      <link>https://rustcc.cn/article?id=0f9ee423-3bca-4871-a6f0-3196807600d4</link>
-      <guid isPermaLink="true">https://rustcc.cn/article?id=0f9ee423-3bca-4871-a6f0-3196807600d4</guid>
-      <pubDate>Thu, 24 Dec 2026 18:59:43 +0800</pubDate>
-      <description>大家好，分享一下我最近一直在做的一个项目 StateVec，目前已经发布 RC.2 版本。 过去多年一直从事金融后台系统的研发，包括账户、交易、风控、支付和账务系统。在实际开发过程中，我发现很多业务系统在对性能、一致性和可靠性提出较高要求之后，基础设施相关的复杂度往往会远远超过业务逻辑本身。 于是开始思考，能否通过改变编程模型，将更多的复杂度下沉到运行时，让业务开发者专注于业务逻辑本身？ StateVec 就是基于这个想法开发的，底层使用 Rust 实现。 核心设计 Deterministic Execution：基于确定性状态机的事务执行模型。 Single-threaded Execution：单线程执行业务逻辑，简化并发控制。 In-memory State：以内存作为主要的业务状态存储。 Raft Replication：基于 Raft 的多副本复制与高可用。 Verified Execution：在集群中对多副本的执行结果进行一致性校验。 Snapshot &amp; Replay：支持快照、事务日志及确定性重放。 Read-only Projector：将查询、数据投影与核心事务处理解耦。 性能表现 目前在内部特定测试场景下： 单机银行转账模型约 150 万 TPS。 三节点 Raft 集群可稳定运行在 50 万 TPS 以上。 具体性能取决于业务逻辑、硬件配置及持久化策略。…</description>
-      <category>开发者</category>
-      <source>Rustcc</source>
     </item>
   </channel>
 </rss>
