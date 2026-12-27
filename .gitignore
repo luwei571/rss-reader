@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# 生成的静态站点由 GitHub Actions 构建并部署到 Pages，不再提交。
+# 只保留历史日报数据（docs/data/）和去重状态（seen.json）以持久化数据。
+/docs/*
+!/docs/data/
+!/docs/data/**
