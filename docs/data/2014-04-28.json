@@ -2,6 +2,24 @@
  "date": "2014-04-28",
  "items": [
   {
+   "title": "Dynamo 的实现技术和去中心化",
+   "url": "https://www.raychase.net/2396",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Amazon Dynamo 是分布式的 key-value 系统，最近阅读了 Dynamo 最初的论文 《Dynamo: Amazon's Highly Available Key-value Store》 ，本文想聊一聊它的去中心化（decentralization）。既有阅读相关材料后对其实现的理解，也有自己的思考，其中如有不正确言论欢迎指出。 中心节点 通常，我们见到的分布式存储结构都是具备中心（总控）节点的，比如 Google File System（GFS），包括了中心的 Master 和数据节点 Chunck Server；再比如 HDFS，包括了中心的 Name Node 和数据节点 Data Node。下面就以这两者为例来说明设置中心节点遇到的问题和解决。 中心节点通常包含了存储单元的分布信息，存储内容的元信息，“ 一致性” 是分布式系统的核心内容，而在处理一致性问题上，引入中心节点可以带来莫大的好处，但是，也容易引发问题： 单点故障：这个问题的解决主要靠热备，比如 GFS 就靠 Shadow Master。而 HDFS 情况比较复杂，在 Hadoop 2.0 以前靠的是 Secondary NameNode，它不是真正的 HA（High Availability），它只是阶段性的合并 edits 和 fsimage，以缩短集群启动的时间，因此在 Name Node…",
+   "published": 1398675960,
+   "also": []
+  },
+  {
+   "title": "云端的钥匙串",
+   "url": "https://macshuo.com/?p=1100",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "上一篇写了「互联网安全，普通网民无可奈何之痛」之后，很多朋友问如何管理自己的密码 … Continue reading →",
+   "published": 1398661852,
+   "also": []
+  },
+  {
    "title": "Cocos2d-x 3.0多线程异步资源加载",
    "url": "https://tonybai.com/2014/04/28/multithreaded-resource-loading-in-cocos2dx-3/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

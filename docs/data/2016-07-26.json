@@ -1,0 +1,24 @@
+{
+ "date": "2016-07-26",
+ "items": [
+  {
+   "title": "django数据库migrate失败的解决方法",
+   "url": "https://www.kawabangga.com/posts/1634",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django是一个MVC架构的web框架，其中，数据库就是“Module”。使用这种框架，我们不必写一条SQL语句，就可以完成对数据库的所有操作。在之前的Django版本中，我们像操作本地对象那样操作数据对象，在更改保存之后，执行python manage.py syncdb命令来同步数据库，在我使用的1.9.2版本中，需要依次执行一下步骤： 我遇到的问题是，执行makemigrations没有问题，但是执行migrate的时候有问题。于是我修改了modules.py中错误的代码，再次执行，却一直出问题。提示如下： 我删掉了makemigrations生成的代码，然后重新使用makemigrations生成脚本，还是出错。",
+   "published": 1469482201,
+   "also": []
+  },
+  {
+   "title": "动态修改 C 语言函数的实现 - 面向信仰编程",
+   "url": "https://draven.co/fishhook/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze Objective-C 作为基于 Runtime 的语言，它有非常强大的动态特性，可以在运行期间自省、进行方法调剂、为类增加属性、修改消息转发链路，在代码运行期间通过 Runtime 几乎可以修改 Objecitve-C 层的一切类、方法以及属性。 真正绝对意义上的动态语言或者静态语言是不存在的。",
+   "published": 1469462400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2015-04-07",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/04/07/minor-gc-vs-major-gc-vs-full-gc/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Minor GC vs Major GC vs Full GC 在Plumbr进行GC暂停检测功能的工作时， 我不得不阅读大量与此相关的文章，书籍和报告。在研究过程中, 对于Minor, Major和Full GC时间我一再的困惑，这也就导致本博文的产生， 希望我能理清我的一些困惑。 本文期望读者熟悉JVM内建的垃圾回收的基本原理。JVM的内存堆对 Eden, Survivor 和 Tenured/Old区划分, 代假设和不同的GC算法不在本文的讨论之列。 在年轻代Young space(包括Eden区和Survivor区)中的垃圾回收称之为 Minor GC. 这个定义既清晰又无异议。 但仍有一些有趣的关于Minor GC事件的东西你需要了解：",
+   "published": 1428377233,
+   "also": []
+  },
+  {
+   "title": "Prolog 匹配 - 面向信仰编程",
+   "url": "https://draven.co/prolog-pi-pei-2/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "这篇 post 有两个主要的目的: ##Matching Prolog 中有三种不同的 term, 分别的 constants, variables 和 complex terms.",
+   "published": 1428336000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

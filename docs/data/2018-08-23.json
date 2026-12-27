@@ -1,0 +1,15 @@
+{
+ "date": "2018-08-23",
+ "items": [
+  {
+   "title": "Lua 的 pairs 和 ipairs 的区别",
+   "url": "https://www.kawabangga.com/posts/3063",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近在用 nginx_lua_module 模块写一个流量转发的东西，根据 Header, Body, Cookie 按照流量比例转发到另一个地方。看了前人写的代码，里面循环的时候有的用 pairs ，有的用 ipairs ，很不解。好在 Lua 官网就有电子版的《Programming in Lua》，学习非常方便。以下内容是我初学 Lua 的笔记和思考，如果不正确，欢迎指正。 一般的迭代器是在内部维护一个状态的（当前迭代的位置），但是 Lua 的迭代器是 Stateless（无状态的），这样的好处是可以重复多次迭代。不像 Python 的 Iterator 和 Iterable，如果多次迭代的话，需要从 Iterable 获得一个迭代器 Iterator。Lua 的迭代器需要循环的时候自己维护。 每一次迭代，for 都会调用迭代器函数，传入的参数有 2 个，一个是无状态的、要迭代的对象，一个就是控制参数（迭代的状态，1 2 3 …）。",
+   "published": 1534997419,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

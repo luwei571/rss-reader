@@ -1,0 +1,15 @@
+{
+ "date": "2017-04-17",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/04/17/dive-into-gRPC-interceptor/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "gRPC-Go 增加了拦截器(interceptor)的功能， 就像Java Servlet中的 filter一样，可以对RPC的请求和响应进行拦截处理，而且既可以在客户端进行拦截，也可以对服务器端进行拦截。 利用拦截器，可以对gRPC进行扩展，利用社区的力量将gRPC发展壮大，也可以让开发者更灵活地处理gRPC流程中的业务逻辑。下面列出了利用拦截器实现的一些功能框架： 也有其它一些文章介绍的利用拦截器的例子，如下面的两篇文章： Introduction to OAuth on gRPC、gRPC实践 拦截器 Interceptor",
+   "published": 1492404152,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

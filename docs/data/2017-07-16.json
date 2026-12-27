@@ -1,0 +1,15 @@
+{
+ "date": "2017-07-16",
+ "items": [
+  {
+   "title": "Kong 源码分析：插件 | CatCoding",
+   "url": "http://catcoding.me/p/kong-intro-3/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2017-07-16 在我自己使用 Kong 的过程中，最方便的还是在于 Kong 的强大的插件机制。Nginx 本身提供了提供模块开发机制，但是相对来说更底层一些，并且需要使用 C/C++ 来开发，对于很多开发人员来说 Nginx 仍为一个黑盒。OpenResty 集成了很多好用插件，并提供了通过 Lua 扩展 Nginx 的机制，所以 OpenResty 相对来说更灵活。而 Kong 在 OpenResty 基础上提供的插件机制更灵活，在于： ​ 复用：OpenResty 的复用在于函数级别，我们可以把一些通用的 Lua 函数引入各个项目。而 Kong 的插件复用可以通过 API 修改一下配置即可。是否启用某个插件，这只是数据配置问题，启用与否不会涉及到代码的改动。",
+   "published": 1500134400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2014-10-01",
+ "items": [
+  {
+   "title": "一道位运算的算法题",
+   "url": "https://www.raychase.net/2573",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近遇到这样一道算法题： Given an array of integers, every element appears three times except for one. Find that single one. 一组整数，除了一个只出现一次以外，其他每个整数都恰好出现三次，要寻找那个特殊的整数。 似曾相识 首先，它让我想起了另外一道类似的题目，如果把上面的“ 恰好三次”，改成“ 恰好两次”，寻找那个特殊的整数，又该怎么解？ 那样的话，我希望找到一个方法，让两个相同的数进行运算以后，能够泯灭掉，这样所有的数进行运算，剩下的值就是那个特殊的数。恰好有这样的方法，这个方法就是“ 异或”： public int singleNumber(int[] A) { int total = 0; for (int a : A) total ^= a; return total; } 通用算法 “ 恰好两次” 恰好有“ 异或” 来解，现在“ 恰好两次” 变成了“ 恰好三次”，推广一点说，如果是“ 恰好 N 次”，该怎么解？ 通用的算法中，用一个 HashMap 可以得到复杂度近似为 n 的解法，key 为数字本身，value 计数，到三次的时候 delete 掉这个 entry，循环完成以后整个 HashMap 中剩下的就是那个特殊的整数了。这个解法普普通通，没有叙述的必要。这个方法可…",
+   "published": 1412135518,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

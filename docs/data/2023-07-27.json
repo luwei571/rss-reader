@@ -1,0 +1,15 @@
+{
+ "date": "2023-07-27",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/07/27/go-design-patterns-singleton/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在面向对象编程语言中，单例模式(Singleton pattern)确保一个类只有一个实例，并提供对该实例的全局访问。 那么Go语言中，单例模式确认一个类型只有一个实例，并提供对改实例的全局访问，一般就是直接访问全局变量即可。 比如Go标准库中的os.Stdin、os.Stdout、os.Stderr分别代表标准输入、标准输出和标准错误输出。它们是*os.File类型的全局变量，可以在程序中直接使用:",
+   "published": 1690469568,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

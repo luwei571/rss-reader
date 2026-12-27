@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/12/25/patterns-in-ServeMux-HandleFunc/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.22中一个很大的变化是http.ServeMux中的模式匹配，先前这个功能是很多第三方的web框架或者router库实现的。 我们很有必要好好研究它，将来在实现HTTP API的时候可能优先使用它。 http.ServeMux是一个HTTP请求多路复用器,它将每个传入请求的URL与已注册的模式列表进行匹配，并调用与最接近URL匹配的模式对应的处理程序。",
+   "published": 1703515330,
+   "also": []
+  },
+  {
    "title": "高瓴23Q3持仓变化，美概按兵不动、中概大幅减持",
    "url": "https://zyzhang.com/%E9%AB%98%E7%93%B423q3%E6%8C%81%E4%BB%93%E5%8F%98%E5%8C%96%EF%BC%8C%E7%BE%8E%E6%A6%82%E6%8C%89%E5%85%B5%E4%B8%8D%E5%8A%A8%E3%80%81%E4%B8%AD%E6%A6%82%E5%A4%A7%E5%B9%85%E5%87%8F%E6%8C%81/",
    "source": "张智勇",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

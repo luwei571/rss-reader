@@ -1,0 +1,42 @@
+{
+ "date": "2021-01-30",
+ "items": [
+  {
+   "title": "Facebook 集群调度管理系统 · OSDI '20",
+   "url": "https://draven.co//papers-twine",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1611964800,
+   "also": []
+  },
+  {
+   "title": "数据中心的电力超售 · OSDI '20",
+   "url": "https://draven.co//papers-thunderbolt",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1611964800,
+   "also": []
+  },
+  {
+   "title": "数据中心的电力超售 · OSDI '20 - 面向信仰编程",
+   "url": "https://draven.co/papers-thunderbolt/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2020 年 OSDI 期刊中的论文 —— Thunderbolt: Throughput-Optimized, Quality-of-Service-Aware Power Capping at Scale1，该论文实现的 Thunderbolt 可以在数据中心实现电力资源的超售，电子资源的超售可以使同一个数据中心运行更多的服务器，从而提高数据中心的整体性能并减少日常的维护开销、降低成本。 超售系统的目的都是降低成本并提高利用率，但是也都面临着资源过度使用的潜在可能，这也就需要引入限制和保护系统在影响系统之前或者之时及时止损，正如航空公司会超售机票一样，一旦超售的航班全满，就会采用升舱、换飞机或者赔偿等方式解决问题，避免事态的进一步恶化。",
+   "published": 1611936000,
+   "also": []
+  },
+  {
+   "title": "Facebook 集群调度管理系统 · OSDI '20 - 面向信仰编程",
+   "url": "https://draven.co/papers-twine/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2020 年 OSDI 期刊中的论文 —— Twine: A Unified Cluster Management System for Shared Infrastructure1，该论文实现的 Twine 是 Facebook 过去十年生产环境中的集群管理系统。在该系统出现之前，Facebook 的集群由为业务定制的独立资源池组成，因为这些资源池中的机器可能有独立的版本或者配置，所以无法与其他业务共享。 Twine 的出现解决了不同资源池中机器配置不同的问题，提供了动态配置机器的功能，这样可以合并原本独立的资源池，提高资源整体的利用率，在业务申请资源时可以根据需要配置机器，例如：改变内核版本、启用 HugePages 以及 CPU Turbo 等特性。",
+   "published": 1611936000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

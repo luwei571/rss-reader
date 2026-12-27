@@ -2,6 +2,15 @@
  "date": "2017-01-07",
  "items": [
   {
+   "title": "Django中null和blank的区别",
+   "url": "https://www.kawabangga.com/posts/1810",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django的Model可以设置字段的null属性和blank属性。 null属性是针对数据库而言的，null=True将设置数据库的COLUMN为NULL（或者NOT NULL），而blank为True将不会影响数据库的结构，依然是必填。但是在Django里面，是可选的。即Form不会是required，Django自带的admin页面不要求必填了。 具体作用到数据库，是这样：",
+   "published": 1483759280,
+   "also": []
+  },
+  {
    "title": "创业笔记 24：初步考虑的 2017",
    "url": "https://wulujia.com/startupnotes/startup-note-024/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

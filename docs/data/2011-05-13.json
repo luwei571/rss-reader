@@ -1,0 +1,15 @@
+{
+ "date": "2011-05-13",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/hsl-to-rgb",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "之前关于网页点击热区图的文章中曾提到用 HSL 色彩来表示由冷到热的变化更为方便。不过，有时我们还是需要使用 RGB 或 RGBA 色彩表示方法，比如在做一些象素级的操作时，这时，就需要将色彩由 HSL 表示方法转为 RGB 表示方法。 HSL 到 RGB 的转换规则很简单。我们用 (h, s, l) 表示 HSL 色彩的值，(r, g, b) 表示对应的 RGB 色彩的值，则当 s 为 0 时，HSL 对应的 RGB 色彩就是 (l, l, l)。当 s 不为零时，转换过程如下： 一个 Python 实现如下：",
+   "published": 1305216000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

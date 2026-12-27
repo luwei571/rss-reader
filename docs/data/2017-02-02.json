@@ -1,0 +1,15 @@
+{
+ "date": "2017-02-02",
+ "items": [
+  {
+   "title": "Django的数据迁移(Data migration)",
+   "url": "https://www.kawabangga.com/posts/1862",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django支持ORM模型，我们不必写一条SQL语句，就可以方便使用面向对象管理数据库。数据库的管理可以分为结构迁移和数据迁移。 结构迁移是只是指表的结构改变。我们只需要修改Django的数据模型，然后用python manage.py makemigrations自动生成需要执行的数据迁移代码（一般保存在app/migrations文件夹下），然后用python manage.py migrate执行代码，就可以将变化应用到数据库。 另一种是数据迁移。之前我的做法是，写一个url映射到view，在view中写操作数据库的代码。执行完毕后删掉url。这样做有很多坏处：",
+   "published": 1486037127,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

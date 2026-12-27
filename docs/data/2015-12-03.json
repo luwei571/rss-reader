@@ -1,0 +1,15 @@
+{
+ "date": "2015-12-03",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/12/03/item-based-recommender-for-douban-movies/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前面的两篇文章分别使用Spark mllib ALS实现了Model-based协同过滤推荐系统和使用Mahout实现了User-based的协同过滤推荐系统。 我们再来回顾一下item-base CF算法的特点： 所以item-base挺适合做电影的推荐。当用户浏览某个电影的时候，我们可以推荐给他类似的电影，或者根据用户以前的观影记录，推荐他感兴趣的电影。 本文还是以mahout 非分布式计算的方式实现。因为电影的记录比较少(166条),计算量不是很大。 代码也非常的简单，我们还是以皮尔逊算法计算相似度：",
+   "published": 1449111603,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

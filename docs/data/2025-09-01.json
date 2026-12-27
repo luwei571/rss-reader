@@ -27,7 +27,70 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/09/01/uber-150-million-reads 大家好，我是Tony Bai。 在 Uber 这样体量的公司，其核心在线存储系统不仅要处理 PB 级的海量数据，还要以毫秒级的延迟响应每秒上亿次的请求。这一切是如何实现的？本文将深度整合 Uber 工程团队这几年公开发布的三篇文章，和大家一起穿越其核心存储架构的十年演进史：...",
    "published": 1756656000,
    "also": []
+  },
+  {
+   "title": "关于ZIP Quine与自产生程序的探索",
+   "url": "https://mabbs.github.io/2025/09/01/quine.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "描述自己的代码……是一种什么样的感觉？ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1756656000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/09/01/go-memory-allocation-mechanism/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这篇博文主要关注在 ARM 架构 Linux 系统上运行的 Go 1.24 编程语言。内容可能不涵盖其他操作系统或硬件架构的平台特定细节。 本文基于其他资料和我对 Go 的理解，可能并非完全准确。如有错误或建议，欢迎在最底部的评论区指正 😄。 内存分配是每个编程语言运行时的核心，Go 也不例外。内存的高效分配和管理直接影响 Go 应用程序的性能、可扩展性和响应能力。",
+   "published": 1756656000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/09/01/go-1-25-trace-flight-recorder/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.25 引入了一个令人兴奋的新特性：Trace Flight Recorder (飞行记录)。这个工具为 Go 开发者提供了一种更高效、更轻量级的生产环境调试和性能分析方法。本文将深入探讨 Trace Flight Recorder 的工作原理、配置方式、使用示例以及它在实际应用中的价值。 在深入了解 Trace Flight Recorder 之前，我们首先需要理解两个核心概念： Go 1.25 的 trace.FlightRecorderConfig 结构体是配置 Trace Flight Recorder 的关键。它包含两个主要字段：",
+   "published": 1756656000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/09/01/thank-you-teacher/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我的家乡是鲁西南的一个小县城下面的一个小村子，人口也就几百人，几乎都是一个姓氏。村子不大，但是向来崇文，因为我高祖父兄弟二人同中秀才，在附近县城小有名气，村子也被成为秀才村。从小长辈们常常说起他们的事情，引以为傲。村子虽不大，却有一个小学，只教一到三年级，整个学校也就两三个教师，教室是土房子，搭着木板当课桌，这是八十年代初，虽然条件简陋，但是当时的老师兼校长还是引入了很多现在看起来很先进的教学理念，有音乐课，教我们唱歌；有体育课，教我们打球；鼓励式教学，老师叫晁代芬，也是本村的知识分子。四年级我们就得到邻村的一个大一点的学校去上学了。再后来村里新建了红瓦房，房屋条件是村里最好的了。再后来农村撤校，学校就停办了。 初中在邻村上的，也是80年代农村常见的红瓦平方，有几排。初三的时候有个乡里的老师调来当校长，很有能力，对老师和学生管的非常严厉。当时的班主任兼数学老师是一位年纪很大的老师了，但是教学也是很厉害的，他教过我的父亲，我的姐姐和我。别的同学都说他很严厉，但是我没觉得，反而觉得他很好。哪一年难得这个农村中学有三个考上了县上最好的中学，包括我姐姐、我和另外一个同学。 高中是县里的一中，也是县里最好的中学了。那是那几年高考成绩一般，能有考上山东大学的就不错了。我入学那年，年级主任是乔老师，据说是从二中调过来的，后来我毕业后升为了校长。他是一个实干派，想做出成绩出来，对老师抓的特别近。记…",
+   "published": 1756656000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/09/01/go-experimental-json-api/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "JavaScript 对象表示法（JSON） 是一种简洁的数据交换格式。大约 15 年前，我们曾经介绍过 Go 语言对 JSON 的支持，当时引入了将 Go 类型序列化为 JSON 数据以及从 JSON 数据反序列化的功能。从那时起，JSON 已经成为互联网上最受欢迎的数据格式。Go 程序广泛地读写 JSON 数据，encoding/json 现在是 Go 语言第 5 大最常用的导入包。 随着时间推移，软件包会根据用户需求不断演进，encoding/json 也不例外。本文将介绍 Go 1.25 中全新的实验性包 encoding/json/v2 和 encoding/json/jsontext，它们带来了期待已久的改进和修复。 本文将论证为什么需要一个全新的主要 API 版本，并概述这些新包的特性，解释如何使用它们。这些实验性包默认情况下不可见，未来的 API 可能会发生变化。",
+   "published": 1756656000,
+   "also": []
+  },
+  {
+   "title": "AI 编程风向变了：资深开发者交付的 AI 代码量是新手的 2.5 倍 | Fastly",
+   "url": "https://baoyu.io/translations/senior-developers-ship-more-ai-code",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Fastly 在 2025 年 7 月对 791 名开发者进行了一项调查，结果发现在有多少 AI 生成的代码最终被应用到生产环境这件事上，不同经验水平的开发者之间存在着显著差异。大约三分之一的资深开发者（10 年以上经验）表示，他们交付的代码中超过一半是由 AI 生成的——这个比例几乎是初级开发者（0-2 年经验）的 2.5 倍，后者仅为 13%。",
+   "published": 1756656000,
+   "also": []
+  },
+  {
+   "title": "高效学习：构建知识的20条黄金法则",
+   "url": "https://baoyu.io/translations/twenty-rules-of-formulating-knowledge",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "这篇文章将帮助你克服在加速学习时遇到的最大障碍之一：**如何组织和构建知识**。",
+   "published": 1756656000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

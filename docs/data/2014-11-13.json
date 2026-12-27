@@ -1,0 +1,24 @@
+{
+ "date": "2014-11-13",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/11/13/java-aio-introduction/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java NIO (JSR 51)定义了Java new I/O API，提案2000年提出,2002年正式发布。 JDK 1.4起包含了相应的API实现。 JAVA NIO2 (JSR 203)定义了更多的 New I/O APIs， 提案2003提出，直到2011年才发布， 最终在JDK 7中才实现。 JSR 203除了提供更多的文件系统操作API(包括可插拔的自定义的文件系统)， 还提供了对socket和文件的异步 I/O操作。 同时实现了JSR-51提案中的socket channel全部功能,包括对绑定， option配置的支持以及多播multicast的实现。 当前很多的项目还停留在JAVA NIO的实现上， 对JAVA AIO(asynchronous I/O)着墨不多。 本文整理了一些关于JAVA AIO的介绍，以及netty对AIO的支持。 以下内容只针对socket的I/O操作， 不涉及对文件的处理。 首先介绍以下I/O模型。 Unix定义了五种I/O模型， 下图是五种I/O模型的比较。",
+   "published": 1415860295,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/11/13/rate-limiting/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近看到一些限流的文章，特地整理了一下相关的知识。 在早期的计算机领域，限流技术(time limiting)被用作控制网络接口收发通信数据的速率。 可以用来优化性能，减少延迟和提高带宽等。 现在在互联网领域，也借鉴了这个概念， 用来为服务控制请求的速率， 如果双十一的限流， 12306的抢票等。 即使在细粒度的软件架构中，也有类似的概念。 比如Java线程池可以用Bounded queues保存待执行的任务， 一旦超过queue的容量， 线程池可以根据配置的策略处理此请求。 令牌桶(Token Bucket)和漏桶(leaky bucket)是 最常用的两种限流的算法。 它的主要目的是控制数据注入到网络的速率，平滑网络上的突发流量。漏桶算法提供了一种机制，通过它，突发流量可以被整形以便为网络提供一个稳定的流量。 漏桶可以看作是一个带有常量服务时间的单服务器队列，如果漏桶（包缓存）溢出，那么数据包会被丢弃。 用说人话的讲：",
+   "published": 1415844680,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

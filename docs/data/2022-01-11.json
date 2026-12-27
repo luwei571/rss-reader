@@ -27,7 +27,16 @@
    "summary": "从链接：https://backlinko.com/patreon-users 可以看到 Patreon 的创作者和订阅者数据（最近更新时间是 2022-01-06）。 记录一些信息： 拥有 600w 个月活的付费用户（称为 patrons",
    "published": 1641861280,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/01/11/go-generic-supports-specialization-no/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "一些编程语言如C++、Rust都是支持泛型特例化的，Go泛型支持吗？ 所谓特例化(specialization)对泛型功能代码的扩展。比如对于泛型的函数，它的实现对于满足泛型参数的所有类型(type set)都是一样的，如果我们想对这些类型集(type set)中的一个，它的函数做特殊的实现，一些支持泛型特例化的语言是可以支持的，比如C++ template: 这里fun是一个函数模板,但是针对int类型，此函数有特殊的实现。",
+   "published": 1641860093,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

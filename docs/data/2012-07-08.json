@@ -1,0 +1,15 @@
+{
+ "date": "2012-07-08",
+ "items": [
+  {
+   "title": "普通程序员、文艺程序员和 2B 程序员",
+   "url": "https://www.raychase.net/567",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "本文纯属扯淡，欢迎对号入座。如果你不知道什么是普通青年、文艺青年和 2B 青年，请绕道。我说的是程序员的版本。 笔记本电脑 ： 普通程序员： 文艺程序员： 2B 程序员： 求 2 的 32 次方 ： 普通程序员： System.out.println(Math.pow(2, 32)); 文艺程序员： System.out.println(1L<<32); 2B 程序员： System.out.println(2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2*2); 交换两个数 ： 普通程序员： void swap(int &a,int &b) { int temp; temp=a; a=b; b=temp; } 文艺程序员： void swap(int &a,int &b) { a=a^b; b=a^b; a=a^b; } 2B 程序员： void swap(int a,int b) { int temp; temp=a; a=b; b=temp; } 类属性定义 ： 普通程序员： public static int TYPE = 1; 文艺程序员： /** * 此策略下消息类型为全局类型，用以通知所有符合 B05 协议要求的处理者 * …… …… */ public static int TYPE = MsgT…",
+   "published": 1341761652,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

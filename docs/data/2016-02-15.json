@@ -2,6 +2,15 @@
  "date": "2016-02-15",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/02/15/Scala-Async/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在我以前的文章中，我介绍了Scala Future and Promise。Future代表一个异步计算，你可以设置你的回调函数或者利用Await.result等待获取异步计算的结果,你还可以组合多个future为一个新的future。Promise让你可以控制是否完成计算还是抛出异常，它的future方法返回一个Future对象，complete、success和failure允许你完成计算。如果想要同步操作，可以使用Await.result等待Future完成或者超时，对于没有实现Awaitable的代码块，可以使用blocking方法实现同步执行。 以上是对上一篇文章的总结。Scala官方还提供了一个Async库，用来简化Scala异步操作，尽管这个库还没有正式加入到Scala的标准库中。它是通过Scala macro特性实现的。 async用来标记一块异步执行的代码，通常这块代码中包含包含一个或者多个await调用。如果没有await调用，我们用future方法就可以了。 这样,对于复杂的异步代码，你不必使用map、flatMap或者回调来实现复杂的多层的调用嵌套。",
+   "published": 1455523658,
+   "also": []
+  },
+  {
    "title": "理解Docker跨多主机容器网络",
    "url": "https://tonybai.com/2016/02/15/understanding-docker-multi-host-networking/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2020-05-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2020/05/10/generate-rpcx-code-from-protobuf-files/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "rpcx是一个流行的Go语言实现的服务治理的框架，只要你简单会写Go的函数，你就能实现带服务治理的RPC服务，超级简单，比如下面的加法服务： 但是，很多情况下，尤其在大型互联网公司中，常用Protobuf的proto文件定义数据类型(Message)和(Service)，这样做有一个好处，就是方便部门和部门、服务提供者和服务使用者之间沟通，通过 IDL 文件的方式更能精准的描述服务和数据类型。 比如下面的helloworld.proto，定义一个打招呼的服务(Greeter), 这个服务使用HelloRequest和HelloResponse做请求参数和返回结果:",
+   "published": 1589090276,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

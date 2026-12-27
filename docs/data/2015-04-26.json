@@ -1,0 +1,24 @@
+{
+ "date": "2015-04-26",
+ "items": [
+  {
+   "title": "惰性求值和流 | CatCoding",
+   "url": "http://catcoding.me/p/lazy-eval-and-stream/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2015-04-26 惰性在函数式编程语言中很常见，他的通俗解释就是一个变量或者表达式，不到必要的时候不会被 eval。比如函数在传递参数的时候，参数的值可以不确定。 这种方式叫做 call-by-name，首先很明显这可能会造成一部分 performance 差异，如果一个表达式没有用到，那么计算出其结果是毫无意义的。而惰性求值是 memoized 的 call-by-name，叫做 call-by-need。 从技术实现上来说，一个表达式在计算其结果之前其状态是 Deferred 或者 Delayed 的，在计算之后将其结果存储下来并修改状态为 Value，之后再取就没有必要重新去计算。用一些 OCaml 代码来说明：",
+   "published": 1429977600,
+   "also": []
+  },
+  {
+   "title": "关于一些 iOS 面试问题的解答 - 面向信仰编程",
+   "url": "https://draven.co/guan-yu-xie-ios-wen-ti-de-jie-da/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "这篇 post 主要是对知乎上 iOS程序员的问题列表 的回答, 也算是对自己已有的知识进行整理. 如果你对本篇 post 中的回答有所疑问, 可以在下面留言. 如果有问题, 我一定会修改的 :-) ARC 是 Automatic Reference Counting 的缩写, 即自动引用计数. 这是苹果在 iOS5 中引入的内存管理机制. Objective-C 和 Swift 使用 ARC 追踪和管理应用的内存使用. 这一机制使得开发者无需键入 retain 和 release, 这不仅能够降低程序崩溃和内存泄露的风险, 而且可以减少开发者的工作量, 能够大幅度提升程序的流畅性和可预测性. 但是 ARC 不适用于 Core Foundation 框架中, 仍然需要手动管理内存.",
+   "published": 1429977600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2013-01-09",
+ "items": [
+  {
+   "title": "用 JavaScript 截图",
+   "url": "https://www.raychase.net/1152",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "使用 JavaScript 截图，这里我要推荐两款开源组件：一个是 Canvas2Image ，它可以将 Canvas 绘图编程 PNG/JPEG/BMP 的图像；但是光有它还不够，我们需要给任意 DOM（至少是绝大部分）截图，这就需要 html2canvas ，它可以将 DOM 对象转换成一个 canvas 对象。两者的功能结合起来，就可以把页面上的 DOM 截图成 PNG 或者 JPEG 图像了，很酷。 Canvas2Image 它的原理是利用了 HTML5 的 canvas 对象提供了 toDataURL() 的 API： var strDataURI = oCanvas.toDataURL(); // returns \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACt...\" 这样的结果是 base64 编码的（事实上，image 也可以通过这种方式以字符串的形式写死到页面上），所以我们还需要一个 base64 编解码的 lib。 但是目前的缺陷也有不少，比如目前 Opera 和 Safari 只支持 PNG，FireFox 的支持性则好得多。 生成图片有两种方式写入页面，一种是生成一个图片对象写入页面 DOM 树中，这也是支持性比较好的方式： // returns an <img> element…",
+   "published": 1357715516,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

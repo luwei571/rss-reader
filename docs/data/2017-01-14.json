@@ -1,0 +1,15 @@
+{
+ "date": "2017-01-14",
+ "items": [
+  {
+   "title": "对PyObject的一点理解",
+   "url": "https://www.kawabangga.com/posts/1825",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "很久之前看过一篇有关Python的list的博客，里面提到，Python中list的数据结构是这样的： 我很不理解的是，list完全可以存储×ob_item就可以了啊，为什么要存放××ob_item呢？ 只要list的每一个元素存放的是指向PyObject的指针，就已经可以实现增删改查了，维护一些指向PyObject的指针就可以了，而且指针只有一层，还比“指向指针的指针”更快一些。百思不得其解，去stackoverflow上面提问，有个人回答，这样的话，如果要修改list的值，只要将指针指向另一个“指向PyObject的指针”就可以了。但是我觉得，即使是存一层指针，repoint也不是很麻烦。",
+   "published": 1484359715,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

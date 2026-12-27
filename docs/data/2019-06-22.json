@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "分析运行中的 Python 进程",
+   "url": "https://www.raychase.net/5358",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "在 Java 中打印当前线程的方法栈，可以用 kill -3 命令向 JVM 发送一个 OS 信号，JVM 捕捉以后会自动 dump 出来；当然，也可以直接使用 jstack 工具完成，这些方法好几年前我在 这篇性能分析的文章 中介绍过。这样的需求可以说很常见，比如定位死锁，定位一个不工作的线程到底卡在哪里，或者定位为什么 CPU 居高不下等等问题。 现在工作中我用的是 Python，需要线上问题定位的缘故，也有了类似的需求——想要知道当前的 Python 进程 “在干什么”。但是没有了 JVM 的加持，原有的命令或者工具都不再适用。传统的 gdb 的 debug 大法在线上也不好操作。于是我寻找了一些别的方法，来帮助定位问题，我把它们记录在这里。 signal 在代码中，我们可以使用 signal 为进程预先注册一个信号接收器，在进程接收到特定信号的时候，可以打印方法栈： import traceback, signal class Debugger(): def __init__(self, logger): self._logger = logger def log_stack_trace(self, sig, frame): d={'_frame':frame} d.update(frame.f_globals) d.update(frame.f_locals) messa…",
+   "published": 1561145250,
+   "also": []
+  },
+  {
    "title": "创业笔记 265：私域流量",
    "url": "https://wulujia.com/startupnotes/startup-note-265/",
    "source": "Luca's Blog",
@@ -18,7 +27,16 @@
    "summary": "最近一直听到「私域流量」这个词，顾名思义，大概了解它的意思，但没有仔细想过。趁周末，翻看了一些文章，记录一些想法：",
    "published": 1561134152,
    "also": []
+  },
+  {
+   "title": "如何自己写一个博客计数器",
+   "url": "https://mabbs.github.io/2019/06/22/counter.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "都怪LeanCloud，我得自己写计数器了！ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1561132800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

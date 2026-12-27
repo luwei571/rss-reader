@@ -1,0 +1,15 @@
+{
+ "date": "2017-10-18",
+ "items": [
+  {
+   "title": "介绍Python2和Python3的兼容库six",
+   "url": "https://www.kawabangga.com/posts/2360",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Python2和Python3有很大的不同，six这个库为此提供了一个兼容的方案。使用six写的代码可以不用修改就运行在Python2或Python3上。注意这个six并不是让Python2写的代码兼容Python3，如果你需要迁移工具，那么你要找的是2to3。如果你的代码需要同时需要运行在Python2和Python3上，那么你就需要six！ 原理其实很简单，six对Python2和Python3的名字等做了统一，比如Python2的字符串叫str，Python3叫unicode，那么就可以使用six.text_type。如果运行在Python2上，six.text_type就是unicode，如果运行在Python3上，six.text_type就是str。 six库只有一个文件：six.py。这样做可以方便地拷贝到你的项目中。也可以使用pip安装。",
+   "published": 1508315641,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

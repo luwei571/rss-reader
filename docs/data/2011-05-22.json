@@ -1,0 +1,15 @@
+{
+ "date": "2011-05-22",
+ "items": [
+  {
+   "title": "读 memcached | CatCoding",
+   "url": "http://catcoding.me/p/memcached/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2011-05-22 最近在看 memcached 的源代码，边看边随手记录了一下。 assoc.c: 记录一个 item 是否存在于缓存中，这里使用了 power 2 扩展，primary_hashtable，和 old_hashtable 分别存新申请的 hashtable 和旧的 hashtable。这里起了个线程来做拷贝的工作，当需要扩展 hashtable 的时候就触发 assoc_expand 函数，但是这个函数做的工作是备份 primary_hashtable，即 old_hashtable=primary_hashtable；然后申请新的空间，标识 expanding 为 true，如果申请空间失败则交换回来。通过条件信号量，assoc_maintenance_thread 把 old_hashtable 的数据逐步拷贝到新的 hashtable 中，当拷贝完了后释放 old_hashtable 的空间。耗时的操作用另外一个线程逐步来处理，不过查询和插入都要注意是否是在扩展状态，判断是去 old 还是 primary 里面去操作。",
+   "published": 1305993600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2020-05-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2020/05/18/configuring-sql-DB-for-better-performance-2020/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文在2020年4月9号做了更新，所以重新翻译了原文。 网上有很多教程介绍sql.DB, 以及如何使用它来执行SQL数据库查询和语句, 但是大部分都没有介绍SetMaxOpenConns（）、SetMaxIdleConns（）和SetConnmaxLifetime（）方法。事实上你可以使用这些方法来配置sql.DB的行为并改善其性能。 在这篇文章中，我想准确地解释这些设置的作用，并演示它们可能产生的（正面和负面）影响。",
+   "published": 1589811880,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

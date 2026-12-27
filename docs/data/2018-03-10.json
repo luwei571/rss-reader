@@ -1,0 +1,15 @@
+{
+ "date": "2018-03-10",
+ "items": [
+  {
+   "title": "SQL Injection attack | CatCoding",
+   "url": "http://catcoding.me/p/sql-injection-attack/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2018-03-10 SQL 注入一直是 Web 应用的一大安全隐患，注入的基本原理是通过修改输入的参数来操作后台执行的 SQL，注入可能会导致数据库被恶意修改、数据被恶意读取等严重行为。所以如果一个参数有漏洞，通过小心的构造注入点即可利用，这里的渗透攻防 Web 篇-SQL 注入攻击初级有一些编写注入点的教程。 最初的时候我在一个用 C 写后台的项目里待过，现在回想起来我们当时根本没注意 SQL 注入，C 拼接处 SQL 的字符串很常见。不过现在大多数 Web 框架都已经有 ORM 了，ORM 可以在很大程度上避免注入的产生，因为程序员通常来说不用写纯的 SQL 了，在最佳实践的前提下 ORM 会生成安全的 SQL。当然什么工具最终还是依赖程序员，比如下面的 Ruby 代码即会有问题：",
+   "published": 1520611200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

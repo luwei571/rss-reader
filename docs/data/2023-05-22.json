@@ -1,0 +1,24 @@
+{
+ "date": "2023-05-22",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/05/22/how-to-block-the-go-app-exit/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "给大家分享一个阻止Go程序退出的方法集合，其中还是有一些脑洞大开的方法。你有什么别的方法可以阻止Go程序退出么,欢迎在留言区留言。 像下面这样的程序，程序一运行就是退出了，原因在于主goroutine执行完了，子goroutine虽然存在，但是没能阻止主goroutine的执行: 我整理了11个方法，看看你是否想得到。",
+   "published": 1684765110,
+   "also": []
+  },
+  {
+   "title": "使用树莓派安装Windows的尝试",
+   "url": "https://mabbs.github.io/2023/05/22/rpi-win.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "树莓派能不能作为迷你主机使用呢？ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1684684800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

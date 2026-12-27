@@ -9,7 +9,16 @@
    "summary": "在《使用Ceph RBD为Kubernetes集群提供存储卷》一文中，我们提到：借助Kubernetes和Ceph的集成，Kubernetes可以使用Ceph RBD为集群内的Pod提供Persistent Volume。但这一过程中，RBD所使用的image的创建、删除还需要手动管理，于是我们又基于go-ceph实现了对RBD image的程序化管理，我们的最终目标是要这种对RBD image的...",
    "published": 1479657600,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/wonderpen-the-app-for-writer",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "作为一名爱好写作的程序员，我一直在寻找一款适合写作尤其是长篇写作的软件，不过遗憾的是一直没有找到特别满意的。于是，忍不住发扬程序员重复造轮子的精神，自己写了一个：妙笔（WonderPen）✨✨✨。 妙笔是一款写作软件，虽然也可用于记笔记，但它的主要设计目标是帮助作者写作，比如采用了树状目录组织文档，支持切换到全屏免干扰写作模式，可以快速导出指定目录及其所有子节点等。当然，它才刚刚面世，还远远称不上完美，不过我可以保证的是我会持续打磨、改进它，让它成为一款让写作爱好者称心的软件。 顺便一题，我曾经是 Scrivener 的重度用户，目前我已经将写作工作完全转移到了妙笔上了。",
+   "published": 1479657600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

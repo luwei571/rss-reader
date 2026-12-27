@@ -1,0 +1,15 @@
+{
+ "date": "2015-12-07",
+ "items": [
+  {
+   "title": "常用命令归纳：Linux/Oracle/JVM/Git",
+   "url": "https://www.raychase.net/3524",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "经常用到一些命令，还总是忘掉的，就简单列在这里。总是现查也挺麻烦的。 Linux： top mem consumer: sudo ps -aux | sort -k4nr | head -5 or top, then press M connection number: netstat -an | grep ESTABLISHED | wc –l process number: ps -ef | wc -l threads of a process: ps uH p <pid> | wc -l .tar: tar -xvf archive.tar and tar -cvf archive.tar file1 .tar.gz: tar -cvfz archive.tar.gz dir1 and tar -xvfz archive.tar.gz .zip: zip -r archive.zip ./folder and unzip archive.zip -d ./ empty a file: sudo cat /dev/null capture all the output and run in the background： bb > /tmp/a.txt 2>&1 & list the latest changed files: ls -lht | head（log 文件一大堆的…",
+   "published": 1449469434,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2017-08-04",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/08/04/talk-about-getting-goroutine-id-again/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "去年年初的时候曾经写过一篇关于如何获取goroutine id的方法： 如何得到goroutine 的 id?, 当时调研了一些一些获取goid的方法。基本的方法有三种： 每个方式都有些问题， #1比较慢， #2因为是hack的方式(Go team并不想暴露go id的信息), 针对不同的Go版本中需要特殊的hack手段， #3需要定制Go运行时，不通用。当时的petermattis/goid提供了 #2 的方法， 但是只能在 go 1.3中才起作用，所以只能选择#1的方式获取go id。 最近一年来， petermattis更新了他的代码，逐步增加了对 Go 1.4、1.5、1.6、1.7、1.8、1.9的支持，同时也提供了#1的方法，在#2方法不起作用的时候作为备选，所以我们可以在当前的所有的版本中可以使用stable的获取go id的方法了。",
+   "published": 1501817885,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

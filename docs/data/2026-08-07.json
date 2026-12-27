@@ -2,6 +2,15 @@
  "date": "2026-08-07",
  "items": [
   {
+   "title": "Run:ai 学习记录",
+   "url": "https://www.raychase.net/8295",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "工作上的原因，最近学习了一下 Run:ai，也考察了一下它的替代技术。在这里记录一下。 Run:ai 功能特性 Nvidia 当年收购 Run:ai，还是很有前瞻性的。并且它并没有阻拦开源版本的继续演进，只不过，商业分支提供了更强大的能力。 Run:ai 是一个企业级的 AI 基础设施编排和管理平台，核心能力就是最大化 GPU 的资源利用和调度能力，在它的 主页 上，列出了四大特性： AI-Native Workload Orchestration Dynamic GPU Allocation Policy-Driven Governance Open Architecture 抛开那些商业宣传和拥抱开源等等方面，我们只讨论技术层面，我觉得拥有核心竞争力的 feature 主要是： Dynamic Quotas and Pooling，因为原生 Kubernetes 的资源分配是静态的，有一个简单的排队机制。但是 Run:ai 的 scheduling 支持一个复杂得多的规则系统，比如可以保证每一个 team 或者 project 的基础配合，但是也可以超额借用，而对于资源竞争的情况，还允许定义 preemption 的方式，把低优先级的任务踢掉。 Factional GPU and Hard Isolation，单个 GPU 可以被切分成多个虚拟的 GPU，这个非常实用；而底层硬…",
+   "published": 1786054211,
+   "also": []
+  },
+  {
    "title": "Go 密码学前掌门人亲自提案：crypto/passkey 要把“免密登录”这件事一次性做对",
    "url": "https://tonybai.com/2026/08/07/go-crypto-passkey-proposal-explained/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

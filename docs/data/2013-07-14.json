@@ -1,0 +1,24 @@
+{
+ "date": "2013-07-14",
+ "items": [
+  {
+   "title": "Chrome 插件开发",
+   "url": "https://www.raychase.net/1509",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "经常要访问一些工具网站，根据页面上特定的取值。这些行为其实完全可以被视作重复劳动，有机会被脚本或者插件的自动行为取代。iMacro 或者 Greasemonkey 都是做这件事的好工具，今天下午有时间，要不干脆写一个 Chrome 插件吧。 没有必要去 Google 什么教程， 官方的文档 已经非常详细，足够指导整个过程了。文档的质量非常好，又有很多例子，是很不错的示例。本质上，用到的技术还是 HTML、JavaScript 和 CSS。我不在这里说太多，推荐大家去浏览一下，即便不做插件开发这件事情，过一下文档也是有收获的。如果你想尽快上手，解决重复劳动的问题而已，对这种好似路边花花草草的小东西没有钻研的兴趣，那么不妨和我一样去接触它来解决问题： 下载上面的一个最简单的例子下来阅读； 过一下 API 目录列表，看看自己要解决的问题，估计哪几个 API 会用到； 打开这几个 API 的页面然后还是找里面的例子，照着写写甚至改改例子完成手里的功能。 这也是很多国外的书籍、文档和国内的最大的区别，国内的文章注重系统教学，但是我们阅读的很多国外的资料，特别是开源项目的文档很多都是从一个简单的例子开始的。对急性子来说，早点看到例子的反馈无疑会有成就感得多。 首先需要先写一个 manifest.json 文件，这个文件记录了这个插件的元信息，例如： { \"manifest_version\":…",
+   "published": 1373811908,
+   "also": []
+  },
+  {
+   "title": "Learning Ruby with Ruby Warrior | CatCoding",
+   "url": "http://catcoding.me/p/ruby-warrior/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2013-07-14 Ruby 上总有好玩的东西，偶然看到这个RubyWarrior，玩了一把感觉还有些意思。这个有些像我原来介绍的RubyRobot, 不过更像之前的Wumpus，看来我对这种游戏有些兴趣。 Ruby 新手边玩边熟悉了语言。需要代码的可以 clone 下来看看，如果只是玩可以 gem 装上，然后运行 rubywarrior 就开始练级了。",
+   "published": 1373731200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

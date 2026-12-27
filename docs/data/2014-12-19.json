@@ -1,0 +1,15 @@
+{
+ "date": "2014-12-19",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/19/an-introduction-to-lock-free-programming/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这篇文章收集整理了lock free的编程概念。 如果在一个共享的数据结构上的操作都不需要互斥，那么它是无锁的。如果一个进程在操作中间被中断，其它进程不受影响。 lock free(翻译成 无锁或者锁无关)的优势 但是无锁编程不是万能药，因为无锁算法实现起来更复杂，它也有潜在问题，比如竞争（contention），这会极大地影响性能。从这一点出发，Herb引出了他的第一条强烈建议：",
+   "published": 1418951383,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

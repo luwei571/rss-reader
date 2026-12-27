@@ -1,0 +1,24 @@
+{
+ "date": "2006-08-07",
+ "items": [
+  {
+   "title": "Properties vs. Public Variables",
+   "url": "https://blog.codinghorror.com/properties-vs-public-variables/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I occasionally see code with properties like this: private int name; public int Name { get { return name; } set { name = value; } } As I see it, there are three things to consider here. When is a property not a property? When it’s a glorified public variable. Why waste everyone’s time",
+   "published": 1154952000,
+   "also": []
+  },
+  {
+   "title": "Three Management Methods (Introduction)",
+   "url": "https://www.joelonsoftware.com/2006/08/07/three-management-methods-introduction/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "If you want to lead a team, a company, an army, or a country, the primary problem you face is getting everyone moving in the same direction,… Read more “Three Management Methods (Introduction)”",
+   "published": 1154909340,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

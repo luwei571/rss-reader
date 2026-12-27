@@ -1,0 +1,24 @@
+{
+ "date": "2016-09-29",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/09/29/more-about-dns/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前面我转的阮一峰写的DNS 原理入门很好的介绍了DNS相关知识。 本文补充了这篇文章还没有介绍的地方，或者是介绍的不是很详细的地方，算是对DNS的一篇查缺补漏。 ISC网站列出了所有和DNS相关的RFC规范：DNS RFC。",
+   "published": 1475128282,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/09/29/dns-quickstart/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "转自 阮一峰 的 DNS 原理入门。 DNS 是互联网核心协议之一。不管是上网浏览，还是编程开发，都需要了解一点它的知识。 本文详细介绍DNS的原理，以及如何运用工具软件观察它的运作。我的目标是，读完此文后，你就能完全理解DNS。 DNS （Domain Name System 的缩写）的作用非常简单，就是根据域名查出IP地址。你可以把它想象成一本巨大的电话本。 举例来说，如果你要访问域名math.stackexchange.com，首先要通过DNS查出它的IP地址是151.101.129.69。 如果你不清楚为什么一定要查出IP地址，才能进行网络通信，建议先阅读我写的《互联网协议入门》。",
+   "published": 1475116701,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

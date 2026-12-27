@@ -1,0 +1,24 @@
+{
+ "date": "2014-06-30",
+ "items": [
+  {
+   "title": "那些年，我用过的那些 App",
+   "url": "https://macshuo.com/?p=1162",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "问题： 你是谁? 你的工作是？ 你所使用的设备是？ 你最喜欢使用的 App 有哪 … Continue reading →",
+   "published": 1404134965,
+   "also": []
+  },
+  {
+   "title": "运行时动态增加枚举类型",
+   "url": "https://www.raychase.net/2454",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近在使用一个内部框架的时候，希望能够在运行时指定枚举类型，却发现这是一件挺麻烦的事情（不找别的替代方式，就是要动态增加 enum 的类型），方法也不正统，不过作为有趣的尝试，研究研究也无妨，下面的内容主要来自于 《Java – create enum instances dynamically》 这样一篇文章。在一切开始前，如果你想问，为什么非要增加/改变 enum 类型？其实这是一个非常好的问题，多数情况下这是应对被避免的，但是这不在今天我的讨论范围内。 一、方法 void addEnum(Class<T> enumType, String enumName)，用于增加一个枚举类型： /** * Add an enum instance to the enum class given as argument * * @param the type of the enum (implicit) * @param enumType the class of the enum to be modified * @param enumName the name of the new enum instance to be added to the class. */ @SuppressWarnings(\"unchecked\") public static <T extends Enum…",
+   "published": 1404068315,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

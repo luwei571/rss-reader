@@ -2,6 +2,15 @@
  "date": "2026-08-23",
  "items": [
   {
+   "title": "从零实现 GeekAgent —— Day4 文件工具与注册表",
+   "url": "https://geektutu.com/post/geekagent-day4.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天从零实现Agent教程，用 TypeScript 动手写一个最简单的 Agent/Harness。Day 4 把读写都从 shell 里拆出来：读走免确认的专用工具（ls/read/glob），写走展示 diff 再落盘的专用通道（write/patch），并把攒下的工具统一进一个注册表，让模型第一次走通「读→改→验证」的闭环。",
+   "published": 1787491800,
+   "also": []
+  },
+  {
    "title": "我和 ChatGPT 聊了七十公里",
    "url": "https://www.tortorse.com/archives/chatgpt-seventy-kilometers/",
    "source": "愆伏",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

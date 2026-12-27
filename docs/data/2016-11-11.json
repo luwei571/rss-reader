@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-11",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/11/11/microservices-anti-patterns-and-pitfalls/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Microservices AntiPatterns and Pitfalls 读书笔记 前几天我写了篇读书笔记: 《产品级微服务的八大原则》，介绍了Uber的SRE工程师 Susan J. Fowler 的免费书: Microservices in Production,文中提出了一个微服务成功与否的唯一标准就是可用性，非常有实践意义。但是这本书偏向于从 SRE （site reliability engineer）的视角看待微服务，对于开发工程师 (SWE, software engineer)来说，更关注的是如何正确地从单体程序重构到微服务架构，或者从头设计微服务架构， 这篇读书笔记主要就是介绍这方面的实践和经验。 Oreilly 的 的这本免费小书 Microservices AntiPatterns and Pitfalls由经验丰富的 Mark Richards 编写。书中将反模式(AntiPattern)定义为\"起初看起来很美好，做到最后麻烦不断的实践模式\"，而将陷阱(Pitfall)定义为“起初看起来就不是一个好的设计”，书中列举了微服务开发中几种常见的反模式和陷阱，这些经验非常的接地气.他还提供了视频教程。",
+   "published": 1478845730,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

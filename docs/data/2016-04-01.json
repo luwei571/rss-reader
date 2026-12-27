@@ -1,0 +1,33 @@
+{
+ "date": "2016-04-01",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/01/Is-iris-the-fastest-golang-router-library/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "依照我的前一篇文章（超全的Go Http路由框架性能比较）对各种Go http路由框架的比较， Iris明显胜出，它的性能远远超过其它Golang http路由框架。 但是，在真实的环境中，Iris真的就是最快的Golang http路由框架吗？ 2016-04-05 更新： 我已经提交了一个Bug, 作者Makis已经做了一个临时的解决方案，性能已经恢复，所以准备使用Iris的读者不必担心。 根据我的测试，最新的Iris的测试如下：",
+   "published": 1459497423,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/01/how-to-get-goroutine-id/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "使用Java的时候很容易得到线程的名字， 比如\"Thread.currentThread().getName\"，这样就可以进行一些监控操作或者设置线程相关的一些数据。当转向Golang开发的时候，却发现Go语言并没有提供获取当前goroutine id的操作。这是Golang的开发者故意为之，避免开发者滥用goroutine id实现goroutine local storage (类似java的\"thread-local\" storage)， 因为goroutine local storage很难进行垃圾回收。因此尽管以前暴露出了相应的方法，现在已经把它隐藏了。 Please don't use goroutine local storage. It's highly discouraged. In fact, IIRC, we used to expose Goid, but it is hidden since we don't want people to do this. Potential problems include:",
+   "published": 1459477589,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/config-and-logic-in-code",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "需求是这样的： 写一个函数，根据结婚的次数给出婚假的天数。如果未婚，婚假天数当然是 0 天，如果是初婚，婚假天数为 15 天，如果是再婚或第 N 次结婚（N >= 2），则婚假天数为 3 天。 文件：main.js",
+   "published": 1459440000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

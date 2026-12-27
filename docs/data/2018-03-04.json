@@ -1,0 +1,15 @@
+{
+ "date": "2018-03-04",
+ "items": [
+  {
+   "title": "Kong 集群 Left Cluster Node 问题 | CatCoding",
+   "url": "http://catcoding.me/p/kong-cluster-left-node/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2018-03-04 Kong 在实践中会有一些疑惑的地方，这里记录一下。注意这里记录的 Kong 集群部署的问题是 0.10.3 版本的，最新 Kong 版本已经不是通过 serf 来管理不同节点之间的配置同步问题。 在 Kong 多节点部署的时候，有时候某个节点停掉后，我们在后台可以看到 left 的信息，而且这个 left 信息会保留一段不短的时间。类似于如下：",
+   "published": 1520092800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

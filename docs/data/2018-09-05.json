@@ -1,0 +1,24 @@
+{
+ "date": "2018-09-05",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/09/05/consensus-mechanisms-in-blockchain/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "先占个坑， 慢慢整理。 本文是正在整理，当你看不到这句话的时候，意味着整理完成了。 最近101blockchains 列举了常用的区块链的公式算法，并且详细介绍了这些算法的思想、好处和坏处，当然其它文章中还介绍了一些公式算法。正如文章中所说，没有一个共识算法是完美的，采用哪种算法是一个tradeoff的过程。",
+   "published": 1536113876,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/09/05/set-proxy-for-iterm/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "如果你用SS FQ的话， Shadow-Socks设置的系统代理是socks5代理，在iTerm中访问一些https还是不能用， 比如用go get下载一些依赖的库。一个办法就是使用Privoxy将socks5代理转换成http代理。 MacOS安装Privoxy比较简单。 你可以使用brew services start privoxy启动privoxy服务，或者手工临时启动privoxy /usr/local/etc/privoxy/config也可以。",
+   "published": 1536109886,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

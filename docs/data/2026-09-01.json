@@ -2,6 +2,24 @@
  "date": "2026-09-01",
  "items": [
   {
+   "title": "从零实现 GeekAgent —— Day14 轻 RAG 知识库",
+   "url": "https://geektutu.com/post/geekagent-day14.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天从零实现Agent教程，用 TypeScript 动手写一个最简单的 Agent/Harness。Day 14 复用 Day 13 的切块和 BM25 搜索，实现一个能采集网页与文件、按问题返回相关段落的轻量知识库。",
+   "published": 1788274800,
+   "also": []
+  },
+  {
+   "title": "从零实现 GeekAgent —— Day13 主动记忆",
+   "url": "https://geektutu.com/post/geekagent-day13.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天从零实现Agent教程，用 TypeScript 动手写一个最简单的 Agent/Harness。Day 13 把长期记忆切成小块，用 BM25 找出相关内容，并在每轮对话前自动放进上下文。",
+   "published": 1788267600,
+   "also": []
+  },
+  {
    "title": "AI First",
    "url": "https://wulujia.com/startupnotes/startup-note-958/",
    "source": "Luca's Blog",
@@ -36,7 +54,16 @@
    "summary": "Hugging Face 旗下 Pollen Robotics 开源的机器人 Microduck 近期爆火，官网预订已经排到数月之后。这只 25 厘米高的机器鸭子，控制系统完全用 Rust 手写、不依赖任何框架，七个守护进程通过 Unix Socket 上的 JSON-RPC 协作，具备热更新、自动回滚等工业级可靠性设计；而它的走路、起身、踢球等行为，则是在 MuJoCo 仿真环境中用 PPO 强化学习训练、再通过 sim2real 迁移到真实硬件的。本文从架构、通信协议、更新机制到强化学习训练流程，完整拆解这只“开源鸭子”的技术内幕。",
    "published": 1788213600,
    "also": []
+  },
+  {
+   "title": "Vibe Coding 新体验（2）",
+   "url": "https://mabbs.github.io/2026/09/01/vibe-coding2.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "AI is Everything!",
+   "published": 1788192000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

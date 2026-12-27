@@ -1,0 +1,15 @@
+{
+ "date": "2012-12-28",
+ "items": [
+  {
+   "title": "JQuery 表格插件介绍：Flexigrid 和 DataTables",
+   "url": "https://www.raychase.net/1128",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "JQuery 的表格插件有很多。 Flexigrid 和 DataTables 是我最近使用的，并且功能比较强大，在这里介绍一下。如果你在寻找前端绘制表格的插件，可以考虑它们。 Flexigrid 官方 Flexigrid 的特性展示： 列宽度可拖拽调整 高度和宽度可拖拽调整 列头可排序 主题支持 支持 XML/JSON 格式的 Ajax 数据源 支持分页 可以显示/隐藏列 表格搜索功能 JavaScript API 支持 要得到这样功能丰富、美观的表格： 只需要这样的代码： $(\"#flex1\").flexigrid({ url: 'post2.php', dataType: 'json', colModel : [ {display: 'ISO', name : 'iso', width : 40, sortable : true, align: 'center'}, {display: 'Name', name : 'name', width : 180, sortable : true, align: 'left'}, {display: 'Printable Name', name : 'printable_name', width : 120, sortable : true, align: 'left'}, {display: 'ISO3', name : 'iso3…",
+   "published": 1356636671,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

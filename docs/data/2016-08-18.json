@@ -1,0 +1,15 @@
+{
+ "date": "2016-08-18",
+ "items": [
+  {
+   "title": "Apache2 AH00558 警告解决办法",
+   "url": "https://www.kawabangga.com/posts/1665",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Apache2 在Ubuntu下有下面的警告： 如果是在服务器端，那么127.0.0.1就是你的服务器内网IP。 查了一下资料，在/etc/apache2/httpd.conf文件中添加一行ServerName localhost就可以解决，但是我在Ubuntu下并没有找到httpd.conf配置文件。",
+   "published": 1471532397,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

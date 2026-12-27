@@ -1,0 +1,24 @@
+{
+ "date": "2013-07-23",
+ "items": [
+  {
+   "title": "终极 Shell",
+   "url": "https://macshuo.com/?p=676",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "在开始今天的 MacTalk 之前，先问两个问题吧： 1、相对于其他系统，Mac … Continue reading →",
+   "published": 1374586141,
+   "also": []
+  },
+  {
+   "title": "JVM 问题定位工具",
+   "url": "https://www.raychase.net/1519",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "JDB JDB 是基于文本和命令行的调试工具，Jikes 在 JDB 的基础上提供了 GUI。熟悉 JDB 还是有价值的，很多情况下需要我们在命令行下完成简单的 debug 问题定位。 jdb -classpath bin com.xx.Example jdb -connect com.sun.jdi.SocketAttach:hostname=myhost,port=8000 jdb -connect \"com.sun.jdi.CommandLineLaunch:main=Hello 1 2 3\" 我们可能更熟悉使用下面这样的方式来进行调试，但本质上就是在使用 JDB： -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=9000 很多人都知道使用它可以连接上 JVM 进行远程调试，但是并不清楚这些参数的含义都是什么。那么你可以阅读一下 JPDA 的文档，JPDA 是一种用于虚拟机和调试器之间消息传输的方式，二者谁都可以成为 server，另一者则成为 client。Sun 发布了两种实现，一种是基于 TCP/IP 的（Socket 传输），另一种是基于共享内存的（共享内存传输）。 Socket 传输：这也是我们最常用的调试方式，其中的命令定义和响应包的定义请参阅这两个文档 JDWP 规格 和 JDWP 传输…",
+   "published": 1374512501,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

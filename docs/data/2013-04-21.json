@@ -1,0 +1,15 @@
+{
+ "date": "2013-04-21",
+ "items": [
+  {
+   "title": "你没有抓住 Promises 的要点",
+   "url": "https://www.raychase.net/1329",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "注：这篇文章翻译自 《You're Missing the Point of Promises》 ，阅读这篇文章，你首先需要对于 JavaScript 中的 Promises 是什么有了解，否则，你可以先看一看 这篇文章 （英文），或者 这篇文章 （中文）掌握基础。有一些修改，另受水平所限，翻译的不当之处请参阅原文。 Promises 是一种令代码异步行为更加优雅的抽象。如果用最基本的编码方式，代码是这种连续的形式： getTweetsFor(\"domenic\", function (err, results) { // the rest of your code goes here. }); 现在这样的方法返回一个被称作 promise 的值，它表示的是一个操作的最终执行结果。 var promiseForTweets = getTweetsFor(\"domenic\"); 这个就很有用了，因为你可以把 promise 当做一等公民来对待了：传值给他，聚合对它们的调用等等，而不是搞一堆耦合在一起的回调函数来完成你的逻辑。 我已经 讲过了 promises 有多酷，所以我现在不说这个了，我现在要说的是一个现今 JavaScript 库中非常令人不安的趋势：声称支持 promise，却根本没有抓住它的要点。 Then 方法和 CommonJS 的 Promises/A 规范 如果有人说…",
+   "published": 1366547765,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

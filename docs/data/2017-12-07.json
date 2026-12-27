@@ -2,6 +2,33 @@
  "date": "2017-12-07",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/12/07/Three-Machine-Learning-for-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这一次，我们使用平均感知器(Average Perceptron)算法来预测美国国会的投票。 这一次，我们使用1984美国国会的投票记录来预测一下投票结果。 数据集针对不同的投票议题分为了16类， 记录了民主党和共和党议员们得投票结果。",
+   "published": 1512645716,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/12/07/Two-Machine-Learning-for-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这篇文章， 继续使用golearn库分析鸢尾花的数据集。 这一次，我们会使用决策树和随机森林来分析。 决策树是机器学习中最接近人类思考问题的过程的一种算法，通过若干个节点，对特征进行提问并分类（可以是二分类也可以使多分类），直至最后生成叶节点（也就是只剩下一种属性）。 每个决策树都表述了一种树型结构，它由它的分支来对该类型的对象依靠属性进行分类。每个决策树可以依靠对源数据库的分割进行数据测试。这个过程可以递归式的对树进行修剪。 当不能再进行分割或一个单独的类可以被应用于某一分支时，递归过程就完成了。另外，随机森林分类器将许多决策树结合起来以提升分类的正确率。",
+   "published": 1512642270,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/12/07/One-Machine-Learning-for-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这个系列的文章是介绍如何使用Go语言来进行数据分析和机器学习。 Go机器学习的库目前还不是很多，功能海没有Python的丰富，希望在未来的几年里能有更多的功能丰富库面试。 这篇文章利用golearn库， 使用kNN方法来对Iris数据集进行分析。",
+   "published": 1512611164,
+   "also": []
+  },
+  {
    "title": "创业笔记 105：产品经理最重要的是手稳",
    "url": "https://wulujia.com/startupnotes/startup-note-105/",
    "source": "Luca's Blog",
@@ -11,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

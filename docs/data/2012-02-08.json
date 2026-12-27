@@ -1,0 +1,15 @@
+{
+ "date": "2012-02-08",
+ "items": [
+  {
+   "title": "关于接口设计，还有 Fluent Interface，这种有趣的接口设计风格",
+   "url": "https://www.raychase.net/263",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这个故事我早就想说了，可能是在好多个月前，只是一直不知道怎么说才能说合适，现在我重新整理了一下，讲述给大家。 这个故事是从下面这样一个对外暴露接口的调用开始的。 QueryUserEvent event = new QueryUserEvent(); event.setName(name); event.setAge(18); event.setType(QueryUserEvent.TYPE_NORMAL); event.setSex(QueryUserEvent.SEX_MALE); …… List<User> userList = userService.query(event); 我想做的事情其实很简单，我想查询一个用户列表，可是接口参数的拼装让我感到头疼，这样的代码太过啰嗦，我希望有可读性更好的解决办法。 P 兄台说，如果我直接传入一个 user 对象，是不是可以避开了这个未必带来多少好处的 event？ User user = new User(); user.setName(name); user.setAge(18); user.setSex(QueryUserEvent.SEX_MALE); …… List<User> userList = userService.query(user, UserService.QUERY_TYPE_NORMAL); 我有时候会考…",
+   "published": 1328657640,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

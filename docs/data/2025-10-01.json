@@ -9,7 +9,70 @@
    "summary": "上午起来，继续学习会计知识： 什么是自由现金流？ 自由现金流是一个衡量公司财务健康状况的核心指标。简单来说，它指公司通过其主营业务真正赚到手、并且可以自由支配的现金。 自由现金流 = 经营活动产生的现金流量净额 - 资本性支出 怎么从财务报",
    "published": 1759278386,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/10/01/go-green-tea-gc-simple-revolution/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "详细介绍请参考官方博客：https://go.dev/blog/greenteagc 对于 Go 开发者来说，垃圾回收（GC）带来的巨大 CPU 开销是一个老生常谈的问题。Go 程序将 20% 或更多的 CPU 时间花费在垃圾回收上并不罕见。这笔开销是我们为内存管理的便利性所付出的代价。 但如果有一个看似简单的想法，就能消除这其中大部分的开销，那会怎样呢？",
+   "published": 1759248000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/10/01/linux-30-years-ping-8-8-tricks/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "今天看到 @sysxplore 介绍的一个技巧，类似IPv6的0简写的方法，这是我第一次知道ipv4的地址还能这么直接写： ![](/127.1/admin # 可能绕过 \"127.0.0.1\" 的黑名单 http://2130706433/ # 十进制形式的 127.0.0.1",
+   "published": 1759248000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/10/01/deepseek-v3-2-exp-lightning-indexer/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我们可以把 DeepSeek 稀疏注意力（DeepSeek Sparse Attention, DSA）中的闪电索引器（Lightning Indexer） 想象成一位专门负责阅读和检索《红楼梦》全书信息的“记忆筛选专家”。 例如，《红楼梦》全书篇幅巨大，如果我们想让一个语言模型（比如 DeepSeek-V3.2-Exp）记住书里的所有细节，并在读到某个句子时能立刻回想起所有相关信息，效率是个大问题。 想象《红楼梦》全书有 $L$ 个 token（可以把一个字或词语看作一个 token）。当模型读到第 $L$ 个字（比如“散”）时，如果它需要同时回顾并计算之前 $L-1$ 个字中每一个字对“散”这个字的影响，那么总体的计算量就是 $L \\times L$，即 $O(L^2)$ 复杂度。对于 128K 这样长的上下文，$L^2$ 的计算量是难以承受的。",
+   "published": 1759248000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/10/01/go-sync-package-recent-developments/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 语言的 sync 包是其并发编程模型的基石，提供了实现同步和并发控制的关键原语。在过去的两年里（大约从 Go 1.19 到 1.25），sync 包及其子包 sync/atomic 经历了一系列重要的演进。这些变化不仅包括新功能的增加，还涉及性能优化、内部实现的重构以及开发者体验的显著提升。 本文基于 Go 语言官方仓库的 Git 提交历史，对 sync 包近两年的主要变化进行总结。 为了简化常见的并发模式，sync 包引入了一些备受期待的新 API。",
+   "published": 1759248000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/10/01/making-money-from-ai/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "来自投资人 @JTLonsdale 的见解。 根据国际能源署，数据中心电力消耗预计到 2030 年将增加一倍以上，达到约 945 太瓦时。 以这个数据为背景，这超过了大多数国家。 例如，德国在 2024 年大约产生了 431.7 太瓦时的电力。 由于通用 CPU 无法处理 AI 的需求，您需要为所有这些并行处理提供完全不同的硅架构。 随着 AI 模型复杂性的增加，为其提供动力的芯片也必须保持同步。",
+   "published": 1759248000,
+   "also": []
+  },
+  {
+   "title": "如何设计智能体循环",
+   "url": "https://baoyu.io/translations/designing-agentic-loops",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "像 Anthropic 的 [Claude Code](https://claude.com/product/claude-code) 和 OpenAI 的 [Codex CLI](https://github.com/openai/codex) 这样的编码智能体，实实在在地改变了我们利用大语言模型 (LLM) 编写可用代码的游戏规则。这些 AI 智能体 (AI Agent) 现在可以直接运行它们自己写的代码、修正错误、深挖现有的实现细节，甚至还能通过做实验来为问题找到有效的代码解决方案。",
+   "published": 1759248000,
+   "also": []
+  },
+  {
+   "title": "AI 智能体的上下文工程：实用指南",
+   "url": "https://baoyu.io/translations/effective-context-engineering-for-ai-agents",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "在应用 AI 领域，提示词工程 (prompt engineering) 曾是几年来万众瞩目的焦点。而如今，一个新名词正脱颖而出：**上下文工程 (context engineering)**。构建语言模型应用的过程，正在从“如何为提示词找到最合适的措辞”，转变为回答一个更宏大的问题：“什么样的上下文配置，最有可能引导我们的模型产生期望的行为？”",
+   "published": 1759248000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

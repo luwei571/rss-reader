@@ -2,6 +2,15 @@
  "date": "2022-03-19",
  "items": [
   {
+   "title": "Kubernetes、集群联邦和资源分发",
+   "url": "https://draven.co//kuberentes-federation",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1647648000,
+   "also": []
+  },
+  {
    "title": "针对大型数组的迭代，for range真的比经典for loop慢吗？",
    "url": "https://tonybai.com/2022/03/19/for-range-vs-classic-for-loop-when-iterating-large-array/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2022/03/19/for-range-vs-classic-for-loop-when-iterating-large-array Go语言推崇“**一件事情仅有一个作法**”！比如：Go仅保留一类循环控制语句，那就是**经典版的for loop**： ``` for i := 0; i < 100; i++ { ... ... } `...",
    "published": 1647619200,
    "also": []
+  },
+  {
+   "title": "Kubernetes、集群联邦和资源分发 - 面向信仰编程",
+   "url": "https://draven.co/kuberentes-federation/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "Kubernetes 从比较早的版本就声称单机群可以支持 5,000 节点，而且也没有计划在短期内提高单个 Kubernetes 集群支撑的节点数，如果需要在 Kubernetes 中支持 5,000 以上的节点，更推荐使用集群联邦（Federation）的方式。 People frequently ask how far we are going to go in improving Kubernetes scalability. Currently we do not have plans to increase scalability beyond 5000-node clusters (within our SLOs) in the next few releases. If you need clusters larger than 5000 nodes, we recommend to use federation to aggregate multiple Kubernetes clusters.1 对云服务稍微熟悉一点的读者朋友应该都知道可用区（Available Zone、AZ）的概念，我们在使用 AWS、谷歌云等服务提供的实例时，需要选择实例所在的区域以及可用区。区域（Region）是地理上的概念，以 AWS 为例，它在北京和宁夏都有数据中心，每个数据中心都有…",
+   "published": 1647619200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

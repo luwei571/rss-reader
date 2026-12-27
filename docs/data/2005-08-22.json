@@ -1,0 +1,15 @@
+{
+ "date": "2005-08-22",
+ "items": [
+  {
+   "title": "Is DoEvents Evil, Revisited",
+   "url": "https://blog.codinghorror.com/is-doevents-evil-revisited/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "A colleague of mine had some excellent comments on the surprising reentrancy issues you’ll run into when using Application.DoEvents(): The Application.DoEvents method is often used to allow applications to repaint while some longer task is taking place. This is usually the result of polling instead of using",
+   "published": 1124712000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

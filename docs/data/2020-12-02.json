@@ -1,0 +1,15 @@
+{
+ "date": "2020-12-02",
+ "items": [
+  {
+   "title": "for 和 range 的性能比较",
+   "url": "https://geektutu.com/post/hpg-range.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。本文比较了普通的 for 循环和 range 在不同场景下的性能，并解释了背后的原理：range 迭代时返回迭代值的拷贝，如果每个迭代值占用内存过大，性能将显著地低于 for，将元素类型改为指针，能够解决这一问题。",
+   "published": 1606863600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

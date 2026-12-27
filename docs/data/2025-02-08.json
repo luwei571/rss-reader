@@ -27,7 +27,52 @@
    "summary": "关于Go错误处理新提案的一个想法：?操作符这样用行不行 - Tony Bai =============== Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我...",
    "published": 1738944000,
    "also": []
+  },
+  {
+   "title": "处理数百万份 PDF，以及为何 Gemini 2.0 能改变一切 [译]",
+   "url": "https://baoyu.io/translations/gemini-flash-2",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "在任何 RAG 系统中，将 PDF 进行分块（将其转换为简洁且机器可读的文本片段）一直是个头疼的问题。市面上既有开源也有专有的解决方案，但它们都没有在准确性、可扩展性和成本效益之间达到理想的平衡。",
+   "published": 1738944000,
+   "also": []
+  },
+  {
+   "title": "为什么 LLM 在 OCR 任务上表现糟糕",
+   "url": "https://baoyu.io/translations/why-llms-suck-at-ocr",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "之前有一篇文章讲借助多模态的语言模型例如 Gemini 2.0 就可以低成本进行复杂 PDF 的解析，但实际上，面对现实场景，还是有很多细节上的问题，以及安全上的风险，比如说语言模型会因为图像分割时的问题导致识别错误，或者因为语言模型的特点，“自作聪明”的把一些拼写修改，把图片中的数学题给解答出来，甚至还可能因为一些“恶意”的提示词导致结果被污染。",
+   "published": 1738944000,
+   "also": []
+  },
+  {
+   "title": "System prompt of GitHub Copilot Agent Mode",
+   "url": "https://baoyu.io/blog/github-copilot-agent-mode",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "System prompt of GitHub Copilot Agent Mode",
+   "published": 1738944000,
+   "also": []
+  },
+  {
+   "title": "GitHub Copilot Agent 模式的系统提示词泄漏",
+   "url": "https://baoyu.io/blog/github-copilot-agent-prompt-leak",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "今天破解了一下 GitHub Copilot Agent 模式下的系统提示词，可以看出来，它内置了一系列工具",
+   "published": 1738944000,
+   "also": []
+  },
+  {
+   "title": "如何更好的为 DeepSeek R1 或 OpenAI o1 这样的推理模型写提示词？",
+   "url": "https://baoyu.io/translations/prompt-engineering-for-openais-o1-and-o3-mini-reasoning-models",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "既然推理模型自己就会做思维链，这意味着以前在提示词中加入思维链的方式已经没必要了，因为大多数时候推理模型自己写的思维链质量就很好了。另外大部分时候也不需要复杂的角色扮演、示例，因为由于思维链的存在，推理模型的“智能”程度高了很多，不需要角色设置、示例也能很好的理解和跟随指令。",
+   "published": 1738944000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

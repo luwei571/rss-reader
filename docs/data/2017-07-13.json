@@ -2,6 +2,15 @@
  "date": "2017-07-13",
  "items": [
   {
+   "title": "单向数据流动的函数式 View Controller",
+   "url": "https://onevcat.com/2017/07/state-based-viewcontroller/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "View Controller 向来是 MVC (Model-View-View Controller) 中最让人头疼的一环，MVC 架构本身并不复杂，但开发者很容易将大量代码扔到用于协调 View 和 Model 的 Controller 中。你不能说这是一种错误，因为 View Controller 所承担的本来就是胶水代码和业务逻辑的部分。但是，持续这样做必定将导致 Model View Controller 变成 Massive View Controller，代码也就一天天烂下去，直到没人敢碰。",
+   "published": 1499907900,
+   "also": []
+  },
+  {
    "title": "创业笔记 71：最重要的事",
    "url": "https://wulujia.com/startupnotes/startup-note-071/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

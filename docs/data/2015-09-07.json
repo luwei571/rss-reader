@@ -1,0 +1,42 @@
+{
+ "date": "2015-09-07",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/09/07/How-to-Write-Go-Code/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "官方原文: How to Write Go Code, 根据最新官方文档翻译。翻译参考wang_yb的如何写 go 代码 。 因为官方文档有更新，我根据新版本的文档重新进行了翻译。 本文演示如何开发一个简单的 go package, 以及 go tool 的使用方法, 即获取(fetch), 编译(build), 安装(install) go package 的标准方法和命令. go tool 需要你按照一定的标准来组织代码. 请仔细阅读本文. 它介绍了用来构建和运行 Go 程序的最简单方法.",
+   "published": 1441607458,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/09/07/gotchas-and-common-mistakes-in-go-golang/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: 50 Shades of Go: Traps, Gotchas, and Common Mistakes for New Golang Devs 翻译: Go的50度灰：新Golang开发者要注意的陷阱、技巧和常见错误, 译者: 影风LEY Go是一门简单有趣的语言，但与其他语言类似，它会有一些技巧。。。这些技巧的绝大部分并不是Go的缺陷造成的。如果你以前使用的是其他语言，那么这其中的有些错误就是很自然的陷阱。其它的是由错误的假设和缺少细节造成的。 如果你花时间学习这门语言，阅读官方说明、wiki、邮件列表讨论、大量的优秀博文和Rob Pike的展示，以及源代码，这些技巧中的绝大多数都是显而易见的。尽管不是每个人都是以这种方式开始学习的，但也没关系。如果你是Go语言新人，那么这里的信息将会节约你大量的调试代码的时间。",
+   "published": 1441596534,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/09/07/LRU-cache-implemented-by-Java-LinkedHashMap/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "可能很多人已经知道了这个技术，但是对于我来说，虽然使用Java十余年了，最近才了解到LinkedHashMap这个类。使用这个类可以方便的实现一个本地的LRU Cache类。 之所以没有关注到这个类，是因为在面对本地缓存的case时，我经常会考虑guava这个框架。 最早可以搜到的一篇关于LinkedHashMap实现本地缓存的文章之一是这篇: How to set up a simple LRU cache using LinkedHashMap ，发表于2005年。文末有附了几篇关于LinkedHashMap类的介绍。 这个类实现了Hash和双向链表两种数据结构的混合。 所以通过get方法可以很快的得到相应的元素，而链表结构又可以根据access或者insert进行排序。但是这种 方式也会有性能的损耗，因为对数据的插入需要同时更新这两个数据结构，对数据的访问在accessOrder情况下也会涉及数据的移动。 我们知道数据量大的情况下对链表的更改是很耗时的，所以使用的时候要仔细考量。",
+   "published": 1441588623,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/html5-td-retina-update",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "5 年前写过一个 HTML5 塔防游戏，写完之后，对 JavaScript 有了一些新的认识，也因此而结识了不少新朋友。曾经想不断完善它，打造一个正儿八经的塔防游戏出来，不过后来半途而废了。一转眼，已经有超过 4 年没有再更新过它。 前几天突然想起，又翻出来玩了下。以现在的目光来看，这个游戏的代码自然存在很多不好的地方，比如说多个 JS 模块的组织方式就极为原始，——当时 AMD、CommonJS 等规范才刚刚兴起，twitter 等还在使用 LAB.js 加载模块，CMD 规范尚未被提出，而我想打造一个完全不依赖第三方库的东西。不过，这些实现其实并不影响游戏的体验，最让现在的我难以忍受的是它不支持 Retina 屏幕，——它是基于 Canvas 绘制的，不是矢量图，因此在 Retina 屏幕上打开它时，图象会显得很模糊。 于是抽空做了 4 年来的第一次更新，让它在 Retina 屏幕上能显示得更清晰。",
+   "published": 1441555200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

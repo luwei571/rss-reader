@@ -1,0 +1,33 @@
+{
+ "date": "2022-05-06",
+ "items": [
+  {
+   "title": "重申常识",
+   "url": "https://macshuo.com/?p=1743",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "提问：池建强老师，想请教一个比较宽泛的问题，如何积累认识常识与规律。经常会听到说 … Continue reading →",
+   "published": 1651830492,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/05/06/changes-in-atomic-package/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Russ Cox在去年的系列文章中，提到对atomic包的改变，并且开了一个issue供大家讨论,现在他提交的改变已经merge到master分支，Go 1.19就会包含这些改变。 你也可以使用gotip提前了解这些改变。 Russ Cox这次的提交只是对atomic补充了一些新的类型，这些类型是对基本类型(primitive type, 如bool、int32、int64、uint32、uint64、uintptr等)的一个包装，以便提供原子操作。",
+   "published": 1651798752,
+   "also": []
+  },
+  {
+   "title": "性能测试小工具 | CatCoding",
+   "url": "http://catcoding.me/p/perf-tools/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2022-05-06 一个 Python 实现的小工具，我们可以用来不断监控某个进程 (或者一组进程) 的资源使用情况，比如内存、CPU、IO 等。使用说明在这里：Procpath · PyPI 安装即可，然后使用这个命令先来生成一个统计数据存储在 sqlite，还可以生成统计图：",
+   "published": 1651766400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2022-11-21",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/11/21/zero-copy-and-how-to-use-it-in-go-2/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "书接上回:零拷贝技术第一篇：综述, 我们留了一个小尾巴，还没有介绍Go语言中零拷贝技术的应用，那么本文将带你了解Go标准库中零拷贝技术。 在Go标准库中，也广泛使用了零拷贝技术来提高性能。因为零拷贝相关的技术很多都是通过系统调用提供的，所以在Go标准库中，也封装了这些系统调用，相关封装的代码可以在internal/poll找到。 我们以Linux为例，毕竟我们大部分的业务都是在Linux运行的。",
+   "published": 1669034111,
+   "also": []
+  },
+  {
    "title": "创业笔记 581：牌桌后该做的事",
    "url": "https://wulujia.com/startupnotes/startup-note-581/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

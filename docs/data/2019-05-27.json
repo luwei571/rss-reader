@@ -9,7 +9,34 @@
    "summary": "今天设计同事拉着产品一起讨论他们对新版本的想法，特别好。其中有一个点我想稍微记录一下，就是：怎样降低用户的决策、付费、使用、服务成本。 比如我们做了知识号，其实有个小想法——之前邀约创作者们试用知识星球，感觉非常艰难，因为动辄要一年时间。有",
    "published": 1558972460,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/05/27/configuring-sql-DB-for-better-performance/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文2020年4月9日已更新，请阅读最新译文 原文: Configuring sql.DB for Better Performance 网上有很多教程介绍sql.DB, 以及如何使用它来执行SQL数据库查询和语句, 但是大部分都没有介绍SetMaxOpenConns（）、SetMaxIdleConns（）和SetConnmaxLifetime（）方法。事实上你可以使用这些方法来配置sql.DB的行为并改善其性能。",
+   "published": 1558971644,
+   "also": []
+  },
+  {
+   "title": "HTTPS 升级",
+   "url": "https://www.raychase.net/5318",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "昨晚花了几个钟头，把 blog 的 HTTP 升级成 HTTPS 了，虽然这件事做的晚了一点。为什么要升级，不是我说明的重点，想了解的朋友可以阅读 这篇文章 。我记录的是我升级的过程，踩到的坑。 备份 首先，文章中有许多以 http://www.raychase.net 开头的 URL，比如某些图片和链接，可以把它们改成 https 的，也可以全部改成相对路径，这样的适用性更广。 UPDATE xx_posts SET post_content = REPLACE(post-content, 'http://www.raychase.net/', '/'); 到浏览器里面访问看看，似乎没有什么问题。 安装 WordPress 管理台 在 Wordress 管理台的设置里面，把本站 URL 中的 http 替换成 https。 证书申请安装 在 certbot 申请证书，选好了代理和操作系统一个，照着 guide 操作。 wget https://dl.eff.org/certbot-auto sudo mv certbot-auto /usr/local/bin/certbot-auto sudo chown root /usr/local/bin/certbot-auto sudo chmod 0755 /usr/local/bin/certbot-auto 接着自动安装，中途退…",
+   "published": 1558894249,
+   "also": []
+  },
+  {
+   "title": "使用PHP批量下载Mediawiki站点的图片",
+   "url": "https://mabbs.github.io/2019/05/27/wikipic.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "又是万能的PHP!不过还是Mediawiki API的功劳 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1558886400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

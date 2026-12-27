@@ -2,6 +2,15 @@
  "date": "2024-01-28",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/01/28/slow-to-simd/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "SourceGraph 的工程师 Camden Cheek 提供的一个利用SIMD进行Go性能优化的故事:From slow to SIMD: A Go optimization story。 这是一个关于某函数的故事，这个函数被大量调用，而且这些调用都在关键路径上。让我们来看看如何让它变快。 剧透一下，这个函数是一个点积函数。",
+   "published": 1706430101,
+   "also": []
+  },
+  {
    "title": "英文版 Debian 安装 ibus-libpinyin",
    "url": "https://wulujia.com/posts/debian-install-ibus-pinyin/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

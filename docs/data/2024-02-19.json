@@ -1,0 +1,15 @@
+{
+ "date": "2024-02-19",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/02/19/bce/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在翻译的从慢速到SIMD一文中， SourceGraph工程师其中的一个优化就是边界检查消除(BCE,bounds check elimination)技术，同时他也抛给了读者一个问题： 为啥在使用 a[i:i+4:i+4] 而不是 a[i:i+4]? 本文第一部分先回答这个问题。 第二部分介绍更好的边界检查消除方法。 第三部分再全面梳理Go的边界检查消除技术。",
+   "published": 1708354059,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

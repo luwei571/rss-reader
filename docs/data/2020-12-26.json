@@ -2,6 +2,15 @@
  "date": "2020-12-26",
  "items": [
   {
+   "title": "Go 空结构体 struct{} 的使用",
+   "url": "https://geektutu.com/post/hpg-empty-struct.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。本文介绍了使用空 struct{}/空结构体的优点：不占用内存，且具有良好的语义。",
+   "published": 1608937200,
+   "also": []
+  },
+  {
    "title": "如何作废一个已发布的Go module版本，我来告诉你！",
    "url": "https://tonybai.com/2020/12/26/how-to-deprecate-a-published-version-of-some-specific-go-module/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

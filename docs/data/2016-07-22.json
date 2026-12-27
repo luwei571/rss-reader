@@ -1,0 +1,33 @@
+{
+ "date": "2016-07-22",
+ "items": [
+  {
+   "title": "微信的演进和未来",
+   "url": "https://macshuo.com/?p=1384",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "之前写了一篇「微信为什么会成功」，原本是没有续篇的，不过收到的大量回复又引发了我 … Continue reading →",
+   "published": 1469190799,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/07/22/using-go-disruptor/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java程序员都知道，Disruptor是一个高性能的线程间通信的框架，即在同一个JVM进程中的多线程间消息传递,由LMAX开发。 Disruptor性能是如此之高，LMAX利用它可以处理每秒6百万订单，用1微秒的延迟获得吞吐量为100K+。那么Go语言生态圈中有没有这样的库呢？ go-disruptor就是对Java Disruptor的移植,它也提供了与Java Disruptor类似的API设计，使用起来也算不上麻烦。",
+   "published": 1469175469,
+   "also": []
+  },
+  {
+   "title": "Add syntax check for Capistrano | CatCoding",
+   "url": "http://catcoding.me/p/capistrano-syntax-check-for-rails/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2016-07-22 In an normal release, Rails app’s unit testing will avoid most errors. But for the urgent code publishing, we have got several time of typo error. Code syntax error may cause server crash for a little while(Passenger web server and we using ./tmp/restart.txt to restart). We use Capistrano to publish code, so I plan to add a syntax checking before publishing code. The method is writing a task to bundle exec rails runner, this will report most ruby syntax error(except the undef variables in some functions, runner will load .rb files). then add this in the…",
+   "published": 1469116800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

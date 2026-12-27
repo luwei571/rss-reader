@@ -2,6 +2,15 @@
  "date": "2016-06-01",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/06/01/Java-8-StampedLocks-vs-ReadWriteLocks-and-Synchronized/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文出处：Tal Weiss, 译文出处: 有孚 同步区域有点像拜访你的公公婆婆。你当然是希望待的时间越短越好。说到锁的话情况也是一样的，你希望获取锁以及进入临界区域的时间越短越好，这样才不会造成瓶颈。 synchronized关键字是语言层面的加锁机制，它可以用于方法以及代码块。这个关键字是由HotSpot JVM来实现的。我们在代码中分配的每一个对象，比如String, Array或者一个JSON文档，在GC的层面的对象头部，都内建了一个加锁的机制。JIT编译器也是类似的，它在进行字节码的编译和反编译的时候，都取决于特定的某个锁的具体的状态和竞争级别。",
+   "published": 1464746146,
+   "also": []
+  },
+  {
    "title": "闲话智慧城市",
    "url": "https://tonybai.com/2016/06/01/gossip-in-smart-city/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

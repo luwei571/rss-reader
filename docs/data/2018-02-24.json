@@ -2,6 +2,24 @@
  "date": "2018-02-24",
  "items": [
   {
+   "title": "看牙医",
+   "url": "https://www.kawabangga.com/posts/2759",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "上个月发现一个牙上面有黑黑的东西，得去看牙医了。在上海看得请假，而且估计去大医院得排队，于是就拖到了过年之后会家在一个私人诊所看的。顺便还洗了牙，价格是260人民币，不知道在大医院是多少。洗完牙之后医生给涂了一些东西，比起上次洗牙，没有不磨合、需要适应的时间了，洗完之后就很舒服。 牙医比较友好，一边洗牙一边跟我说哪些地方牙结石比较多，让我平时刷牙注意： 过年在家里十天，没干什么正经事，家里太冷了，用电脑都不太方便。闲暇的时候自己想到了几个问题，然后又自己冥想解决方法，明天回上海，可以好好研究、验证一下。在家还读了一些TCP/IP的东西，觉得网络协议很多有意思。协议不光要实现基本的功能，还要考虑到各种各样意外的情况、恶意的情况、节省资源等，虽然现在TCP/IP协议有一些缺陷，比如SYN洪水攻击等，但是我觉得已经很棒了，想想现在整个世界都是基于这个协议的，每天都有那么多包在穿来穿去，来满足35亿网民的数据请求，很神奇。",
+   "published": 1519482052,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/02/24/Fixing-Bugs-in-Running-Java-Code-with-Dynamic-Attach/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Fixing Bugs in Running Java Code with Dynamic Attach by Rafael Winterhalter 开源中国组织翻译: 在 Java 中运用动态挂载实现 Bug 的热修复 by TedCruz、 无若、LeoXu、Tocy等。 大多数 JVM 具备 Java 的 HotSwap 特性，大部分开发者认为它仅仅是一个调试工具。利用这一特性,有可能在不重启 Java 进程条件下，改变 Java 方法的实现。典型的例子是使用 IDE 来编码。然而 HotSwap 可以在生产环境中实现这一功能。通过这种方式，不用停止运行程序，就可以扩展在线的应用程序，或者在运行的项目上修复小的错误。这篇文章中，我将演示动态绑定、应用运行期代码变化进行绑定、介绍一些工具 API 以及 Byte Buddy 库，这个库提供了一些 API 代码改变更方便。",
+   "published": 1519470024,
+   "also": []
+  },
+  {
    "title": "创业笔记 132：白鸦产品课的作业",
    "url": "https://wulujia.com/startupnotes/startup-note-132/",
    "source": "Luca's Blog",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

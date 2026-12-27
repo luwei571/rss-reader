@@ -1,0 +1,15 @@
+{
+ "date": "2022-01-08",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/01/08/the-interface-is-not-that-interface-in-go-1-18/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "自 Go 1.18 支持泛型后， Go interface 的意义已经彻彻底底的改变了，除了先前代表的方法集的意义外，还被用作泛型的类型约束(type constraint)的功能, interface已经不再是以前那个单纯的少年了。 在Go 1.17.x以及以前的版本中，interface是这样定义的： An interface type specifies a method set called its interface. A variable of interface type can store a value of any type with a method set that is any superset of the interface. Such a type is said to implement the interface. The value of an uninitialized variable of interface type is nil.",
+   "published": 1641649700,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2018-08-17",
+ "items": [
+  {
+   "title": "MIME types 详解",
+   "url": "https://www.kawabangga.com/posts/3035",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "MIME type 的全称是 Multipurpose Internet Mail Extensions (MIME) ，可以标志一个文件的类型。IANA 的网站上有一个正式的 MIME type 的列表，为什么会有这个列表呢？因为并不是所有的文件类型都有 MIME type，这个MIME type 也不是服务器可以随意设置的，服务器/浏览器两头都要实现相同的标准。基本上只有使用广泛的、性能高的、安全的文件类型才会被加入，因为每加入一个，浏览器厂商、服务器厂商都要去实现，成本比较大；二来风险也比较大，如果压缩比率不高可能会浪费网络带宽，严重的可能带来安全问题。服务器正确的设置 MIME type 也非常重要，否则服务器不会解释资源，比如不会播放视频或音频等。 它的语法是 type/subtype ，中间是 / 隔开，不区分大小写（一般都是小写）。type 表示一个大类，可以是视频、音频、文本等。subtype 表示具体的格式，jpeg png 等。type 又分成两种，一种是 Discrete（独立） 的，另一种是 multpart 。 Discrete type 分为下面5种：",
+   "published": 1534496957,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

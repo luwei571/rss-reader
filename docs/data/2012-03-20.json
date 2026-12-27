@@ -1,0 +1,24 @@
+{
+ "date": "2012-03-20",
+ "items": [
+  {
+   "title": "EasyMock、EasyMock Class Extension 和 PowerMock",
+   "url": "https://www.raychase.net/174",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "大多数同事都用 JUnit 做单元测试，JUnit 中对方法调用打桩（Mock）是一个麻烦事。好在 EasyMock 可以帮我们完成。 比如有这样一个简单的 User 类： public class User { private String id; private String name; //get、set 方法略 } 相应的，有这样一个被测类 UserService： public class UserService { private UserDAO userDAO; public void setUserDAO(UserDAO userDAO) { this.userDAO = userDAO; } //被测方法 getUser public User getUser(String id) { return this.userDAO.getUser(id); } } 我要测试的是 getUser 方法，那么我不想过于关心其中要调用的 userDAO 实现类的行为（UserDAO 本身是一个接口）。 那么，我就要使用 EasyMock 来模拟 UserDAO 的返回值，并完成测试： import static org.easymock.EasyMock.*; import static org.junit.Assert.*; public class UserTest {…",
+   "published": 1332199920,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/a-gzipping-exception",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "《高性能网站建设指南》一书中用了整整一章来介绍压缩，在这本书的影响下，各个网站几乎都启用了 Gzip 压缩，以便让网站取得更好的性能。应该说，Gzip 压缩对大部分应用场景来说都是利大于弊的，不过凡事无绝对，最近我就遇到一个例外。 最近我们用 YSlow 做页面的性能分析时，发现有一个 js 不知什么原因没有被 Gzip 压缩。于是我找到负责服务器配置的相关同学咨询，这个过程中巧遇淘叔度，听了他的解释才知道这是他们有意为之。 我们知道，数据在网络上是以包的形式传输的，在 TCP/IP 协议中，大块的数据会被切分成小块，然后每一块会被加上一些头信息，最后，这些头信息加上原始数据的一个片断组成一个 IP 数据报，即一个数据包。如下图所示：",
+   "published": 1332172800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

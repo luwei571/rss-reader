@@ -1,0 +1,15 @@
+{
+ "date": "2017-06-16",
+ "items": [
+  {
+   "title": "Python数据处理笔记（1）",
+   "url": "https://www.kawabangga.com/posts/2106",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "第一次处理比较大的数据，本以为十个很简单的任务，结果花了两天半才算做完，学到不少经验，记一下吧。 任务是给出一个XML文件（gz格式压缩的是45M，我展开之后是450M，不得不说XML的冗余还是蛮多的），里面有240w条数据（每条数据两个字段），用这些数据去ElasticSearch里面查询两属性，最后将一共四个字段导出csv格式。 最后的代码都放在https://github.com/laixintao/test-yorg/tree/master/company200w这里了，数据文件被ignore了。由于是一次性的任务，代码也就执行一次，所以写的比较随意，还被同事吐槽了……",
+   "published": 1497577947,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

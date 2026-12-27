@@ -1,0 +1,15 @@
+{
+ "date": "2012-05-20",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/capture-with-selenium",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "以前写过一篇博客，介绍了命令行方式下的网页截图工具，最近发现，使用 Selenium 来做网页截图似乎更加方便。 Selenium 是一个可以让浏览器自动化地执行一系列任务的工具，常用于自动化测试。不过，也可以用来给网页截图。目前，它支持 Java、C#、Ruby 以及 Python 四种客户端语言。如果你使用 Python，则只需要在命令行里输入 sudo easy_install selenium 并回车，即可安装 selenium 的 Python 版本的客户端支持。 以 Python 为例，我们可以使用下面的脚本来给指定页面（比如淘宝首页）截图：",
+   "published": 1337443200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

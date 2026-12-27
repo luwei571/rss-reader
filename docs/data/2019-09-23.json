@@ -1,0 +1,15 @@
+{
+ "date": "2019-09-23",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/09/23/review-go-module-again/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我曾经写了一篇跳出Go module的泥潭, 记录了使用go module的一些坑，随着Go 1.13版本的发布，go module的功能再不断的演化(或者不委婉的说在不断的修补)，go module很多功能也发生了变化，这篇文章记录了新版本(go 1.13)下module的使用方法。 不客气地的说，go module的实现不是一个很成功的功能的添加，首先go module的引入就引入了很大的争议，包括dep等多个go依赖工具的作者颇有微词，其次go module的功能并没有很好的设计就开始引入到go的发布版本中，导致Go多个版本module功能在不停的修修补补，第三，虽然go module也一些官方的文档，但是文档并不详细，也没有很好的列出各个版本对相应工具的影响。另外，go module多个版本的实现导致一些工具比如go等不向下兼容，刚入的新的Go开发者感觉不到兼容的变化，但是老的go开发者就很痛苦了，因为执行相同的命令产生了不同的\"执行语义\"。 如著名的Go布道者 Bill Kennedy 的吐槽：",
+   "published": 1569231178,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

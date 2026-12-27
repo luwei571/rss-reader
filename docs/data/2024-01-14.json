@@ -1,0 +1,24 @@
+{
+ "date": "2024-01-14",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/01/14/Linux-6-8-Networking/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "除了通常的新有线/无线网络硬件支持和大型 Linux 网络子系统中的其他例行变动之外，Linux 6.8 内核还对核心网络代码进行了一些关键改进，当遇到许多并发网络连接时，TCP 性能可以提高 ~40%。 首先，对核心网络结构进行了分析和重组。这项工作一直围绕着优化缓存行的使用和添加保护措施，以确保未来的更改不会倒退。反过来，这种对核心网络结构的优化导致许多并发连接的 TCP 性能提高了 40% 或更多！ Google 的 Coco Li 解释了他们对网络代码的 cachline 优化工作：",
+   "published": 1705224068,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/01/14/double-buffering-and-Exchanger/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "双缓冲(double buffering)是高效处理I/O操作的一种并发技术，它使用两个buffer,一个goroutine使用其中一个buffer进行写，而另一个goroutine使用另一个buffer进行读，然后进行交换。这样两个goroutine可能并发的执行，减少它们之间的等待和阻塞。 本文还提供了一个类似Java的java.util.concurrent.Exchanger的Go并发原语，它可以用来在两个goroutine之间交换数据，快速实现双缓冲的模式。 这个并发原语可以在github.com/smallnest/exp/sync/Exchanger找到。 双缓冲(double buffering)设计方式虽然在一些领域中被广泛的应用，但是我还没有看到它在并发模式中专门列出了，或者专门列为一种模式。这里我们不妨把它称之为双缓存模式。",
+   "published": 1705203947,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

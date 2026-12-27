@@ -2,6 +2,24 @@
  "date": "2023-12-11",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/12/11/concurrency-issues-of-the-single-thread-in-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "一个Go大佬群中严肃的讨论了一个问题：Go程序单线程多goroutine访问一个map会遇到并发读写panic么？ 答案是肯定的，因为出现了这个问题所以大家才在群中讨论。 为什么呢？因为单线程意味着并行单元只有一个(多线程也可能并行单元只有一个)，但是多goroutine意味着并发单元有多个，如果并发单元同时执行，即使是单线程，可能就会产生数据竞争的问题，除非这些goroutine是顺序执行的。",
+   "published": 1702273071,
+   "also": []
+  },
+  {
+   "title": "A Chain Reaction",
+   "url": "https://overreacted.io/a-chain-reaction/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "The limits of my language mean the limits of my world.",
+   "published": 1702252800,
+   "also": []
+  },
+  {
    "title": "简单之道",
    "url": "https://tonybai.com/2023/12/11/simplicity/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/11/17/Benchmarking-Scala-Collections/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是翻译自 Li Haoyi 的 Benchmarking Scala Collections。 Li Haoyi 的背景了解Scala的人都知道，虽然Scala的官方文档对集合框架的性能提供了定性的分析，但是Li Haoyi的这篇文章定量的比较了各个框架类的性能，非常有参考意义，也便于你更好的正确的选择 Scala 集合中的类。 这篇文章从经验的角度深入研究了Scala集合库的运行特性。你也许已经看到了很多的从实现的角度介绍Scala集合库的文章(inheritance hierarchies, CanBuildFrom, 等等),但是很少有人写这些集合运行时的行为特性。",
+   "published": 1479349211,
+   "also": []
+  },
+  {
    "title": "Kubernetes集群中的Nginx配置热更新方案",
    "url": "https://tonybai.com/2016/11/17/nginx-config-hot-reloading-approach-for-kubernetes-cluster/",
    "source": "tonybai",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

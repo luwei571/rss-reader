@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/05/21/batch-read-and-write-udp-packets-in-Go-2/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前一段时间写了一篇高性能批量读写网络包, 里面介绍了sendmmsg系统调用，可以批量发送网络包，有读者询问这和writev有什么区别。 其实看它们的定义，就知道区别在哪里了: sendmmsg()系统调用是sendmsg(2)的扩展，它允许调用方使用单个系统调用在套接字上传输多个消息。 (这对于某些应用程序具有性能优势。) sockfd参数是要在其上传输数据的套接字的文件描述符。 msgvec参数是指向mmsghdr结构数组的指针。该数组的大小在vlen中指定。 sendmmsg主要应用于网络批量写，如果想对文件IO批量操作，可以使用writev和readv。",
+   "published": 1684648748,
+   "also": []
+  },
+  {
    "title": "Go与神经网络：张量运算",
    "url": "https://tonybai.com/2023/05/21/go-and-nn-part1-tensor-operations/",
    "source": "tonybai",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

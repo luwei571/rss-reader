@@ -1,0 +1,24 @@
+{
+ "date": "2015-03-07",
+ "items": [
+  {
+   "title": "Types and Programming Languages (3) | CatCoding",
+   "url": "http://catcoding.me/p/types-and-programming-languages-3/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2015-03-07 subtyping 解决的问题是多态，OO 的一个基本要素。 we say that S is a subtype of T, written S <: T, to mean that any term of type S can safely be used in a context where a term of type T is expected. This view of subtyping is often called the principle of safe substitution.",
+   "published": 1425657600,
+   "also": []
+  },
+  {
+   "title": "Types and Programming Languages (2) | CatCoding",
+   "url": "http://catcoding.me/p/types-and-programming-languages-2/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2015-03-07 In particular, besides just yielding results, evaluation of terms in these languages may assign to mutable variables (reference cells, arrays, mutable record fields, etc.), perform input and output to files, displays, or network connections, make non-local transfers of control via exceptions, jumps, or continuations, engage in inter-process synchronization and communication, and so on. In the literature on programming languages, such “side effects” of computation are more generally referred to as computational effects. 引用指向的对象可以是基本类型、组合类型，甚至是函数，把指向函数的 re…",
+   "published": 1425657600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

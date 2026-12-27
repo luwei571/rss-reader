@@ -1,0 +1,15 @@
+{
+ "date": "2015-02-14",
+ "items": [
+  {
+   "title": "Java 容器类型复习笔记",
+   "url": "https://www.raychase.net/2834",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近抽空把 java.lang 下面常用的那些容器类型（数据结构）复习了一下，这些东西是基础，平时使用的时候也可以很容易查得到，有些方法大概知道，但是总是弄混，如果可以记住那些重要方法，并且能够熟练使用的话，还是可以让编码过程变得容易很多。另外一个是实现机制，对于常用数据结构的实现机制，应该说是必须要熟知的。 另外，并发容器我之前整理过，放在 这篇文章 里。 Queue add 和 offer 的区别在于达到上限时 add 抛出异常，offer 返回 false； remove 和 poll 的区别在于，队列为空时前者抛出异常，后者返回空； element 和 peek 都返回队列头部元素，但是前者失败抛出异常，后者返回空。 boolean add(E e); boolean offer(E e); E remove(); E poll(); E element(); E peek(); PriorityQueue ，内部实现是一个 Object[] queue 承载的堆。 Deque ，双端队列（double-ended queue），在 Queue 基础上，增加了这样几个方法： void addFirst(E e); void addLast(E e); boolean offerFirst(E e); boolean offerLast(E e); E removeFirst…",
+   "published": 1423900075,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2025-11-26",
  "items": [
   {
+   "title": "在开源中使用 LLM",
+   "url": "http://catcoding.me/p/llm-in-open-source/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "越来越多的开发者开始使用 LLM 等 AI 工具，过去半年我看到不少相关讨论：有人非常反感使用 LLM 工具，有人保持中立，但确实有相当数量的 AI 生成 PR 给开源项目维护者带来了负担和困扰。 现在出现了一些新苗头，比如 GitHub 账号也开始“养号”。我推测大概有以下几个原因： 为了加密货币空投 2023–2024 年类似的情况比较多，有些加密货币项目会根据开发者的 GitHub 公开提交记录进行空投。如果一个账号给项目方关注的项目提过 PR，就更容易获得。例如 Rust 在区块链领域用得比较多，所以 Rust compiler 项目是比较容易获得空投的。我自己也因为一些开源记录拿到过空投，当时兑换了 1 万多人民币。我看到不少 Rust 社区维护者也得到了空投，不过他们对加密货币普遍不感兴趣；也有个别人因此换到了不少钱，觉得很惊讶。有同事给以太坊提过几个 PR，他的空投价值大约 15 万人民币，因此还出现了有人收购 GitHub 空投资格的情况。 但我认为这只是短期现象。现在再为了空投去养号是否还有机会？我不敢确定。因为“养号”的特征很明显，其实很好自动识别。而且到了 2025 年类似空投已经很少了，即使有，也会要求复杂的钱包交互，不是币圈的人通常不会折腾这些。 为了丰富简历 很多开发人员都知道，一个拿得出手的 GitHub 账号应该会对找工作有帮助。但我对此保持怀疑，因…",
+   "published": 1764123338,
+   "also": []
+  },
+  {
    "title": "13万节点！Google 如何打破 Kubernetes 的物理极限，构建全球最大集群",
    "url": "https://tonybai.com/2025/11/26/how-google-built-a-130000-node-k8s-cluster/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/11/26/how-google-built-a-130000-node-k8s-cluster 大家好，我是Tony Bai。 Kubernetes 的官方支持上限通常被认为是 5,000 到 15,000 节点。然而，在 AI 时代的算力军备竞赛中，这个数字显得有些“捉襟见肘”。 近日，Google Cloud 发布了一份重磅...",
    "published": 1764086400,
    "also": []
+  },
+  {
+   "title": "Ilya：扩展时代已经结束了，研究的时代已经开始",
+   "url": "https://baoyu.io/blog/ilya-from-scaling-to-research",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "堆算力堆数据的扩展时代已经结束了，研究的时代已经开始 Ilya Sutskever 大概得有一年多没参加播客访谈了，自从 OpenAI 宫斗离职创办 SSI（Safe Superintelligence） 后之后就很少露面了。 最近，他在 Dwarkesh Patel 的播客中进行了一场长达一个半小时的深度对谈。https://www.youtube.com/watch?v=aR20FWCCjAs Ilya 毕竟是 Ilya，他不像 Sam Altman 整天满嘴跑火车，只是为了卖货，访谈里面有很多干货，我猜一些观点甚至会影响以后 AI 在研发和投资上的走向。",
+   "published": 1764086400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

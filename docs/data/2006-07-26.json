@@ -2,6 +2,15 @@
  "date": "2006-07-26",
  "items": [
   {
+   "title": "Compiler, It Hurts When I Do This",
+   "url": "https://blog.codinghorror.com/compiler-it-hurts-when-i-do-this/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Here’s a question that recently came up on an internal mailing list: how do I create an enum with a name that happens to be a c# keyword? I immediately knew the answer for VB.net; you use brackets to delimit the word. Public Enum test [Public] [Private] End",
+   "published": 1153915200,
+   "also": []
+  },
+  {
    "title": "咱也拍卖浪漫七夕夜喽",
    "url": "https://wulujia.com/posts/blog-xfocus-1950/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

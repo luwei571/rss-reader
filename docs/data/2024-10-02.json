@@ -2,6 +2,15 @@
  "date": "2024-10-02",
  "items": [
   {
+   "title": "几个有意思的分布式系统设计模式",
+   "url": "https://www.raychase.net/7710",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "分布式系统有它特有的设计模式，无论意识到还是没有意识到，我们都会接触很多，网上这方面的材料不少，比如 《Catalog of Patterns of Distributed Systems》 ，还有 《Cloud Design Patterns》 等等。这里简单谈谈几个我接触过的，也觉得比较有意思的模式。 LSM Tree 对于这个话题，基本上第一个在我脑海里蹦出来的就是 LSM 树（Log Structured Merge Tree）。其实， LSM 树 本来只是指一种数据结构，这种数据结构对于大吞吐量的写入做了性能上的优化（比如日志写入），同时对于根据 key 的读取也有不错的性能。换言之，对于读写性能的平衡， 大幅优化了写入，而小幅牺牲了读取 ，现在它也不再被局限于数据结构本身，而是泛化为能够提供这样特性的一种机制。 整个写入过程分为两个部分，为了追求极致的写入速度，写入方式都被设计成追加的： C0：这一层其实就是内存中写入的 buffer，它的实现可以用 RBTree，或者是 SkipList，这种树状有序的结构，它的写入和范围查询都很快。在 Bigtable 的设计 中，它被称为 Memtable。 C1：这一层则主要待在磁盘上了，它可以由若干个文件组成，每一个文件都是有序的数据，这样拿着一个 key 去文件查询对应的数据，根据 indexed keys 可以用二分法来查…",
+   "published": 1727829976,
+   "also": []
+  },
+  {
    "title": "为什么Canonical Import Path注释在Go中不再必要",
    "url": "https://tonybai.com/2024/10/02/why-canonical-import-paths-no-longer-necessary-in-go/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

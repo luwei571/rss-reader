@@ -1,0 +1,24 @@
+{
+ "date": "2013-03-19",
+ "items": [
+  {
+   "title": "朴素贝叶斯分类",
+   "url": "https://www.raychase.net/1269",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "贝叶斯定理 英国数学家贝叶斯（Thomas Bayes）曾经给出如下定理： P(A) 表示 A 事件发生的概率，P(B) 表示 B 事件发生的概率；P(A|B) 表示在 B 事件已经确定发生的情况下，发生 A 事件的概率；P(B|A) 表示在 A 事件已经确定发生的情况下，发生 B 事件的概率；P(AB) 表示 AB 事件同时发生的概率。所以： P(A)P(B|A)=P(AB)=P(B)P(A|B) 也就是说，A 事件发生的概率乘以 A 事件已发生条件下 B 事件发生的概率，和 B 事件发生的概率乘以 B 事件已发生条件下 A 事件发生的概率，这二者是相等的，都等于 AB 事件同时发生的概率。 （特例：如果 A、B 是独立事件，互不相关，那么 P(A)=P(A|B)，P(B)=P(B|A)，于是：P(A)P(B)=P(AB)。） 变换一下得到： P(B|A)=P(B)P(A|B)/P(A) 在很多场景下，P(A|B) 是容易得出的，但是 P(B|A) 不容易获得，这时可以利用贝叶斯公式求得。 我们还可以把贝叶斯定理推论到三元情形： P(A|B,C)=P(B|A)P(A)P(C|A,B) / (P(B)P(C|B)) 朴素贝叶斯分类（Naive Bayesian Classification） 假设具备如下分类：C1, C2, C3, … Cn， 同时，待分类项 x 具备如下相关属性…",
+   "published": 1363663508,
+   "also": []
+  },
+  {
+   "title": "老吾老",
+   "url": "https://macshuo.com/?p=376",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "古人云，父母在，不远游。这句话拿到现代来看，几乎已经没人能做到了，中华大好儿女无 … Continue reading →",
+   "published": 1363623828,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

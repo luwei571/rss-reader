@@ -1,0 +1,24 @@
+{
+ "date": "2017-02-10",
+ "items": [
+  {
+   "title": "Django的日志配置",
+   "url": "https://www.kawabangga.com/posts/1878",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django对于日志输出的信息是很完善的，request的信息，setting配置，trackback的信息，一应俱全，足够我们调试了。但是在线上环境，如果让用户看到这些信息，是很不安全的（暴露代码）。所以在线上我们要关闭Debug，但是又不能扔掉这些调试信息，这就要用到logging模块。 logging模块其实是Python的模块，在Django中有很多本地化的支持。 首先要理解logging的工作，这里面主要有四个东西：格式器formatter，过滤器filter，处理器handler，日志实例logger。",
+   "published": 1486736308,
+   "also": []
+  },
+  {
+   "title": "优雅的 RACCommand - 面向信仰编程",
+   "url": "https://draven.co/raccommand/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "RACCommand 是一个在 ReactiveCocoa 中比较复杂的类，大多数使用 ReactiveCocoa 的人，尤其是初学者并不会经常使用它。 在很多情况下，虽然使用 RACSignal 和 RACSubject 就能解决绝大部分问题，但是 RACCommand 的使用会为我们带来巨大的便利，尤其是在与副作用相关的操作中。 文章中不会讨论 RACCommand 中的并行执行问题，也就是忽略了 allowsConcurrentExecution 以及 allowsConcurrentExecutionSubject 的存在，不过它们确实在 RACCommand 中非常重要，这里只是为了减少不必要的干扰因素。",
+   "published": 1486656000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

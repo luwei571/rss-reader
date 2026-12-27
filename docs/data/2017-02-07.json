@@ -1,0 +1,33 @@
+{
+ "date": "2017-02-07",
+ "items": [
+  {
+   "title": "VimScript学习笔记(5)：组织VimScript代码",
+   "url": "https://www.kawabangga.com/posts/1866",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "VimScript可以作为一个完整的编程语言使用，这也是Vim的强大之处。但是又和我们以前学过的编程语言不太一样。毕竟，这是一个针对编辑器的语言。 很多在别的编程语言方面的经验适用于Vim，比如给超过1行的代码写注释，解释这段代码的作用；保持VimScript的可读性和可维护性。 也有很多奇怪的地方，我们用别的原因的时候，不会这么做。其中一个主要的原因是，我们可以想当然的认为，VimScript只可能在Vim中打开。如果有人用别的编辑器编辑Vim脚本，我就不说什么了。",
+   "published": 1486474111,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/02/07/write-idiomatic-golang-codes/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在阅读本文之前，我先推荐你阅读官方的 Effective Go文档，或者是中文翻译版: 高效Go编程，它提供了很多编写标准而高效的Go代码指导，本文不会再重复介绍这些内容。 最地道的Go代码就是Go的标准库的代码，你有空的时候可以多看看Google的工程师是如何实现的。 本文仅作为一个参考，如果你有好的建议和意见，欢迎添加评论。",
+   "published": 1486460599,
+   "also": []
+  },
+  {
+   "title": "『可变』的热信号 RACSubject - 面向信仰编程",
+   "url": "https://draven.co/racsubject/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "在 ReactiveCocoa 中除了不可变的信号 RACSignal，也有用于桥接非 RAC 代码到 ReactiveCocoa 世界的『可变』信号 RACSubject。 ![“Mutable” RACSignal — RACSubject](https://img.draven.co/2017-02-07-“Mutable” RACSignal — RACSubject.png-1000width) RACSubject 到底是什么？根据其字面意思，可以将它理解为一个可以订阅的主题，我们在订阅主题之后，向主题发送新的消息时，所有的订阅者都会接收到最新的消息。",
+   "published": 1486396800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

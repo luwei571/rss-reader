@@ -18,7 +18,16 @@
    "summary": "前几天失眠了。 一直以来我睡眠很好，心理素质也自诩很好，上周有两天连续失眠（第一天是喝咖啡，第二天确实是脑子里有事琢磨了半宿）之后，进入白天昏沉，晚上失眠的几天。 夜里努力想睡，却怎么也睡不着，用来催眠的 Podcast 不管定时半小时或一",
    "published": 1500823619,
    "also": []
+  },
+  {
+   "title": "Kong 源码分析：事件 | CatCoding",
+   "url": "http://catcoding.me/p/kong-intro-5/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2017-07-23 Kong 的缓存更新很多依赖于事件，而事件看起来是相对来说比较复杂、也是最有趣的一部分。 假设我们对 Kong 做了一个更改的请求，这个请求通常是通过 admin_api 这个路由处理的。也就是说最终执行数据库操作的动作是在一个 Nginx worker 进程里。因为操作了数据库所以我们需要刷新这个 Kong 节点的所有 worker 的缓存，而且要把事件分发给其他 Kong 节点，让其他 Kong 节点刷新所有 worker 的缓存。",
+   "published": 1500739200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

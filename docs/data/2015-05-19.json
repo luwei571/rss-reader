@@ -1,0 +1,24 @@
+{
+ "date": "2015-05-19",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/05/19/CQRS-and-Event-sourcing/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "CQRS全称为Command Query Responsibility Segregation。 CQRS并不是一个完整的架构，而是一个小的模式。这个模式首先由Greg Young 和 Udi Dahan提出，Martin Flower有一篇文章专门介绍这个模式，微软也有一个专门教程介绍CQRS。 CQRS描述起来很简单，就是命令和查询职责分离。 传统上，我们会使用统一的模型进行数据的增删改查，并提供统一的服务，这是我们最常用的一种方式，很多框架也提供了辅助功能帮我们自动产生CRUD的代码。 但是，这也带来一些问题： Vladimir Khorikov定义了三种类型的CQRS，并且与不使用CQRS（No CQRS）的架构方式进行了对比：",
+   "published": 1432016701,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/05/19/Variance-lower-bounds-upper-bounds-in-Scala/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Scala中的协变逆变和Java中的协变逆变不一样，看起来更复杂。 本文对Scala中的这些概念做一总结。 首先看几个概念： 首先我们先回顾一下Java中的协变和逆变，这样我们更容易理解Scala中的协变和逆变。 1 协变 Sub.getSomething()是一个协变类型，因为它的返回类型是Super.getSomething返回类型的子类。",
+   "published": 1431996684,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

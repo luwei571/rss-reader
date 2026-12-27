@@ -2,6 +2,15 @@
  "date": "2023-10-22",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/10/22/how-to-use-pipe-in-Go-exec-Command/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "今天看到包云岗老师的一条微博： 这个一小时就在Unix中实现了管道的系统调用的出处来自于《Unix传奇》一书，这本书是我读过的最好的一本关于Unix历史的书籍，里面介绍了很多大神的光辉事迹，Ken Thompson是Unix的创始人之一，他还是Go语言的三巨头之一。 那么，在Go语言中，如何实现进程的管道呢？",
+   "published": 1697988047,
+   "also": []
+  },
+  {
    "title": "创业笔记 676.管理的要求",
    "url": "https://wulujia.com/startupnotes/startup-note-676/",
    "source": "Luca's Blog",
@@ -18,7 +27,16 @@
    "summary": "花了 43 小时 57 分钟，看完了 ，还是挺有成就感的，毕竟那么厚一本（现在成就感可真容易获得）。 这本书里，我印象最深的，是 Musk 极致的删除——删除产品里不必要的元素、删除流程、删除生产线组成部分（比如机械臂），甚至删除人员（Twitter 裁员 75%）。举一些例子： a. 早年做 x.com 时，删...",
    "published": 1697985691,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/10/22/concurrency-programming-via-rust-ch05/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "同步是多线程程序中的一个重要概念。在多线程环境下,多个线程可能同时访问某个共享资源,这就可能导致数据竞争或者数据不一致的问题。为了保证数据安全,需要进行同步操作。 常见的同步需求包括: 为了实现这些同步需求,就需要使用同步原语。常见的同步原语有互斥锁、信号量、条件变量等。",
+   "published": 1697985650,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

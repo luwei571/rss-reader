@@ -2,6 +2,33 @@
  "date": "2012-10-25",
  "items": [
   {
+   "title": "The Future of Markdown",
+   "url": "https://blog.codinghorror.com/the-future-of-markdown/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Markdown is a simple little humane markup language based on time-tested plain text conventions from the last 40 years of computing. Meaning, if you enter this…… you get this! Lightweight Markup Languages ============================ According to **Wikipedia**: > A [lightweight markup language](http://is.gd/gns) is a markup language with a",
+   "published": 1351179832,
+   "also": []
+  },
+  {
+   "title": "C++程序员和 Java 程序员的差异",
+   "url": "https://www.raychase.net/924",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "首先说明，这几年接触的最多的程序员就是 C++程序员和 Java 程序员，这只是我自己的一点体会而已，一个人的眼光难免是浅薄的。不过，欢迎拍砖，也欢迎对号入座。 从对基础知识掌握的程度来说，例如数据结构和算法，C++程序员要比 Java 程序员牢靠得多。究其原因，大概是因为 C++程序员需要经常自己实现那些项目基础设施，但是 Java 程序员大多拿来即用。公平地说，C++不是一门适合程序员初学者的语言，但是 Java 是。C++程序看起来确实要比 Java 程序稍难懂一些，C++程序员往往思维更加严密。另一方面，我也发现内地的程序员要比沿海和发达城市的程序员基础扎实，而且低调内敛，不那么浮华，但是就是善于解决那些难啃的问题。 从视野的角度来说，Java 程序员往往要更宽泛一些。由于语言本身上说，Java 将很多 C++逃不掉的陷阱和坑洞都填补了，仅从语言上说，无论是入门还是使用都显得更加简单，程序员就有更多精力来关注语言本身之上的事情。而且，Java 领域的类库明显要丰富得多，所以在考虑某一个设计实现的时候，Java 程序员很喜欢到处寻找可以拿来即用的类库，但是 C++程序员习惯于自己去做其中大部分的事情。对于面向对象设计，模块和组件的设计，Java 程序员往往要掌握得稍好一些。 在读书的时候，很多程序员都会给自己订立一个方向，有的喜欢写底层实现，有的喜欢研究人工智能，有的喜欢做企…",
+   "published": 1351131796,
+   "also": []
+  },
+  {
+   "title": "笔记：线程的同步和互斥",
+   "url": "https://www.raychase.net/176",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "线程的同步和互斥 ： 线程的同步：指多线程通过特定的手段（如互斥量）来控制线程之间的执行顺序。 线程的互斥：实指对共享资源的约束访问。多线程环境中，某些资源只允许一个线程使用，这类资源成为临界资源，线程之间的关系就表现为互斥的。 线程之间的同步和互斥是通过操作系统的信号量和 PV 操作原语来实现的。 互斥体（Mutex） ： 表现互斥现象的数据结构，也被当作二元信号灯。一个互斥基本上是一个多任务敏感的二元信号，它能用作同步多任务的行为，它常用作保护从中断来的临界段代码并且在共享同步使用的资源。 信号量（Semaphore） ： 是在多线程环境下使用的一种设施，是可以用来保证两个或多个关键代码段不被并发调用。在进入一个关键代码段之前，线程必须获取一个信号量；一旦该关键代码段完成了，那么该线程必须释放信号量。其它想进入该关键代码段的线程必须等待直到第一个线程释放信号量。 JDK 的 Semaphore 类对它自己的解释是：A counting semaphore. Conceptually, a semaphore maintains a set of permits. Each {@link #acquire} blocks if necessary until a permit is available, and then takes it. Each {@link #releas…",
+   "published": 1351129500,
+   "also": []
+  },
+  {
    "title": "也谈Go语言代码包分发",
    "url": "https://tonybai.com/2012/10/25/go-package-distributing/",
    "source": "tonybai",
@@ -11,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

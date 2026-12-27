@@ -2,6 +2,15 @@
  "date": "2014-11-07",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/11/07/linux-muticast-setting-with-netty/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java 7增加NIO multicast的支持， netty 4中也增加了对multicast的支持: Issue #216。 实际在使用中需要对环境和Netty的代码进行相应的配置。 运行ifconfig -a, 如果在输出中有如下的信息，则当前的内核支持multicast。 如果没有这样的信息， 尝试下面的命令",
+   "published": 1415352352,
+   "also": []
+  },
+  {
    "title": "Golang开发环境搭建-Vim篇",
    "url": "https://tonybai.com/2014/11/07/golang-development-environment-for-vim/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

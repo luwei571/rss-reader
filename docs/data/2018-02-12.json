@@ -9,7 +9,16 @@
    "summary": "快放假了，闲来无事，拿千聊和知识星球分别在百度指数和微信指数搜了一下，结果见图。 百度指数里，千聊和知识星球总体相当，微信指数里，千聊远远超过了知识星球。百度指数统计数据来自网民使用电脑端和移动端访问百度的每次检索，微信指数统计的数据全部来",
    "published": 1518426215,
    "also": []
+  },
+  {
+   "title": "Ruby 的 open 函数导致命令执行 | CatCoding",
+   "url": "http://catcoding.me/p/ruby-open-vul/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2018-02-12 首先看看 open 函数的文档说明： https://apidock.com/ruby/v1_9_3_392/Kernel/open/class： If path starts with a pipe character, a subprocess is created, connected to the caller by a pair of pipes. The returned IO object may be used to write to the standard input and read from the standard output of this subprocess. If the command following the “|” is a single minus sign, Ruby forks, and this subprocess is connected to the parent. In the subprocess, the open call returns nil. If the command is not “-”, the subprocess runs the command. If a block is associated with an ope…",
+   "published": 1518364800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

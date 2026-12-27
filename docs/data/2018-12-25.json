@@ -1,0 +1,15 @@
+{
+ "date": "2018-12-25",
+ "items": [
+  {
+   "title": "详解 Kubernetes Pod 的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-pod/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "Pod、Service、Volume 和 Namespace 是 Kubernetes 集群中四大基本对象，它们能够表示系统中部署的应用、工作负载、网络和磁盘资源，共同定义了集群的状态。Kubernetes 中很多其他的资源其实只对这些基本的对象进行了组合。 Pod 是 Kubernetes 集群中能够被创建和管理的最小部署单元，想要彻底和完整的了解 Kubernetes 的实现原理，我们必须要清楚 Pod 的实现原理以及最佳实践。 在这里，我们将分两个部分对 Pod 进行解析，第一部分主要会从概念入手介绍 Pod 中必须了解的特性，而第二部分会介绍 Pod 从创建到删除的整个生命周期内的重要事件在源码层面是如何实现的。",
+   "published": 1545667200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2016-05-11",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/05/11/better-files-Simple-safe-and-intuitive-Scala-I-O/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "对于使用Scala的程序员来说， I/O操作如文件的读写通常使用scala.io.Source来实现。但是这个类功能还是欠缺的，而且功能混乱，因此在Scala类库的增强提案(Scala IO fix-up/overhaul)中如何改进它争论相当的大，甚至有些开发者提议将这个库废掉，让社区实现的第三方来完成这方面的工作，或者引导开发者使用java.nio来实现I/O操作。 当然，作为一个使用Scala的公司来说，可能会自己实现了辅助的I/O操作的方法， 比如类似FileUtils等名称的一些类。Java程序员可能已经熟悉了使用java.nio.file.Files、Guava、Apache common-io、jodd FileUtil等开源I/O库，但是如果使用Scala进行I/O操作时，虽然还是可以使用这些Java I/O库,但是毕竟还是不是那么纯粹，因此，我们可以关注一下Scala实现的I/O库，比如sbt io、Ammonite-Ops、better-files等。 本文为你推荐better-files。",
+   "published": 1462954161,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

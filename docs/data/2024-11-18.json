@@ -2,6 +2,15 @@
  "date": "2024-11-18",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/11/18/go-internal-ds-4-ary-heap/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go语言中Timer以及相关的Ticker、time.After、time.AfterFunc 等定时器最终是以四叉堆的数据形式存放的。 全局的 timer 堆也经历过三个阶段的重要升级。 常见的堆(heap)常常以二叉堆的形式实现。可是为什么Go timer使用四叉堆呢？",
+   "published": 1731941270,
+   "also": []
+  },
+  {
    "title": "创业笔记 780：日本 SaaS 情况学习",
    "url": "https://wulujia.com/startupnotes/startup-note-780/",
    "source": "Luca's Blog",
@@ -18,7 +27,16 @@
    "summary": "这两天稍微折腾了一下，理了一下武器库，有一点小乱，而且考虑后后续的迭代，所以梳理一下。\\n特别是，以下场景，如果有更好的方案，欢迎回复告知，感谢。\\n人肉翻译 一直使用的 BOB 的社区版；\\n",
    "published": 1731912360,
    "also": []
+  },
+  {
+   "title": "借助 AI 学习编程，最重要的是打通学习和反馈的循环",
+   "url": "https://baoyu.io/blog/ai-programming-learning-feedback-loop",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "问：想问下宝玉老师，后端工程师配合cursor入门前端有啥比较好的路线吗，目前大概是js有一些基础，对dom有一定了解，但是不太了解原型链啊闭包啊es6这些，以及对css也不太了解，如果想配合cursor快速做一个基于vue或者react的原型该怎么入门呢",
+   "published": 1731859200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

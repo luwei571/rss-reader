@@ -1,0 +1,51 @@
+{
+ "date": "2010-05-22",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/ga-tsp",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "旅行商问题（Travelling Salesman Problem，即TSP问题）是数学领域中著名问题之一。假设有一个旅行商人要拜访 n 个城市，他必须选择所要走的路径，路经的限制是每个城市只能拜访一次，而且最后要回到原来出发的城市。路径的选择目标是要求得的路径路程为所有路径之中的最小值。 TSP 问题是一个组合优化问题，也是一个 NP 完全问题，使用通常的解法往往需要耗费大量的时间，不过我们也可以使用遗传算法，在较短的时间里找到一个可接受（不一定是最优）的解。 下面是我的代码，一共有三个文件，分别为 TSP.py、GA.py、Life.py。",
+   "published": 1274457600,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/matplotlib-lorentz-attractors",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "美国气象学家洛伦兹（E.N.Lorenz，不要和提出洛伦兹变换的那位搞混）是混沌理论的奠基者之一。20 世纪 50 年代末到 60 年代初，他的主要工作目标是从理论上对天气情况进行长期预报。在使用计算机模拟天气时，他意外地发现，对于天气系统，哪怕初始条件的微小改变也会显著影响运算结果。随后，他在同事工作的基础上化简了自己先前的模型，得到了有 3 个变量的一阶微分方程组，由它描述的运动中存在一个奇异吸引子，即洛伦兹吸引子。 洛伦兹的工作结果最初在 1963 年发表，论文题目为 Deterministic Nonperiodic Flow，发表在Journal of the Atmospheric Sciences 杂志上。如今，这一方程组已成为混沌理论的经典，也是“巴西蝴蝶扇动翅膀在美国引起德克萨斯的飓风”（蝴蝶效应）一说的肇始。 下面，我们使用 Python 的绘图库 Matplotlib 来绘制一下洛伦兹吸引子曲线。代码如下，非常简单：",
+   "published": 1274457600,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/python-mandelbrot-set",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "Mandelbrot Set（曼德勃罗集）可能是分形图形中最有名的图形，关于它的介绍我就不多写了，有兴趣的可以参考这个链接 。下面是关于如何使用Python来画这个图形的尝试。 由于Python标准库中还没有对图形处理的支持，在此我使用了PIL 。先来看一张生成的图形： 相关的代码大致是这样的：",
+   "published": 1274457600,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/a-matplotlib-display-error",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近服务器系统重装了一下，原来跑得好好的程序出现了一个“TclError: no display name and no $DISPLAY environment variable”错误，百思不得其解，搜了很久，终于找到了解决办法，记录如下： When error occur about this \"$DISPLAY not set\" when you run Python code that use matplotlib this happened because your matplotlib backend is set to FltkAgg, GTK, GTKAgg, GTKCairo, TkAgg , Wx or WxAgg they required a GUI that why error occur. To solve this you must specific other backend that not required GUI (Agg, Cairo, PS, PDF or SVG ) when use matplotlib like this 资料来源：http://chewpichai.blogspot.com/2008/01/display-error-matplotlib.html 。原文可能被墙了，需要设法翻一下。",
+   "published": 1274457600,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/decorator-get-execution-time",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "Python中可以使用装饰器对函数进行装饰（或说包装），利用这个特性，可以很方便、简洁地解决一些问题，比如获得函数执行时间的问题。 首先，我们定义一个函数，如下： 当然，不要忘了用 import time 导入 time 模块。这个函数就可以用作我们计算函数执行时间的修饰器了。",
+   "published": 1274457600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

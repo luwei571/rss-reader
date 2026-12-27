@@ -1,0 +1,15 @@
+{
+ "date": "2016-12-19",
+ "items": [
+  {
+   "title": "AngularJs与Django标签冲突的解决方案",
+   "url": "https://www.kawabangga.com/posts/1794",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django和Angular的模板系统使用了非常相似的标签系统，比如说，都是使用{{ content }}表示变量名字。所以Django和Angular配合使用的时候，会引起冲突。我在网上找到了一些解决方法。 下面的代码可以将Angular原来的标签改成{[{ content }]}。 这是比较简单，并且直观的一种方法。修改之后的代码比较容易阅读，一眼就能看出来是Django的标签还是Angular的。缺点是很容易与第三方的插件冲突（如果第三方的插件使用了指令等用到标签的地方）。",
+   "published": 1482113436,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

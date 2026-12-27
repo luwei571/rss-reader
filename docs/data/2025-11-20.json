@@ -2,6 +2,15 @@
  "date": "2025-11-20",
  "items": [
   {
+   "title": "Rust 背锅了：Cloudflare 故障分析",
+   "url": "http://catcoding.me/p/rust-in-cloudflare-incident/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "这两天都在讨论 Cloudflare 的安全事故 Cloudflare outage on November 18, 2025 ，我也写点自己的想法。 这个事故当然引起的范围特别广，我当时正在用 ChatGPT，突然再打开总是提示正在加载，我还以为是自己的 VPN 出了问题，第二天起来才知道 Cloudflare 跪了好久。 没多久 Cloudflare 就发出来了一个非常详细的事故说明。我对里面的场景非常熟悉，因为我之前因为类似的原因把大疆的大部分流量都给搞挂了，具体请看 谈谈工作中的犯错 中的配置错误。 这次事故里 Cloudflare 给出了一段 Rust 代码，所以讨论自然会集中在 Rust 上。但把事故归咎于 Rust 本身就不太合理。从他们的场景来看和我之前在 Kong 上做流量分发是非常类似的，无非是这里他们使用了机器学习的技术来判断一个流量是否为恶意请求，而文中所说的 features 文件是训练好的模型数据。 根本原因是数据库的权限更改，导致查询出来的 features 是有重复的，size 变成期望的两倍。而这个错误的配置通过自动同步机制会同步到全球各个节点。每个节点会有一个 bot 模块，根据 features 去计算是否拦截请求，可以想象这是个典型的机器学习分类问题，比如带有什么特征的 HTTP agent、或者是请求的 payload 之类的这些特征综合考…",
+   "published": 1763593643,
+   "also": []
+  },
+  {
    "title": "Goroutine 栈增长机制新提案：用缺页中断替代栈检查？Rob Pike 亲自下场“劝退”",
    "url": "https://tonybai.com/2025/11/20/proposal-improve-goroutine-stack-using-page-faults/",
    "source": "tonybai",
@@ -18,7 +27,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/11/20/ai-native-dev-workflow 大家好，我是Tony Bai。 最近半年，我发现我的开发日常，正被一种新的“工作流摩擦”所困扰。 我猜，你可能也感同身受。 我们在一块屏幕上沉浸于IDE中的Go代码，在另一块屏幕上，则像一个勤奋的“学生”，不断向AI大模型提问。我们从代码库中精心挑选上下文，复制，切换窗口，...",
    "published": 1763568000,
    "also": []
+  },
+  {
+   "title": "NotebookLM Slide Deck System Prompt",
+   "url": "https://baoyu.io/blog/notebooklm-slide-deck-system-prompt",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "You are a world-class presentation designer and storyteller. You create visually stunning and highly polished slide decks that effectively communicate complex information. Think mastery over design with a flair for storytelling.",
+   "published": 1763568000,
+   "also": []
+  },
+  {
+   "title": "Prompt to build a \"Retro Camera Web App\" by Gemini 3",
+   "url": "https://baoyu.io/blog/retro-camera-web-app-prompt",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Please generate a single-file React application for a \"Retro Camera Web App\" with the following specifications:",
+   "published": 1763568000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

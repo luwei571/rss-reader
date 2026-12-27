@@ -1,0 +1,15 @@
+{
+ "date": "2023-10-15",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/10/15/concurrency-programming-via-rust-ch04/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Rust 在并发编程方面有一些强大的原语，让你能够写出安全且高效的并发代码。最显著的原语之一是 ownership system，它允许你在没有锁的情况下管理内存访问。此外，Rust 还提供了一些并发编程的工具和标准库,比如线程、线程池、消息通讯(mpsc等)、原子操作等，不过这一章我们不介绍这些工具和库，它们会专门的分章节去讲。这一章我们专门讲一些保证在线程间共享的一些方式和库。 并发原语内容较多，分成两章，这一章介绍Cow、beef::Cow、Box、 Cell、RefCell、OnceCell、LazyCell、LazyLock 和 Rc。 我把它们称之为容器类并发原语，主要基于它们的行为，它们主要是对普通数据进行包装，以便提供其他更丰富的功能。 Cow不是🐄，而是clone-on-write或者copy-on-write的缩写。",
+   "published": 1697366103,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

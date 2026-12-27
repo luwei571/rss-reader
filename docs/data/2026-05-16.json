@@ -2,12 +2,30 @@
  "date": "2026-05-16",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/16/prd-goal-after-goal-ai-driven-development/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "想给大模型训推任务灵犀诊断平台增加「自我演化」的功能，尝试使用claude code的最新的/goal命令，记录从需求拆解到代码合入的完整流程，供同学参考。 最近两周codex、hermes相继发布/goal斜杠命令,这一周 claude code也不甘示弱，跨速发布了它的 /goal 斜杠命令。本文将/goal斜杠命令 + /prd技能 + /after-goal技能，实现了一个产品特性研发全自动化的流程，探索出一个AI+实践的新案例。 在百度内部研发场景中，一个功能从需求到上线通常经历：写 PRD → 拆卡片 → 写代码 → 提 CR → 合入 → 关卡片。这套流程环节多、工具分散（iCafe、iCode、Gerrit），每一步都要手动操作，容易遗漏步骤。",
+   "published": 1778931118,
+   "also": []
+  },
+  {
    "title": "墨迹博客(InkBlog) for Next 版本 项目架构文档",
    "url": "https://www.renhuali.cn/journals/3",
    "source": "华立博客",
    "category": "资讯",
    "summary": "本文详细记录了墨迹博客(InkBlog) for Next 版本的项目架构。该项目是基于 Next.js 构建的个人博客系统，采用前后端一体化的全栈 SPA 模式，前端通过 Hash Router 实现路由切换，后端利用 API Routes 提供 RESTful 接口。系统涵盖日志、随记、相册、收藏、友链等核心功能，并配备管理后台。技术栈以 Next.js、React、TypeScript 为核心，搭配 Tailwind CSS、Prisma ORM、SQLite 等工具，文档还对目录结构进行了总览说明，为开发者提供全面的架构参考。",
    "published": 1778908980,
+   "also": []
+  },
+  {
+   "title": "创始人手册：打造 AI 原生初创公司",
+   "url": "https://baoyu.io/translations/2026-05-16/the-founders-playbook-building-an-ai-native-startup",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "AI 正在重塑初创公司的生命周期：从构思、MVP、发布到扩展，创始人可以用 Claude、Claude Code 和 Claude Cowork 压缩验证、开发和运营周期。",
+   "published": 1778889600,
    "also": []
   },
   {
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

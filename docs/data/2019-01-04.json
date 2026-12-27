@@ -2,12 +2,30 @@
  "date": "2019-01-04",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/01/04/how-many-charactors-in-a-java-string/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "依照Java的文档， Java中的字符内部是以UTF-16编码方式表示的，最小值是 \\u0000 (0),最大值是\\uffff(65535)， 也就是一个字符以2个字节来表示，难道Java最多只能表示 65535个字符？ char: The char data type is a single 16-bit Unicode character. It has a minimum value of '\\u0000' (or 0) and a maximum value of '\\uffff' (or 65,535 inclusive). from The Java™ Tutorials",
+   "published": 1546597038,
+   "also": []
+  },
+  {
    "title": "创业笔记 215：任何一个产品品质和服务都会影响品牌",
    "url": "https://wulujia.com/startupnotes/startup-note-215/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "前几天，我在朋友圈发了一条吐槽： 实在忍不住想骂小米。买了小米的电话卡给孩子的电话手表用。 今天上午突然收到一条短信说「系统显示您的号码使用异常」然后就二话不说停机了，没有提前短信或者电话告知（我在小米是实名账户，也留了电话的）； 所谓「二",
    "published": 1546577419,
+   "also": []
+  },
+  {
+   "title": "React 事件绑定的正确姿势",
+   "url": "https://www.kawabangga.com/posts/3369",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近在写 React，对于将一个事件处理函数绑定到按钮上，总是有一种感觉：这么写也行，那么写也行。所以就参考了文档，整理了一下各种写法。主要是参考 React 的文档来写的，非常基础，非 React 的入门同学，这篇文章可以不看了。 绑定事件最基本的做法如下： 第 18 行将 this.handleClick 绑定到了按钮上。注意这里第 7 行在类的初始化函数中有一个绑定 this 的操作，这个是必须的。如果不写，那么 handleClick() 函数中的 this 将会是 undefined （这个是 JS 的特性，不是 React 的）。在 console 中会看到错误如下：",
+   "published": 1546575751,
    "also": []
   },
   {
@@ -18,7 +36,34 @@
    "summary": "和同事聊天，我提到：除了微信之外，现在对我来说粘性最大的 APP 居然是知识星球了（请原谅我用了「居然」——真的不是自己做的产品，就能自己爱的。我被自己团队的产品吸引了，非常开心）。 被粘住的最大原因是加入了闫璐老师的「一对一摄影课堂」——",
    "published": 1546572722,
    "also": []
+  },
+  {
+   "title": "2018年年鉴",
+   "url": "https://www.kawabangga.com/posts/3365",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "每年年末的时候我都会写写东西，总结一下今年过的如何。今年元旦的假期在南京旅行，每天都玩的很累。就现在补上吧。 今年换了工作，算是比较大的一件事。从以前写爬虫和后端变成了一个 SRE。新的工作有很多挑战，有技术上的，也有沟通方面的。工作方式发生了很大的变化，以前的工作非常纯粹，我们有专业的 PM 和设计，我只管完成需求，写代码就好了。工作也非常轻松，每天都六点下班，工作之余还能看看自己感兴趣的东西。同事们也很专业，没有什么可挑剔的，我们有 Code Review，有基于 Python 的技术栈，代码有测试。每天工作都很开心。技术进步也很快，在 Code Review 中大家会互相指出错误，这是非常宝贵的财富。大家经常玩新鲜的东西，看起来不错的可以用到我们自己的产品中。我很感激在前公司的这一年。 来蚂蚁金服之后，从以前工作是 100% 的编程，变成了有 50% 的时间在沟通，50% 的时间在编程。开会的时间很多，但不是所有的会都是有意义的。以前公司人少，无论找谁喊一声就行了，现在找人很麻烦，不是每一个人都回复很及时，更多的情况是他会让你去找另一个人，这样找来找去，最后找过五六个人还没解决一个很简单的问题是很正常的。而文档、帮助维护的又不是很好，找人问又成了一个常态，所以这对我来说成了一个很大的困扰。最近正好看到一个理论，讲的是一个组织做出来的东西，实际上是这个组织沟通方式的体现。",
+   "published": 1546571854,
+   "also": []
+  },
+  {
+   "title": "开始写公众号 | CatCoding",
+   "url": "http://catcoding.me/p/try-wechat-blog/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2019-01-04 2018 过得很快，对于自己来说有点颓废、也很辛苦。说是颓废因为花了一些时间在游戏上，还有不少焦虑。最近看书，翻到胡适 1932 年一篇《寄语即将毕业的大学生》中写到，人到社会容易丢掉求知的欲望、抛弃学生时代的理想追求，为了防止堕落文中给出三点建议。读来觉得颇有道理，这三点建议放在现在也合适： 总得时时寻一两个值得研究的问题",
+   "published": 1546531200,
+   "also": []
+  },
+  {
+   "title": "使用 peco 飞起 zsh | CatCoding",
+   "url": "http://catcoding.me/p/peco-for-zsh/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2019-01-04 peco 是一个能做交互式 filte 的工具，是 percol 的 Go 实现。特别适合在 shell 里做一些过滤操作，当然适合做日志方面的过滤。典型的使用方法是： 下面这个配置主要增强了 zsh 的 history 补全，以及pwdf可以用来迅速找一个文件，并拷贝其全路径：",
+   "published": 1546531200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

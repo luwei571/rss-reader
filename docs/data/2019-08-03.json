@@ -1,0 +1,24 @@
+{
+ "date": "2019-08-03",
+ "items": [
+  {
+   "title": "Django migration 原理",
+   "url": "https://www.kawabangga.com/posts/3647",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django 自带了一套 ORM，就是将数据库的表映射成 Python 的 Class，这样我们在写程序的时候，就基本不需要写 SQL 和数据库交互了，直接操作 Python 对象就可以了，Django 的 ORM 把我们对类的操作，转换成对数据库的 SQL 操作。 那么 Class 的属性是如何对应到 Table 的 Column 的呢？Class 的属性变了，如何关联到表结构的变化？本文就介绍这种 migration 实现的原理。 参与 Class 和 Table 结构一致的，一共有3个角色：",
+   "published": 1564847615,
+   "also": []
+  },
+  {
+   "title": "Linux 进程的生命周期",
+   "url": "https://www.kawabangga.com/posts/3636",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "这篇文章将介绍 Linux 中一个进程是如何诞生的，如何结束的。进程有哪些的不同状态，这些状态如何进行转换。 首先我们从进程的基本概念说起。 Linux 中，进程是由父进程创建的，每一个进程又可以作为父进程再创建子进程。每一个进程都有一个ID，叫做 pid，作为进程的唯一标志。Pid 在系统的同一时间不会重复，当分配 pid 的时候，kernel 会取当前系统中最大的 pid + 1，直到这个值超过 /proc/sys/kernel/pid_max ，所以 kernel 不保证 pid 在不同时间不会复用。在进程的结构体里面保存了 ppid，就是父进程的 id。根据 pid 和 ppid 我们可以找到每一个进程的父进程，这样，系统中所有的进程就像一个树一样可以串起来。",
+   "published": 1564833695,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

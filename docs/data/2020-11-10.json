@@ -2,6 +2,24 @@
  "date": "2020-11-10",
  "items": [
   {
+   "title": "使用 Property Wrapper 为 Codable 解码设定默认值",
+   "url": "https://onevcat.com/2020/11/codable-default/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "本文介绍了一个使用 Swift Codable 解码时难以设置默认值问题，并利用 Property Wrapper 给出了一种相对优雅的解决方式，来在 key 不存在时或者解码失败时，为某个属性设置默认值。这为编解码系统提供了更好的稳定性和可扩展性。最后，对 enum 类型在某些情况下是否胜任进行了简单讨论。",
+   "published": 1604984400,
+   "also": []
+  },
+  {
+   "title": "为什么 Linux 需要 Swapping",
+   "url": "https://draven.co//whys-the-design-linux-swapping",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1604966400,
+   "also": []
+  },
+  {
    "title": "通过实例深入理解sync.Map的工作原理",
    "url": "https://tonybai.com/2020/11/10/understand-sync-map-inside-through-examples/",
    "source": "tonybai",
@@ -9,7 +27,16 @@
    "summary": "> 注：本文首发于笔者的个人微信公众号”iamtonybai”，是公号付费文章(价格1元)。首发于2020.10.9日，经过一个月收费期，我觉得将其免费分享出来。如果你觉得文章质量不错，欢迎到首发地址付费支持：https://mp.weixin.qq.com/s/rsDC-6paC5zN4sepWd5LqQ 近期在项目考虑在内存中保存从数据库加载的配置数据的方案，初步考虑采用map来保存。Go语言...",
    "published": 1604937600,
    "also": []
+  },
+  {
+   "title": "为什么 Linux 需要 Swapping - 面向信仰编程",
+   "url": "https://draven.co/whys-the-design-linux-swapping/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "为什么这么设计（Why’s THE Design）是一系列关于计算机领域中程序设计决策的文章，我们在这个系列的每一篇文章中都会提出一个具体的问题并从不同的角度讨论这种设计的优缺点、对具体实现造成的影响。如果你有想要了解的问题，可以在文章下面留言。 对 Linux 稍有了解的人都知道，Linux 会将物理的随机读取内存（Random Access Memory、RAM）按页分割成 4KB 大小的内存块，而今天要介绍的 Swapping 机制就与内存息息相关，它是操作系统将物理内存页中的内容拷贝到硬盘上交换空间（Swap Space）以释放内存的过程，物理内存和硬盘上的交换分区组成了操作系统上可用的虚拟内存，而这些交换空间都是系统管理员预先配置好的1。 图 1 - Linux Swapping",
+   "published": 1604937600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

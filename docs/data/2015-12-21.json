@@ -1,0 +1,15 @@
+{
+ "date": "2015-12-21",
+ "items": [
+  {
+   "title": "Spark 的性能调优",
+   "url": "https://www.raychase.net/3546",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "下面这些关于 Spark 的性能调优项，有的是来自官方的，有的是来自别的的工程师，有的则是我自己总结的。 基本概念和原则 首先，要搞清楚 Spark 的几个基本概念和原则，否则系统的性能调优无从谈起： 每一台 host 上面可以并行 N 个 worker，每一个 worker 下面可以并行 M 个 executor，task 们会被分配到 executor 上面去执行。Stage 指的是一组并行运行的 task，stage 内部是不能出现 shuffle 的，因为 shuffle 的就像篱笆一样阻止了并行 task 的运行，遇到 shuffle 就意味着到了 stage 的边界。 CPU 的 core 数量，每个 executor 可以占用一个或多个 core，可以通过观察 CPU 的使用率变化来了解计算资源的使用情况，例如， 很常见的一种浪费是一个 executor 占用了多个 core，但是总的 CPU 使用率却不高（因为一个 executor 并不总能充分利用多核的能力），这个时候可以考虑让么个 executor 占用更少的 core，同时 worker 下面增加更多的 executor，或者一台 host 上面增加更多的 worker 来增加并行执行的 executor 的数量，从而增加 CPU 利用率 。但是增加 executor 的时候需要考虑好内存消耗，因为一台机器的…",
+   "published": 1450680927,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

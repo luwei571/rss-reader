@@ -2,6 +2,15 @@
  "date": "2020-01-16",
  "items": [
   {
+   "title": "VPS 迁移和网站备案",
+   "url": "https://www.raychase.net/5790",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "以前这个 Blog 放在 VPSYOU 上，主机在美国加州，但是这个 VPS 由于亏损的关系，要关掉了，于是我开始寻找下一个 VPS 服务。考虑到是中文的博客，因此我倾向于把主机放到中国大陆，这样访问速度会快一些。正好腾讯云在搞活动，我就订购了，找了上海的主机，其实我隐约知道国内的 VPS 建立网站，是需要备案的，但我觉得可以尝试一下。 如我所料，这个 Blog 应用迁移的过程很顺利；可是没想到的是，我大大低估了备案的难度，这个备案的过程，实在太过荒谬和不近人情。 Blog 应用迁移 整体来说，应用迁移过程本身还是比较顺利的。这里记录了迁移这个过程的操作步骤，也可以作为日后再做 VPS 迁移的参考。 安装 LNMP 首先，VPS 申请下来以后， 安装 LNMP ，这个过程要花费几十分钟时间。 1 wget http: //soft .vpser.net /lnmp/lnmp1 .6. tar .gz -cO lnmp1.6. tar .gz && tar zxf lnmp1.6. tar .gz && cd lnmp1.6 && . /install .sh lnmp 转移 Blog 应用文件夹 Blog 资源压缩成 tar.gz 包： 1 tar -zcvf www.raychase.net. tar .gz /home/www .raychase.net/ 解压缩到新的 VPS…",
+   "published": 1579122366,
+   "also": []
+  },
+  {
    "title": "创业笔记 322：我看微信付费阅读",
    "url": "https://wulujia.com/startupnotes/startup-note-322/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

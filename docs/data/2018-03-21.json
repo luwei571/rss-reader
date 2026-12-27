@@ -1,0 +1,24 @@
+{
+ "date": "2018-03-21",
+ "items": [
+  {
+   "title": "副作用还是Feature？",
+   "url": "https://www.kawabangga.com/posts/2809",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我们的Python应用需要一个全局变量保存一些公用的值，但是不希望其他人随意往里面添加属性，导致这个对象很乱。于是我们是这样定义的： 很多人提到“限制类的属性”就会很自然的想到__slots__，我认为这并不合适。__slots__的初衷是节省对象占用的内存，如果我们的app中某个对象可能有上百万个，就要考虑到将该对象变成__slots__定义的了。禁止赋予对象__slots__声明之外的属性名，这只是节省内存的Feature所带来的一个副作用。它是用来优化程序的，并不是来约束程序员的。 如果这么写，可能带来的缺点有：",
+   "published": 1521645342,
+   "also": []
+  },
+  {
+   "title": "Pandas 数据处理(二) - 筛选数据",
+   "url": "https://geektutu.com/post/pandas-select-data.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Pandas筛选DataFrame和Series数据的一些实用技巧。",
+   "published": 1521600684,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

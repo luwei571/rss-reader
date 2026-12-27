@@ -1,0 +1,24 @@
+{
+ "date": "2014-01-28",
+ "items": [
+  {
+   "title": "位运算的妙用",
+   "url": "https://www.kawabangga.com/posts/284",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近在学java，其实仅仅是在命令行里写程序跟C语言没有太大的区别，思想都是一样的。遇到了一个比较新鲜（后来知道原来C中也有）的东西——位元算（又叫位操作）。多新鲜啊，毕向东老师说这次（现在正在学习的这次）使用位元算符将会是你们今后使用的唯一的一次，因为在开发中根本用不着。其实也差不多。不过见到了几个应用，还是蛮有意思的，这里总结一下（万一考试就考到了呢，呵呵）。 Java中共有7个位运算符：~(取反)、&（与）、｜（或）、^（异或）、>>（右移）、<<（左移）、>>>（无符号右移）。这里不在解释位运算，只是谈谈几种位运算的有趣用法。（不知道位运算？看看这里） 加密 1 一个数异或同一个数两次还是原数；",
+   "published": 1390912448,
+   "also": []
+  },
+  {
+   "title": "谈谈数据绑定",
+   "url": "https://www.raychase.net/1978",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "在 Wikipedia 上数据绑定的定义是： Data binding is the process that establishes a connection between the application UI (User Interface) and business logic. If the settings and notifications are correctly set, the data reflects changes when made. It can also mean that when the UI is changed, the underlying data will reflect that change. 就是说，数据绑定是用来给视图层和业务逻辑层建立连接的，把业务逻辑的数据变化体现到视图的展示上面去，反之亦然。其实质，不妨这样理解，就是将数据对象序列化并传递给视图的过程。 XML 数据绑定是最原始的种类的，比如 WPF 里面的数据绑定 ： <DockPanel xmlns=\"http://schemas.microsoft.com/winfx/2006/xaml/presentation\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:c=\"clr-namespac…",
+   "published": 1390876466,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

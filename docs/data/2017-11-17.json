@@ -1,0 +1,15 @@
+{
+ "date": "2017-11-17",
+ "items": [
+  {
+   "title": "Ruby Web 服务器的并发模型与性能 - 面向信仰编程",
+   "url": "https://draven.co/ruby-webserver/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "{% include related/rack.md %} 这是整个 Rack 系列文章的最后一篇了，在之前其实也尝试写过很多系列文章，但是到最后都因为各种原因放弃了，最近由于自己对 Ruby 的 webserver 非常感兴趣，所以看了下社区中常见 webserver 的实现原理，包括 WEBrick、Thin、Unicorn 和 Puma，虽然在 Ruby 社区中也有一些其他的 webserver 有着比较优异的性能，但是在这有限的文章中也没有办法全都介绍一遍。 在这篇文章中，作者想对 Ruby 社区中不同 webserver 的实现原理和并发模型进行简单的介绍，总结一下前面几篇文章中的内容。",
+   "published": 1510848000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

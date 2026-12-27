@@ -2,6 +2,15 @@
  "date": "2026-06-30",
  "items": [
   {
+   "title": "百度网络监控工具开源第四弹：evr — 构造 VXLAN 探测",
+   "url": "https://colobu.com/2026/06/30/baidu-network-monitor-evr-vxlan-probe/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是百度网络监控工具 nettools 开源系列的第四篇。前三篇分别介绍了 bitflip/baize（UDP 丢包与改包检测工具和Agent）、lidar（TCP SYN 端口可达性探测），它们解决的都是「服务器之间」「点到点」的探测问题——前提是：探测机和被探测对象，至少有一端在我们手里。 但有一类设备，我们既无法在它上面装 agent，也没法在它对面的机房里放一台探测机。这就是今天的主角 evr 要解决的困境。 这也是我更深入的了解网络包的构造，把网络探测玩出花了来，对我的网络编程的功力大增的一个很好的场景。 项目地址： https://github.com/baidu/nettools 文档： https://nettools.rpcx.io 一、evr 探测的困境：探测机进不去客户机房 先说一个真实的场景。 百度有大量的云客户，我们提供的 EVR（Edge Virtual Router，边缘虚拟路由器） 设备作为客户侧网络接入百度云网络的边界节点。EVR 往上连百度的骨干/城域网络，往下连客户自己的虚拟网络（VXLAN overlay）。 EVR - 边缘虚拟路由器，通常用于在虚拟化环境中实现路由功能。EVR 位于网络的边缘，用于连接内部网络和外部网络（如客户机房）。 现在问题来了：我们需要监控「百度网络 → EVR」这一段链路的健康度——有没有丢包、延迟多大、有没有改包…",
+   "published": 1782832545,
+   "also": []
+  },
+  {
    "title": "推荐文章 how to be good at research",
    "url": "https://wulujia.com/posts/how-to-be-good-at-research/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

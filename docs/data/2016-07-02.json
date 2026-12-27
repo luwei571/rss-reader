@@ -1,0 +1,15 @@
+{
+ "date": "2016-07-02",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/07/02/bloom-filter-for-scala/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "英文原始出处: Bloom filter for Scala, the fastest for JVM 本文介绍的是我用Scala实现的Bloom filter。 源代码在github上。依照性能测试结果，它是JVM上的最快的Bloom filter实现。零分配(Zero-allocation)和高度优化的代码。 无内存限制，所以没有包含元素的数量限制和可控的误报率(false positive rate)。 扩展：可插拔的Hash算法，任意的元素类型。 没错，它使用sun.misc.unsafe。 \"A Bloom filter is a space-efficient probabilistic data structure that is used to test whether an element is a member of a set. False positive matches are possible, but false negatives are not. In other words, a query returns either “possibly in set” or “definitely not in set”. Elements can be added to the set, but not removed,” says Wikipedia.",
+   "published": 1467474739,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

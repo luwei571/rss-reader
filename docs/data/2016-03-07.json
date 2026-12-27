@@ -1,0 +1,15 @@
+{
+ "date": "2016-03-07",
+ "items": [
+  {
+   "title": "Notes: Spark metrics",
+   "url": "https://www.raychase.net/3681",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Below are some notes taken for future reference based on the brainstorm meeting last week, with company confidential information removed. Background The team use a home made workflow to manage the computation for the cost and profit, and there’s a lack of statistics for the jobs and input/output, usually SDE/oncall checks the data in Data Warehouse or TSV files on S3 manually. For EMR jobs, Spark UI and Ganglia are both powerful but when the clusters are terminated, all these valuable metrics data are gone. Typical use cases: Spark metrics: status / efficiency / executor / GC … EMR cluster / i…",
+   "published": 1457328316,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

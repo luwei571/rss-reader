@@ -1,0 +1,15 @@
+{
+ "date": "2019-07-30",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/07/30/network-issue-because-of-nf-conntrack/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "今天将一个业务的流量切到新部署的一台机器上。前几天已经灰度了一个业务到这台机器上，一直很稳定，所以准备切更多的流量。 11点左右开始把业务的流量切到这台机器上，没多久业务反馈服务不可访问，紧急把流量切回到原服务，留下新机器备查。 这台机器的操作系统是CentOS 7.0: 发现有大量的UDP的错误，比如DNS查询， 以及发送metric消息(我们是通过UDP发送的)， 错误类型operation not permitted。通过google发现有类似的问题: Linux UDP sendto error: Operation not permitted解决方法, 原因是连接跟踪表满了，导致丢包,所以先朝着这个方向跟踪。",
+   "published": 1564474316,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

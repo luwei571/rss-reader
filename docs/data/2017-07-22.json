@@ -1,0 +1,15 @@
+{
+ "date": "2017-07-22",
+ "items": [
+  {
+   "title": "Kong 源码分析：缓存 | CatCoding",
+   "url": "http://catcoding.me/p/kong-intro-4/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2017-07-22 在 Kong 里面我们缓存的内容大部分是配置，不管是 API 本身的配置还是插件相关的配置，缓存之后就存储在内存中。 Kong 里的缓存基础代码在 tools/database_cache.lua 文件里面。这里又分两种类型的缓存，一种是shared dict, 一种是使用 lua-resty-lrucache。这两者之间是有区别的：shared dict 如同其名字一样是 Nginx worker 之间共享的，而 lrucache 是 worker 级别的，内存空间在 Lua VM 里由 GC 管理，不能在进程之间共享，自然也不会在 Nginx worker 之间共享。",
+   "published": 1500652800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

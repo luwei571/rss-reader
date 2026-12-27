@@ -2,6 +2,15 @@
  "date": "2018-04-11",
  "items": [
   {
+   "title": "搭建自己的静态 Wiki 站点（Vimwiki+Pages）",
+   "url": "https://www.kawabangga.com/posts/2864",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "以前整理自己的东西都是用印象笔记，槽点太多了，比如只支持1级目录，列表页不友好等，整理起来很不方便。最近发现了 Vimwiki 这个好东西，于是想出另一种策略： 我的 Github 账号的 Pages 已经托管了一些小玩意，所以另申请了一个账号，专门用来记录 wiki。用新账号新建一个 Pages 并将主账号加入到合作者，这样 key、邮箱都不用再另外配置了。 自己邀请自己还有点奇怪",
+   "published": 1523451009,
+   "also": []
+  },
+  {
    "title": "创业笔记 155：对比几家 APP 的迭代速度",
    "url": "https://wulujia.com/startupnotes/startup-note-155/",
    "source": "Luca's Blog",
@@ -9,7 +18,16 @@
    "summary": "这里的迭代只看 iOS 版本，比如知乎、即刻、知识星球、简书第三位都是 bugfix 小版本，就不统计了。 知乎、即刻都基本保持两周一个版本迭代的节奏； 千聊和简书基本上是一个月一次迭代； 饭团在节后的节奏变慢了（在行一点，也就是原来的分答",
    "published": 1523425916,
    "also": []
+  },
+  {
+   "title": "浅入浅出智能合约 - 概述（一） - 面向信仰编程",
+   "url": "https://draven.co/smart-contract-intro/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "智能合约（Smart Contract）是时下非常热门的概念，但是它在 20 多年前就已经被非著名计算机科学家 Nick Szabo 提出了，它将智能合约描述为一种以信息化方式传播、验证或者执行合约的计算机协议，能够允许在没有第三方的情况下进行可信的交易，并且这些交易是无法被追踪、同时也是不可逆的。 A smart contract is a computer protocol intended to digitally facilitate, verify, or enforce the negotiation or performance of a contract. Smart contracts allow the performance of credible transactions without third parties. These transactions are trackable and irreversible. 作为区块链鼻祖的 Bitcoin 虽然通过 POW 实现了 分布式一致性，同时使用 UTXO 模型 存储和管理底层数据结构，实现了去中心化的分布式账本，并且在一定程度上实现了『可编程』这一特点，但是它的脚本机制非常简单，只是一个基于堆栈式的脚本语言，它不仅没有函数的功能，同时也不是图灵完备的，无法实现复杂的逻辑。",
+   "published": 1523376000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

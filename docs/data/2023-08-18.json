@@ -1,0 +1,15 @@
+{
+ "date": "2023-08-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/08/18/go1-21-generics/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: understanding Go 1.21 generics type inference Go 1.21 已经发布了，带来了一系列的改进，例如更好的泛型类型推断（本文的内容）;新的内置函数min``,max和clear;以及标准库中的几个新软件包（`maps,slices``,cmp,`log/slog`和`testing/slogtest)。在这里阅读完整的发行说明。 至少对我们Encore来说，特别感兴趣的是对泛型类型推断的改进，因为它会影响Encore的静态分析的工作方式。但是，我们认为发行说明很难理解，因此本文通过更多解释和示例介绍这次的变更。",
+   "published": 1692319846,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

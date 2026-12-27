@@ -2,6 +2,15 @@
  "date": "2012-11-04",
  "items": [
   {
+   "title": "Function Invocation Patterns",
+   "url": "https://www.raychase.net/1007",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "今天看到微博上大家在讨论一个 JavaScript 的小问题，问题虽小，还是有思考的价值。我看到不少人对其展开了讨论，有很多答案，也有很多有意思的观点。学 JavaScript 的人很多，但是学好真不容易，哪怕就是基础的部分。 先看一下下面的代码： var value = 500; var obj = { value: 0, increment: function() { this.value++; var innerFunction = function() { alert(this.value); } innerFunction(); } } obj.increment(); 好，在往下阅读以前，想一想，你觉得会打印的结果是多少？ ————————————————-思考——————————————————— 不少人都觉得是 1，因为 obj 对象的 value 初始值是 0，打印的 “this.value” 在 “this.value++” 以后就应该变成 1 了。 其实答案是 500，语句”innerFunction()”，正是使用了 Function Invocation Patterns 这种方式去调用一个方法，这个方法调用没有显式指定 “this”，那么如果你按照一些其它编程语言的思路去思考的话，没有显式指定 this，this 就应该是当前对象吧……那你就错了。这正是…",
+   "published": 1352021703,
+   "also": []
+  },
+  {
    "title": "知识管理的几点野路子经营策略",
    "url": "https://tonybai.com/2012/11/04/the-amateur-way-of-knowledge-management/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

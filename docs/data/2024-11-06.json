@@ -18,7 +18,25 @@
    "summary": "花了点时间看了看 https://teachable.com/。他们的注册页面写着：“Join more than 100,000 creators who’ve sold over $1 billion in courses and coaching.” 这个数据很厉害。我查了一下他们 2016-2019 年的...",
    "published": 1730896980,
    "also": []
+  },
+  {
+   "title": "CKB RBF 设计和实现",
+   "url": "http://catcoding.me/p/ckb-rbf/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "CKB 相关技术文章第二篇。 Replace by fee 问题 如果一个交易成功发送到交易池，但可能出现因为费用较低而一直得不到处理。之前 CKB 没有其他措施来处理这种情况。 例如 Dotbit 4 位域名注册拥堵 这个事故发生过程中， CKB 的应用方无法使用任何方式来尽快让自己的交易被打包，这就是引入 Replace-by-fee（RBF) 的原因，我们需要一个机制来提高已经在交易池里交易的费用，替换掉旧的交易，让新的交易尽快被打包。 在新的 multi_index_map 重构后，交易在 pending 阶段也会按照交易的 score 来优先处理 (通常费用高的交易 score 也会高)，这会避免高费用的交易被阻塞住，所以理论上述需要手动提高费用的情况会减少，但我们还是需要 RBF 来手动提高交易的费用，应对意外的情况。 另外，RBF 可能将多个老的交易替换出去，因此也是将两个或多个支付合并为一的方法，例如下图所示，如果满足条件 tx-a , tx-b , tx-c , tx-d 都会被 tx-e 这个交易替换掉： 参考 bips/bip-0125.mediawiki Bitcoin Core :: Opt-in RBF FAQ RBF in CKB(draft 2023.01.05) Bitcoin Optech Newsletter #191 | Bitcoin Op…",
+   "published": 1730865313,
+   "also": []
+  },
+  {
+   "title": "CKB 交易池重构 | CatCoding",
+   "url": "http://catcoding.me/p/ckb-txpool-refactor/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2024-11-06 在 11.9 号清迈的 CKCON 会议上我会做一个关于 CKB 交易池的演讲，这是我准备的 slides Key Upgrades of the CKB Core 。所以这段时间在整理之前做项目的时候写的一些文档，顺便分享到自己的博客上。既然我们整个项目的源码都是公开的，这些文档其实也是可以分享的。 第一次听说 CKB 的读者可以参考这个文档以了解什么是 CKB 以及如何工作的：How CKB Works | Nervos CKB。",
+   "published": 1730822400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

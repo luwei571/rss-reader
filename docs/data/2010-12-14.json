@@ -1,0 +1,24 @@
+{
+ "date": "2010-12-14",
+ "items": [
+  {
+   "title": "The Dirty Truth About Web Passwords",
+   "url": "https://blog.codinghorror.com/the-dirty-truth-about-web-passwords/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "This weekend, the Gawker network was compromised. This weekend we discovered that Gawker Media’s servers were compromised, resulting in a security breach at Lifehacker, Gizmodo, Gawker, Jezebel, io9, Jalopnik, Kotaku, Deadspin, and Fleshbot. If you’re a commenter on any of our sites, you probably have several questions. It’",
+   "published": 1292309508,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/js-href-url-encode-ie6",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "我们经常需要用 JavaScript 获取网页上某个链接的地址（href 属性），很简单，只需要 a.getAttribute(\"href\") 就行了。一切都很顺利，除了万恶的 IE6。 有时候，我们的链接中含有汉字，为了保证链接不会因为编码问题失效，我们先要将汉字转换为 URL 编码的形式。比如，UTF-8 编码的 汉字 将被转为 %E6%B1%89%E5%AD%97，GBK 编码的 汉字 则是 %BA%BA%D7%D6。这样，一个形如： 的链接（其中的汉字为 GBK 编码）将被转为：",
+   "published": 1292256000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

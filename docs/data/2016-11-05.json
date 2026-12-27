@@ -1,0 +1,15 @@
+{
+ "date": "2016-11-05",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/11/05/golang-18-whats-coming/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "译自 tylerchr 的 What's Coming in Go 1.8。 随着Go 1.8 新特性的开发工作已经冻结，Go 1.8 将在2017年2月左右发布，现在让我们看一些在Go 1.8更有趣的API的改变。 Brad Fitzpatrick最近关闭了一个将近四年的issue,这个issue请求实现http.Server的连接耗尽(draining)的功能。现在可以调用srv.Close可以立即停止http.Server,也可以调用srv.Shutdown(ctx)等待已有的连接处理完毕(耗尽，draining, github.com/tylerb/graceful 的用户应该熟悉这个特性)。",
+   "published": 1478312031,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

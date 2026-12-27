@@ -1,0 +1,33 @@
+{
+ "date": "2022-01-27",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/01/27/pyroscope-a-continuous-profiling-platform/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "开发人员常常需要跟踪生产环境中的应用程序的性能瓶颈，并试图找出造成瓶颈的根本原因。要做到这一点，他们通常会通过日志来收集这些信息。不幸的是，这种方法可能会很耗时，而且无法提供有关潜在问题的足够详细的信息。 一种现代且更先进的方法是应用和使用profiling技术和工具，突出显示最慢的应用程序代码和消耗大部分资源（如CPU和内存）的方法。持续分析(Continuous profiling)是在生产环境中持续 收集应用程序性能数据，并将这些数据提供给开发人员进行深入分析的过程。 通过，我们通过采集程序的指标，生成一个概要文件(Profile)进行单次的分析。Go语言提供了pprof工具，可以很方便的生成profile文件。你可以通过程序调用runtime/pprof生成CPU、Heap等概要文件，也可以使用net/http/pprof集成到web应用程序中，通过go tool pprof工具在命令行或者web页面中进行分析。",
+   "published": 1643280987,
+   "also": []
+  },
+  {
+   "title": "微软内推 | CatCoding",
+   "url": "http://catcoding.me/p/ms-refer/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2022-01-27 关注我的很多读者是想找份能兼顾生活的工作的，我觉得微软是个很好的选择。微软员工内推入职的比例比较高，因为没和猎头合作，这钱就给员工赚了也挺好。 微软苏州即将启用第二栋办公楼，又要开启招招招的模式，各个部门目前开放的岗位超过 200+，并且之后会持续开放新的岗位。",
+   "published": 1643212800,
+   "also": []
+  },
+  {
+   "title": "John Carmack 的编程学习建议 | CatCoding",
+   "url": "http://catcoding.me/p/adivces-from-john-carmack/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2022-01-27 John Carmack 是游戏编程祖师爷级别的人物，id Software 的创始人之一。代表作有《德军总部 3D》（Wolfenstein 3D）、《毁灭战士》（Doom）和《雷神之锤》（Quake）等等，这些游戏和它们的后续版本都获取了巨大的成功。 《Doom 启示录》这本书可以说是很多游戏创作者的启蒙书。",
+   "published": 1643212800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

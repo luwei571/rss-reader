@@ -1,0 +1,24 @@
+{
+ "date": "2010-10-23",
+ "items": [
+  {
+   "title": "The Keyboard Cult",
+   "url": "https://blog.codinghorror.com/the-keyboard-cult/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "As a guy who spends most of his day typing words on a screen, it’s hard for me to take touch computing seriously. I love my iPhone 4, and smartphones are the ultimate utility belt item, but attempting to compose any kind of text on the thing is absolutely",
+   "published": 1287765192,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/vim-auto-last-update",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "我们在编辑一些源代码文件时，常会在文件头部的注释中加上一行类似于 Last Update: 2010-10-22 16:09:14 的内容，用于记录这个文件最后更新的时间。不过麻烦的是默认状态下这行内容不会自动更新，必须要你每次改动文件后手动修改它的时间为当前时间，要是它能自动更新该多好。 某些 IDE 中应该实现了这样的功能，不过对于 VIMer 来说，这个功能也可以自己打造。下面是我写的一段脚本。 将上面这段脚本放到你的 .vimrc 或 _vimrc 文件中即可，每次你退出编辑状态（目前绑定了 py、c、js、css 等后缀名的文件）时，这段脚本会被触发，寻找当前文件中第一个形如 # Last Update: ... 或 // Last Change: ... 的文字，并把它后面的时间改为当前时间，如果没有找到，则什么操作也不做。",
+   "published": 1287763200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2020-09-18",
+ "items": [
+  {
+   "title": "流量管理与数据中心故障缓解 · OSDI '18 - 面向信仰编程",
+   "url": "https://draven.co/papers-maelstrom/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2018 年 OSDI 期刊中的论文 —— Maelstrom: Mitigating Datacenter-level Disasters by Draining Interdependent Traffic Safely and Efficiently1，Facebook 通过流量管理系统 Maelstrom 转发数据中心的流量，在出现一个或者多个数据中心故障时，减轻故障对业务造成的影响。 很多工程师可能认为数据中心级别的故障并不常见，但是实际上这也是经常发生的问题，飓风在美国是比较常见的自然灾害，因为飓风导致的断电和洪水就会经常对数据中心造成影响2，而人为因素，例如：光缆断裂、软件故障和错误配置都会影响整个数据中心3。作为从 2014 年就已经在生产环境使用的系统，到 2018 年为止，Maelstrom 已经帮助 Facebook 缓解了 100 多次数据中心故障带来的损失。",
+   "published": 1600358400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

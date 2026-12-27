@@ -2,6 +2,24 @@
  "date": "2019-03-05",
  "items": [
   {
+   "title": "优秀程序员的九种素质",
+   "url": "https://macshuo.com/?p=1473",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "打开这个博客，发现今年还没有一篇文章，那就写一篇吧。 一 上周看到一篇文章，大意 … Continue reading →",
+   "published": 1551789385,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/03/05/go-kv-databases-benchmark/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go生态圈有好几个K/V数据库，我们经常用它来做我们的存储引擎，但是这些数据库引擎的性能如何呢？本文试图用性能而不是功能的数据考察这些数据库，我测试了几种场景： 并发写、并发读、单一写并发读、并发删除，得出了一些有趣的数据。 测试在两台机器上测试的，一台机械硬盘，一台固态硬盘，使用256字节作为value值的大小，9个字节作为key的大小，测试简单的读写删除操作，并没有测试批量读写操作。 每个测试case测试1分钟。 代码: kvbench",
+   "published": 1551773650,
+   "also": []
+  },
+  {
    "title": "《赢在招商》讲了什么",
    "url": "https://zyzhang.com/%E3%80%8A%E8%B5%A2%E5%9C%A8%E6%8B%9B%E5%95%86%E3%80%8B%E8%AE%B2%E4%BA%86%E4%BB%80%E4%B9%88/",
    "source": "张智勇",
@@ -9,7 +27,16 @@
    "summary": "不感兴趣的不用看，不推荐。\\n工作中涉及这部分，不太懂，所以找本书看看，期望值很低，但是看了后，还是有一些启发的。书的基本特点是：系统但重复。有的部分讲得不好，可能是作者也不清晰，有些部分（例如后面两章）明显能感觉到作者根本不懂，但是，不懂而勇于写，也是个学习的好方法。以下是脑图导出的。\\n",
    "published": 1551720179,
    "also": []
+  },
+  {
+   "title": "详解 Kubernetes Job 和 CronJob 的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-job-cronjob/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "之前介绍了 Kubernetes 中用于长期提供服务的 ReplicaSet、Deployment、StatefulSet 和 DaemonSet 等资源，但是作为一个容器编排引擎，任务和定时任务的支持是一个必须要支持的功能。 Kubernetes 中使用 Job 和 CronJob 两个资源分别提供了一次性任务和定时任务的特性，这两种对象也使用控制器模型来实现资源的管理，我们在这篇文章种就会介绍它们的实现原理。 Kubernetes 中的 Job 可以创建并且保证一定数量 Pod 的成功停止，当 Job 持有的一个 Pod 对象成功完成任务之后，Job 就会记录这一次 Pod 的成功运行；当一定数量的 Pod 的任务执行结束之后，当前的 Job 就会将它自己的状态标记成结束。",
+   "published": 1551715200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

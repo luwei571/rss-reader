@@ -1,0 +1,15 @@
+{
+ "date": "2022-08-25",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/08/25/some-small-optimizations-of-rpcx/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近在做2022 Go生态圈 rpc 框架 Benchmark之前，专门花了一星期时间，对rpcx进行了重点的优化，这篇文章专门记录一下几个重要的优化点，供大家参考。 在之前的rpcx实现中，参考的是标准库rpc的注册方式，一个服务的注册如下: 它实际是通过反射的方式遍历这个rcvr,找到它的服务方法和参数类型，并缓存下来:",
+   "published": 1661437747,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

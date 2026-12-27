@@ -1,0 +1,15 @@
+{
+ "date": "2022-08-30",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/08/30/waitgroup-to-love-to-toss/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "WaitGroup是Go并发编程中经常使用的做任务编排的一个一个并发原语。看起来它只有几个简单的方法，使用起来比较简单。实际上，WaitGroup的内部实现也陆陆续续改变了好几次,主要是针对它的字段的原子操作不断的做优化。 最早的WaitGroup的实现如下： 它的实现字段的意义比较明确，但是实现还略显粗糙，比如sema采用指针实现。",
+   "published": 1661858333,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

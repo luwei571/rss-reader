@@ -2,6 +2,24 @@
  "date": "2024-06-06",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/06/image-to-base64/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "图片的 base64 编码在多种上下文中都很有用。当需要通过旨在处理文本数据的媒体存储或传输图片时，它通常会被使用，比如嵌入到网页或者通过 API 上传图片。这篇文章将介绍如何使用 Go 标准库得到任何图片的 base64 编码的值。 在 Go 中将图片转换为其 base64 表示很容易。所有你需要做的是将文件读取为字节 slice并使用包 encoding/base64 对其进行编码。 首先，让我们处理本地文件系统中的图片文件：",
+   "published": 1717687157,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/06/rust-tips-1-20/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Rust 不支持静态 vec(static vec),但是最接近的是静态数组。例如,如果你想存储三个字符串的数组,可以尝试这样: static STRINGS : [&str;3] = [\"a\", \"b\", \"c\"] 什么是可选值(optional)和 unwrap()? 可以将可选值想象成一个信封,它可以包含一个值(Some(item))或者什么都没有(None)。对可选值调用 unwrap() 要么返回包含的值,要么如果可选值是 None 的话就会使程序panic。 关于可选值( optional)的安全解包方式:",
+   "published": 1717637202,
+   "also": []
+  },
+  {
    "title": "Gopher的Rust第一课：Rust代码组织",
    "url": "https://tonybai.com/2024/06/06/gopher-rust-first-lesson-organizing-rust-code/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2007-12-07",
+ "items": [
+  {
+   "title": "The Danger of Naïveté",
+   "url": "https://blog.codinghorror.com/the-danger-of-naivete/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "In my previous post on shuffling, I glossed over something very important. The very first thing that came to mind for a shuffle algorithm is this: for (int i = 0; i < cards.Length; i++) { int n = rand.Next(cards.Length); Swap(ref cards[i], ref cards[n]); } It’s a",
+   "published": 1197028800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

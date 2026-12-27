@@ -1,0 +1,24 @@
+{
+ "date": "2012-04-11",
+ "items": [
+  {
+   "title": "Web 页面的聚合技术",
+   "url": "https://www.raychase.net/46",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "近接触到了 Mason，并且了解到了它基础之上的一个 MVC 框架实现，随即联想到做网站以来接触到的各种各样的页面聚合的场景，颇有意思。 页面聚合本身是一种 “分而治之” 的思想，把复杂的页面分割成可以被重用和独立维护的部分，这些部分的来源灵活，可以来自同一个 web app 中，也可以来自不同的域；可以聚合独立的子页面（页面集成），也可以聚合数据（数据集成），甚至可以聚合子呈现（模板集成）。 客户端聚合 这种聚合的最大好处在于把聚合的工作分散到如今越来越强势的客户端，减轻了服务端的压力；另一方面，也从一定程度上简化了服务端的设计。客户端聚合在互联网初期比较少见，如今随着客户端性能越来越优秀，客户端聚合的优势逐渐显示出来。 最简单的聚合形式： frame 聚合 。请看 谷百搜索 。这种聚合形式的局限性在于，即便使用了 frame 标签，也依然是两个网站，那么两个子页面之间的交互就由于浏览器的安全限制变得困难。这是一种纯粹的静态聚合的形式，使用 HTML 的 include 标签亦类似。 客户端模板 的聚合方式。例如 Velocity、FreeMarker 这些传统的模板技术，都可以做到客户端的聚合。一方面从服务端获取静态模板页，因为这些页面几乎是纯静态的，因此性能非常高；另一方面通过 ajax 技术从服务端获取变化的数据，优先展示主页面内容，优化页面展示体验，二者在页面上通过 Ja…",
+   "published": 1334146920,
+   "also": []
+  },
+  {
+   "title": "Find duplicated Number and Cycle detection | CatCoding",
+   "url": "http://catcoding.me/p/find-duplicated-cycle-detection/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2012-04-11 一个有趣的问题，据说这个题目耗费了 Don Knuth 24 小时解决。一起来看看。 You are given an array of integers of length n, where each element ranges from 0 to n - 2, inclusive. Prove that at least one duplicate element must exist, and give an O(n)-time, O(1)-space algorithm for finding some duplicated element. You must not modify the array elements during this process.",
+   "published": 1334073600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

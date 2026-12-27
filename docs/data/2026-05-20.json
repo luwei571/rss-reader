@@ -2,6 +2,87 @@
  "date": "2026-05-20",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/ai-manage-entire-rd-process/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "你是否曾经有过这样的经历： 写了一篇 PRD，结果开发实现的时候完全跑偏 实现完代码后，发现还有一堆体力活要做：代码审查、写 commit、创建 PR、等待 CI 检查...",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/translate-scapy-to-go-effortlessly/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/goal-workflow/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "你是否曾经有过这样的经历： 写了一篇 PRD，结果开发实现的时候完全跑偏 实现完代码后，发现还有一堆体力活要做：代码审查、写 commit、创建 PR、等待 CI 检查...",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/super-hot-dev-workflow-skills/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Matt Pocock 大概是 TypeScript 社区里最广为人知的面孔之一了。他的 Total TypeScript 课程和 YouTube 频道帮无数开发者搞懂了类型系统。但最近他在 GitHub 上火起来的原因不太一样：他把自己日常使用的 AI Coding Agent 的 skills 集合开源了，仓库名叫 mattpocock/skills，短短时间就冲到 89K+ stars、7.8K forks，总安装量 140 万次。这些 skills 不是\"帮我写个登录页\"那种 prompt 模板，而是直接从他 .claude 目录里拿出来的、每天在用的一套工程化开发流程。 Pocock 这套 skills 的深层逻辑是：AI 不会取代软件工程的基本功，它只是把基本功的重要性放大了。需求分析、领域建模、测试策略、架构设计——这些在 AI 出现之前就存在的实践，现在不仅没有过时，反而因为开发速度的提升而变得更加关键。 他解决的四个核心问题，全部对应经典软件工程文献中的原则：",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/clawpatch-codex-review-ai-code-review-toolchain/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Peter Steinberger（GitHub 上的 steipete）是一个在 AI 开发工具领域绕不开的名字。他曾白手起家将 PSPDFKit 做到百万美元 ARR 并成功退出，如今在 OpenAI 负责 Agent 相关研发。他创建的 OpenClaw 项目收获了 37 万+ stars，而 Clawpatch 和 codex-review skill 是他 AI 编程工具链中专注于代码审查这一环的两个代表作。 传统代码审查有个结构性矛盾：审查者往往不熟悉被审查代码的完整上下文，所以要么流于表面（看看命名、格式），要么只能依赖作者写的 PR 描述来理解意图。AI 时代的解法很直接——让一个能读懂整个代码库的 Agent 来做审查。但不是随便把代码丢给 LLM 让它\"看看有没有问题\"就行，真正的挑战在于：如何划定审查边界、如何确保证据可追溯、以及发现问题后如何安全地修复。 Clawpatch 和 codex-review skill 分别从\"工具链自动化\"和\"工作流规范化\"两个角度回答了这些问题。",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/antigravity-cli/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "2026 年 5 月 20 日，Google 在 I/O 大会上发布了一连串重磅产品更新。其中最让我兴奋的，不是那个桌面版的 Antigravity 2.0，而是那个安安静静躺在终端里的 Antigravity CLI。 为什么？因为它正式宣告了 Gemini CLI 时代的结束——也宣告了 Google 在 AI 编程终端战场上的全新布局。 很多人对 Gemini CLI 并不陌生。2025 年 Google I/O 上发布，开源，Apache 2.0 协议，免费 tier 给到 60 requests/min 和 1000 requests/day，一度是很多开发者入门 AI 编程终端工具的首选。",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/superpowers-ai-coding-agent-methodology/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Jesse Vincent（GitHub 上的 obra）是一个在开源社区深耕二十多年的开发者。他写过键盘固件（Keyboardio 的 Kaleidoscope）、做过邮件客户端（K9-Mail 的核心维护者）、如今在 Prime Radiant 专注于 Agent 开发工具。他在 2025 年 10 月发布了 Superpowers——一个面向 AI Coding Agent 的完整软件开发方法论，以 skills 集合的形式提供，短短时间就冲到 196K stars。 如果你看过我之前写的 mattpocock/skills 那篇文章，你大概已经理解了\"skill 文件\"这个概念——YAML frontmatter + Markdown 指令集，Agent 读取后按指令执行。mattpocock/skills 提供的是离散的工具（盘问、TDD、架构审查），你需要自己决定什么时候用什么。Superpowers 的思路完全不同：它是一套自动触发的完整开发流程，从你打开 Agent 说出需求的那一刻起，到代码合入主分支为止，每个阶段都有对应的 skill 接管，而且 skills 之间会自动串联。 Vincent 管它叫\"让你的 Agent 拥有超能力\"。读完你会发现这个比喻不算夸张——它本质上是用一套指令模板，把一个散漫的 Agent 变成了一个遵循完整工程纪律的协作者。",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/20/cliproxyapi-codex-support-domestic-models/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "CLIProxyAPI 是一个轻量级 AI API 代理服务器，核心功能是在 OpenAI Responses API 和 Chat Completions API 之间做双向格式转换。它使得仅支持 Responses API 的客户端（如 OpenAI Codex CLI）能够访问仅提供 Chat Completions API 的模型（DeepSeek、GLM、Kimi 等）。 代理默认运行在 http://127.0.0.1:8317 配置文件位于 ~/ai/codex-proxy/CLIProxyAPI/config.yaml，修改后代理会自动热加载，无需重启。",
+   "published": 1779238216,
+   "also": []
+  },
+  {
+   "title": "来自 Codex 官方团队的分享：如何把 Codex 用到极致",
+   "url": "https://baoyu.io/blog/2026-05-20/jxnlco-2057153744630890620",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "大多数开发者最初使用编程智能体，是为了写代码：检查仓库、生成 diff、跑测试、开 pull request。",
+   "published": 1779235200,
+   "also": []
+  },
+  {
    "title": "AI 编码胜率榜：Go 与 Rust 完胜 C++",
    "url": "https://tonybai.com/2026/05/20/ai-coding-win-rate-rankings-go-and-rust-vs-cpp/",
    "source": "tonybai",
@@ -11,5 +92,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

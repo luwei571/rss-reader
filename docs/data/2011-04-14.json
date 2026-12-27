@@ -1,0 +1,15 @@
+{
+ "date": "2011-04-14",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/in-memory-zip-in-python",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近需要使用 Django 动态地将一些文件打包压缩并提供下载，搜索了一下，发现一个不错的使用 Python 在内存中生成 zip 文件的方案，用到了 zipfile 以及 StringIO 模块 。 主要代码如下（我做了一点小修改）： 我只改了两处：",
+   "published": 1302710400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

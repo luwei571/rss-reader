@@ -1,0 +1,15 @@
+{
+ "date": "2014-12-22",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/22/why-is-disruptor-faster-than-ArrayBlockingQueue/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Disruptor是一个高性能的线程间消息传递的框架。 LMAX 目标是成为当世最快的商务平台。 为了实现这个目标，LMAX需要做一些特殊的工作在Java平台上取得低延迟和高吞吐率的目标。 性能测试表明使用队列(queue)传递数据会带来延迟， 所以LAMX对这一块做了非常好的优化。 Disruptor就是他们的研究成果。 研究发现CPU级别的cache miss和 需要内核仲裁的锁非常的耗费性能， 所以他们创建了一个Disruptor， 这是一个锁无关的实现。",
+   "published": 1419213474,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

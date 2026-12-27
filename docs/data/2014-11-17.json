@@ -1,0 +1,15 @@
+{
+ "date": "2014-11-17",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/11/17/gulp-plugins-introduction/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Gulp是一个构建工具， 功能类似grunt, 以及Java生态圈的ant, maven， gradle等。 其它的javascript生态圈的构建工具可以参考: List of JavaScript Build Tools 它采用了一种流式处理的方式， 编写起来简单直观。 相对于其它javascript构建工具， 母亲啊它的star数是仅次于grunt，流行度还是比较高的。 通过\"代码优于配置\" (code over configuration), 通过javascript编写构建任务， 充分利用javascript生态圈的组件， 可以实现简单灵活的任务管理。 通过node stream的方式，直接在内存中管道式处理流，不必缓存到硬盘上， 节省构建时间。 Gulp介绍请参考我转载的另一篇文章： Building With Gulp 另外有一篇很好的入门文章： Getting started with gulp, 繁体版, 简体中文硬翻版 从我的实践上来看， gulp要比grunt更好的管理构建过程。 编写简单，条理清晰，功能强大，学习无曲线。",
+   "published": 1416190225,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

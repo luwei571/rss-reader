@@ -2,6 +2,24 @@
  "date": "2013-07-15",
  "items": [
   {
+   "title": "Issue record: “No thread for socket” about Memcached",
+   "url": "https://www.raychase.net/1512",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "We own a service supplying not-real-time data to the downstream clients. In order to reduce the average latency and the pressure on database, Memcached was imported as the cluster center cache, and our service consumed it. I encountered an issue when Memcached was firstly deployed on production environment: [WARN] (Acceptor ServerSocket[addr=/0.0.0.0,port=0,localport=3961]) amazon.platform.servertoolkit.http.jetty.JettyServerManager: No thread for Socket[addr=/10.0.77.98,port=10545,localport=3961] : [Acceptor ServerSocket[addr=/0.0.0.0,port=0,localport=3961]]org.mortbay.util.ThreadPool.run(Thr…",
+   "published": 1373894333,
+   "also": []
+  },
+  {
+   "title": "Looking for Freedom——《被解救的姜戈》",
+   "url": "https://www.kawabangga.com/posts/64",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "http://www.kawabangga.com/wp-content/uploads/2014/01/Freedom.mp3 独自肩负世界，我该挣脱，还是放弃，打道回府？ 面对恐惧，我发觉 人们束手无策",
+   "published": 1373891616,
+   "also": []
+  },
+  {
    "title": "buildc 0.3.1版本发布",
    "url": "https://tonybai.com/2013/07/15/buildc-0-3-1-release/",
    "source": "tonybai",
@@ -9,7 +27,16 @@
    "summary": "随着buildc在内部应用的深入，buildc逐渐进入了以内部需求和问题为主要驱动力的演化模式。我们内部的C应用多是后端服务类应用，个人 觉得具有一定代表性。buildc最初就是为了针对这类C应用而设计的。因此我们内部的需求和问题应该也同样具有一定代表性，而这种演化模式在一 段时间范围内还是有意义的。 buildc 0.3.1版本修正了上一版本的若干bug，并增加了两个新功能。 **\\* 提高容错...",
    "published": 1373817600,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/cases-of-a-b-testing-1",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近收集了一些 A/B 测试案例，下面是一些个人觉得有代表性的。 今年，EA 公司发布新版《模拟城市》（SimCity）游戏时，在 simcity.com 网站做了一个 A/B 测试，以便试验转化率在不同的布局下是否有变化。 下面是两个不同的版本：",
+   "published": 1373817600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

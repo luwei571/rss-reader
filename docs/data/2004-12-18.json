@@ -1,0 +1,15 @@
+{
+ "date": "2004-12-18",
+ "items": [
+  {
+   "title": "Is DoEvents Evil?",
+   "url": "https://blog.codinghorror.com/is-doevents-evil/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "It’s an old VB developer trick, but it also works quite well in .NET: to present responsive WinForms interfaces, do most of your heavy lifting in the first Paint event, rather than in the Load event. I’ve seen many naive WinForm developers perform database queries and other heavyweight",
+   "published": 1103371200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

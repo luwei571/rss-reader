@@ -9,7 +9,16 @@
    "summary": "找到、订阅销售线索：https://getleads.fueltofly.com/。 有个想法，如果我们做一个寻找创业、投资线索的网站呢？是否有机会？",
    "published": 1719490740,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/flutter-and-1password",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近在开发 Flutter 项目，其中 iOS 版 App 账号登录时，需要适配 1Password 等密码管理器，即需要告诉 1Password 等密码管理器当前 App 的登录特征信息（域名），以及应该填写界面上的哪些表单项。在这儿记录一下要点。 我们首先要处理的，是让 App 和某个域名（通常是官网域名）关联，这样在 App 中唤起 1Password 填写密码时，1Password 才知道应该显示哪些账号。 这儿主要有三个步骤。",
+   "published": 1719417600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

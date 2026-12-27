@@ -2,6 +2,15 @@
  "date": "2008-03-28",
  "items": [
   {
+   "title": "SSH 学习杂记",
+   "url": "https://www.raychase.net/877",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Web 开发是一个很有意思的事情。Struts+Spring+Hibernate 作为一种当今流行的开发模式，我很荣幸地在一周左右的时间里，疯狂地边学边琢磨了一番，甚有感触。 Struts： Web 应用程序框架统一体：PHP、ASP → Struts → JSF、Shale → Ajax 从左至右与常规桌面应用程序相似度依次提高。 Struts 将用户表单使用 FormBean 打包，根据 struts-config.xml 里面 mapping 的配置送入 ActionServlet，ActionServlet 决定自己处理或者分发给更单一任务的 Action 处理。 事实上 Struts 的贡献主要在表示层上，对于用户输入的数据它可以很方便地进行前期处理，比如包装和验证。控制器继承 Action 父类，重载 ActionForward 方法就可以轻松实现请求转发。 FormBean 通常是最普通的实体类，private 的几个属性，已经它们对应的 public 的 get/set 方法，也就是说，Struts 对 Model 层没什么贡献。 Action 是无状态的，不许用它来保存数据资源。Struts 管理着 Action 子类的创建，并且它们是被 pool 化了的，以便通过重用来提高服务的效率，因此不要使用实例变量。 遇到的问题： 对于 Jsp 中 taglib 声明，书…",
+   "published": 1206715200,
+   "also": []
+  },
+  {
    "title": "电子商务正当时",
    "url": "https://zyzhang.com/%E7%94%B5%E5%AD%90%E5%95%86%E5%8A%A1%E6%AD%A3%E5%BD%93%E6%97%B6/",
    "source": "张智勇",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

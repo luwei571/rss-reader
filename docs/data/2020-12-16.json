@@ -9,7 +9,16 @@
    "summary": "大概两年前，就有伙伴跟我说，公司没有足够多足够强的中层。我表面上认可了，实际上没有足够的行动来改变这个问题。 看了《领导梯队》之后，我的行动是： 一、大致判断在人力资源管理、组织建设方面的目标 我希望公司能做到的是： 平时，不需要太多人，团",
    "published": 1608131218,
    "also": []
+  },
+  {
+   "title": "如何退出协程 goroutine (其他场景)",
+   "url": "https://geektutu.com/post/hpg-exit-goroutine.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。本文介绍了协程没有正常关闭导致内存泄漏的场景，并介绍了如何借助通道/信道(channel) 优雅地退出协程。",
+   "published": 1608073200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

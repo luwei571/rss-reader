@@ -1,0 +1,15 @@
+{
+ "date": "2020-04-09",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2020/04/09/accidents-of-etcd-and-go-module/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近几个月，或者最近一年，使用etcd做开发的朋友，如果你开启了go module的功能的话，难道没有出现翻车的现象吗？或者， 你go get -u .更新一下项目依赖试试看。 因为我使用visual studio code的方式是打开整个GOPATH文件夹，而gopls对于整个GOPATH并不友好，非常的慢，所以我设置了全局变量GO111MODULE=off，还是采用传统的老的库依赖方式开发。 但是我并不排斥使用go module，并且觉得它对解决库依赖的冲突至关重要，所以我一般在项目中也会时不时的开启go module,更新一下go.mod。但是目前看来go module的推广起来问题还是重重，主要包括下面几个原因:",
+   "published": 1586416130,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

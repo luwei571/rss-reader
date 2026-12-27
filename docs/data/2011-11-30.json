@@ -1,0 +1,15 @@
+{
+ "date": "2011-11-30",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/ie-bug-at-href-innerhtml",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近遇到 IE 下的一个闻所未闻的 bug：如果 <a> 元素的子节点为纯文本节点（即 nodeType 为 3，innerHTML 中没有 HTML 标签），并且值包含“@”字符，则在修改该 <a> 元素的 href 属性时，它的 innerHTML 也会跟着变。 重现 bug 的代码类似这样： 示例可以看这儿：bug 示例。请用 IE6、IE7 或 IE8 打开，IE9 中已没有这个问题，同时，在 IE9 的兼容模式下也正常。可以看到，页面打开时，链接的内容为“链接@BABY”，一切正常，但当 js 函数执行，修改了 <a> 元素的 href 属性时，它的 innerHTML 值也变成了同样的值。除了直接给 a.href 赋值外，使用 a.setAttribute 方法也不行，甚至加上 a.setAttribute 的第三个参数也不行。",
+   "published": 1322582400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2021-08-30",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/08/30/how-is-go-generic-implemented/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.17中你就可以使用泛型了，可以参考我3月份的文章:Go 泛型尝鲜, 编译的时候需要加-gcflags=-G=3参数，而当前master分支，默认已经支持泛型，不需要加-G=3参数了。 你可以通过下面的步骤尝试go最新分支: 编译代码的时候使用gotip替换go命令即可。",
+   "published": 1630315278,
+   "also": []
+  },
+  {
    "title": "创业笔记 444：贡献计算器",
    "url": "https://wulujia.com/startupnotes/startup-note-444/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

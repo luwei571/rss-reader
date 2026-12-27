@@ -1,0 +1,15 @@
+{
+ "date": "2012-09-30",
+ "items": [
+  {
+   "title": "对象转换的问题",
+   "url": "https://www.raychase.net/743",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "有句话叫做 “计算机科学领域任何问题，都可以间接的通过添加一个中间层来解决”，但是 唯一解决不了的问题，是层次本身过多的问题 。每一层内都会维护自己在乎的数据对象模型。层与层之间数据的传递，就不可避免地遇到对象类型转换的问题。 这个话题也和最近的项目有关。我们在重构一个老旧的系统，所做的第一件事情，就是要把数据访问层从原有系统中剥离出来，我们精心设计了这一层的模型和结构，但是要让原有系统平缓地从原有数据访问方式上移植到新的数据访问层上，就涉及到上层（Service）的原有数据对象和数据访问层（DAS）之间的数据传递，而二者模型并不相同，而且原有 Service 的模型并不纯粹，既不是充血模型，model 层也掺杂了很多逻辑，因此也不是纯粹的贫血模型，因此这两层之间对象转换的工作就显得尤为重要。 且看这样的对象转换： public UserNew transform(UserOld old){ UserNew userNew = new UserNew(); userNew.setName(old.getName()); userNew.setAge(old.getAge()); userNew.setSex(old.getSex()); userNew.setDesc(old.getDesc()); ... ... } public UserOld transform(UserNe…",
+   "published": 1348959218,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

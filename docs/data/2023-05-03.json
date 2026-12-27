@@ -2,6 +2,15 @@
  "date": "2023-05-03",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/05/03/write-the-traceroute-tool-in-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "traceroute是一种用于诊断网络连接问题的实用程序，它可以确定两台计算机之间的网络路径和网络时延。traceroute工具在网络工程、系统管理和网络安全中都有广泛的应用。 traceroute工具也是使用了ICMP这种Internet控制消息协议，它可以让用户探测到目标主机与本地主机之间的网络路径和路由器（或网关）的数量。traceroute工具会向目标主机发送一系列UDP或ICMP报文，每个报文的Time To Live (TTL)值逐渐增加，直到达到设定的最大值，如果到达目标主机，则目标主机可能返回一个ICMP DestinationUnreachable包，否则返回一个 ICMP TimeExceeded包。通过分析响应包中的IP地址和时间信息，traceroute可以确定网络中的路由器和每个路由器的延迟时间。通过多次执行traceroute，可以帮助用户更好地理解网络的拓扑结构和性能瓶颈，以便优化网络连接。 最主要的, traceroute利用IP协议中的TTL的作用。在 IP 协议中，TTL（Time to Live）是一个8位字段，代表着一个 IP 数据包在网络中最多可以经过的路由器数量，也就是生存时间。每经过一个路由器，TTL 的值就会被减一，当 TTL 的值变成 0 时，该数据包会被路由器丢弃，并向源主机发送一个 ICMP 时间超时消息。",
+   "published": 1683102582,
+   "also": []
+  },
+  {
    "title": "创业笔记 630：Slack 的 Fair Billing Policy",
    "url": "https://wulujia.com/startupnotes/startup-note-630/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

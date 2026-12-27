@@ -2,6 +2,15 @@
  "date": "2026-09-13",
  "items": [
   {
+   "title": "grep 工具大盘点：rg、tgrep、rawgrep、zg",
+   "url": "https://colobu.com/2026/09/13/grep-tools-comparison-rg-tgrep-rawgrep-zg/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "如果你问一个程序员\"平时在代码库里怎么找东西\"，大概率会得到一个答案： rg 。ripgrep 从 2016 年发布到现在，快十年了，又快又稳，68k stars，早就成了事实标准。 但你要是追问一句\" 仓库已经大到 rg 也要扫好几秒，怎么办 \"，答案就变得有看头了。过去一两年，grep 世界冒出来好几路新势力，同一个老问题，各自给了一份不同的答卷： tgrep （微软）：预建三元组索引，一次启动、永久秒搜，已经被 Copilot CLI 集成； rawgrep ：绕过文件系统，直接读裸盘； zg （阿里 zvec）：把 ripgrep、BM25、向量检索捏进一个入口，专门伺候人和 AI Agent。 加上守擂的 rg ，这四把刀恰好是四条完全不同的技术路线。挨个拆开看。 先交代一个背景。AI Coding 时代，\"搜索\"从开发者的日常工具变成了 Agent 的核心基础设施，Agent 找证据靠它、省 token 也靠它。所以这四把刀里有两把（tgrep、zg）几乎就是冲着 AI 编程助手做的。而且更有意思的是，今天主流的几个 Coding Agent，Claude Code、OpenAI Codex、Pi，默认的代码搜索引擎不约而同都选了 ripgrep。这个细节放到第五节说。",
+   "published": 1789313486,
+   "also": []
+  },
+  {
    "title": "2003，校门关上以后",
    "url": "https://www.tortorse.com/archives/after-the-school-gate-closed-2003/",
    "source": "愆伏",
@@ -38,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

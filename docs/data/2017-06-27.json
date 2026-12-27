@@ -2,6 +2,33 @@
  "date": "2017-06-27",
  "items": [
   {
+   "title": "500部电影推荐",
+   "url": "https://www.kawabangga.com/posts/2162",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "看过500部电影啦！ 上大学以后，就喜欢把看过的电影都标一下，不知不觉，四年来就标了500部电影（其中有一些充数量的短片，也有很长的美剧）。 还记得第一次去电影院看的是电影是《金陵十三钗》，和哥哥一起去的；看过的第500部电影是《变形金刚》，非常不喜欢这部电影，我喜欢剧情片，这种只有特效，五毛剧本的电影兴趣不大；最喜欢的电影是《布达佩斯大饭店》《低俗小说》；喜欢的演员有爱德华诺顿，杰克·吉伦哈尔，艾伦·佩吉，大表姐，这几个人演的电影基本都看过；喜欢的中国的导演是姜文，不过姜文拍的片好像有时好有时坏的，《让子弹飞》很不错。",
+   "published": 1498573312,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/06/27/Lint-your-golang-code-like-a-mad-man/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Lint your #golang code like a mad man!, 作者: Arsham Shirvani 我使用下面的工具来改进我的代码，除了vendor文件夹。我的操作系统是GNU/Linux,但是稍微修改一下脚本应该也能运行在你的操作系统上。我使用glide来处理依赖(vendor),但你也可以使用你的包依赖管理工具来替换glide nv， 这个命令列出了所有的文件夹，除了vender (译者按： Go 1.9中可以直接使用./...，它会排除vendor文件夹)。有些情况下glide nv不适合，所以我使用了它的老式风格。 注意我使用$作为shell的提示符。",
+   "published": 1498561473,
+   "also": []
+  },
+  {
+   "title": "编译安装proxychains4",
+   "url": "https://www.kawabangga.com/posts/2168",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "proxychains的作用如名字所示，将一个应用程序的tcp走proxy。可以走多个代理，像链条一样链接起来（chains），支持混合不同的代理。如： vim /etc/proxychains.conf 添加一行：socks5 127.0.0.1 1080（具体取决于你的ss配置）",
+   "published": 1498558141,
+   "also": []
+  },
+  {
    "title": "也谈Go的可移植性",
    "url": "https://tonybai.com/2017/06/27/an-intro-about-go-portability/",
    "source": "tonybai",
@@ -9,7 +36,16 @@
    "summary": "Go有很多优点，比如：简单、原生支持并发等，而不错的可移植性也是Go被广大程序员接纳的重要因素之一。但你知道为什么Go语言拥有很好的平台可移植性吗？本着“知其然，亦要知其所以然”的精神，本文我们就来探究一下Go良好可移植性背后的原理。 一、Go的可移植性 --------- 说到一门编程语言可移植性，我们一般从下面两个方面考量： * 语言自身被移植到不同平台的容易程度； * 通过这种语言编译出来的...",
    "published": 1498492800,
    "also": []
+  },
+  {
+   "title": "小说推荐 | CatCoding",
+   "url": "http://catcoding.me/p/recent-reading-list/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2017-06-27 之前我用过一段时间 Kindle，因为没有使用保护套导致在书包里面被压坏。而后一两年用 IPad 看了一些电子书，始终觉得稍微有些笨重，而且看久了眼睛不舒服。前段时间在 z.cn 上瞎逛又有了买个 Kindle 的欲望，拿到手后又好好找了一些电子书比较多的网站。目前使用最舒服的还是 http://readfree.me。我已经在上面免费同步了好多本书。 最近用 Kindle 看了不少书，重新燃起了自己看小说的兴趣，当然也不全是小说。印象比较深书的有下面这些：",
+   "published": 1498492800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

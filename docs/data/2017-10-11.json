@@ -1,0 +1,24 @@
+{
+ "date": "2017-10-11",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/10/11/interesting-things-about-GOMAXPROCS/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "自 Go 1.5开始， Go的GOMAXPROCS默认值已经设置为 CPU的核数， 这允许我们的Go程序充分使用机器的每一个CPU,最大程度的提高我们程序的并发性能， 而且，在大部分情况下， 我们并不会去设置这个参数。因为默认值已经足够好了， 以至于fasthttp的作者valyala提议禁止runtime.GOMAXPROCS设置这个数值, 对于所有的case, GOMAXPROCS默认值是否是最好的值呢？ badger的作者Manish Rai Jain就遇到了这样一个问题。 Manish Rai Jain 写了一段Go代码, 用来测试Go的读写SSD的性能，看看是否能打到Linux的I/O测试工具fio的读写性能。 使用fio，可以在 AWS(Amazon i3.large instance with NVMe SSD)达到100K IOPS， 但是使用这个Go程序，怎么也无法接近这个IOPS。",
+   "published": 1507703258,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/10/11/badger-a-performant-k-v-store/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "大家好，给大家介绍一下， 新晋的高性能的 K/V数据库: badger。 这是 dgraph.io开发的一款基于 log structured merge (LSM) tree 的 key-value 本地数据库， 使用 Go 开发。 事实上，市面上已经有一些知名的基于LSM tree的k/v数据库， 比如 leveldb、goleveldb、rocksdb、boltdb, 可是为什么还要创造新的轮子呢。我们不妨从LSM说起。",
+   "published": 1507684914,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

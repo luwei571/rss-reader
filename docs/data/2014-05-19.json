@@ -1,0 +1,33 @@
+{
+ "date": "2014-05-19",
+ "items": [
+  {
+   "title": "Java 问答：终极父类（四）——hashCode()",
+   "url": "https://www.kawabangga.com/posts/663",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "问： hashCode()方法是用来做什么的？ 答： hashCode()方法返回给调用者此对象的哈希码（其值由一个hash函数计算得来）。这个方法通常用在基于hash的集合类中，像java.util.HashMap,java.until.HashSet和java.util.Hashtable. 问： 在类中覆盖equals()的时候，为什么要同时覆盖hashCode()？",
+   "published": 1400494811,
+   "also": []
+  },
+  {
+   "title": "一点干货不成敬意",
+   "url": "https://macshuo.com/?p=1111",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "连续发了三篇文艺相关的文章之后，我发现读者里的程序员已经有点不耐烦了，他们要么在 … Continue reading →",
+   "published": 1400477192,
+   "also": []
+  },
+  {
+   "title": "Java 问答：终极父类（三）——finalize()和 getClass()",
+   "url": "https://www.kawabangga.com/posts/654",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我之前发布了关于java.lang.Object类及其方法的一系列文章。在介绍了Object之后，我们又探究了clone()和euqals()方法。在这篇文章中，我们将继续讨论Object中的finalize()，getClass()，和hashCode()方法。 问： finalize()方法是用来做什么的？ 答： finalize()方法可以被子类对象所覆盖，然后作为一个终结者，当GC被调用的时候完成最后的清理工作（例如释放系统资源之类）。这就是终止。默认的finalize()方法什么也不做，当被调用时直接返回。",
+   "published": 1400468545,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

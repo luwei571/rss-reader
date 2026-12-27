@@ -1,0 +1,15 @@
+{
+ "date": "2018-01-24",
+ "items": [
+  {
+   "title": "pytest插件开发笔记",
+   "url": "https://www.kawabangga.com/posts/2662",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "上一篇博客解决了写爬虫测试时候的一个痛点：复制粘贴太多的重复代码。可还有一个比较烦人的地方，即使test的代码可以自动生成，但还是需要人工去找到底什么地方出现了外部请求，如果 检查外部请求->下载对应的资源并生成mock的代码这部分能够自动完成就好了。今天下手搞了下。 我们的CI是通过pytest的conftest强制必须mock掉HTTP请求的。所以我想这个也可以通过pytest的插件机制来解决。于是就写了一个pytest插件来搞。 Github地址：https://github.com/laixintao/pytest-mock-helper",
+   "published": 1516790319,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

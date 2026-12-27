@@ -1,0 +1,15 @@
+{
+ "date": "2014-01-08",
+ "items": [
+  {
+   "title": "泛型趣谈",
+   "url": "https://www.raychase.net/1932",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Java 中的泛型带来了什么好处？规约。就像接口定义一样，可以帮助对于泛型类型和对象的使用上，保证类型的正确性。如果没有泛型的约束，程序员大概需要在代码里面使用大量的类型强制转换语句，而且需要非常清楚没有标注的对象实际类型，这是容易出错的、恼人的。但是话说回来，泛型可不只有规约，还有很多有趣的用法，容我一一道来。 泛型擦除 Java 的泛型在编译阶段实际上就已经被擦除了（这也是它和 C#泛型最本质的区别），也就是说，对于使用泛型的定义，对于编译执行的过程，并没有任何的帮助（有谁能告诉我为什么按着泛型擦除来设计？）。所以，单纯利用泛型的不同来设计接口，会遇到预期之外的问题，比如说： public interface Builder<K,V> { public void add(List<K> keyList); public void add(List<V> valueList); } 想这样设计接口？仅仅靠泛型类型的不同来设计重载接口？那是痴人说梦。但是如果代码变成这样呢？ public class GenericTypes { public static String method(List<String> list) { System.out.println(\"invoke method(List<String> list)\"); return \"\"; } public sta…",
+   "published": 1389188059,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

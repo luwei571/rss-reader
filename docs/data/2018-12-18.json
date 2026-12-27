@@ -1,0 +1,15 @@
+{
+ "date": "2018-12-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/12/18/dive-into-sync-mutex/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "sync.Mutex是Go标准库中常用的一个排外锁。当一个 goroutine 获得了这个锁的拥有权后， 其它请求锁的 goroutine 就会阻塞在 Lock 方法的调用上，直到锁被释放。 sync.Mutex的实现也是经过多次的演化，功能逐步加强，增加了公平的处理和饥饿机制。 首先我们来看看Russ Cox在2008提交的第一版的Mutex实现。",
+   "published": 1545129261,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2006-11-20",
  "items": [
   {
+   "title": "Filesystem Paths: How Long is Too Long?",
+   "url": "https://blog.codinghorror.com/filesystem-paths-how-long-is-too-long/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I recently imported some source code for a customer that exceeded the maximum path limit of 256 characters. The paths in question weren’t particularly meaningful, just pathologically* long, with redundant subfolders. To complete the migration, I renamed some of the parent folders to single character values. And, on a",
+   "published": 1164024000,
+   "also": []
+  },
+  {
    "title": "2006年11月19日 北京国际汽车展",
    "url": "https://zyzhang.com/2006%E5%B9%B411%E6%9C%8819%E6%97%A5-%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E6%B1%BD%E8%BD%A6%E5%B1%95/",
    "source": "张智勇",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,33 @@
+{
+ "date": "2024-11-02",
+ "items": [
+  {
+   "title": "逆流而上的设计 - Swift 所有权和 ~Copyable",
+   "url": "https://onevcat.com/2024/11/noncopyable/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "在 Rust 中，绝对安全和高效的内存使用得益于其独特的所有权（ownership）设计。七年前，Swift 团队发布了《所有权宣言》，以前瞻性的方式介绍了 Swift 中关于值的内存管理变化的一系列愿景。Swift 5.9 中（以和宣言里略微不同的语法）实现了这一愿景，引入了不可复制类型的标记 ~Copyable（non-copyable），以与 Rust 截然不同的（打补丁的）方式实现了更精确的所有权控制。在今年的 Swift 6 中，之前类型扩展（extension）和泛型（generic）不支持 ~Copyable 的不足也得到了解决，~Copyable 的可用性得到了提升。回顾 ~Copyable 及其设计，它为 Swift 引入了一种全新的设计思路：以往的协议是“为类型增加功能”，而 ~Copyable 则是“为类型解除限制”。本文尝试解释 ~Copyable 的设计和工作方式，以帮助读者更好地理解并利用这个特性。",
+   "published": 1730557800,
+   "also": []
+  },
+  {
+   "title": "关于Python制作的木马探索",
+   "url": "https://mabbs.github.io/2024/11/02/trojan.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "想不到木马病毒居然也可以用Python写😆 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1730476800,
+   "also": []
+  },
+  {
+   "title": "程序员的未来：AI 是否会接管编程工作？[译]",
+   "url": "https://baoyu.io/translations/could-ai-coding-assistants-take-over-software-development",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "AI 编程助手正在进入原属于人类程序员的代码领域。这些 AI 系统真的会全面接管软件开发吗？",
+   "published": 1730476800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

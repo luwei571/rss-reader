@@ -1,0 +1,15 @@
+{
+ "date": "2017-07-25",
+ "items": [
+  {
+   "title": "git-ext：在命令行提交PullRequests的小工具",
+   "url": "https://www.kawabangga.com/posts/2201",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我们主要用的仓库托管是 bitbucket，感觉不是很好用。每次推分支之后要打浏览器开 pr 很烦，而且要一个一个一个点 reviewers。就写了一个命令行工具，可以不用开浏览器搞这些东西了。其实主要是用的 REST 的 api 做了个客户端，授权是 HTTPBASIC，所以要将密码写到~/.git_ext.yml 。 https://github.com/laixintao/git-ext 话说，能工作和作为开源工具发布真是不一样啊，刚开始写的时候，基本上一个晚上就写好了，但是后来想加一下travis和codecov，折腾了好久。然后总觉得设计不好，想用面向对象，github bitbucket gitlab都从base的PullRequest继承，又重构了下，等于重写了一次，竟然有一百多次commits了。不过不写不知道，打包发布，ci，也有不少坑呢。",
+   "published": 1500973419,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

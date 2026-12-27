@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "OAuth2.0 的几种授权流程",
+   "url": "https://www.raychase.net/8015",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "首先，从高维度看，OAuth 是要解决什么问题？ OAuth 要解决的是客户端在不知道和不使用用户密码的情况下，怎么样安全访问并获取用户所拥有的资源的问题。 顺带说一句，经常和 OAuth 一起谈到的 OIDC 则是解决了用户信息（profile）获取的问题。简单说，OAuth 解决了 Authorization 的问题，OIDC 解决了 Authentication 的问题。 OAuth 有几种角色： Resource Owner：资源的拥有者，比方说终端用户； Resource Server：资源服务器，比如用户想要调用的 API； Client：就是用户来进行鉴权和资源操作的客户端，比方说浏览器或者 CLI； Authorization Server：就是专门授权的服务器。 所以 OAuth 就是用户想通过某种机制，通过 Client 和 Authorization Server 交互来获得能够访问资源的 token。 对于 OAuth2.0 的授权流程，可以根据 grant type 来做个归类。下面的图示全部都来自 Auth0 的 官方文档 。 1. Authorization Code ：用户访问 web app，web app 的后端请求 auth server，于是重定向到登录页面，用户输入登录信息，auth server 就给 web app 一个授权码，这个授权…",
+   "published": 1753584918,
+   "also": []
+  },
+  {
    "title": "Prometheus 联合创始人的警告：在使用 OpenTelemetry 生成 Metrics 前请三思！",
    "url": "https://tonybai.com/2025/07/27/native-prometheus-instrumentation-over-opentelemetry/",
    "source": "tonybai",
@@ -27,7 +36,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/07/27/native-prometheus-instrumentation-over-opentelemetry 大家好，我是Tony Bai。 在云原生可观测性的世界里，OpenTelemetry (OTel) 正如日中天。它被誉为“可观测性的未来”，承诺用一个统一的标准，终结 Metrics、Traces、Logs 各自为...",
    "published": 1753545600,
    "also": []
+  },
+  {
+   "title": "写作即思考",
+   "url": "https://baoyu.io/translations/writing-is-thinking",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "论大语言模型时代下，人类亲笔进行科学写作的价值。 论大语言模型时代下，人类亲笔进行科学写作的价值。 撰写科学论文是科学方法中不可或缺的一环，也是交流研究成果的常规做法。然而，写作不仅仅是为了报告结果，它更是一种能发掘新思想、新观点的工具。写作促使我们进行结构化、有目的性的思考，而不是任由思绪如脱缰野马般混乱、跳跃。通过动笔写作，我们可以将多年来的研究、数据和分析梳理成一个逻辑连贯的故事，从而明确我们想传达的核心信息以及我们工作的影响力。这并非空谈玄理，而是有科学依据的。例如，科学证据表明，手写能促进大脑皮层的广泛连接1，并对学习和记忆产生积极影响。 “我们在此呼吁，要继续重视人类亲笔进行科学写作的价值”",
+   "published": 1753545600,
+   "also": []
+  },
+  {
+   "title": "花十年时间，教自己学会编程",
+   "url": "https://baoyu.io/translations/teach-yourself-programming-in-ten-years",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "走进任何一家书店，你都会看到《24小时自学Java》之类的书，旁边还有无数类似的、号称能在几天或几小时内教会你C、SQL、Ruby、算法等等的速成指南。",
+   "published": 1753545600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

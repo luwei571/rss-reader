@@ -1,0 +1,24 @@
+{
+ "date": "2026-05-25",
+ "items": [
+  {
+   "title": "墨问 Web 社区版本上线，本月 墨问 cli 之后的第二个发布",
+   "url": "https://macshuo.com/?p=2035",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "现在墨问有小程序版本，墨问命令行版本，还有了 Web 社区版。 https:// … Continue reading →",
+   "published": 1779721260,
+   "also": []
+  },
+  {
+   "title": "笔记：把新域名应用到 Blog 和 Email 上",
+   "url": "https://www.raychase.net/8205",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "raychase.net 这个域名是好些年前申请的，最近申请了个更适合作为我个人标签的 rayxiong.me ，简单记录下我把新域名应用到 blog（新、老域名都可以访问 blog），以及创建并使用新域名的邮件地址收发邮件的操作。 Blog 配置 在 Squarespace 上面配置好 DNS 的两个 A 记录： 其中 @表示不带任何前缀，它和 www 前缀这样被视为两条独立的记录。没法再简单了，不过需要等几个钟头生效。 在网站的 Nginx 配置文件上面添加： server_name www.rayxiong.me rayxiong.me; 以及： if ($host = rayxiong.me) { return 301 https://$host$request_uri; } if ($host = www.rayxiong.me) { return 301 https://$host$request_uri; } 做完之后检查一下有没有语法错误： /usr/local/nginx/sbin/nginx -t 我已经忘记之前证书怎么处理的了，重新安装 acme.sh： curl https://get.acme.sh | sh -s email=raychase.net@gmail.com 使用 acme.sh 来申请多域名证书： ~/.acme.sh/acme.sh --…",
+   "published": 1779667450,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

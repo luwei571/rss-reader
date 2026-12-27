@@ -18,7 +18,16 @@
    "summary": "给一台 2015 年的 Macbook Air 装上了 Ubuntu，本来想偶尔没带电脑时可以顶一下，不过确实键盘太难用，以及有点慢，想玩 Linux，还是回头再去正经买一台电脑好了。 Ubuntu 我装的是英文版，所以装完后还需要简单设置中文输入法： System Tools - Language Suppor...",
    "published": 1706868840,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/02/02/Pinner-Pin/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "runtime.Pinner 是 Go 1.21.0 中引入的一个类型。 Pinner是一组固定的 Go 对象。可以使用 Pin 方法来固定一个对象。Pinner固定的所有对象都可以使用 Unpin 方法解开固定。 Pinner.Pin 是 Go 语言中用于防止对象被垃圾回收器回收的函数。它接受一个指针参数，并将该指针指向的内存区域标记为不可移动。这意味着，即使该对象不再被任何变量引用，它也不会被回收，直到调用 Pinner.Unpin 函数将其取消固定。",
+   "published": 1706860596,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

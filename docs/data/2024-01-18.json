@@ -1,0 +1,15 @@
+{
+ "date": "2024-01-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/01/18/range-over-func/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.22中可以 range 一个整数，比如下面的代码： 这个大家都已经知道了，其实对应的提案中还有一个隐藏的功能，就是可以 range 一个函数，比如下面的代码(摘自官方代码库internal/trace/v2/event.go)： 就少有介绍了。",
+   "published": 1705584555,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

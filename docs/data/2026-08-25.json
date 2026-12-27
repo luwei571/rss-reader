@@ -2,6 +2,24 @@
  "date": "2026-08-25",
  "items": [
   {
+   "title": "Ingress 流量整形",
+   "url": "https://www.kawabangga.com/posts/7376",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "问题是这样，我们有 2 组服务器，A 组和 B 组，一部分用户从 A 组下载文件，一部分从 B 组下载文件。分 […] Continue reading... 相关文章: 由一个子网掩码配置错误所想到的 一次内存引起的网络丢包问题排查 网络中的环路和防环技术 服务器高性能网络调优 Traceroute the World",
+   "published": 1787670180,
+   "also": []
+  },
+  {
+   "title": "从零实现 GeekAgent —— Day6 多会话与持久化",
+   "url": "https://geektutu.com/post/geekagent-day6.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天从零实现Agent教程，用 TypeScript 动手写一个最简单的 Agent/Harness。Day 6 做两件事：让一个进程内可以同时维护多条互相独立的会话（/new、/sessions、/open），再把整个会话集合连同当前 ID 一次性落成 JSON（/save、/load，退出自动保存）——「聊得长」升级成「分得开、留得住」。",
+   "published": 1787664600,
+   "also": []
+  },
+  {
    "title": "nixos-anywhere：一条命令把远程 Linux 装成 NixOS",
    "url": "https://wulujia.com/posts/nixos-anywhere/",
    "source": "Luca's Blog",
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -2,6 +2,24 @@
  "date": "2025-09-26",
  "items": [
   {
+   "title": "零知识证明入门",
+   "url": "http://catcoding.me/p/zero-knowledge-proof/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "无论是在聊 L2、隐私还是下一代 Web 技术，零知识证明都是经常会碰到的技术术语，听起来就像是科幻小说里的东西： 向你证明我知道一个秘密，但绝不透露这个秘密本身 ，这简直是程序员的终极浪漫。 大多数人粗看都会觉得这东西是密码学博士们的专属玩具，我花了一段时间学习后，发现这条通往魔法世界的路似乎有迹可循，希望这篇入门介绍能帮助到更多这方向的学习者。 魔法洞穴 忘掉所有数学，我们先从一个故事开始——“阿里巴巴洞穴”，这是理解 ZKP 最经典的例子，最早由 Jean-Jacques Quisquater 等人于 1990 年在他们的论文《如何向你的孩子解释零知识协议》中发表。 想象一个环形洞穴，A、B 两个入口在前方，深处有一扇只有知道咒语才能打开的魔法门。Alice 知道咒语，现在，Alice 想向 Bob 证明她知道咒语，但又不想让 Bob 听到咒语是什么。 他们可以这样玩一个游戏： 承诺 (Commitment) ：Alice，作为证明者 (Prover)，独自进入洞穴。然后可以随机从 A 口进，也可以从 B 口进。Bob 在洞外等着，但不知道 Alice 走了哪条路。 挑战 (Challenge) ：Bob 作为验证者 (Verifier)，走到洞口然后随机喊出一个要求，比如：“从 B 通道出来！” 响应 (Response) ：Alice 听到要求后： 如果她当初就是从 B…",
+   "published": 1758876587,
+   "also": []
+  },
+  {
+   "title": "Open Social",
+   "url": "https://overreacted.io/open-social/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "The protocol is the API.",
+   "published": 1758844800,
+   "also": []
+  },
+  {
    "title": "“自立程序员宣言”解读：这不就是我们一直在说的Go语言哲学吗？",
    "url": "https://tonybai.com/2025/09/26/self-reliant-programmer/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

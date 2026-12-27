@@ -1,0 +1,15 @@
+{
+ "date": "2014-07-13",
+ "items": [
+  {
+   "title": "Hadoop 的 Map-side join 和 Reduce-side join",
+   "url": "https://www.raychase.net/2466",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Hadoop 中连接（join）操作很常见，Hadoop“连接” 的概念本身，和 SQL 的 “连接” 是一致的。SQL 的连接，在 维基百科 中已经说得非常清楚。比如 dataset A 是关于用户个人信息的，key 是用户 id，value 是用户姓名等等个人信息；dataset B 是关于用户交易记录的，key 是用户 id，value 是用户的交易历史等信息。我们当然可以对这两者以共同键用户 id 为基准来连接两边的数据。 首先，在一切开始之前，先确定真的需要使用 Hadoop 的连接操作吗？ 如果要把两个数据集合放到一起操作，Hadoop 还提供了 Side Data Distribution（data sharing）的方式，这种方式对于小数据量的情况下效率要高得多，说白了就是把某些数据缓存到本地，例如在本地内存中，直接操作执行，具体包括两种子方式： 使用 Job Configuration 传递； 使用 Distributed Cache。 当数据量比较大时，是不适合采用 Side Data Distribution 的，这时候就需要考虑 Join 了。 Map-side Join Map-side Join 会将数据从不同的 dataset 中取出，连接起来并放到相应的某个 Mapper 中处理，因此 key 相同的数据肯定会在同一个 Mapper 里面一起得到处理…",
+   "published": 1405226165,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

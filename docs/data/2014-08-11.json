@@ -1,0 +1,24 @@
+{
+ "date": "2014-08-11",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/08/11/Copy-properties-between-java-beans/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在现在的企业级Java应用程序中， Java Bean被广泛的应用。 一堆的相关的划分也应运而生， 如DTO, DAO, BO, POJO, VO等。这里不去管这些概念的细节， 如果你感兴趣，可以google之， 比如这篇文章。 这里要讨论的问题是如何在不同的Java Bean对象之间复制它们的属性？ 这有几种情况需要考虑： 目前有几个Bean copy库可以使用： Dozer是一个功能强大的Bean复制库。 你可以通过Annotation, API或者XML定义Map规则。 XML是最简单，修改方便，非侵入的方式。 除了最简单不同类型，不同属性名称的转换外， Dozer还支持：",
+   "published": 1407742375,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/08/11/Using-MongoDB-as-Quartz-Jobstore/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Quartz 是 OpenSymphony 开源组织在任务调度领域的一个开源项目，完全基于 Java 实现。该项目于 2009 年被 Terracotta 收购，目前是 Terracotta 旗下的一个项目。你可以到 http://www.quartz-scheduler.org/站点下载 Quartz 的发布版本及其源代码。目前最新的版本是2.2.1。 作为一个优秀的开源调度框架，Quartz 具有以下特点： 另外，作为 Spring 默认的调度框架，Quartz 很容易与 Spring 集成。",
+   "published": 1407738347,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

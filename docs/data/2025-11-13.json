@@ -9,7 +9,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/11/13/proposal-dynamic-escapes 大家好，我是Tony Bai。 io.Writer，这个在 Go 语言中无处不在的神圣接口，其背后却隐藏着一个困扰了性能敏感型开发者多年的“隐形成本”。当你将一个在函数内创建的字节切片 b 传递给 w.Write(b) 时，这个切片几乎总是会**逃逸 (Escape)*...",
    "published": 1762963200,
    "also": []
+  },
+  {
+   "title": "借助 Skills 提升前端设计 | Claude",
+   "url": "https://baoyu.io/translations/improving-frontend-design-through-skills",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "你可能注意到了，如果你让一个大语言模型 (LLM) 随便搭个网页（**行话叫“落地页”**），它十有八九会给你一套“标配”：Inter 字体、白底配紫色渐变，外加一点点可有可无的动画。",
+   "published": 1762963200,
+   "also": []
+  },
+  {
+   "title": "RL 环境与智能体能力金字塔",
+   "url": "https://baoyu.io/translations/rl-envs-real-world",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "2025 年是“智能体之年”，AI 已经走出聊天框，开始迈入现实世界。但我们真的快要有通用的智能体了吗？还是说这仍是十年后的梦想？那个价值万亿美金的问题是：**这些 AI 智能体 (AI Agent) 到底能完成多少有经济价值的工作？**",
+   "published": 1762963200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

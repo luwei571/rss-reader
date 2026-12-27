@@ -1,0 +1,15 @@
+{
+ "date": "2018-12-29",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/12/29/get-assembly-output-for-go-programs/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "有多种方式可以获得Go程序的汇编代码， 尽管输出的格式有些不同，但是都是方便阅读的汇编代码，可以帮助我们更好的了解程序的底层运行方式。 我们看下面一段代码， 它是sync.Once的实现，去掉了不必要的注释，复制出来用来研究的一段小代码。 使用go tool compile -N -l -S once.go生成汇编代码：",
+   "published": 1546052317,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

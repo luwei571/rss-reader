@@ -2,6 +2,15 @@
  "date": "2017-07-14",
  "items": [
   {
+   "title": "求第 K 个数的问题",
+   "url": "https://www.raychase.net/4450",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "一道经典的题目。给一堆乱序的数，如果它们从小到大排好，求第 k 个是多少。假设排列的下标从 1 开始，而非 0 开始。 这个问题如此之简单而熟悉，可它却可以是很多现实问题的某一个子问题的抽象。它本身相关的问题其实就不少，而且还可以不断演进，成为不同复杂程度的问题。 关于这个问题的分析和演进，我们不妨从一左一右两条分支——堆排序或者快排，来分别进行。在不断演化问题的时候，会这两个分支之间跳来跳去，为了尽量清晰的考虑，我采用一种新方法——使用 【分支：堆排序】 和 【分支：快排】 来标注。 Java 中快排用 Arrays.sort 就可以了，如果是堆排序需要用到 PriorityQueue。 用 Arrays.sort 写起来最简单（这里的参数校验都省掉了）： public int getKth(int[] nums, int k) { int[] numsCopy = new int[nums.length]; System.arraycopy(nums, 0, numsCopy, 0, nums.length); Arrays.sort(numsCopy); return numsCopy[k - 1]; } 【分支：堆排序】 我拷贝了一下数组，以免对原数组做修改。当然用 PriorityQueue 写起来不麻烦： public int getKth(int[] nums, in…",
+   "published": 1500008503,
+   "also": []
+  },
+  {
    "title": "Go 1.9中值得关注的几个变化",
    "url": "https://tonybai.com/2017/07/14/some-changes-in-go-1-9/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

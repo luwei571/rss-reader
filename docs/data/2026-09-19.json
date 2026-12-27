@@ -29,6 +29,15 @@
    "also": []
   },
   {
+   "title": "我用 GPT 6 Astra 做了一个 3D 版的《桃花源记》（文中含提示词）",
+   "url": "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "我把《桃花源记》做成了一个可交互、可跟随原文游历的 3D 网页，又用真人朗诵、SRT 字幕和 Codex 把体验补完整。",
+   "published": 1789776000,
+   "also": []
+  },
+  {
    "title": "MIT史上最重磅教育报告出炉：AI正在瓦解大学的“社会契约”",
    "url": "https://tonybai.com/2026/09/19/mit-ai-education-watershed-report-2026/",
    "source": "tonybai",
@@ -36,7 +45,16 @@
    "summary": "MIT《AI and Education》报告由跨学院委员会历时五个月完成，系统梳理了生成式AI给校园教学、科研训练和社区生活带来的冲击。报告提出“谦逊”、“大胆”、“以人为本”、“拥抱学习”、“有意图地教学”、“因材施教”、“增强而非替代”和“跳出课堂看长远”八条指导原则，并从“教育流程重构”、“以人为核心的社区建设”和“持续迭代的治理体系”三个维度给出具体建议，包括重新设计课程目标、增加口试与项目制评估、警惕AI检测工具的误伤、保留并扩大本科科研机会（UROP）、设立AI素养必修内容、建立跨系“AI负责人”制度等。MIT校长将此刻称为“分水岭”，认为这不仅关乎MIT，也关乎整个高等教育的未来走向。",
    "published": 1789768800,
    "also": []
+  },
+  {
+   "title": "网站被投毒",
+   "url": "https://colobu.com/2026/09/19/website-poisoned-cdn-script/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "2026-09-17，我发现 colobu.com 的页面上被加载了一个可疑 iframe： https://soduncdn.com/m.html 。域名注册于十天前、没有任何 A 记录、被 6/89 个安全引擎标记。查了一圈之后，结论有点出乎意料。 结论 页面本身没被改。被投毒的是页面引用的那个第三方 CDN 脚本。 出问题的是一行看起来再普通不过的写法： 1 < script src = \"//cdn.staticfile.org/jquery/1.11.1/jquery.min.js\" > </ script > cdn.staticfile.org 会在 极低概率 下返回一个被追加了 383 字节的篡改版 jQuery（96169 字节，官方版本是 95786 字节）。这 383 字节干的事，就是往页面里塞一个隐藏 iframe。",
+   "published": 1789761664,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

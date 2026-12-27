@@ -2,6 +2,33 @@
  "date": "2026-06-17",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/17/loop-engineering-batch-8-issues-kuiniu-tool/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "I don't talk to an agent anymore, I talk to a loop or a routine. ——Boris Cherny 先讲一个真实的 case。 6 月 10 日下午，我把一个新工具 kuiniu（夔牛） 的 PRD 丢给 Claude Code，让它生成 8 个 issue 卡到 GitHub 仓库。然后我敲了一句 /loop-it，然后离开了。",
+   "published": 1781640024,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/17/loop-engineering-rdma-port-to-go-239-yuan/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "一次几乎全自动的库开发实验：从一份 PRD 出发，15 个 issue 串成流水线，让 Agent 一路 实现 → 审查 → 记录 → 发布，最后我只在真机上验证。本文复盘整个过程，验证了Loop Engineering和实际的花费。 我想要一个 Go 语言的 RDMA 库。 从去年我们做高性能网络的黑盒监控起，就开始尝试用 RDMA 做探测。但我们的技术栈是 Go，找了几个库，实现得不好也不稳定；换成 C 语言技术栈对团队同学来说成本太高；自己实现当时觉得挺有挑战，于是这件事就搁下了，最后还是退回到用普通 UDP 协议探测。",
+   "published": 1781640024,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/17/rdma-high-performance-networking-400gbps/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "用 Go 写 RDMA，到底能有多简单？又能有多快？这篇带你从零跑到 400 Gb/s。 如果你做过高性能网络，一定听过 RDMA 这个词。它是 AI 训练集群里 GPU 之间狂飙数据的底层、是分布式存储压榨延迟的杀手锏、是金融交易系统微秒必争的武器。 RC(可靠连接，类比 TCP):有序可靠，支持双边和单边操作",
+   "published": 1781640024,
+   "also": []
+  },
+  {
    "title": "DeepMind 亮出王炸：别再手写 Agent Harness 了，AI 已经学会自己写了！",
    "url": "https://tonybai.com/2026/06/17/deepmind-automation-agent-harness-ai-self-coding/",
    "source": "tonybai",
@@ -11,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

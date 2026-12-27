@@ -1,0 +1,15 @@
+{
+ "date": "2014-02-15",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/referrer-by-location-href-in-ie",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "曾整理过一个各种页面跳转方法中 referrer 丢失的情况，其中提到，在 IE 中，使用类似location.href = \"a.html\"这样的方式跳转页面时，在目标页面中 document.referrer 的值会是空。这应该是 IE 的一个 bug。 大多数情况下，这个问题不会给我们带来麻烦，但有时候我们不得不用 JavaScript 来跳转，同时又要在下一个页面收集 document.refer，这时就得想想其他办法了。 首先想到的是使用 Form 表单，用 JS 发起一个 GET 请求。代码类似下面这样：",
+   "published": 1392393600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

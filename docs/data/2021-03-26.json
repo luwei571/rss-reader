@@ -2,6 +2,15 @@
  "date": "2021-03-26",
  "items": [
   {
+   "title": "SwiftUI 中的 Text 插值和本地化 (下)",
+   "url": "https://onevcat.com/2021/03/swiftui-text-2/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "在上篇中，我们已经看到为什么 Text，或者更准确地说，LocalizedStringKey，可以接受 Image 和 Date，而不能接受 Bool 或者自定义的 Person 类型了。在这下篇中，让我们具体看看有哪些方法能让 Text 支持其他类型。",
+   "published": 1616727600,
+   "also": []
+  },
+  {
    "title": "使用Go实现可用select监听的队列",
    "url": "https://tonybai.com/2021/03/26/implement-a-queue-with-select-listener-in-go/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

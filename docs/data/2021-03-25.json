@@ -1,0 +1,15 @@
+{
+ "date": "2021-03-25",
+ "items": [
+  {
+   "title": "SwiftUI 中的 Text 插值和本地化 (上)",
+   "url": "https://onevcat.com/2021/03/swiftui-text-1/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "Text 中的插值 Text 是 SwiftUI 中最简单和最常见的 View 了，最基本的用法，我们可以直接把一个字符串字面量传入，来创建一个 Text： 在 iOS 14 (SwiftUI 2.0) 中，Apple 对 Text 插值进行了很多强化。除了简单的文本之外，我们还可以向 Text 中直接插入 Image： 这是一个非常强大的特性，极大简化了图文混排的代码。除了普通的字符串和 Image 以外，Text 中的字符串插值还可以接受其他一些“奇奇怪怪”的类型，部分类型甚至还接受传入特性的 formatter，这给我们带来不少便利：",
+   "published": 1616666400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

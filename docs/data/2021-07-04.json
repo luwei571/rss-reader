@@ -9,7 +9,16 @@
    "summary": "最近考虑做点新的尝试，从小程序开始。在设计之初，我想着： 用户扫码，进入小程序。第一页是个“破烂不堪”的门。 有个书童请他推门，进入后，跟他说，在这里可以做的事情（类似游戏中 NPC 对话，书童告诉他可以在哪几种场景下使用等等），然后书童引",
    "published": 1625409889,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/07/04/dive-into-go-module-3/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "正常情况下，我们的go.mod依赖库的版本都是符合语义化版本 2.0.0的版本格式，或者伪版本格式。在前面的文章我没有特别提到一点的事，Go使用服务端提交的日期和commit id生成的伪版本号是符合语义化版本号2.0.0的，因为语义化版本号中规定pre-release以连接号**-**加一连串以逗号分隔的标识符组成，标识符以字母数字和连接号组成，所以你看到-yyyyMMddhhmmss-comitid包含两个连接号，这是正常的。 go要求依赖库要么不包含go.mod,要么依赖库中的go.mod定义的依赖库版本必须以语义化版本 2.0.0格式(或伪版本号)标志(其实更严格，除了+incompatible不能加meta字段)，因为这样我们你能够明确标识某个依赖库确切的版本，这样的版本号被称之为canonical version。 其实main module还可以定义non-canonical version，通过go get或者go mod tidy更新go.mod的时候，命令会尝试更新go.mod,尝试把non-canonical version转变为canonical version版本。",
+   "published": 1625383357,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

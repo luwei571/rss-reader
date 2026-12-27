@@ -1,0 +1,15 @@
+{
+ "date": "2010-12-24",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/labjs-study",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "随着网页越做越复杂，页面上要用到的 JavaScript 也越来越多，一次性把所有可能会用到的 js 全包含在页面中显然不是一个好主意，于是各种各样动态按需加载 js 的方法逐渐流行起来，LABjs 就是这样一个有趣的项目，目前，包括 twitter 在内的很多网站都是 LABjs 的用户。下面将对 LABjs 1.0.4 版的实现原理做一些分析。 限于篇幅，关于 LABjs 的使用说明这儿就不写了，需要的话请看它的官方文档。 所谓动态加载 js ，指的是在页面上的某一些 js 执行时，由这些 js 动态加载外部的 js （有时候也包含执行页面上已经定义的一些模块函数）。",
+   "published": 1293120000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

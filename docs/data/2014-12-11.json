@@ -1,0 +1,33 @@
+{
+ "date": "2014-12-11",
+ "items": [
+  {
+   "title": "Docker 传奇之 dotCloud",
+   "url": "https://macshuo.com/?p=1273",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "2010年，几个大胡子年轻人在旧金山成立了一家做 PaaS 平台的公司，起名为「 … Continue reading →",
+   "published": 1418301545,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/11/StrongReference-SoftReference-WeakReference-and-PhantomReference-in-Java/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "mxbhxx在他的博客中总结了几种Java引用类型， 简单明了， 特意转载过来。 StrongReference 是 Java 的默认引用实现, 它会尽可能长时间的存活于 JVM 内， 当没有任何对象指向它时 GC 执行后将会被回收 WeakReference， 顾名思义, 是一个弱引用, 当所引用的对象在 JVM 内不再有强引用时, GC 后 weak reference 将会被自动回收",
+   "published": 1418285262,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/11/spark-sql-quick-start/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "去年网上曾放出个2000W的开房记录的数据库， 不知真假。 最近在学习Spark， 所以特意从网上找来数据测试一下， 这是一个绝佳的大数据素材。 如果数据涉及到个人隐私，请尽快删除， 本站不提供此类数据。你可以写个随机程序生成2000W的测试数据， 以CSV格式。 Spark是UC Berkeley AMP lab所开源的类Hadoop MapReduce的通用的并行计算框架，Spark基于map reduce算法实现的分布式计算，拥有Hadoop MapReduce所具有的优点；但不同于MapReduce的是Job中间输出和结果可以保存在内存中，从而不再需要读写HDFS，因此Spark能更好地适用于数据挖掘与机器学习等需要迭代的map reduce的算法。 Spark是一个高效的分布式计算系统，相比Hadoop，它在性能上比Hadoop要高100倍。Spark提供比Hadoop更上层的API，同样的算法在Spark中实现往往只有Hadoop的1/10或者1/100的长度。Shark类似“SQL on Spark”，是一个在Spark上数据仓库的实现，在兼容Hive的情况下，性能最高可以达到Hive的一百倍。",
+   "published": 1418257348,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

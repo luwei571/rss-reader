@@ -1,0 +1,24 @@
+{
+ "date": "2011-08-21",
+ "items": [
+  {
+   "title": "JavaScript 并发下载",
+   "url": "https://www.raychase.net/123",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "在 IE6/7 里 JavaScript 会从两个方面阻碍页面呈现： script 标签下面的网页资源在 script 加载完之前会停止请求、下载。 script 标签下面的 html 元素在 script 加载完之前会停止渲染。 在 ie6/7 firefox2/3 Safari3 Chrome1 和 opera 下 script 标签会阻碍下载： 虽然在 ie8，safari4，chrome2 下 script 可以并发，但依然阻碍了其他资源的下载： 有 6 种方法可以使 script 与其他资源并行下载： XHR eval — 通过 XHR(XMLHttpRequest 对象) 下载 script，然后用 eval 方法执行 XHR 的 responseText XHR Injection — 通过 XHR 下载 script，然后建立一个 script 标签并把它插入文档中 (body 或者 head 标签内), 接着把 script 标签的 text 属性设置为 XHR 的 responseText 的值 XHR in Iframe — 把 script 标签放到一个 iframe 里，通过 iframe 下载它 Script DOM Element — 创建 script 标签并把它的 src 属性指向你的脚本地址 Script Defer — 添加 script 标签…",
+   "published": 1313938500,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/dark-forest",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "关注国内科幻小说的朋友应该对“黑暗森林”这个词不陌生，是的，这儿说的就是大名鼎鼎的刘慈欣（以下简称“大刘”，“大刘”即“大名鼎鼎的刘慈欣”）在他的《三体》三部曲第二部中提出的那个黑暗森林。虽然在《三体》第三部中作者对黑暗森林的概念做了一些延伸和补充，但总的来说，这个词的含义基本上就是第二部结尾处对它的描述： 宇宙就是一座黑暗森林，每个文明都是带枪的猎人，像幽灵般潜行于林间，轻轻拨开挡路的树枝，竭力不让脚步发出一点儿声音，连呼吸都必须小心翼翼：他必须小心，因为林中到处都有与他一样潜行的猎人，如果他发现了别的生命，能做的只有一件事：开枪消灭之。在这片森林中，他人就是地狱，就是永恒的威胁，任何暴露自己存在的生命都将很快被消灭，这就是宇宙文明的图景，这就是对费米悖论的解释。 这个理论的有趣之处在于，它向我们描绘了一个黑暗的宇宙图景。和我们所看的大多数科幻不同，也与我们所接受了多年的教育及幻想不同，黑暗森林告诉我们，宇宙是一个极为险恶的地方，如果存在外星文明并且他们发现了我们，他们几乎不可能对我们表现出善意，更可能的是毫不犹豫地消灭我们，同样地，如果是我们先发现了外星文明，我们所能做的最明智的选择也是立即消灭他们。在宇宙中，跨越种族的星际大同几乎不可能存在，被发现，即被毁灭！",
+   "published": 1313856000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

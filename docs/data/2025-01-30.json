@@ -2,6 +2,15 @@
  "date": "2025-01-30",
  "items": [
   {
+   "title": "DeepSeek，大国竞争，以及国运",
+   "url": "https://onevcat.com/2025/01/deepseek-ai/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "DeepSeek R1 的横空出世，如同在人工智能竞赛场中引爆了一颗中子弹，其冲击波正重塑着全球 AI 产业的权力版图。近期全球科技界围绕这一事件的讨论持续升温：从冯骥在社交媒体上将 R1 定义为 “国运级别的科技成果” 的激情宣言，到 OpenAI 与微软联合指控数据违规的博弈；从 nature 盛赞其“重新定义AI普惠化可能”的技术突破，到 Anthropic CEO 亲自撰文贬损其技术价值并鼓吹硬件禁运。这场多维度的攻防战，早已超越了单纯的技术讨论，而演变为一场围绕科技话语权的战略博弈。",
+   "published": 1738250100,
+   "also": []
+  },
+  {
    "title": "创业笔记 801：创新者的窘境",
    "url": "https://wulujia.com/startupnotes/startup-note-801/",
    "source": "Luca's Blog",
@@ -18,7 +27,16 @@
    "summary": "拼多多的劣势/负面问题及阶段性思考，这篇文章提出对拼多多的 11 个负面质疑，和作者的思考。就这些问题，也理一下我的看法。\\n拼多多的高人效的本质是强执行力，但这种执行力也会扼杀随机性和创新性。与之相反的就是腾讯的文化，很多产品都是自下而上的惊喜。\\n",
    "published": 1738211700,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/01/30/some-notes-about-go-io-fs-package/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 语言的 io/fs 包是 Go 1.16 版本引入的一个标准库包，它定义了文件系统的抽象接口。这个包提供了一种统一的方式来访问不同类型的文件系统，包括本地文件系统、内存文件系统、zip 文件等。 还有一些基于fs.FS、fs.File等接口扩展的一些接口： fs.FS 接口是 io/fs 包的核心，它表示一个文件系统。最常见的实现是 os.DirFS，它表示本地文件系统的一个目录。",
+   "published": 1738169041,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

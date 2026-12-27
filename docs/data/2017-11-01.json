@@ -1,0 +1,33 @@
+{
+ "date": "2017-11-01",
+ "items": [
+  {
+   "title": "Python 实现class_property",
+   "url": "https://www.kawabangga.com/posts/2422",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Python的property可以让我们很方便地将一个object的函数当做一个属性来操作，可以赋值、读取。 但是不支持class，如果想使用这个特性，就要实例化对象。我去参考了celery实现的class_property，发现有一行特别难懂，花了很长时间琢磨，终于是看懂了。 celery的代码如下：",
+   "published": 1509468335,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/captcha-trick",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "近几年，网页上各种新型验证码层出不穷，其中一种比较常见的是滑动验证码，比如下图这种。 本文介绍了一种使用纯前端方法寻找滑动终点并模拟滑动的方法。 我们需要三个依赖库：puppeteer、Resemble.js 以及 canvas 。其中 puppeteer 用于打开并操作页面，Resemble.js 及 canvas 用于寻找滑动验证码的终点位置。本文所用到的相关依赖如下：",
+   "published": 1509465600,
+   "also": []
+  },
+  {
+   "title": "浅谈 WEBrick 的多线程模型 - 面向信仰编程",
+   "url": "https://draven.co/rack-webrick/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "{% include related/rack.md %} 这篇文章会介绍在开发环境中最常用的应用容器 WEBrick 的实现原理，除了通过源代码分析之外，我们也会介绍它的 IO 模型以及一些特点。 在 GitHub 上，WEBrick 从 2003 年的六月份就开始开发了，有着十几年历史的 WEBrick 的实现非常简单，总共只有 4000 多行的代码：",
+   "published": 1509465600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

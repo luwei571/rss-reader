@@ -2,6 +2,15 @@
  "date": "2023-10-29",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/10/29/implement-a-small-chat-server-like-antirez-in-100-lines/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "昨天Redis的作者 antirez (Salvatore Sanfilippo) 昨天创建一个新的演示项目：smallchat，用了200行C语言代码实现了一个聊天室。我看了一下，觉得很有意思，于是就用Go语言实现了一下，代码不到100行，功能和antirez的实现一样。 antirez 三年前停止写代码，专心写他的科幻小说《Wohpe》，今天看起来他有回到编程的状态了。关于这个小项目的背景是： 昨天我正在与几个前端开发者朋友闲聊,他们距离系统编程有些远。我们回忆起了过去的IRC时光。不可避免地,我说:编写一个非常简单的IRC服务器每个人都应该做一次。这样程序中有非常有趣的部分。一个进程进行多路复用,维护客户端状态,可以用不同的方式实现等等。",
+   "published": 1698585297,
+   "also": []
+  },
+  {
    "title": "用“看不见”戒掉了微信",
    "url": "https://wulujia.com/posts/quit-wechat-by-hiding/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

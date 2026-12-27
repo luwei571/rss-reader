@@ -1,0 +1,15 @@
+{
+ "date": "2011-01-23",
+ "items": [
+  {
+   "title": "说说 JavaEye 网站架构",
+   "url": "https://www.raychase.net/2211",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "偶然看到了 Robbin 的一则胶片 《JavaEye 网站架构解密》 ，说到了一些 JavaEye 的一些实现，那就来看看有哪些有意思的东西。 我正在参与做的一个项目，在某某地方上线，需要几十块单板集群；在某某地方上线，又需要怎样的一个集群组网。咋听起来兴许觉得能有怎样的业务逻辑处理和怎样的用户量呢？可是 JavaEye 让我很吃惊，我先前只知道与 CSDN 比起来，JavaEye 确实是一个小规模一些的网站，专业一些的网站，可是服务器呢？只有两台！ 这是那台 Web Server： • AMD Opteron 2.4GHz 单核 * 2 颗 • 8G 内存 • 146G SCSI 硬盘 这是那台 DBServer： • AMD Opteron 2.0GHz 单核 * 2 颗 • 4G 内存 • 73G SCSI 硬盘 实在不能说有多么优秀的硬件配置，JavaEye 又得面对怎样的访问量呢？ 150 万动态请求/天 这个是 JavaEye 封杀网络爬虫的简单匹配表达式： JavaEye 采用 Ruby 作为实现语言，看来 Ruby 很慢是没有说头的，看看 Google Adplanner Data： 这张图表就很有意思了： CSDN 拥有 JavaEye 的 3.5 倍访问量，但使用了三十多台服务器集群，中国最大的几个 IT 站点，使用 ASP.NET、Ruby、PHP 的都有，…",
+   "published": 1295738700,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

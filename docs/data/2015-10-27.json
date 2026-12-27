@@ -1,0 +1,24 @@
+{
+ "date": "2015-10-27",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/10/27/Sync-Transformed-Data-from-MongoDB-to-Elasticsearch/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Elasticsearch是一个分布式可扩展的实时搜索和分析引擎。它能帮助你搜索、分析和浏览数据。Elasticsearch 是一个基于Lucene实现的搜索服务器，用Java开发实现。它提供了RESTful web接口，并作为Apache许可条款下的开放源码发布，能够达到实时搜索，稳定，可靠，快速，安装使用方便。 Elasticsearch关键概念 本文不是介绍Elasticsearch的安装配置文档，这些文档你可以在本文的参考资料中获得， 而是笔者在项目中的实践笔记。 我最近在开发过程中需要将Mongo数据库中的文章进行索引， 避免直接对Mongo数据库进行搜索导致的性能降低。基于Elasticsearch的手册的描述，以及在一些大公司如twitter的应用的经验，我选用它作为现在的项目的索引服务器。",
+   "published": 1445935785,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/10/27/mongodb-backup/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在生产系统中，数据库的备份是必要的，否则当服务器被攻击，硬盘坏掉，运维误删等原因将数据库干掉的时候就欲哭无泪了。 备份MongoDB数据库常见的方式有三种： 本文介绍第三种简单的备份，对于备份数据量不是太大的数据库还是很有效的。",
+   "published": 1445913823,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

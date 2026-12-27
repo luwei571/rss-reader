@@ -2,6 +2,24 @@
  "date": "2017-10-24",
  "items": [
   {
+   "title": "奇葩网站吐槽第三弹",
+   "url": "https://www.kawabangga.com/posts/2265",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "本文是吐槽奇葩网站的第三弹，主要是吐槽网站制作者偷懒或者智商低留下的设计缺陷，可能需要一定的web开发知识才能看懂。之前两篇： 170814更新：是一个行政处罚的网站，打开一看，网站给处罚人的身份证打了码，嗯，挺好的，没毛病。 但是打开网络一看……",
+   "published": 1508834035,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/10/24/How-to-replace-master-branch-in-git/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近需要将一个项目的master分支用另一个分支完全替换， 查找了相关资料，最后追溯到stackoverflow上的一个提问: How to replace master branch in git, entirely, from another branch？。 网友给出了两种方案。 假设需要将seotweaks分支替换成master。",
+   "published": 1508825904,
+   "also": []
+  },
+  {
    "title": "源创会开源访谈：十年成长，Go语言的演化之路",
    "url": "https://tonybai.com/2017/10/24/go-evolution-for-ten-years-an-interview-by-osc/",
    "source": "tonybai",
@@ -9,7 +27,16 @@
    "summary": "在参加源创会沈阳站分享之前，接受了开源中国社区编辑王练的文字专访，以下是我针对专访稿的内容。 同时该专访稿首发于开源中国开源访谈栏目，大家可以点击这里看到首发原稿。 1、首先请介绍一下自己 大家好！我叫白明（Tony Bai），目前是东软云科技的一名架构师，专职于服务端开发，日常工作主要使用Go语言。我算是国内较早接触Go语言的程序员兼Advocater了，平时在我的博客、微博和微信公众号”iam...",
    "published": 1508774400,
    "also": []
+  },
+  {
+   "title": "分布式键值存储 Dynamo 的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/dynamo/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "在最近的一周时间里，一直都在研究和阅读 Amazon 的一篇论文 Dynamo: Amazon’s Highly Available Key-value Store，论文中描述了 Amazon 的高可用分布式键值存储服务 Dynamo 的实现原理。 之前在阅读 Google 的 Bigtable: A Distributed Storage System for Structured Data 时写了一篇 浅析 Bigtable 和 LevelDB 的实现 文章分析了 Bigtable 的单机版 LevelDB 的实现原理；在研究 Dynamo 时，作者发现 Dynamo 虽然和 Bigtable 同为 NoSQL，但是它们的实现却有着很大的不同，最主要的原因来自不同的应用场景和不同的目的。 Bigtable 和 Dynamo 两者分别是 Google 和 Amazon 两大巨头给出的存储海量数据的解决方法，作为 NoSQL 两者都具有分布式、容错以及可扩展的几大特性。",
+   "published": 1508774400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

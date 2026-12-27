@@ -2,6 +2,24 @@
  "date": "2026-05-24",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/24/spec-vs-prd-difference/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "PRD（产品需求文档）和 SPEC（设计/技术规格说明书）是软件及硬件产品开发中两个不同阶段的核心文档，其核心区别在于：PRD 解释“做什么以及为什么做”（What & Why），而 SPEC 解释“怎么做以及做成什么样”（How & What exactly）。 | 主要读者 | 设计师、开发人员、测试人员、业务方 | 工程师、QA测试工程师、系统集成商 | | 视角侧重 | 用户与商业视角（关注用户体验和业务逻辑） | 技术与实现视角（关注工程可行性与边界） | PRD 是产品从概念走向现实的“第一张图纸”。它由产品经理主导，将商业需求（BRD）和市场需求（MRD）转化为具体的全景功能描述。",
+   "published": 1779609094,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/24/spec-vs-solution-design-difference/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "| 回答的问题 | 为什么要用这个架构？怎么解决这个难题？ | 接口长什么样？表结构怎么建？边界在哪？ | 方案设计通常由高级工程师（Senior Engineer）或架构师撰写，发生在大规模编码之前。它的重点是逻辑推演和技术选型。 当方案设计通过评审、定下结论后，负责人需要将结论实例化、细节化，这就变成了 SPEC。",
+   "published": 1779609094,
+   "also": []
+  },
+  {
    "title": "Shopify 23,000 名工程师背后的 Claude Code 配置方案（你可以直接复刻的完整配置）",
    "url": "https://tonybai.com/2026/05/24/shopify-claude-code-configuration-for-23000-engineers/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

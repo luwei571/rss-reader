@@ -1,0 +1,33 @@
+{
+ "date": "2022-10-14",
+ "items": [
+  {
+   "title": "聊聊团队协同和协同工具",
+   "url": "https://coolshell.cn/articles/22298.html",
+   "source": "酷 壳 CoolShell",
+   "category": "经典博客",
+   "summary": "这两天跟 Cali 和 Rather 做了一个线上的 Podcast – Ep.5 一起聊聊团队协同。主要是从 IM 工具扩展开来聊了一下团队的协同... Read More Read More The post 聊聊团队协同和协同工具 first appeared on 酷 壳 - CoolShell .",
+   "published": 1665721238,
+   "also": []
+  },
+  {
+   "title": "Xcode 中使用 SPM 和 Build Configuration 的一些坑",
+   "url": "https://onevcat.com/2022/10/spm-in-xcode/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "TL;DR 当前，在 Xcode 中使用 Swift Package Manager 的包时，SPM 在编译 package 时将参照 Build Configuration 的名字，自动选择使用 debug 还是 release 来编译，这决定了像是 DEBUG 这样的编译 flag 以及最终的二进制产品的架构。在 Xcode 中使用默认的 “Debug” 和 “Release” 之外的自定义的 Build Configuration 时，这个自动选择可能会造成问题。 现在 (2022 年 10 月) 还并没有特别好的方式将 Xcode 中 Build Configuration 映射到 SPM 的编译环境中去。希望未来版本的 Xcode 和 SPM 能有所改善。 关于文中的一些例子，可以在这里找到源码。",
+   "published": 1665712800,
+   "also": []
+  },
+  {
+   "title": "如何破解我上次写的加密程序？",
+   "url": "https://mabbs.github.io/2022/10/14/crack-aes.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "不按规则使用加密算法是非常不安全的！ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1665676800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

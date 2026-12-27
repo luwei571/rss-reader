@@ -2,6 +2,15 @@
  "date": "2026-06-01",
  "items": [
   {
+   "title": "笔记：在 Mac Mini 本地跑 LLM 大模型",
+   "url": "https://www.raychase.net/8180",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这些笔记是在自己的 Mac Mini 上面折腾了一些记录，主要是安装一些重要的大模型工具，把这些工具连接起来，建立自己的私有本地知识库等等，以备查阅。后续不定时更新。 安装 OrbStack OrbStack 是专门为 MacOS 设计的快速、轻量级的虚拟化工具，可以作为本地 Docker、K8s 和 Linux VM 的超容易替代品。因为它丢掉了跨平台的包袱，直接在系统内核级别支持虚拟机指令，动态分配内存等等做法，让它变得超快。就以 Docker 为例，它可以把冷启动速度从几十秒优化到一两秒。 我是在 Apple M4 芯片的 Mac mini 上面折腾的，首先要保证我的应用全部都是 M4 芯片直接支持的，而不是通过 Rosetta 2 兼容性转换过来的。在检查 Homebrew 的时候，发现 brew 命令的路径在 /usr/local/bin/brew ，这就是说 brew 在 Intel CPU 的模拟路径上，因此重新安装了 Homebrew，修改 PATH 以后检测发现 brew 已经在 ARM 的原生路径上了： /opt/homebrew/bin/brew 。 这再安装 OrbStack 就行了： brew install --cask orbstack 使用 orb 命令启动的时候，OrbStack 列出了三大核心功能：Docker、K8s 和 Linux VM，基本…",
+   "published": 1780286611,
+   "also": []
+  },
+  {
    "title": "写代码快 10 倍，不等于研发快 10 倍！Google 揭秘 AI 系统级瓶颈",
    "url": "https://tonybai.com/2026/06/01/coding-10x-faster-isnt-10x-development-speed-google-ai-bottleneck/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2026/06/01/coding-10x-faster-isnt-10x-development-speed-google-ai-bottleneck 大家好，我是Tony Bai。 在过去的两年里，所有的开发者都在经历一场前所未有的“效率狂欢”。 随着大语言模型（LLM）和编码智能体的突飞猛进，各种“一键生成应用”、“10倍速程序员”的...",
    "published": 1780243200,
    "also": []
+  },
+  {
+   "title": "如何节约游戏占用的硬盘空间？",
+   "url": "https://mabbs.github.io/2026/06/01/dedupe.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "浪费硬盘空间是可耻的！",
+   "published": 1780243200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

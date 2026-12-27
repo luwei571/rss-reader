@@ -1,0 +1,15 @@
+{
+ "date": "2012-03-30",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/local-cdn-proxy",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "日常开发过程中，我们经常需要修改一些放在 CDN 上的静态文件（如 JavaScript、CSS、HTML 文件等），这个过程中，我们希望能有一种方式将线上 CDN 的目录映射为本地硬盘上的某个目录，这样，当我们在本地修改了某个文件时，不需要发布，刷新后马上能看到效果。 比如，我们的 CDN 域名是：http://a.mycdn.com，本地对应的目录是：D:\\workassets，我们希望所有对 http://a.mycdn.com/* 的访问被映射到本地的 D:\\workassets\\* 下。如访问 http://a.mycdn.com/s/atp.js 时，实际上是读取的是本地的 D:\\workassetss\\atp.js，而不需要从网上下载线上的文件。 实现这个功能很简单，关键点如下：",
+   "published": 1333036800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

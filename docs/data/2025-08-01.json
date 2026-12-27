@@ -18,7 +18,52 @@
    "summary": "purego 标签到底是什么意思？一场长达六年的社区辩论终于有了定论 - Tony Bai Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我 * 我的技术专栏...",
    "published": 1753977600,
    "also": []
+  },
+  {
+   "title": "用Service Worker实现一个反向代理",
+   "url": "https://mabbs.github.io/2025/08/01/sw-proxy.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "现代浏览器真是强大，可以替代一些服务器的功能了！ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1753977600,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/08/01/container-aware-gomaxprocs/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.25 带来了全新的容器感知 GOMAXPROCS 默认设置。这个改进让容器工作负载的默认行为变得更加合理，避免了影响尾延迟的限流问题，并提升了 Go 的开箱即用生产就绪性。 在这篇文章中，我们将深入探讨 Go 如何调度 goroutine，这种调度如何与容器级别的 CPU 控制交互，以及 Go 如何通过感知容器 CPU 控制来获得更好的性能。 Go 的一大优势是通过 goroutine 提供了内置且易用的并发能力。从语义角度来看，goroutine 与操作系统线程非常相似，让我们能够编写简单的阻塞代码。另一方面，goroutine 比操作系统线程更轻量，创建和销毁的成本要低得多。",
+   "published": 1753977600,
+   "also": []
+  },
+  {
+   "title": "所以，你现在是经理了。",
+   "url": "https://baoyu.io/translations/so-youre-a-manager-now",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "给初任经理的一些建议，来自一个摔过大跟头、摸爬滚打后总结经验并倾囊相授的人。 给初任经理的一些建议，来自一个摔过大跟头、摸爬滚打后总结经验并倾囊相授的人。 Hacker News 的朋友们，你们好！ 很高兴你们能来！能登上那里的首页真是又惊又喜。如果你是从那里点过来的，感谢你的点击。希望你能在这里找到有用的东西。那里的评论区有很多很棒的讨论，我正计划“近期”™就其中提到的一些话题（绩效管理、向上沟通等）写一些后续文章，敬请期待！ 欢迎加入这个俱乐部。这要么是你自己争取来的，要么是有人拍了拍你的肩膀说：“嘿，你看起来挺靠谱的。想不想来管管人？”不管怎样，你已经到这儿了。恭喜你。或者，该同情你。也许两者兼有吧。",
+   "published": 1753977600,
+   "also": []
+  },
+  {
+   "title": "AI 提升的是下限，而不是上限",
+   "url": "https://baoyu.io/translations/ai-is-a-floor-raiser-not-a-ceiling-raiser",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "AI学习的突破之处就在于它能精准适配你的学习水平。AI能以你理解的方式解答问题，甚至帮你处理基础的重复性工作，这就改变了学习的曲线。",
+   "published": 1753977600,
+   "also": []
+  },
+  {
+   "title": "Claude Code 最佳实践视频文稿",
+   "url": "https://baoyu.io/blog/claude-code-best-practices-video-transcription",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "在 2025 年 5 月于旧金山举行的 Code w/ Claude 大会上，Anthropic 的技术团队成员 Cal Rueb 深入探讨了 Claude Code 的强大功能与最佳实践。",
+   "published": 1753977600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

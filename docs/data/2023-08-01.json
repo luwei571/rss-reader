@@ -1,0 +1,24 @@
+{
+ "date": "2023-08-01",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/code-signing-with-electron-on-windows-2",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "去年写过一篇 Electron 在 Windows 下的代码签名，今年 7 月中旬，这个证书要到期了，准备续一下，结果发现现在已经不再新签发纯数字代码签名证书了，要进行代码签名，必须购买带 U 盾硬件的版本。和原来的数字版相比，U 盾版贵了不少，而且由于 U 盾需要邮寄，还需要额外的邮费，花费的时间也比数字版多了很多。 U 盾证书的使用和纯数字证书有一些不同，下面记录一下主要过程。 购买过程就不详述了，有很多服务商，比如 DigiCert、Sectigo、SSL.com、CheapSSLSecurity 等，当然，也可以在淘宝上找代理。",
+   "published": 1690819200,
+   "also": []
+  },
+  {
+   "title": "如何让Python脚本接收OAuth2.0的Code？",
+   "url": "https://mabbs.github.io/2023/08/01/auth.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "越简单，就越复杂。 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1690819200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

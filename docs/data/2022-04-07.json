@@ -9,7 +9,16 @@
    "summary": "A 面 数了数朋友们的近况，一小半在大公司，领着不菲的薪水担着不轻的担子。一大半在创业，姿态五花八门——有上了市阶段性上岸的，有稳定盈利想上市却很难的，有融到了救命钱正庆幸的，有寒冬里被迫裁员断臂求生的。 2019 年，王兴在饭否说：听到一个段子：2019年可能会是过去十年里最差的一年，但却是未来十年里最好的一年...",
    "published": 1649302668,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/04/07/A-Study-of-Real-World-Data-Races-in-Golang/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "今天Uber工程师放出一篇论文(A Study of Real-World Data Races in Golang)，作者是Uber的工程师Milind Chabbi和Murali Krishna Ramanathan，他们负责使用Go内建的data race detector在Uber内的落地，经过6个多月的研究分析，他们将data race detector成功落地，并基于对多个项目的分析，得出了一些有趣的结论。 我们知道，Go是Uber公司的主打编程语言。他们对Uber的2100个不同的微服务，4600万行Go代码的分析，发现了超过2000个的有数据竞争的bug, 修复了其中的1000多个，剩余的正在分析修复中。 谈起真实世界中的Go并发Bug,其实2019年我们华人学者的Understanding Real-World Concurrency Bugs in Go论文可以说是开山之作，首次全面系统地分析了几个流行的大型Go项目的并发bug。今天谈的这一篇呢，是Uber工程师针对Uber的众多的Go代码做的分析。我猜他们可能是类似国内工程效能部的同学，所以这篇论文有一半的篇幅介绍Go data race detector是怎么落地的，这个我们就不详细讲了，这篇论文的另一半是基于对data race的分析，罗列出了常见的出现data race的场景，对我们Gopher同学来说…",
+   "published": 1649290579,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -2,6 +2,15 @@
  "date": "2025-03-24",
  "items": [
   {
+   "title": "Future 的大小对性能的影响",
+   "url": "http://catcoding.me/p/future-size-perf/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "在 Rust 异步编程中，有一种观点认为： Future 的大小显著影响性能 。你是否怀疑过这个说法的真实性？如果是真的，这种性能差异的根源又是什么？今天，我翻阅了一些源码，并编写实验代码来一探究竟。 Future 的大小如何计算？ 为了验证“Future 大小影响性能”这一说法是否成立，我们先从一些简单代码入手。首要任务是弄清楚一个 Future 的大小是如何确定的。毕竟，在编译器眼里，Future 只是一个 trait： pub trait Future { type Output ; fn poll ( self : Pin < & mut Self > , cx : & mut Context < ' _ > ) -> Poll < Self :: Output > ; } 那么，其大小取决于实现这个 trait 的具体结构体吗？我翻阅了 smol 的源码，发现在 spawn 一个 Future 时，相关代码是这样处理的： pub unsafe fn spawn_unchecked < 'a , F, Fut, S > ( self , future : F, schedule : S, ) -> ( Runnable < M > , Task < Fut :: Output, M > ) where F : FnOnce ( & 'a M ) -> Fut, Fut :…",
+   "published": 1742782863,
+   "also": []
+  },
+  {
    "title": "Go方法名的作用域：包级，但需间接调用",
    "url": "https://tonybai.com/2025/03/24/understand-methodname-scope/",
    "source": "tonybai",
@@ -9,7 +18,34 @@
    "summary": "Go方法名的作用域：包级，但需间接调用 - Tony Bai =============== Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我 * 文章列表 ...",
    "published": 1742745600,
    "also": []
+  },
+  {
+   "title": "我认识的最差程序员",
+   "url": "https://baoyu.io/translations/the-worst-programmer",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "衡量开发者生产力最棒的一点是，你能快速识别出差劲的程序员。今天我要和你讲讲我所认识的最差程序员，以及为什么我拼了命也要把他留在团队中。",
+   "published": 1742745600,
+   "also": []
+  },
+  {
+   "title": "在大语言模型时代如何改进推荐系统与搜索",
+   "url": "https://baoyu.io/translations/llm-enhanced-recs-search",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "以下将讨论过去一年左右工业界在搜索和推荐领域的演进，重点涉及模型架构、数据生成、训练范式以及统一框架",
+   "published": 1742745600,
+   "also": []
+  },
+  {
+   "title": "苦涩的教训：重新思考如何构建AI系",
+   "url": "https://baoyu.io/translations/bitter-lessons-rethinking-ai-development",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "我以前也认为，搭建优秀的AI系统靠的是巧妙的设计和复杂的规则。这就是典型的软件工程师思维：建立系统，考虑边界情况，加以处理，便万无一失。但现在看来，我当初真是大错特错了。",
+   "published": 1742745600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

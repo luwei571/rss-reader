@@ -1,0 +1,15 @@
+{
+ "date": "2011-11-17",
+ "items": [
+  {
+   "title": "JavaScript 实现继承的几种方式",
+   "url": "https://www.raychase.net/149",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "JavaScript 虽没有给出继承的关键字，但是我们依然能够拿出一些好办法实现。 1、原型链继承： var Base = function() { this.level = 1; this.name = \"base\"; this.toString = function(){ return \"base\"; }; }; Base.CONSTANT = \"constant\"; var Sub = function() { }; Sub.prototype = new Base(); Sub.prototype.name = \"sub\"; 优点：从 instanceof 关键字来看，实例既是父类的实例，又是子类的实例，看起来似乎是最纯粹的继承。 缺点：子类区别于父类的属性和方法，必须在 Sub.prototype = new Base(); 这样的语句之后分别执行，无法被包装到 Sub 这个构造器里面去。例如：Sub.prototype.name = “sub”；无法实现多重继承。 2、构造继承： var Base = function() { this.level = 1; this.name = \"base\"; this.toString = function(){ return \"base\"; }; }; Base.CONSTANT = \"constant\"; var Sub =…",
+   "published": 1321541880,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

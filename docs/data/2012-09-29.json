@@ -1,0 +1,15 @@
+{
+ "date": "2012-09-29",
+ "items": [
+  {
+   "title": "DAO 的演进",
+   "url": "https://www.raychase.net/730",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这个思考源于最近项目中对 DAO 的使用和讨论。数据访问对象，在贫血模型下，要怎样去设计，框架需要完成什么，后续的开发人员需要关注什么，设计的时候到底需要把握怎样的粒度？ 最早做项目的时候，是老老实实给每个必要的模型增加 DAO 接口和实现类的： public interface IUserDAO{ public long add(User user); public void delete(User user); public int count(String condition); ... ... } public class UserDAOImpl{ } 这样做的好处是针对每个模型都可以自由地扩展和定义想要的数据访问方法，但是明显缺乏控制，每个人实现自己的东西，基础增删改查这种 通用的逻辑没有办法规约起来，也没有办法重用起来 。 查询条件的部分，上面用了一个字符串拼接 sql 语句的片段传入，这其实是让数据层的东西泄漏到业务层去了，不是一个好的实现；但是也要看到，对于复杂的查询方案，这又是比较容易实现的。 ————————————————————————————————————- 后来做了一些改进，采用了下面这种 DAO 模型： IBaseDAO ← BaseDAOImpl ↑ ↑ IUserDAO ← UserDAOImpl IUserDAO 实现 IBaseDAO 接口，…",
+   "published": 1348899730,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

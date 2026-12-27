@@ -1,0 +1,33 @@
+{
+ "date": "2016-04-19",
+ "items": [
+  {
+   "title": "写给初次参加 WWDC 的开发者的简明攻略",
+   "url": "https://onevcat.com/2016/04/first-wwdc/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "上善若水，人淡如菊。这里是王巍 (onevcat) 的博客，用来记录一些技术和想法，主要专注于 Swift 和 iOS 开发。",
+   "published": 1461067811,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/19/Scheduler-Tracing-In-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是William Kennedy写的第二篇文章： Scheduler Tracing In Go, 第一篇为 Stack Traces In Go。 本文主要介绍如何跟踪Go的调度器Scheduler的活动。 我喜欢Go的原因之一就是能够产生概要(profiling)和调试信息。当你的程序运行时，GODEBUG环境变量可以产生运行时的调试信息。你可以请求垃圾回收器和调度器(scheduler)的摘要信息和细节。关键是你不需要额外创建单独的编译程序就可以实现。",
+   "published": 1461049530,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/19/Stack-Traces-In-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "William Kennedy写了两篇关于Go 调试的文章，非常不错，特意翻译了一下，加深记忆。本文是其中的一篇： Stack Traces In Go。 另一篇是 Scheduler Tracing In Go。 Stack Trace表示堆栈跟踪，这是一个或多个堆栈帧的有序的集合。在程序出现panic的时候你会看到控制台有Stack Trace信息打印出来。 拥有基本的调试Go程序技能可以节省程序员很大的时间来发现问题。我当然相信你可以使用log信息来跟踪问题，但是有时候panic发生的时候log信息并没有提供充足的信息。如果你理解堆栈跟踪的信息，你可以即时的找出bug, 这和传统的利用日志追踪bug有很大的不同， 因为利用日志的话你需要增加更多的log然后再等待相同的错误发生。",
+   "published": 1461030674,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

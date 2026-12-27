@@ -1,0 +1,15 @@
+{
+ "date": "2015-02-16",
+ "items": [
+  {
+   "title": "A page widgetization practice",
+   "url": "https://www.raychase.net/2839",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "I was working on the page reconstruction recently, and here is how I divide a page into widgets and how do they interacts in this new attempt. Core Concepts Page and widget: A page is composed by several widgets, and a widget is the minimum unit for reuse. Widget controller: Accepts multiple widget data requirements and deduplicates their data types, sends Ajax request to server side, receives bound data of different types in JSON format, and deliver to each widget to render. It works as the core for page aggregation. The reason a centralized controller on the page sends request to server side…",
+   "published": 1424070813,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

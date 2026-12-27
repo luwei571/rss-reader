@@ -1,0 +1,15 @@
+{
+ "date": "2013-11-14",
+ "items": [
+  {
+   "title": "常用的 JDK 自带命令行工具",
+   "url": "https://www.raychase.net/1647",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "在 这里 可以找得到这些工具的列表，虽然官网上免责声明为 “The tools described in this section are unsupported and experimental in nature and should be used with that in mind. They might not be available in future JDK versions.”，但实际上这些工具还是非常有用的，尤其可以站在 JVM 的角度来定位问题。我在此简单罗列一些常用的工具和命令，以及相应的执行结果示例。如果你经常和 JVM 打交道，最好对这些工具的常用命令熟记。 jstat，这个工具很强大，可以监测 Java 虚拟机 GC 多方面的状态，具体参数含义参见 此链接 ： ./jstat -gc 84012 1000 3 S0C S1C S0U S1U EC EU OC OU PC PU YGC YGCT FGC FGCT GCT 2112.0 2112.0 0.0 0.0 17024.0 0.0 63872.0 1319.9 21248.0 4728.1 743416 209.646 5 0.046 209.692 2112.0 2112.0 0.0 0.0 17024.0 0.0 63872.0 1319.9 21248.0 4728.1 743849 209…",
+   "published": 1384433876,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

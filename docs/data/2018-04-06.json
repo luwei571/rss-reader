@@ -2,6 +2,33 @@
  "date": "2018-04-06",
  "items": [
   {
+   "title": "无价的价值",
+   "url": "https://www.kawabangga.com/posts/2845",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "今天看到一则杂闻，摘抄简略如下： 假离婚变真离婚，真相原来这般残酷！在北京工作的小琴（化名）近日在网上发帖讲述自己的遭遇：“身为北大博士后的丈夫，以孩子户口为由骗我离婚，之后不肯复婚了，还很快跟女同事结婚，并且新欢已怀孕。”如今，她只有一个想法，就是要讨个说法！ 看到之后，觉得其实有很多东西，如果你重视它，它就有自己的价值；如果觉得无所谓，那么它就是真的没什么价值。”无价“来表达这个意思最合适了。听起来有点像宗教，算是有点像吧，但是今天不谈宗教。我最近有这种想法主要还是来源游戏。",
+   "published": 1523025793,
+   "also": []
+  },
+  {
+   "title": "The Stack Overflow Age",
+   "url": "https://www.joelonsoftware.com/2018/04/06/the-stack-overflow-age/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "I want to catch you all up on some stuff but mostly I want to tell the story of Stack Overflow in a not-completely-disorganized way. Read more “The Stack Overflow Age”",
+   "published": 1523021530,
+   "also": []
+  },
+  {
+   "title": "爬虫如何判断一个页面更新了？",
+   "url": "https://www.kawabangga.com/posts/2835",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "一个网页距离爬虫上次访问是否更新了，这个是重要但是又非常难判断的问题。如果只是一次性抓取来一些数据来用，那这个问题无关紧要。但是通常情况下，我们抓到一个页面之后，还需要知道这个页面的后续变化，如果内容变了，必须再抓一次，让我们数据库保存的数据保持与目标页面的同步。 目前来说，我们使用的方法是定期（例如每天深夜）抓取。将所有的爬虫脚本用 crontab 的方式管理。这样是无状态的，我不需要之后目标网站到底更新了没有，定期抓一次保持同步就可以。 这样的问题就是浪费资源。无论对方更新没有，你都要像个傻瓜一样执行一遍同样的任务。如果能先知道这个网页是否更新了数据，就能停止后续的抓取工作，节省一些带宽和计算资源。如果你要监控1千个网站，那么每天去抓一整遍1000个网站所有页面，和每天抓取1000个网站更新的内容，区别是巨大的。",
+   "published": 1523009090,
+   "also": []
+  },
+  {
    "title": "写Go代码时遇到的那些问题[第3期]",
    "url": "https://tonybai.com/2018/04/06/the-problems-i-encountered-when-writing-go-code-issue-3rd/",
    "source": "tonybai",
@@ -11,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

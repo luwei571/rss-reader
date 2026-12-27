@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "CPU 和 GPU - 异构计算的演进与发展",
+   "url": "https://draven.co//heterogeneous-computing",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1617926400,
+   "also": []
+  },
+  {
    "title": "Go语言“十诫”[译]",
    "url": "https://tonybai.com/2021/04/09/ten-commandments-of-go/",
    "source": "tonybai",
@@ -27,7 +36,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2021/04/09/ten-commandments-of-go 本文翻译自John Arundel的《Ten commandments of Go》。全文如下： 作为一名全职的Go语言作家和老师，我花了很多时间和学生们一起，帮助他们写出更清晰、更好、更有用的Go程序。我发现，我给他们的建议可以归纳总结为一套通用原则，在这里我将这些原则分...",
    "published": 1617897600,
    "also": []
+  },
+  {
+   "title": "自制微信二维码登录API",
+   "url": "https://mabbs.github.io/2021/04/09/weauth.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "二维码登录看来也不是什么复杂的东西嘛 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1617897600,
+   "also": []
+  },
+  {
+   "title": "CPU 和 GPU - 异构计算的演进与发展 - 面向信仰编程",
+   "url": "https://draven.co/heterogeneous-computing/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "世界上大多数事物的发展规律是相似的，在最开始往往都会出现相对通用的方案解决绝大多数的问题，随后会出现为某一场景专门设计的解决方案，这些解决方案不能解决通用的问题，但是在某些具体的领域会有极其出色的表现。而在计算领域中，CPU（Central Processing Unit）和 GPU（Graphics Processing Unit）分别是通用的和特定的方案，前者可以提供最基本的计算能力解决几乎所有问题，而后者在图形计算和机器学习等领域内表现优异。 图 1 - CPU 和 GPU 异构计算是指系统同时使用多种处理器或者核心，这些系统通过增加不同的协处理器（Coprocessors）提高整体的性能或者资源的利用率1，这些协处理器可以负责处理系统中特定的任务，例如用来渲染图形的 GPU 以及用来挖矿的 ASIC 集成电路。",
+   "published": 1617897600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

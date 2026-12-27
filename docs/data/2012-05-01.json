@@ -1,0 +1,15 @@
+{
+ "date": "2012-05-01",
+ "items": [
+  {
+   "title": "前端解耦的一个最简单示例",
+   "url": "https://www.raychase.net/512",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "且看这样一段 HTML 片段： <div style=\"background-color: red\" id=\"name\" onclick=\"alert('');\"> Jim </div> 这是前端代码全部耦合在一起的例子，下面对它进行 MVC 解耦。 第一步解耦，把 View 层分离出来： <div id=\"name\" class=\"name\" onclick=\"alert('');\"> Jim </div> 同时，引入一表示 name 的 css。 第二步解耦，把 Controller 分离出来： <div id=\"name\" class=\"name\" onclick=\"clickName()\"> Jim </div> 把点击的行为逻辑转移到一个方法上了。 第三步解耦，把 Controller 和 Model 的关联关系剥离出来： <div id=\"name\" class=\"name\"> Jim </div> 借助 JQuery，增加绑定方法，关联 div 和点击行为： $(\"#name\").click( function(){ alert(\"\"); } ); 在后端，M 和 C 这样的关联关系有多种实现方式，比如 xml 配置文件，比如注解，比如规约方式；在前端，这里采用绑定的方式关联。 第四步解耦，借助 backbone.js，把数据和模板分离： <script type=\"…",
+   "published": 1335882000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

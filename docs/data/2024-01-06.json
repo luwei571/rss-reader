@@ -1,0 +1,15 @@
+{
+ "date": "2024-01-06",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/01/06/extend-atomic/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "如果我们将Go语言的并发原语弄的滚瓜烂熟，那么我们使用组合的方式，创造出更高级的并发原语，针对一些特定的并发场景，可以提供更高效的并发原语。 这篇文章就是就是利用atomic中的并发原语和条件变量，组合出类似C++ 20规范中atomic类型的wait/notify_one/notify_all的功能。 在C++ 20规范中，为atomic类型增加了wait/notify_one/notify_all的功能，这样就可以实现类似Java中的wait/notify/notifyAll的功能. 这三个方法类似于Go中的Cond(条件变量)的Wait/Signal/Broadcast方法。",
+   "published": 1704513532,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

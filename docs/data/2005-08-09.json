@@ -2,6 +2,15 @@
  "date": "2005-08-09",
  "items": [
   {
+   "title": "TryParse and the Exception Tax",
+   "url": "https://blog.codinghorror.com/tryparse-and-the-exception-tax/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "In .NET 1.1, TryParse is only available for the Double datatype. Version 2.0 of the framework extends TryParse to all the basic datatypes. Why do we care? Performance. Parse throws an exception if the conversion from a string to the specified datatype fails, whereas TryParse explicitly avoids throwing",
+   "published": 1123588800,
+   "also": []
+  },
+  {
    "title": "他们在网吧干什么（续）",
    "url": "https://zyzhang.com/%E4%BB%96%E4%BB%AC%E5%9C%A8%E7%BD%91%E5%90%A7%E5%B9%B2%E4%BB%80%E4%B9%88%EF%BC%88%E7%BB%AD%EF%BC%89/",
    "source": "张智勇",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

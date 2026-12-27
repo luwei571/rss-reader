@@ -1,0 +1,24 @@
+{
+ "date": "2018-08-28",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/08/28/c-and-go-calling-interaction/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "C可以调用Go，并且Go可以调用C， 如果更进一步呢， C-->Go-->C 或者 Go-->C-->Go的调用如何实现？ 本文通过两个简单的例子帮助你了解这两种复杂的调用关系。本文不涉及两者之间的复杂的数据转换，官方文章C? Go? Cgo!、wiki/cgo和cmd/cgo有一些介绍。 Go程序调用C实现的函数，然后C实现的函数又调用Go实现的函数。",
+   "published": 1535456746,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/08/28/15-Most-Frequently-Used-GCC-Compiler-Command-Line-Options/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: 15 Most Frequently Used GCC Compiler Command Line Options 以及评论中大家提供的一些参数。 GCC编译器是一个日常流行的 C 编译器， 很多Linux的发布版本中都带有这个编译器。这篇文章列举了一些最常用的编译参数。 本文中使用下面的C语言实现的例子：",
+   "published": 1535446224,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

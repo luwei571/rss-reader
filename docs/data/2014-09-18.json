@@ -1,0 +1,42 @@
+{
+ "date": "2014-09-18",
+ "items": [
+  {
+   "title": "iOS8 – 靓丽如花",
+   "url": "https://macshuo.com/?p=1241",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "今天凌晨一点苹果公司正式发布并推送了 iOS8 的更新。 昨晚一群人在朋友圈叨逼 … Continue reading →",
+   "published": 1411028296,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/18/Linux-Performance-Analysis-and-Tools/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Brendan Gregg曾是SUN公司(现已被Oracle收购)的kernal和性能工程师。2010年10月离开Oracle加入Joyent, 2014年成为Netflix公司的高级性能架构师。 Dtrace项目的专家之一， DTraceToolkit的创建者。 现在经常在他的博客上发表一些关于Linux性能的文章。 他专门开了一个页面介绍Linux 性能监控工具， 下图就是他的一副描述Linux监控工具的巨图： 他还制作了几张其它的关于Linux性能调优的工具图。",
+   "published": 1411024469,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/18/one-issue-caused-by-linux-retransmission/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近在测试系统的Benchmark的时候，遇到一个奇怪的现象： 有少许请求的总处理时间特别长。后来发现耗时基本处在connect to server上。 奇怪的是，耗时较长的连接所用的时间基本还有规律， 大概是1秒，3秒，7秒，15秒.....这样有规律的数列，而且耗时越长的连接数量越少。 我们的服务基本是一个部署在tomcat 7上的仅仅提供Restful API的web应用程序， 业务不是很复杂。 我使用ApacheBench性能测试工具进行Benchmark测试。 并发数选取500，测试脚本也很简单： 使用gnuplot将结果绘制成散列图。",
+   "published": 1411006364,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/18/linux-tcpip-tuning/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近忙于系统性能的DEBUG和调优。 有些性能瓶颈和Linux的TCP/IP的协议栈的设置有关，所以特别google了一下Linux TCP/IP的协议栈的参数意义和配置，记录一下。 如果想永久的保存参数的设置， 可以将参数加入到/etc/sysctl.conf中。如果想临时的更改参数的配置， 可以修改/proc/sys/net/ipv4/下的参数， 机器重启后更改失效。 杨云1028整理的参数的说明： 参考文章： linux内核TCP相关参数解释 http://os.chinaunix.net/a2008/0918/985/000000985483.shtml linux内核参数优化 http://blog.chinaunix.net/uid-29081804-id-3830203.html",
+   "published": 1411000577,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2020-10-23",
+ "items": [
+  {
+   "title": "为什么 NUMA 会影响程序的延迟 - 面向信仰编程",
+   "url": "https://draven.co/whys-the-design-numa-performance/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "为什么这么设计（Why’s THE Design）是一系列关于计算机领域中程序设计决策的文章，我们在这个系列的每一篇文章中都会提出一个具体的问题并从不同的角度讨论这种设计的优缺点、对具体实现造成的影响。如果你有想要了解的问题，可以在文章下面留言。 非一致性内存访问（Non-Uniform Memory Access、NUMA）是一种计算机内存的设计方式1，与 NUMA 相对的还有一致性内存访问（Uniform Memory Access、UMA），也被称作对称多处理器架构（Symmetric Multi-Processor、SMP），早期的计算机都会使用 SMP，然而现代的多数计算机都会采用 NUMA 架构管理 CPU 和内存资源。 图 1 - UMA 和 NUMA",
+   "published": 1603382400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2014-01-21",
+ "items": [
+  {
+   "title": "从 JavaScript 的单线程执行说起",
+   "url": "https://www.raychase.net/1968",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "先看一段代码： setTimeout(function(){ alert(\"a\"); }, 0); while(1); alert(\"b\"); 希望在马山可以弹出一个警告提示框 “a” 来，但是始终没有来；而且，在 FireFox 中跑还得到了这样的提示，并提示你是否要终止这段脚本的执行，遇事我选择终止以后，“a” 倒是弹出来了，但是 “b” 却弹不出来了： Warning: Unresponsive Script A script on this page may be busy, or it may have stopped responding. You can stop the script now, or you can continue to see if the script will complete. 因为浏览器多个事件放入队列中执行，每个事件执行的过程当中，是没法中断的（比如有鼠标响应事件、页面渲染事件、还有 setTimeout 定义的事件等等）。“b” 所在的那段脚本被终止了，但是 “a” 所在的那段逻辑已经进入了事件队列，并没有被终止。从这个例子也可以看出，JavaScript 的延迟执行并不准确。但是话说回来，既然这里希望马上执行，为什么要使用 setTimeout 方法呢？ 原因很简单，因为这里我希望把这个弹框的逻辑放到事件队列中去。 为什么要设计成单…",
+   "published": 1390286785,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

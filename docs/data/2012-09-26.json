@@ -2,6 +2,15 @@
  "date": "2012-09-26",
  "items": [
   {
+   "title": "Dart，你凭什么挑战 JavaScript？",
+   "url": "https://www.raychase.net/723",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "不妨先来打量一下 JavaScript。JavaScript 是唯一至今主流且基于原型的语言，虽然说支持面向对象，但是无论是封装、继承、多态，实现起来总需要用到一些 tricky 的办法，而且也不甚完美。事实上，为了抢市场，从 1995 年 JavaScript 设计完成到发布，只有短短的 7、8 个月的时间，极度缺乏谨慎的语言特性和规范的评估。而和微软 JScript 的竞争，使得 EcmaScript 标准仓促问世，这些都是 JavaScript 存在诸多缺陷的重要因素。 不止如此，Google 认定，JavaScript 的缺陷难以以改良的方式被修复，必须革命。那么都有哪些缺陷呢？推荐大家去阅读《Using JavaScript as a Real Programming Language》，作者是曾经 SUN 公司的 Tommi Mikkonen 和 Antero Taivalsaari。我挑选互联网上热议的几条观点说说： 语法过于松散 。JavaScript 对于错误的兼容性很好，不到迫不得已的时刻不随便抛出异常，这有时候会让问题定位变得困难。代码随意性很强，可以实现类和对象的封装效果，也可以随意放置全局变量、全局方法，命名污染、冲突和覆盖问题难以发现。还有像 JSDoc 等第三方组件用于提供额外的契约来帮助提升代码规范和约束性，但这样的契约并非来自语言本身，而是在注释中…",
+   "published": 1348620099,
+   "also": []
+  },
+  {
    "title": "Go与C语言的互操作",
    "url": "https://tonybai.com/2012/09/26/interoperability-between-go-and-c/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

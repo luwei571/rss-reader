@@ -1,0 +1,15 @@
+{
+ "date": "2011-01-29",
+ "items": [
+  {
+   "title": "YQL",
+   "url": "https://www.raychase.net/190",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "YQL，(Yahoo! Query Language) 是一种支持对互联网上的数据进行查询、过滤、连接、类似 SQL 语法的简单语言。用 YQL 官方的话：有了 YQL，开发人员只需要使用一种简单的查询语言即可访问和操控互联网上丰富的数据，而不再需要反复学习使用各种各样的 API。 一种代表作数据库发展未来的创意，数据库应该能够不仅仅代表具体的表和空间，变成广义的数据库，延展到 整个互联网，才是一个最庞大的数据库 。 火丁大盗给了个简单的例子： select * from html where url='http://www.dangdang.com/' and xpath='//ul[@id=\"homepage_promotion_count_ul\"]/li/p[@class=\"name\"]/a' 很像 sql，对吧，或者说，看起来就是 sql，不过呢，where 限定在了当当网，并且要的数据是从这个 xpath 里面取出来的，借由 FireBug 可以轻松获取 xpath： 这个东西已经集成到大名鼎鼎的 http://developer.yahoo.com/yui/3/ 里面去了。 通过 console 输入 YQL： http://developer.yahoo.com/yql/console",
+   "published": 1296259860,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

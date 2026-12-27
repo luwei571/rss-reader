@@ -1,0 +1,15 @@
+{
+ "date": "2012-12-08",
+ "items": [
+  {
+   "title": "Java 的日期 API 真烂",
+   "url": "https://www.raychase.net/1098",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "记得在我刚学 Java 的时候，真是搞不清楚 Date 和 Calendar 这两个类，后来我渐渐知道，原来不能全怪我啊，Java 日期 API 之烂是公认的（不妨参见 这篇文章 ，Tiago Fernandez 做过一个投票，就是要选举最烂的 Java API，结果 Java 日期 API 排行第二，仅次于臭名远扬的 EJB2，嘿嘿）。 蛋疼的 java.sql.Date 只有 Date 和 Calendar 搞定一切吗？那还好啊。当然不是！光 Date 就有 java.util.Date 和 java.sql.Date，而且关系是 java.sql.Date extends java.util.Date。为了把前者转成后者，我写了这样的代码： Date date = new Date(); java.sql.Date d = new java.sql.Date(date.getTime()); 居然不支持 Date 参数的构造器，我只好传入 long 类型的时间。接下去，我尝试把当前小时数取出来： System.out.println(d.getHours()); 悲剧出现了： Exception in thread \"main\" java.lang.IllegalArgumentException at java.sql.Date.getHours(Date.java:177…",
+   "published": 1354975769,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2017-10-26",
+ "items": [
+  {
+   "title": "推荐一个快速在Github打开当前代码行的Vim插件",
+   "url": "https://www.kawabangga.com/posts/2405",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我们公司用的仓库托管是bitbucket，有时候和同事讨论需要贴代码的链接，需要在网页上扒拉来吧拉去的（代码经常是用文件夹组织的比较深），痛苦啊，今天终于解决了这个痛点。 一开始想的是，在用octotree这种插件可以不刷新快速找代码。然而即使这样还是要你手动去扒拉的，这很反人类。后来我想，用Vim找代码多方便，如果有一个Vim插件，可以调用浏览器在Bitbuck上直接打开当前的代码行就好了。最后找到了ruanyl/vim-gh-line ！完美。我发现有时候Github的搜索框比Google都好用。 这个插件可以使用Vundle安装：",
+   "published": 1509029629,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2019-11-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/11/18/how-is-the-bigcache-is-fast/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近看到 yoko 翻译的一篇文章: [译] Go开源项目BigCache如何加速并发访问以及避免高额的GC开销, 翻译自 How BigCache avoids expensive GC cycles and speeds up concurrent access in Go, 应该是 Douglas Makey Mendez Molero 在阅读了 bigcache 的作者写的 bigcache设计文章Writing a very fast cache service with millions of entries in Go做的一些调研和总结。 我在刚读取这篇文档的时候，顺着连接把相关的文章都找出来细细读了一遍，结合bigcache的代码，仔细学习了相关的优化设计，感觉设计非常的精妙，所以特意根据自己的理解又总结了一篇。 bigcache的精妙的设计也吸引了fasthttp的作者Aliaksandr Valialkin，他在bigcache的基础上，结合自己的公司的使用场景，进一步的做了相应的优化， 也开源了这个项目fastcache, 本文在最后也做了介绍。",
+   "published": 1574060256,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

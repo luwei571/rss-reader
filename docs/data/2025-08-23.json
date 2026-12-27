@@ -9,7 +9,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/08/23/proposal-errors-asa 大家好，我是Tony Bai。 自 Go 1.13 引入 errors.Is 和 errors.As 以来，Go 语言的错误处理进入了一个结构化、可追溯的新时代。然而，errors.As 的使用方式，对于追求代码简洁与优雅的 Gopher 而言，始终存在一丝“不和谐”：开发者必须...",
    "published": 1755878400,
    "also": []
+  },
+  {
+   "title": "好的软件设计，看起来平平无奇",
+   "url": "https://baoyu.io/translations/great-software-design-looks-underwhelming",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "多年后的今天，我更加确信我是对的，而那位评审是错的。**好的软件设计，就应该是“过于简单”的。** 我想，现在我终于能说清楚为什么了。",
+   "published": 1755878400,
+   "also": []
+  },
+  {
+   "title": "我所知道的优秀系统设计的一切",
+   "url": "https://baoyu.io/translations/everything-i-know-about-good-system-design",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "一个好的系统设计是什么样子的？我之前写过，它看起来平平无奇。在实践中，它就像一个很长很长时间里什么错都没出的系统。当你产生类似“咦，这事儿比我想象的要简单”或者“我从来不用操心系统的这个部分，它一直好好的”这样的念头时，你就知道自己正身处一个优秀的设计之中。矛盾的是，好的设计总是很低调：坏的设计反而常常比好的设计更“亮眼”。我总是对那些看起来很厉害的系统心存疑虑。如果一个系统用上了分布式共识机制、多种事件驱动通信、CQRS（命令查询责任分离模式）以及其他各种花哨的技巧，我就会怀疑，这是不是为了弥补某个根本性的错误决策（或者，它就是被赤裸裸地过度设计了）。",
+   "published": 1755878400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

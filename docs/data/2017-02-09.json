@@ -2,6 +2,15 @@
  "date": "2017-02-09",
  "items": [
   {
+   "title": "VimScript学习笔记(6)：变量",
+   "url": "https://www.kawabangga.com/posts/1871",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "既然VimScript可以作为一门编程语言，那么别人都有的变量、条件判断、循环，它也应该有。本文介绍这些内容。 使用let为变量赋值。 从上面的代码也可以看出，VimScript是一个动态类型的编程语言。",
+   "published": 1486618094,
+   "also": []
+  },
+  {
    "title": "Kubernetes集群中Service的滚动更新",
    "url": "https://tonybai.com/2017/02/09/rolling-update-for-services-in-kubernetes-cluster/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

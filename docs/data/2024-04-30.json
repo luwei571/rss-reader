@@ -2,6 +2,15 @@
  "date": "2024-04-30",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/04/30/what-s-wrong-with-go-heap-profile/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go heap profile 是尝尝用来检查内存泄露和内存占用大问题的问题的手段，而且非常惯用。 而且，我们也经常创建两个间隔较长的 heap profile, 获取它们的差值来方便查看内存泄露: Hi, 使用多年的go pprof检查内存泄漏的方法居然是错的?! 今天，度厂的一位同学提出了一个很有意思的案例，让我们对 heap profile 有了更深的理解。",
+   "published": 1714438896,
+   "also": []
+  },
+  {
    "title": "2024 年 4 月阅读",
    "url": "https://wulujia.com/posts/2024-04-reading/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

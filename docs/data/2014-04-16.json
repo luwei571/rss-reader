@@ -1,0 +1,15 @@
+{
+ "date": "2014-04-16",
+ "items": [
+  {
+   "title": "Linux HotSopt虚拟机GC线程的CPU占用率",
+   "url": "https://www.kawabangga.com/posts/470",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "下面的问题将会检验你有关Linux系统上的Java程序的垃圾回收和High CPU排错的知识。在过度调用GC或及CPU占用率过高的时候，这种排错技术是至关重要的。假设你没有使用像是Compuware dynaTrace或者JVisualVMware这样先进的监视工具。有关于这些工具的使用教程将会在以后发布，但是请先确保自己掌握了基础的排错原则。 在Linux系统运行的时候，怎样可以监视并计算每一个Oracle HotSpot或者JRockit JVM垃圾回收（GC）线程占用了多少CPU资源呢？ 在Linux系统上，Java线程是作为本地的线程来实现的，这就导致每一个线程都是一个单独的Linux进程。这就意味着，你要使用top-H命令（线程开关视图）来监视HotSpot JVM产生的所有Java进程的CPU占用率。",
+   "published": 1397654667,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

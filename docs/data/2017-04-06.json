@@ -2,6 +2,15 @@
  "date": "2017-04-06",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/04/06/dive-into-gRPC-streaming/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "gRPC是一个高性能、通用的开源RPC框架，其由Google主要面向移动应用开发并基于HTTP/2协议标准而设计，基于ProtoBuf(Protocol Buffers)序列化协议开发，且支持众多开发语言。 gRPC提供了一种简单的方法来精确地定义服务和为iOS、Android和后台支持服务自动生成可靠性很强的客户端功能库。 客户端充分利用高级流和链接功能，从而有助于节省带宽、降低的TCP链接次数、节省CPU使用、和电池寿命。 gRPC具有以下重要特征： 强大的IDL特性 RPC使用ProtoBuf来定义服务，ProtoBuf是由Google开发的一种数据序列化协议，性能出众，得到了广泛的应用。 支持多种语言 支持C++、Java、Go、Python、Ruby、C#、Node.js、Android Java、Objective-C、PHP等编程语言。 3.基于HTTP/2标准设计 gRPC已经应用在Google的云服务和对外提供的API中。",
+   "published": 1491450026,
+   "also": []
+  },
+  {
    "title": "GopherChina讲师专访",
    "url": "https://tonybai.com/2017/04/06/an-interview-with-me-as-a-lecturer-of-gopherchina-2017/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

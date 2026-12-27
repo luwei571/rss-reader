@@ -1,0 +1,24 @@
+{
+ "date": "2021-03-27",
+ "items": [
+  {
+   "title": "Serverless 与轻量级虚拟化 Firecracker · NSDI '20",
+   "url": "https://draven.co//papers-firecracker",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1616803200,
+   "also": []
+  },
+  {
+   "title": "Serverless 与轻量级虚拟化 Firecracker · NSDI '20 - 面向信仰编程",
+   "url": "https://draven.co/papers-firecracker/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2020 年 NSDI 期刊中的论文 —— Firecracker: Lightweight Virtualization for Serverless Applications1，该论文实现的 Firecracker 能够在宿主机上提供轻量级的虚拟化支持。很多开发者在今天都会选择使用 Serverless 的容器和服务以为了减少系统的运维开销、提高硬件的资源利用并实现快速的扩缩容，然而 Serverless 的场景却对容器的隔离性、安全性以及性能都提出了更高的要求。 当利用相同的硬件为多个租户提供服务时，我们期望不同的工作负载可以在最小化额外开销的情况下保证安全和性能上的隔离。然而在过去很长一段时间内，大多数的观点都认为在强安全性和低延迟之间我们只能二选一。",
+   "published": 1616774400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

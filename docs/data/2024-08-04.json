@@ -2,6 +2,15 @@
  "date": "2024-08-04",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/08/04/beetracer/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "系统调用、eBPF、C语言、底层编程基础。 eBPF(扩展的伯克利数据包过滤器)是一项允许用户在内核中运行自定义程序的技术。BPF或cBPF(经典BPF)是eBPF的前身,它提供了一种简单高效的方法来基于预定义规则过滤数据包。与内核模块相比,eBPF程序提供了更高的安全性、可移植性和可维护性。现有多种高级方法可用于处理eBPF程序,如Cilium的Go语言库、bpftrace、libbpf等。 你应该已经熟悉著名的工具 strace。我们将使用eBPF开发类似的工具。例如:",
+   "published": 1722763645,
+   "also": []
+  },
+  {
    "title": "Duolingo 如何重新点燃用户增长",
    "url": "https://wulujia.com/posts/duolingo-reignites-growth/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

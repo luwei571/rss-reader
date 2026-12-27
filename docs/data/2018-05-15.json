@@ -1,0 +1,15 @@
+{
+ "date": "2018-05-15",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/05/15/Stop-and-remove-all-docker-containers-and-images/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这些命令总是记不住，或者说不用心去记，所以记录在本文中，以便将来查询。 更新: @snakeliwei 的提醒， 现在的docker有了专门清理资源(container、image、网络)的命令。 docker 1.13 中增加了 docker system prune的命令，针对container、image可以使用docker container prune、docker image prune命令。",
+   "published": 1526379059,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

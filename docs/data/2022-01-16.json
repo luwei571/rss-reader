@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/01/16/three-new-concepts-of-go-interface-since-1-18/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "自 Go 1.18后， Go的interface的含义有所变化, 三个新的和Go接口有关的概念很多人还不知道: type set(类型集合)、specific type(特定类型)和structural type(结构类型)。 type set称之为类型集合，一些关注Go泛型的朋友其实也对此有些了解，它是Go 1.18新增加的一个概念。 Go 1.18之前，Go的接口代表了一组方法的集合(method set),凡是实现了这些方法集合的类型，都被称之为实现了这个接口。Go不像Java语言，需要显示地定义某个类实现某个接口，Go不需要这样，在Go中，只要一个类型实现了某个接口定义的所有方法，它就实现了这个接口，可以赋值给这个接口类型的变量，或者作为这个接口类型的方法的实参或者返回值，这种设计有时候也被叫做鸭子类型(duck typing)。只要它走起来像鸭子，叫起来像鸭子，那么它就是鸭子，这是一个很经典的对鸭子类型的描述。",
+   "published": 1642333498,
+   "also": []
+  },
+  {
    "title": "2021年Go语言盘点：厉兵秣马强技能，蓄势待发新征程",
    "url": "https://tonybai.com/2022/01/16/the-2021-review-of-go-programming-language/",
    "source": "tonybai",
@@ -18,7 +27,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2022/01/16/the-2021-review-of-go-programming-language 由于日常忙工作，闲时忙专栏，我早已策划的**2021年Go语言盘点**这篇文章一直拖到了2022年元旦之后才开始落笔。 2021年，Go迈过了其开源的第12个年头。虽然已经演进了10余年，但在编程语言这个领域中，Go依旧属于“小字辈”...",
    "published": 1642262400,
    "also": []
+  },
+  {
+   "title": "wssocks的简单评测",
+   "url": "https://mabbs.github.io/2022/01/16/wssocks.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "一堆花里胡哨的梯子会不会是障眼法？ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1642262400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

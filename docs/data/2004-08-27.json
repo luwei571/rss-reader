@@ -2,6 +2,24 @@
  "date": "2004-08-27",
  "items": [
   {
+   "title": "Net.WebClient and GZip",
+   "url": "https://blog.codinghorror.com/netwebclient-and-gzip/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "The Net.WebClient class doesn’t support HTTP compression, e.g., when you add the Accept-Encoding: gzip,deflate header to your request: Dim wc As New Net.WebClient '-- google will not gzip the content if the User-Agent header is missing! wc.Headers.Add(\"User-Agent\", strHttpUserAgent) wc.Headers.",
+   "published": 1093608000,
+   "also": []
+  },
+  {
+   "title": "News",
+   "url": "https://www.joelonsoftware.com/2004/08/27/news-22/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "In June I wrote “The old Microsoft, the Microsoft of Raymond Chen, might have implemented things like Avalon, the new graphics system, as a series of DLLs… Read more “News”",
+   "published": 1093565180,
+   "also": []
+  },
+  {
    "title": "我们的网络安全焦点",
    "url": "https://wulujia.com/posts/blog-xfocus-420/",
    "source": "Luca's Blog",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

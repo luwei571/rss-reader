@@ -2,12 +2,30 @@
  "date": "2026-04-23",
  "items": [
   {
+   "title": "开发 Runnel 的一些记录",
+   "url": "http://catcoding.me/p/runnel-dev-notes/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "最近断断续续 Vibe Coding 写了一个小工具，叫 Runnel 。因为我之前用的两个机场都跪了 (虽然后来又逐渐恢复了)，于是萌生了自己写个代理工具的想法，顺便把一些网络相关的东西重新摸一遍。 Runnel 有“小河流”的意思，我觉得还挺贴切：不是要做一个很宏大的网络基础设施，就是在本机和远端之间挖一条能用、能看、能调试的小通道。 先让 AI 快速撸了一个车 native-http 版本的，然后又加了多路复用的 native-mux 模式。后来又想到一个同事说他一直用自己写的代理工具叫做 daze ，所以立马让 AI 用 Rust 重写了一份跑了起来。 于是它现在支持几种模式： native-http 、 native-mux 、几个 daze 风格的模式，以及后来主要投入精力做的 wg 模式。 前面这些更像传统 SOCKS 代理，应用明确连到本地 SOCKS 端口，然后 Runnel 把流量转到远端。WG 模式不一样，它走 TUN 设备和 WireGuard 风格的 UDP 包，更像日常会用的全局 VPN。 真正让我把重心转到 WG 模式的原因也很普通：SOCKS 在浏览器里挺好用，但到系统级流量、命令行工具、各种后台服务时就没那么舒服了。macOS 下总会碰到有些软件不吃系统代理，有些软件自己做 DNS，有些东西干脆只看路由表。最后还是得上 TUN。 先让它能跑 WG…",
+   "published": 1776942924,
+   "also": []
+  },
+  {
    "title": "产品设计：敲敲里的小花",
    "url": "https://wulujia.com/posts/qiaoqiao-little-flower/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "在腾讯公益的 API 支持下，敲敲打卡里上线了“小花”功能，你愉快地养成习惯，由企业捐赠一定的金额给对应的公益组织。 基本流程是： 用户加入或者创建习惯，按设定打卡记录自己的习惯（比如读书、早起、锻炼等）。 达成目标，系统会根据习惯难度——比如一个习惯要每周 7 次做到的，就难一点，每周一次就算达成的，就当做容易...",
    "published": 1776905250,
+   "also": []
+  },
+  {
+   "title": "Cat Wu 面试了几百个 PM 候选人，几乎没人答对一个问题：AI 产品经理到底应该干什么？",
+   "url": "https://baoyu.io/blog/building-agi-pilled-products-cat-wu-head-of-product-claude-code",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "面试几百个 PM 后，Cat Wu 发现大多数人对 AI PM 角色的理解方向不对。",
+   "published": 1776902400,
    "also": []
   },
   {
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

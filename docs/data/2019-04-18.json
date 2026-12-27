@@ -2,6 +2,15 @@
  "date": "2019-04-18",
  "items": [
   {
+   "title": "程序员应该知道的时间概念",
+   "url": "https://www.kawabangga.com/posts/3427",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "很多人对“速度”没有什么概念，同机房内 RTT （Round Trip Time）大约是多少？如果将一个应用内的函数的调用拆成两个应用 RPC 调用，将增加多少延迟？打印日志有多快，打印日志的多少会增加多少延迟？ 之前看过 Jeff Dan（忘记在哪里看到的了）写一个叫 Latency Numbers Every Programmer Should Know 的东西，我费了半天劲，终于找到了。决定把它贴在这里，传播一下。原文如下，这是从这个 gist 看到的。 有意思的事实是，CPU 的 Cache 到内存的操作都是纳秒级别的，同机房的 RTT 和 SSD 的读写速度在一个量级，机械硬盘比 SSD 慢20倍，比内存慢80倍。",
+   "published": 1555600309,
+   "also": []
+  },
+  {
    "title": "Kubernetes网络插件（CNI）基准测试的最新结果",
    "url": "https://tonybai.com/2019/04/18/benchmark-result-of-k8s-network-plugin-cni/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

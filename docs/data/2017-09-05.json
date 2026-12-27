@@ -1,0 +1,15 @@
+{
+ "date": "2017-09-05",
+ "items": [
+  {
+   "title": "理解Python对象的属性和描述器",
+   "url": "https://www.kawabangga.com/posts/2302",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "对于Python对象的属性是如何读取的，我一直存在一些疑问。对对象的属性赋值，什么时候直接指向一个新的对象，什么时候会直接抛出AttributeError错误，什么时候会通过Descriptor？Python的descriptor是怎么工作的？如果对a.x进行赋值，那么a.x不是应该直接指向一个新的对象吗？但是如果x是一个descriptor实例，为什么不会直接指向新对象而是执行__get__方法？经过一番研究和实验尝试，我大体明白了这个过程。 对于对象的属性，默认的行为是对对象的字典（即__dict__）进行get set delete操作。比如说，对a.x查找x属性，默认的搜索顺序是a.__dict__[‘x’]，然后是type(a).__dict__[‘x’]，然后怼type(a)的父类(metaclass除外）继续查找。如果查找不到，就会执行特殊的方法。 __getattr__只有在当对象的属性找不到的时候被调用。",
+   "published": 1504594335,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

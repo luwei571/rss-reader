@@ -1,0 +1,15 @@
+{
+ "date": "2016-12-14",
+ "items": [
+  {
+   "title": "记一次Django数据迁移Bug",
+   "url": "https://www.kawabangga.com/posts/1789",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Django的Model是按照每次的migrations管理（即app下的migrations包）的。每次更新Model之后，都需要先运行python manage.py makemigrations进行生成migration，这些migrations中记录了数据库的变更，然后用python manage.py migrate应用这些更改。 随着项目的增大，migrations也越来越多，每次新的migration都是基于前一次的，也就是说，每次更改数据库，都要把所有的migration走一遍。导致执行migrate的时候速度很慢。比如我们公司的仓库，每次migrate需要二十多分钟。大哥说可以删掉所有的migrations，重新生成，然后用migrate –fake命令“假装执行”，这样做一次，后面的操作都变快了。 今天，我想在自己的项目上用这个方法，于是照着大哥的方法做了遍。本地没有任何问题，做好之后，去服务器操作。结果挂了。服务器的错误如下：",
+   "published": 1481726886,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

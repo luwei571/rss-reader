@@ -2,6 +2,24 @@
  "date": "2026-08-28",
  "items": [
   {
+   "title": "从零实现 GeekAgent —— Day9 任务规划与子 Agent",
+   "url": "https://geektutu.com/post/geekagent-day9.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天从零实现Agent教程，用 TypeScript 动手写一个最简单的 Agent/Harness。Day 9 让 Agent 先列清单再动手：加一张由模型维护的 TODO 表，再提供一个隔离上下文的子 Agent。主 Agent 安排顺序，子 Agent 处理边界清楚的小任务，当前进度始终显示在右侧分栏。",
+   "published": 1787923800,
+   "also": []
+  },
+  {
+   "title": "Warp 如何让 Agent 自我进化",
+   "url": "https://baoyu.io/blog/2026-08-28/warp-self-improving-agents",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Warp 用人类反馈持续改进 Skill，为 Agent 建立了一套低摩擦的自我进化循环。",
+   "published": 1787875200,
+   "also": []
+  },
+  {
    "title": "刚刚，Go语言之父荣获终身成就奖：UTF-8、Plan 9、Go，他一人写下半部计算机简史",
    "url": "https://tonybai.com/2026/08/28/rob-pike-usenix-flame-award-2026/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

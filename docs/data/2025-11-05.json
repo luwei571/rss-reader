@@ -18,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/11/05/proposal-remove-godebug-flags 大家好，我是Tony Bai。 自 2012 年 Go 1 发布以来，“向后兼容性” (Go 1 compatibility guarantee) 不仅是一份承诺，更是 Go 语言赢得全球开发者信任的基石。然而，为了在不违背这份承诺的前提下修复 bug、引入新...",
    "published": 1762272000,
    "also": []
+  },
+  {
+   "title": "MCP 遇上代码执行：构建更高效率的 AI 智能体",
+   "url": "https://baoyu.io/blog/code-execution-with-mcp",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "如今，开发者们日常构建的 AI 智能体，动辄就能访问分布在几十个 MCP 服务器上的成百上千个工具。然而，随着连接工具的数量激增，**“在智能体运行之初就加载所有工具的定义”** 以及 **“让所有中间结果都通过上下文窗口”** （**这里的上下文窗口，你可以理解为 AI 用来“思考”和“记忆”的临时白板，它的容量是有限的**）的做法，正严重拖慢智能体的速度并增加成本。",
+   "published": 1762272000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

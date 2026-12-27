@@ -9,7 +9,16 @@
    "summary": "这本书一直很有名气，我之前没看的原因是以为它是《引爆流行》的马甲，为什么有这个误会就不记得了；后来阿干推荐过此书，就再看了一下。\\n我之前特别推崇一本书《社会性动物》，后来美团有个活动让高管给员工准备礼物，我特别买了10本送人；\\n",
    "published": 1422173400,
    "also": []
+  },
+  {
+   "title": "XML 和 JSON",
+   "url": "https://www.raychase.net/2769",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "不久前看到一个讨论帖，说的是 XML 和 JSON 的比较，说着说着后来就变成了 JSON 到底比 XML 牛逼在哪里。不吹不黑，客观地来比较一下二者的异同。 XML 比 JSON 更胖吗？ 有的情况下是的，但也不一定，比较这样的片段： <user age=\"18\"> <address> <city name=\"Seattle\" /> </address> </user> 和 {\"user\" : { \"age\" : 18, \"address\" : { city : { name : \"Seattle\" } } }} 二者信息量几乎均等，XML 看起来并不显得多么冗余。有恰当的编辑器，二者都可以有比较美观的缩进表达。 当然，也有很多情况我们可以看到 XML 要比 JSON 啰嗦（有人说 JSON 是 fat-free alternative to XML），比如 XML 写这样的东西： <employees> <employee> <address value=\"...\"/> </employee> <employee> <address value=\"...\"/> </employee> <employee> <address value=\"...\"/> </employee> <employees> 如果 employees 和 employee 这节点名字名字本身不重要的话，写…",
+   "published": 1422157056,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

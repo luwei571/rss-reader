@@ -9,7 +9,34 @@
    "summary": "春节在公司群里说要健身，被同事「讥笑」为「他宛如戏台上的老将军，背上插满了 flag」——嗯，配图也很精彩。 其实已经一再精简了，还是觉得想做的事情多，就列几个被砍掉的： 练好英文口语。至少达到能「结结巴巴、手舞足蹈」地用英语沟通； 学画画",
    "published": 1550372935,
    "also": []
+  },
+  {
+   "title": "The Cloud Is Just Someone Else’s Computer",
+   "url": "https://blog.codinghorror.com/the-cloud-is-just-someone-elses-computer/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "When we started Discourse in 2013, our server requirements were high: * 1GB RAM * modern, fast dual core CPU * speedy solid state drive with 20+ GB I’m not talking about a cheapo shared cpanel server, either, I mean a dedicated virtual private server with those specifications. We were OK with",
+   "published": 1550369726,
+   "also": []
+  },
+  {
+   "title": "关于网络攻防的一些看法",
+   "url": "https://mabbs.github.io/2019/02/17/break.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "今天我想谈一谈关于网络攻防的一些看法。 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1550332800,
+   "also": []
+  },
+  {
+   "title": "详解 Kubernetes 垃圾收集器的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-garbage-collector/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "垃圾收集器在 Kubernetes 中的作用就是删除之前有所有者但是现在所有者已经不存在的对象，例如删除 ReplicaSet 时会删除它依赖的 Pod，虽然它的名字是垃圾收集器，但是它在 Kubernetes 中还是以控制器的形式进行设计和实现的。 在 Kubernetes 引入垃圾收集器之前，所有的级联删除逻辑都是在客户端完成的，kubectl 会先删除 ReplicaSet 持有的 Pod 再删除 ReplicaSet，但是垃圾收集器的引入就让级联删除的实现移到了服务端，我们在这里就会介绍垃圾收集器的设计和实现原理。 垃圾收集主要提供的功能就是级联删除，它向对象的 API 中加入了 metadata.ownerReferences 字段，这一字段会包含当前对象的所有依赖者，在默认情况下，如果当前对象的所有依赖者都被删除，那么当前对象就会被删除：",
+   "published": 1550332800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

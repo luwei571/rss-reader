@@ -1,0 +1,15 @@
+{
+ "date": "2008-06-09",
+ "items": [
+  {
+   "title": "Exploring Wide Finder",
+   "url": "https://blog.codinghorror.com/exploring-wide-finder/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I have decidedly mixed feelings about the book Beautiful Code, but one of the better chapters is Tim Bray’s “Finding Things.” In it, he outlines the creation of a small Ruby program: counts = {} counts.default = 0 ARGF.each_line do |line| if line =~ %r{GET /ongoing/When/dddx/(dddd/",
+   "published": 1213012800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

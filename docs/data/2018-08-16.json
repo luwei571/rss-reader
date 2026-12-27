@@ -1,0 +1,15 @@
+{
+ "date": "2018-08-16",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/08/16/locality-sensitive-hashing/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "传统的Hash当源数据有些许的变化的时候生成的哈希值差异也非常的大， 比如： s1的哈希值是65396ee4aad0b4f17aacd1c6112ee364、s2的哈希值是27444ee2d245c3e8e11ed8b9b035c43b,源数据仅仅是一个逗号的区别，但是哈希值完全不一样。这是我们使用Hash的常见的场景，输出的哈希值经常被称为消息摘要（message digest）或摘要（digest）。 局部敏感哈希(Locality-sensitive hashing， 简称LSH)则不同， LSH则希望相似的源数据计算出来的哈希值越相近越好。 LSH经常用在判重、文章摘要、聚类、相似搜索、近邻查找等场景， 用来减少高维度的数据的维度，相近的数据放在同一个桶中。 比如大规模异常滥用检测：基于局部敏感哈希算法——来自Uber Engineering的实践",
+   "published": 1534411165,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

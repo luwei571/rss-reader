@@ -1,0 +1,15 @@
+{
+ "date": "2019-11-05",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/11/05/Golang-Templates-Cheatsheet/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是 Curtis Vermeeren 做的 Go模板技术的小抄，这是我非常喜欢的形式，可以以一个简短的总结把相关的技术介绍出来。 大家可以看我以前翻译的Go文件操作大全,也是统一风格的文章。我翻译了这篇文章，补充了遗漏的知识点。 Go标准库提供了几个package可以产生输出结果，而text/template 提供了基于模板输出文本内容的功能。html/template则是产生 安全的HTML格式的输出。这两个包使用相同的接口，但是我下面的例子主要面向HTML应用。 模板没有限定扩展名，最流行的后缀是.tmpl, vim-go提供了对它的支持，并且godoc的例子中也使用这个后缀。Atom 和 GoSublime 对.gohtml后缀的文件提供了语法高亮的支持。通过对代码库的分析统计发现.tpl后缀也被经常使用。当然后缀并不重要，在项目中保持清晰和一致即可。",
+   "published": 1572950310,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

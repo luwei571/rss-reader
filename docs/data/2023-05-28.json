@@ -2,12 +2,30 @@
  "date": "2023-05-28",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/05/28/go1-21-whats-new-builtin/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.21中新增加了三个内建的函数，相比以前的len、cap、delete、append、close、panic等函数，又有了新的变化，让我们一起来看看吧。 clear一直是大家想要的一个函数，新增的这个函数，用来操作map和slice对象: 写一个程序测试下，的的确确如上所述：",
+   "published": 1685283177,
+   "also": []
+  },
+  {
    "title": "今年想写本小书",
    "url": "https://wulujia.com/posts/writing-a-small-book/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "2005 年，我跟冰河一起毫无准备地开始创业。因为没准备，所以既没有客户，也没有产品，一切从零开始。此前冰河发布过扫描器 X-Scan，所以我们的想法简单粗暴，先做个漏洞扫描器试试看能不能卖得动——事实证明，一套也没卖出去。 反而是 Arrow 推荐的，柳工内核文件加密定制开发项目，经过几次迭代，成为一款在市场上...",
    "published": 1685280059,
+   "also": []
+  },
+  {
+   "title": "如何创建一个打印友好型的网页",
+   "url": "https://blog.baoshuo.ren/post/printer-friendly-webpage/",
+   "source": "宝硕博客",
+   "category": "个人博客",
+   "summary": "在某些情况下，我们会遇到需要将网页打印出来的需求。但是，直接打印网页的效果往往不尽如人意，因为网页的排版和打印的排版是不同的。本文将介绍如何创建一个在打印时具有出色的质量和可读性的网页。",
+   "published": 1685244706,
    "also": []
   },
   {
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

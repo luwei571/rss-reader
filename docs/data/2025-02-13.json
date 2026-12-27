@@ -9,7 +9,25 @@
    "summary": "前言最近帮人破解了 Switch 续航版，比 OLED 版的更简单，只有 CPU 需要焊接两个电容端，Flash 因为是插座式的，所以只需要插接就完事了。Switch 续航版和 OLED 版破解不一样，OLED 版破解见这里：Switch OLED硬破解简明指南(上) 。 简介大气层 Atmosphère（法语）大气层 Atmosphere 是 Switch 中的免费开源的破解系统，目前也是使用树",
    "published": 1739376000,
    "also": []
+  },
+  {
+   "title": "Deep Research 与知识价值：从信息搜索到价值重新定义",
+   "url": "https://baoyu.io/translations/deep-research-and-knowledge-value",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "知名博主 Ben Thompson 在使用 Deep Research 后写的一篇 Deep Research and Knowledge Value，谈到了在信息搜索上带来的价值。Deep Research 极大的降低了信息整合的成本，以前要专门人去整理的工作，现在借助 Deep Research 十分钟左右就可以完成，但是它也很依赖于公开的信息，而且热门话题往往噪音多、信噪比差；小众/专业话题数据更集中且高质，价值更明显。但对于小众信息来说，如果真正关键或独家数据并未对外公开，那么再强大的 AI 也无法查询到，最终会导致报告中出现“严重缺失”，反而并给人造成“似乎已经知道一切”的假象。",
+   "published": 1739376000,
+   "also": []
+  },
+  {
+   "title": "OpenAI 论文：使用大型推理模型进行竞技编程",
+   "url": "https://baoyu.io/translations/openai-large-language-model-coding",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "我们发现，将强化学习应用于大型语言模型（LLM）能够显著提升在复杂编程和推理任务上的表现。此外，我们比较了两种通用的推理模型——OpenAI 的 o1 和一个早期版本的 o3——与一种面向特定领域的系统 o1-ioi。o1-ioi 采用了人工设计的推理策略，旨在参加 2024 年国际信息学奥林匹克竞赛（IOI）。我们使用 o1-ioi 在 IOI 2024 的现场比赛中参赛，并结合手动调试的测试时策略，获得了第 49 百分位的成绩；在放宽比赛限制后，o1-ioi 达到了金牌水平。然而，当我们评估后续版本如 o3 时发现，o3 在无需人工编写的特定领域策略或放宽限制的情况下，也能获得金牌。我们的研究表明，尽管 o1-ioi 这类专门管线能带来显著性能增益，但规模更大的通用模型 o3 无需依赖人工设计的推理启发式即可超越这些结果。值得注意的是，o3 在 2024 IOI 上取得了金牌，并在 CodeForces 上的水平可与顶尖人类选手媲美。整体而言，这些结果说明，与其依赖特定领域的技巧，不如通过扩大通用强化学习规模的方式，为在需要推理能力的领域（如竞技编程）实现最先进的 AI 提供了更稳健的路径。",
+   "published": 1739376000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

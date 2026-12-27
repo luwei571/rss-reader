@@ -1,0 +1,24 @@
+{
+ "date": "2015-07-14",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/07/14/Qihoo-360-and-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "英文原文：Qihoo 360 and Go 翻译 by 开源中国： 奇虎360 和 go 在中国，奇虎 360 是一个互联网和手机安全产品及服务的主要供应商，截止到 2014 年 6 月，奇虎拥有 5 亿的 PC 活跃用户以及超过 6.4 亿移动用户。奇虎还运营着中国最受欢迎的网络浏览器和 PC 搜索引擎(原文如此)。 我的团队，推送服务团队(Push Service Team)，为超过 50 个公司的产品提供服务（PC 和移动），包括成千上万放在我们的开放平台的应用程序。",
+   "published": 1436844358,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/07/14/performance-comparison-of-7-websocket-frameworks/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前一篇文章使用四种框架分别实现百万websocket常连接的服务器介绍了四种websocket框架的测试方法和基本数据。 最近我又使用几个框架实现了websocket push服务器的原型，并专门对这七种实现做了测试。 本文记录了测试结果和一些对结果的分析。 这七种框架是： 最近用Golang实现了第八种，Go表现还不错。 使用三台C3.4xlarge AWS服务器做测试。 一台作为服务器，两台作为客户端机器， 每台客户端机器启动10个client,一共20个client C3.4xlarge的配置如下：",
+   "published": 1436835032,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

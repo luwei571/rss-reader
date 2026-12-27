@@ -1,0 +1,24 @@
+{
+ "date": "2014-02-28",
+ "items": [
+  {
+   "title": "10 Years of Coding Horror",
+   "url": "https://blog.codinghorror.com/10-years-of-coding-horror/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "In 2007, I was offered $120,000 to buy this blog outright. I was sorely tempted, because that’s a lot of money. I had to think about it for a week. Ultimately I decided that my blog was an integral part of who I was, and who I eventually",
+   "published": 1393578089,
+   "also": []
+  },
+  {
+   "title": "借助 AngularJS 写优雅的代码",
+   "url": "https://www.raychase.net/2270",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "接触 AngularJS 还真有点碰巧，在用 JQuery 写数据绑定的时候，我被数据对象和 DOM 之间的同步整烦了，要写一大堆方法绑定和取值/设值的代码逻辑，丑得要死。简单说来，就是： 数据对象发生变更以后，要及时更新 DOM 树； 用户操作改变 DOM 树以后，要回头更新数据对象。 这个问题还是举例来说清楚一些，比如我定义了这样一个 queryObj： {name: \"sally\", price: 30} 现在有这样的 DOM 对象： <input type=\"text\" value=\"sally\" /> <label>sally</label> 1、queryObj 发生变化的时候，这两个 DOM 对象要及时更新，一个是 value 需要更新，一个则是标签里面的文本需要更新。 我就得写这样的 JQuery 设值语句： $(\"input\").val(queryObj.name); $(\"label\").text(queryObj.name); 2、当用户操作改变 input 里面的值的时候，我也需要同步更新 label 里面的值，以及 queryObj 里面的值： $(\"input\").keydown(function(){ var data = $(this).val(); $(\"label\").text(data); queryObj.name = data; }); 可…",
+   "published": 1393528007,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

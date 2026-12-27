@@ -18,7 +18,70 @@
    "summary": "Go 考古：Go 官方如何决定支持你的 CPU 和 OS？ - Tony Bai Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我 * 我的技术专栏 * 文章...",
    "published": 1767196800,
    "also": []
+  },
+  {
+   "title": "年终总结",
+   "url": "https://mabbs.github.io/2026/01/01/summary.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "0 error(s), ∞ warning(s) Mayx's Home Page View My GitHub Profile About me",
+   "published": 1767196800,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/01/01/deconstructing-manus-deep-report-generation/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "真正的深度研究报告不是让 AI \"写\"出来的，而是\"研究\"出来的。这两个字差别大了。 最近几个月，几个产品让我眼前一亮：Gemini Deep Research、Manus Wide Research，还有 OpenAI 的 Deep Research。它们都在做同一件事——让 AI 具备真正的\"研究能力\"。 这事儿得从\"上下文窗口陷阱\"说起。",
+   "published": 1767196800,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/01/01/deconstructing-manus-understanding-sandbox/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本来想写拆解Manus沙箱的文章，结果Manus官方自己写了 :) 了解 Manus Sandbox - 您的云计算机 正如 Manus 名称的出处\"Mens et Manus\"（Mind and Hand）所说的，Manus 希望让 AI 模型不仅只是思考，更可以帮你做出行动。而在我们给 AI 模型赋予的\"手\"中，最强大的莫过于一台真正的云计算机 —— Manus Sandbox。 Manus Sandbox 是 Manus 为每一个任务分配的完全独立的云虚拟机。每个 Sandbox 在自己的环境中运行，互不影响，可以并行执行任务。",
+   "published": 1767196800,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/01/01/deconstructing-manus-sandbox-architecture/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Manus 是一个通用目的 AI 代理（General-Purpose AI Agent），它能够在完整的沙盒环境中运行并交付生产级结果[1]。与传统的单一 LLM 聊天机器人不同，Manus 采用更复杂的多代理协调系统（Multi-Agent Coordination System）：用户提示首先传递给规划代理（Planner Agent），该代理将任务分解为一系列子任务；然后执行代理（Executor Agent）使用多种工具（从网页浏览到终端命令）完成这些子任务[2]。为了使执行代理能够像人类研究人员或开发者一样工作，Manus 必须为其提供一个完整的云计算机环境——这就是 Manus 选择 E2B 作为其沙盒基础设施的核心原因。 Manus 的沙盒环境本质上是由 E2B 平台提供的 Firecracker 微虚拟机（microVMs）[3]。Firecracker 是 AWS 开发的轻量级虚拟化技术，能够在约 150 毫秒内启动一个完整的虚拟计算机环境——相比之下，Docker 容器需要 10-20 秒的启动时间，更重要的是，Docker 作为容器解决方案无法提供完整操作系统的所有功能[4]。Manus 联合创始人 Tao Zhang 强调：\"Manus 不只是运行一些代码片段，它使用 27 种不同的工具，需要 E2B 提供完整的虚拟计算机来像真人一样工作\"[5]。这些工具…",
+   "published": 1767196800,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/01/01/40+%20Claude%20Code%20Tips%EF%BC%9A%20From%20Basics%20to%20Advanced/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Here are my tips for getting the most out of Claude Code, including a custom status line script, cutting the system prompt in half, using Gemini CLI as Claude Code's minion, and Claude Code running itself in a container. Also includes the dx plugin. You can customize the status line at the bottom of Claude Code to show useful info. I set mine up to show the model, current directory, git branch (if any), uncommitted file count, sync status with origin, and a visual progress bar for token usage. It also shows a second line with my last message so I can see what the conversation was about: This i…",
+   "published": 1767196800,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/01/01/notex-open-source-notebooklm-alternative/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Google 的 NotebookLM 上线后，不少人体验了它的文档问答和内容生成功能。它很好用，但有个问题：数据需要上传到 Google 的服务器。对于一些敏感的内部文档，这不太合适。 于是就想做一个开源版本：数据存在本地，想用什么模型就自己配置。一个元旦假期，基本功能就跑起来了。 项目叫 Notex，代码在 GitHub 上，今天聊聊它的实现。",
+   "published": 1767196800,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/01/01/ralph-experiment-building-sqlite-ui/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最终结果可以在 lochie.dev/sqlite-ui 找到。 首先 —— Ralph Wiggum 和软件开发有什么关系？ Geoffrey Huntley 在 2025 年 7 月首次创造了这个术语",
+   "published": 1767196800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

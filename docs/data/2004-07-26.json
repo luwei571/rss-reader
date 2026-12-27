@@ -1,0 +1,15 @@
+{
+ "date": "2004-07-26",
+ "items": [
+  {
+   "title": "Just Say No to Finalization!",
+   "url": "https://blog.codinghorror.com/just-say-no-to-finalization/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I am working with some classes that wrap unmanaged APIs, so I have to be concerned with releasing the resources associated with these APIs – e.g., the IDisposable interface. I was a little confused about the distinction between Dispose() and Finalize(), and in my research I found this article by",
+   "published": 1090843200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

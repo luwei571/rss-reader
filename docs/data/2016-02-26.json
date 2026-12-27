@@ -2,6 +2,24 @@
  "date": "2016-02-26",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/02/26/techempower-benchmarks-round12/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "techempower的第12轮Web框架性能测试 以前我发布过 techempower的 第11轮的测试、第9轮的测试，现在第12轮的测试出来了，结果肯定又会出人意料。 techempower的测试有好几个case，我们以每个request包含12个数据库的插入操作为例，看看各个web框架的性能，以TPS为指标排序(每秒返回的response多的在前面，性能越好)",
+   "published": 1456464939,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/02/26/Do-not-make-ignorance-as-fearless/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前几日在看到Alexander Temerev在github上创建了一个项目skynet,用来比较各语言的并发编程的性能，当时觉得这个项目挺有趣，也就翻译整理了一下，写了一篇文章：1百万线程的性能,并且分享在开发者头条上。 本身这个项目涉及的语言很多，测试代码也不一定完全合理，因此这个项目的issue中也有很多讨论，也有很多贡献者提供了其它语言的测试代码，或者完善了现有的测试代码。 很多读者也对这个项目感兴趣，也在我的文章中留言表达了自己的观点，我很赞赏这些有意义的观点。",
+   "published": 1456460636,
+   "also": []
+  },
+  {
    "title": "部署私有Docker Registry",
    "url": "https://tonybai.com/2016/02/26/deploy-a-private-docker-registry/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

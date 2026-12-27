@@ -1,0 +1,15 @@
+{
+ "date": "2023-07-25",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/07/25/go-design-patterns-builder/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "中文翻译成 建造者模式、生成器模式。 一个遵循《设计模式》一书臆造出来的例子如： Builder in Go / Design Patterns (refactoring.guru)，复杂又难以理解。 在Go标准库中，一个常见的实现了Builder设计模式的例子是strings.Builder。strings.Builder类型提供了一种构建字符串的有效方式，特别是当您需要在循环中动态构建字符串时，这样可以避免不必要的内存分配和拷贝。",
+   "published": 1690299541,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

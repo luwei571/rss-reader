@@ -1,0 +1,33 @@
+{
+ "date": "2019-04-27",
+ "items": [
+  {
+   "title": "Python 为什么这么慢？",
+   "url": "https://www.kawabangga.com/posts/2979",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Python 在近几年变得异常流行，Python 语言学习成本低，写出来很像伪代码（甚至很像英语），可读性高，等等有很多显而易见的有点。被 DevOps, Data Science, Web Development 各种场景所青睐。但是这些美誉里面从来都没有速度。相比于其他语言，无论是 JIT 的，还是 AOT 的，Python 几乎总是最慢的。导致 Python 的性能问题的有很多方面，本文尝试谈论一下这个话题。 TL;DR 现代计算机处理器一般都会有多核，甚至有些服务器有多个处理器。所以操作系统抽象出 Thread，可以在一个进程中 spawn 出多个 Thread，让这些 Thread 在多个核上面同时运行，发挥处理器的最大效率。（在 top 命令里面可以看到系统中的 threads 数量）",
+   "published": 1556349333,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/doodle-take-a-step-back",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "以前在知乎上看到一个段子，大意是员工向老板要求加薪，说不加薪就离职，老板回复说不如我们各退一步，我不给你加薪，你也不要离职，如何？总觉得挺搞笑的。尝试根据这个段子画了一幅漫画，如下：",
+   "published": 1556294400,
+   "also": []
+  },
+  {
+   "title": "Mayx的Anti-Ban计划",
+   "url": "https://mabbs.github.io/2019/04/27/antiban.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "经过研究，网关管理没什么好怕的！ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1556294400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

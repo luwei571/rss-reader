@@ -1,0 +1,24 @@
+{
+ "date": "2016-12-09",
+ "items": [
+  {
+   "title": "RIP CityDesk",
+   "url": "https://www.joelonsoftware.com/2016/12/09/rip-citydesk/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Sixteen years after launching Joel on Software, it’s now running on WordPress. Read more “RIP CityDesk”",
+   "published": 1481249893,
+   "also": []
+  },
+  {
+   "title": "Redis 中的事件循环 - 面向信仰编程",
+   "url": "https://draven.co/redis-eventloop/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "在目前的很多服务中，由于需要持续接受客户端或者用户的输入，所以需要一个事件循环来等待并处理外部事件，这篇文章主要会介绍 Redis 中的事件循环是如何处理事件的。 在文章中，我们会先从 Redis 的实现中分析事件是如何被处理的，然后用更具象化的方式了解服务中的不同模块是如何交流的。 在分析具体代码之前，先了解一下在事件处理中处于核心部分的 aeEventLoop 到底是什么：",
+   "published": 1481212800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,33 @@
+{
+ "date": "2015-08-24",
+ "items": [
+  {
+   "title": "在快钱实习",
+   "url": "https://www.kawabangga.com/posts/1284",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "下午做完了最后的工作——写文档和注释——在快钱的两个月实习就算是全部结束了。其实这项工作可以从六月算起，那时候虽然还没到公司，但现在看起来，日常基本上和在公司工作的时候是一样的。得到这份实习是因为这个学期的操作系统课（我从小学开始就有特别容易和老师混熟的特异功能），李老师介绍了这份实习。其实一开始，我是拒绝的。因为觉得自己对研发（相对于“开发”来说）性的工作不感兴趣，但是暑假又没有别的计划，于是就去面试了。面试的时候吕博给我介绍了工作内容，欣然接受。于是六月就一边应付考试一边准备工作用到的知识，7月2号考试一结束就去上班了。 工作的内容是“文本挖掘”，需要用到自然语言处理（NLP）和爬虫的知识。说的再简单一些，就是公司有一些消费数据，通过这些数据挖掘到更多的信息，给这些数据加上一些能反映用户的消费倾向的信息，进而可以制作用户画像，再进一步就可以做“个性推荐”啦。 这份实习让我学到了不少东西，从一开始没有接触过NLP和Python，现在已经能写出爬虫程序，并且分析文本了。不得不提，我觉得其中最难的是中文编码和中文分词（哭），大多数语言（例如英语，法语，德语）等都是有空格来分词的，但是中日韩文这些亚洲语言，用起来就想这篇文章一样，只有句子之间有间隔，词与词之间是没有间隔的，要多做一份工作。至于中文编码嘛……谁写谁知道，说多都是泪。但是其实最后的成果比我预期的要差，主要是因为我们手里得数…",
+   "published": 1440418245,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/24/Hidden-Features-of-Programming-Languages/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "StackOverflow有很多有趣的问答， 其中有一些问答汇集了很多人的智慧。 其中Hidden features of系列揭示了一些语言的隐藏特性，非常的有趣， 比如Java中： 尽管这些问答很早(自08年开始)就开始收集整理了，但是很多的答案都出人意料，并且你在教科书中是不会看到这些技巧的。 以下列出了投票最高的一些语言和工具的隐藏特性。 Hidden Features of C#? Hidden features of Python Hidden Features of Java Hidden Features of JavaScript? Hidden features of Ruby Hidden features of Scala Hidden Features of ASP.NET Hidden features of Perl? Hidden features of C Hidden features of HTML Hidden Features of SQL Server Hidden Features of C++? Hidden features of Bash Hidden features of Android development? Hidden Features of Xcode Hidden features of HTTP Hidden fe…",
+   "published": 1440394145,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/24/assemble-android-application-for-multiple-channels/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Android Studio系列教程六--Gradle多渠道打包 , 美团采用了另外一种hack的方式快速为多渠道打包： 美团Android自动化之旅—生成渠道包,在META-INF文件夹下添加不同的空文件。 由于国内Android市场众多渠道，为了统计每个渠道的下载及其它数据统计，就需要我们针对每个渠道单独打包，如果让你打几十个市场的包岂不烦死了，不过有了Gradle，这再也不是事了。",
+   "published": 1440377324,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

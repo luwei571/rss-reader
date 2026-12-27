@@ -1,0 +1,24 @@
+{
+ "date": "2025-05-02",
+ "items": [
+  {
+   "title": "Functional HTML",
+   "url": "https://overreacted.io/functional-html/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "Tags on both sides.",
+   "published": 1746144000,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/cron-job-with-fc",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "上一篇博客提到我在使用 Dokploy 部署网站服务，但 Dokploy 不支持定时任务，于是只能创建普通服务，并在内部使用脚本定时执行命令。最近发现，将这些定时任务放在函数计算中执行可能是更好的选择。 我的服务都跑在阿里云上，下面介绍的也是阿里云函数计算。 要创建一个函数，在阿里云函数界面后台，点击创建函数按钮即可，如下图所示：",
+   "published": 1746115200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

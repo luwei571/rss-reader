@@ -2,6 +2,24 @@
  "date": "2013-07-09",
  "items": [
   {
+   "title": "锤子和钉子",
+   "url": "https://macshuo.com/?p=619",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "最近文章篇幅有点长，您读着累我写着也累，而且我一贯以为在微信里是不适合读长文的， … Continue reading →",
+   "published": 1373381815,
+   "also": []
+  },
+  {
+   "title": "寻找 Mac 平台上 Windows Live Writer 的替代品",
+   "url": "https://www.raychase.net/1504",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "工作中大部分 Windows 上的软件我都可以在 Mac 上找到相应的替代品。我已经习惯使用 Windows Live Writer 来写博客了（有一个普遍的言论是，微软是一家没有品味的公司，但是也有一些可用性做得比较出色的软件，Windows Live Writer 就是其中之一），在 Mac 上我需要寻找这样的替代品。用客户端写博客比网页端有很多优势，比如网上的图片，截屏的图片，可以直接快捷键粘贴到博客中，再比如配合插件，可以很方便地实现我需要的代码高亮效果。 写博客的同学可以在 这里 下载到，代码高亮效果使用 SyntaxHighlighter 插件完成： 如果你的博客是 WordPress，在服务端开启远程发布服务即可： 在 Mac 环境下，我尝试了三款它的替代品。一款是 PixelPump ，界面友好，使用简单，用起来非常舒服。只可惜功能的定制性太差。 其实，对于代码高亮功能不支持，但是如果允许我自定义 tag，我也可以搞得定——对于任意代码，只要把它写入相应样式的 pre 标签内，就可以生成 SyntaxHighlight 脚本文件能够识别的代码高亮规则的格式： <pre class=\"brush: javascript\"> // code here </pre> 于是我换了一款： ecto 。这款应用可以修正 HTML 格式上的错误，功能非常强大，只可惜，它对代码自作…",
+   "published": 1373307262,
+   "also": []
+  },
+  {
    "title": "Python脚本命令行变量的实现",
    "url": "https://tonybai.com/2013/07/09/an-implementation-of-python-commandline-variables/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

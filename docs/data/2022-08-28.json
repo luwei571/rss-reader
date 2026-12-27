@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "常见分布式基础设施系统设计图解（八）：分布式键值存储系统",
+   "url": "https://www.raychase.net/7121",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Key-value 存储系统大概是分布式存储系统中最常见的一种类型了。从功能需求的角度说，最核心的包括： 可以创建一张表和删除一张表，同时对于表的数据可以进行： 读，即 get(key) 返回 value 写，即 put(key, value) 删除，即 delete(key) 当然，也有一些其它的功能需求，比如支持事务性，支持 key 排序查询，range key 或者特定列索引，支持同一 key 下 value 的 version 等等。 从非功能需求的角度说，凡是存储系统，Durability 是最重要的，数据不能丢失；其次是 Availability；再次是 Performance，这样的系统需要考虑 throughput 和 latency 二者。 宏观上看，实线是数据流，虚线是控制流。 get 或是 put 请求被发送到 Request Manager（Request Dispatcher），而 Request Manager 会询问 Metadata Service 来获知这个请求应该被送到哪一个 Replication Group 去。 每一个 Replication Group 都存放有若干个数据节点，包括一个 leader 和若干个 follower，他们都和 Group Manager（也可以叫 Controller）通信，Group Manager 会动态替…",
+   "published": 1661624462,
+   "also": []
+  },
+  {
    "title": "因为热爱：2022年空军航空开放日观展记",
    "url": "https://tonybai.com/2022/08/28/the-visiting-notes-of-2022-china-air-force-aviation-open-day/",
    "source": "tonybai",
@@ -18,7 +27,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2022/08/28/the-visiting-notes-of-2022-china-air-force-aviation-open-day 2022年8月27日，我在长春现场观看了2022年空军航空开放日暨长春航空展的飞行表演、地面静态展示以及一些主题馆。这是我以军迷身份第一次参加人民军队举办的此类活动，一天下来，虽然疲惫，但**更多的...",
    "published": 1661616000,
    "also": []
+  },
+  {
+   "title": "我曾经干了 3 年 EDA | CatCoding",
+   "url": "http://catcoding.me/p/3-years-in-eda/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2022-08-28 这周末在上海和几个前同事聚了聚，勾起我的一股回忆。 今天就写写 EDA，因为我的第一份工作就是加入了上海的一个创业公司，我们做的就是 EDA 行业中自动化形式验证工具。",
+   "published": 1661616000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

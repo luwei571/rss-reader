@@ -1,0 +1,33 @@
+{
+ "date": "2016-10-19",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/10/19/Go-UDP-Programming/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "用户数据报协议（User Datagram Protocol，缩写为UDP），又称用户数据报文协议，是一个简单的面向数据报(package-oriented)的传输层协议，正式规范为RFC 768。UDP只提供数据的不可靠传递，它一旦把应用程序发给网络层的数据发送出去，就不保留数据备份（所以UDP有时候也被认为是不可靠的数据报协议）。UDP在IP数据报的头部仅仅加入了复用和数据校验。 由于缺乏可靠性且属于非连接导向协议，UDP应用一般必须允许一定量的丢包、出错和复制粘贴。但有些应用，比如TFTP，如果需要则必须在应用层增加根本的可靠机制。但是绝大多数UDP应用都不需要可靠机制，甚至可能因为引入可靠机制而降低性能。流媒体（流技术）、即时多媒体游戏和IP电话（VoIP）一定就是典型的UDP应用。如果某个应用需要很高的可靠性，那么可以用传输控制协议（TCP协议）来代替UDP。 由于缺乏拥塞控制（congestion control），需要基于网络的机制来减少因失控和高速UDP流量负荷而导致的拥塞崩溃效应。换句话说，因为UDP发送者不能够检测拥塞，所以像使用包队列和丢弃技术的路由器这样的网络基本设备往往就成为降低UDP过大通信量的有效工具。数据报拥塞控制协议（DCCP）设计成通过在诸如流媒体类型的高速率UDP流中，增加主机拥塞控制，来减小这个潜在的问题。 典型网络上的众多使用UDP协议的关…",
+   "published": 1476866746,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/10/19/one-bug-of-godef/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "godef可以打印出Go源代码中的符号，很多集成开发工具都集成了它，并且提供了Go to Definition的命令和快捷键，可以迅速的跳转到方法和变量的声明的地方，非常的方便。 比如我常用的vscode-go,就提供了这样的功能，但是目前godef有一个bug,就是不能跳转标准库net包下的方法定义，这个bug已经提交到github上: #18, 大约在6月的时候就发现了这个bug，不清楚作者为什么没有fix,事实上早有人提供了修改的pull request。这个bug产生的原因是godef没有处理好\"C\"库。 我在这里把修改方法记录一下，你可以手工的修改编译godef。",
+   "published": 1476860654,
+   "also": []
+  },
+  {
+   "title": "Git的pull和fetch",
+   "url": "https://www.kawabangga.com/posts/1728",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "初学Git的时候，pull和fetch让我迷惑了很久，两者都说是从远程分支取回数据到本地分支，今天，总算是搞懂了他们的区别。 在第一次clone远程仓库的时候，在本地会有一个不可移动的origin/master分支，以及一个可以移动的本地master分支。 在本地的master工作的时候，本地的master会向前移动，而origin/master是不可以移动的。如上图所示。",
+   "published": 1476844846,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

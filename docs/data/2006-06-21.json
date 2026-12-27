@@ -1,0 +1,15 @@
+{
+ "date": "2006-06-21",
+ "items": [
+  {
+   "title": "When Object-Oriented Rendering is Too Much Code",
+   "url": "https://blog.codinghorror.com/when-object-oriented-rendering-is-too-much-code/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Let’s say you wanted to generate and render this XML fragment: Here’s a fully object-oriented way of building it: System.Text.StringBuilder sb = new System.Text.StringBuilder(); XmlWriterSettings xs = new XmlWriterSettings(); xs.ConformanceLevel = ConformanceLevel.Fragment; xs.Indent = true; XmlWriter xw = XmlWriter.Create(sb, xs); xw.WriteStartElement(\"status\"",
+   "published": 1150891200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

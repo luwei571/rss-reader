@@ -2,6 +2,33 @@
  "date": "2020-10-08",
  "items": [
   {
+   "title": "常见分布式基础设施系统设计图解（二）：分布式数据库",
+   "url": "https://www.raychase.net/6367",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "从大致的非功能需求角度来说，作为一般的分布式持久化存储系统，这样三个需求从重要性依次排列： Durability > Availability > Performance 即最重要的是，数据绝对不能丢失，其次是要一直提供服务，最后才是要保持一定的性能。当然，有了上述基础以后，我们还可以谈论任何分布式存储系统都涉及的重要特性，比如一致性。最后，作为特定的存储系统——“数据库”，我们还常常谈论一些特定的特性，比如权限管理和事务控制等等。 下面拿的是 Bigtable 来举例的，它建立在 GFS 这样的分布式文件系统上面，有一定代表性。 图中展示的是一个简单的写数据的流程，虚线是控制流，实线是数据流。 客户端先去 Chubby 获取 Root tablet 的地址，然后去 root tablet 获取相应的 metadata tablets 的地址，再去访问 metadata tablet 获取 user tables 的地址。 上面的地址都是可以被 cache 的，所以实际的访问多数情况下远不需要那么多。 我们在讨论 tablets 的时候，实际讨论的是逻辑层面的东西，而它们实际会被持久化到 SSTables 里面去，在 GFS 上就是一个个的文件，这是物理层面的东西。 Tablet Server 持有 GFS 的客户端来实现对文件系统的读写。客户端不和 GFS 直接打交道，而 GFS…",
+   "published": 1602172092,
+   "also": []
+  },
+  {
+   "title": "动手写RPC框架 - GeeRPC第六天 负载均衡(load balance)",
+   "url": "https://geektutu.com/post/geerpc-day6.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 RPC 框架 GeeRPC 教程(7 days implement golang remote procedure call framework from scratch tutorial)，动手写 RPC 框架，参照 golang 标准库 net/rpc 的实现，实现了服务端(server)、支持异步和并发的客户端(client)、消息编码与解码(message encoding and decoding)、服务注册(service register)、支持 TCP/Unix/HTTP 等多种传输协议。第六天实现了2种简单的负载均衡(load balance)算法，随机选择和 Round Robin 轮询调度算法。",
+   "published": 1602165600,
+   "also": []
+  },
+  {
+   "title": "动手写RPC框架 - GeeRPC第五天 支持HTTP协议",
+   "url": "https://geektutu.com/post/geerpc-day5.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 RPC 框架 GeeRPC 教程(7 days implement golang remote procedure call framework from scratch tutorial)，动手写 RPC 框架，参照 golang 标准库 net/rpc 的实现，实现了服务端(server)、支持异步和并发的客户端(client)、消息编码与解码(message encoding and decoding)、服务注册(service register)、支持 TCP/Unix/HTTP 等多种传输协议。第五天支持了 HTTP 协议，并且提供了一个简单的 DEBUG 页面。",
+   "published": 1602154800,
+   "also": []
+  },
+  {
    "title": "创业笔记 375：把字写到纸上",
    "url": "https://wulujia.com/startupnotes/startup-note-375/",
    "source": "Luca's Blog",
@@ -9,7 +36,43 @@
    "summary": "记得《三体》里面写了，文献保存时间最长的方法是：把字刻到石头上。对我而言，似乎工作效率最高的方法是：把字写到纸上。 之前使用过许多 Todolist 的 App，现在回头看，最长一个使用时间也就两年左右，累积到最后，往往会有无数事情积压，然",
    "published": 1602137260,
    "also": []
+  },
+  {
+   "title": "动手写RPC框架 - GeeRPC第四天 超时处理(timeout)",
+   "url": "https://geektutu.com/post/geerpc-day4.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 RPC 框架 GeeRPC 教程(7 days implement golang remote procedure call framework from scratch tutorial)，动手写 RPC 框架，参照 golang 标准库 net/rpc 的实现，实现了服务端(server)、支持异步和并发的客户端(client)、消息编码与解码(message encoding and decoding)、服务注册(service register)、支持 TCP/Unix/HTTP 等多种传输协议。第四天为RPC框架提供了处理超时的能力(timeout processing)。",
+   "published": 1602111600,
+   "also": []
+  },
+  {
+   "title": "动手写RPC框架 - GeeRPC第三天 服务注册(service register)",
+   "url": "https://geektutu.com/post/geerpc-day3.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 RPC 框架 GeeRPC 教程(7 days implement golang remote procedure call framework from scratch tutorial)，动手写 RPC 框架，参照 golang 标准库 net/rpc 的实现，实现了服务端(server)、支持异步和并发的客户端(client)、消息编码与解码(message encoding and decoding)、服务注册(service register)、支持 TCP/Unix/HTTP 等多种传输协议。第三天实现了服务注册，即将 Go 语言结构体通过反射映射为服务。",
+   "published": 1602097200,
+   "also": []
+  },
+  {
+   "title": "动手写RPC框架 - GeeRPC第二天 支持并发与异步的客户端",
+   "url": "https://geektutu.com/post/geerpc-day2.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 RPC 框架 GeeRPC 教程(7 days implement golang remote procedure call framework from scratch tutorial)，动手写 RPC 框架，参照 golang 标准库 net/rpc 的实现，实现了服务端(server)、支持异步和并发的客户端(client)、消息编码与解码(message encoding and decoding)、服务注册(service register)、支持 TCP/Unix/HTTP 等多种传输协议。第二天实现了一个支持异步(asynchronous)和并发(concurrent)的客户端。",
+   "published": 1602093600,
+   "also": []
+  },
+  {
+   "title": "分布式存储 Ceph 的演进经验 · SOSP '19 - 面向信仰编程",
+   "url": "https://draven.co/papers-ceph/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2019 年 SOSP 期刊中的论文 —— File Systems Unfit as Distributed Storage Backends: Lesson Effis from 10 Years of Ceph Evolution1，该论文介绍了分布式存储系统 Ceph 在过去 10 多年演进过程中遇到的一些问题，我们作为文件系统的使用者也能从中可以借鉴到很多经验与教训，在遇到相似问题时避免犯相同的错误。 图 1 - Ceph",
+   "published": 1602086400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

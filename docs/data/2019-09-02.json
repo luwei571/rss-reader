@@ -1,0 +1,33 @@
+{
+ "date": "2019-09-02",
+ "items": [
+  {
+   "title": "Go语言动手写Web框架 - Gee第五天 中间件Middleware",
+   "url": "https://geektutu.com/post/gee-day5.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言 从零实现Web框架教程(7 days implement golang web framework from scratch tutorial)，用 Go语言/golang 动手写Web框架，从零实现一个Web框架，以 Gin 为原型从零设计一个Web框架。本文介绍了如何为Web框架添加中间件的功能(middlewares)。",
+   "published": 1567368610,
+   "also": []
+  },
+  {
+   "title": "百宝箱 - 值得收藏的工具网站",
+   "url": "https://geektutu.com/post/box-tools.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "极客兔兔的百宝箱，都是些珍藏多年的宝贝。包括编程常用的网站，例如在线正则表达式；前端设计常用的网站，例如色彩搭配等。",
+   "published": 1567357210,
+   "also": []
+  },
+  {
+   "title": "IRedis 开发记2：CircleCI workflow 自动发布到 pypi",
+   "url": "https://www.kawabangga.com/posts/3684",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "上周末设置了一下在 CircleCI 的流程，之前也讲过如何设置一个 Django 的 CircleCI，那只是一个简单的 CI build。本文讲一下如何设置一个更加复杂和自动化的流程。以及 IRedis 项目最近一些开发进展（项目主页）。 CircleCI 整体的使用体验不错，相比于之前只用了 jobs，这一次引入了 workflow 的概念。workflow 就是先定义好 jobs，然后在 Workflow 中将这些 jobs 组合起来，形成一个完整的开发部署流程。 现在，只要我在 master 分支上打一个 tag，就会触发整个构建流程：",
+   "published": 1567355337,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

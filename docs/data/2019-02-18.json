@@ -1,0 +1,15 @@
+{
+ "date": "2019-02-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/02/18/read-data-from-net-Conn/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 的标准库提供了多个从 io.Reader 中读取数据的方法 (io、ioutil)，本文通过从 net.Conn中读取数据为例，演示各种方法已经应用场景。 使用TCP连接访问某个网站，采用HTTP 1.0的协议，让TCP连接保持短连接，读取完response之后连接会关闭，这样就模拟了io.EOF的错误： io.Reader接口定义了Read(p []byte) (n int, err error)方法，我们可以使用它从Reader中读取一批数据。",
+   "published": 1550452639,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

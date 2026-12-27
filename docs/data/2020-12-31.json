@@ -1,0 +1,15 @@
+{
+ "date": "2020-12-31",
+ "items": [
+  {
+   "title": "Go 逃逸分析",
+   "url": "https://geektutu.com/post/hpg-escape-analysis.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。介绍了 Go 内存分配逃逸分析(escape analysis)的几种典型场景，变量所使用的内存什么时候分配到栈上，什么时候分配到堆上。以及如何利用逃逸分析的原理优化代码的性能，例如传值 VS 传指针。",
+   "published": 1609375500,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

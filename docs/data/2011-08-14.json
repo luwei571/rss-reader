@@ -1,0 +1,15 @@
+{
+ "date": "2011-08-14",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/notes-on-mongodb",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近尝试在项目中使用 MongoDB，遇到不少问题。关于 MongoDB 的基本安装和使用就不写了，另外一些问题记录如下（以下问题基于 MongoDB 1.8.2）： 我首先遇到的是大量的数据是保存在一个集合中还是分别保存在多个集合中，如果选择后者的话，MongoDB 最多可以支持多少个集合呢？ 官方网站有关于这个问题的说明（Using a Large Number of Collections）。默认情况下，MongoDB 的每个数据库的命名空间保存在一个 16MB 的 .ns 文件中，平均每个命名占用约 628 字节，也即整个数据库的命名空间的上限约为 24000。",
+   "published": 1313251200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

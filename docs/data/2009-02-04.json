@@ -2,6 +2,15 @@
  "date": "2009-02-04",
  "items": [
   {
+   "title": "You’re Doing It Wrong",
+   "url": "https://blog.codinghorror.com/youre-doing-it-wrong/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "In The Sad Tragedy of Micro-Optimization Theater we discussed the performance considerations of building a fragment of HTML. string s = @\" {0}{1} {2} {3} {4} \"; return String.Format(s, st(), st(), st(), st()); The second act of this particular theater was foreshadowed by Stephen Touset’s comment: The correct",
+   "published": 1233748800,
+   "also": []
+  },
+  {
    "title": "大猫儿的TT奋斗史",
    "url": "https://zyzhang.com/%E5%A4%A7%E7%8C%AB%E5%84%BF%E7%9A%84tt%E5%A5%8B%E6%96%97%E5%8F%B2/",
    "source": "张智勇",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

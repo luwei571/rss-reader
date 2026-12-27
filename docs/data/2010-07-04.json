@@ -1,0 +1,24 @@
+{
+ "date": "2010-07-04",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/doodle-predators",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "正要下楼吃晚饭，突然天降大雨，不得不在家再玩一会儿。想起《铁血战士III》就要上映了，于是涂鸦了一下： 这个铁血战士的造型并不是完全按照电影里的来的，毕竟没有看到铁血战士清晰全身像的海报，所以一半来自于电影，另一半来自于想象，纯属娱乐，呵呵。 点击这儿还有一个大尺寸版本。",
+   "published": 1278172800,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/django-cookie-zh-cn",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "Django 设置 Cookie 时需要注意，不能直接把 utf-8 编码的汉字保存到 Cookie 中，否则会出现 UnicodeEncodeError ，提示：'ascii' codec can't encode characters in position 0-1: ordinal not in range(128) 。 解决这个问题很简单，只需要将 Cookie 由 unicode 类型转为 str 类型就可以了，可以用传统的方法，如： 另外，也可以使用 Django 提供的专门处理这类编码问题的方法。Django 一共提供了三个方法：",
+   "published": 1278172800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

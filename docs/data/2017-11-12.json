@@ -1,0 +1,15 @@
+{
+ "date": "2017-11-12",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/sequelize-js-and-sqlite-with-space-in-path",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近项目中尝试使用 sequelize.js + SQLite 的组合记录信息，遇到一个问题：如果 sqlite 路径中存在空格，sequelize.js 无法找到数据库文件。本文记录一下排查过程以及处理方案。 相关依赖如下： 一开始，数据库连接操作是这样写的（已去掉无关项）：",
+   "published": 1510416000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

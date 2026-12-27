@@ -1,0 +1,15 @@
+{
+ "date": "2010-09-27",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/python-synchronize-folder",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "同步文件夹的工具有很多，下面是我用 Python 写的一个小脚本，兼容 Windows 和 Linux，算是重复发明轮子，不过也当是练习，呵呵。用法很简单，如下： 作用是将文件夹 source_dir 中的文件同步到文件夹 target_dir 中，同步的过程遵循以下规则： 可以看到，这个规则非常简单，而且是单向的，即只保证同步之后 source_dir 中的文件在 target_dir 中保持一致，但 target_dir 中独有的文件不会反向同步到 source_dir 中。",
+   "published": 1285516800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

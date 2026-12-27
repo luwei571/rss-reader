@@ -1,0 +1,15 @@
+{
+ "date": "2016-05-30",
+ "items": [
+  {
+   "title": "黑箱中的 retain 和 release - 面向信仰编程",
+   "url": "https://draven.co/rr/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze 由于 Objective-C 中的内存管理是一个比较大的话题，所以会分为两篇文章来对内存管理中的一些机制进行剖析，一部分分析自动释放池以及 autorelease 方法，另一部分分析 retain、release 方法的实现以及自动引用计数。 在接口设计时，我们经常要考虑某些意义上的平衡。在内存管理中也是这样，Objective-C 同时为我们提供了增加引用计数的 retain 和减少引用计数的 release 方法。",
+   "published": 1464537600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

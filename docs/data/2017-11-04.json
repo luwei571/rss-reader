@@ -1,0 +1,15 @@
+{
+ "date": "2017-11-04",
+ "items": [
+  {
+   "title": "浅谈 Thin 的事件驱动模型 - 面向信仰编程",
+   "url": "https://draven.co/rack-thin/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "{% include related/rack.md %} 在上一篇文章中我们已经介绍了 WEBrick 的实现，它的 handler 是写在 Rack 工程中的，而在这篇文章介绍的 webserver thin 的 Rack 处理器也是写在 Rack 中的；与 WEBrick 相同，Thin 的实现也非常简单，官方对它的介绍是： A very fast & simple Ruby web server.",
+   "published": 1509724800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2015-01-04",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/01/04/How-to-Leak-a-Context-Handlers-Inner-Classes/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在Android常用编程中，Handler在进行异步操作并处理返回结果时经常被使用。通常我们的代码会这样实现。 但是，其实上面的代码可能导致内存泄露，当你使用Android lint工具的话，会得到这样的警告 In Android, Handler classes should be static or leaks might occur, Messages enqueued on the application thread’s MessageQueue also retain their target Handler. If the Handler is an inner class, its outer class will be retained as well. To avoid leaking the outer class, declare the Handler as a static nested class with a WeakReference to its outer class",
+   "published": 1420331255,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

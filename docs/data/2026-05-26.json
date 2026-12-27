@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "SwitchHosts 5.0",
+   "url": "https://oldj.net/posts/switchhosts-5",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "一转眼， SwitchHosts 已经存在了 15 年了，距离上一个大版本更新也过去 5 年了。最近抽空把 SwitchHosts 升级到了 5.0，最大的变化是将底层从 Electron 换成了 Tauri，安装包的体积小了很多。 这个过程的大部分工作都是用 AI 完成的，在这儿记录一下。 动机 这次升级的主要动机是想解决 SwitchHosts 体积过大的问题。 之前的版本是基于 Electron 实现的，打包后安装文件有大几十兆，且随着 Electron 版本的提升，这个体积还在不断变大，因为它内部依赖的 Chromium 等在不断变大。 Electron 是一个很好的框架，我还有一些其他项目也是基于 Electron 实现的，我很喜欢它。但 SwitchHosts 只是一个小工具，功能也很简单，几十兆的安装包对它来说有点重了，在 GitHub 的 issues 中也经常有人诟病这一点。 在这个版本之前我已经有很长一段时间没有对 SwitchHosts 做实质性的更新，原因之一就是考虑到后续可能要换架构，因此不太想再在原来的代码上做太多改动。 还有一个升级的动机则有点神奇：去年年底，SwitchHosts 收到了一笔来自 Warp 的赞助。虽然金额不多，却也是一个意外之喜了。 既然还有人在关注和使用 SwitchHosts，我想我也应该继续完善它，于是，就有了 v5 这个版本…",
+   "published": 1779763232,
+   "also": []
+  },
+  {
    "title": "悄悄用 Go 重写 AI 基础设施：NVIDIA 的 GPU 云平台为何选择 Go？",
    "url": "https://tonybai.com/2026/05/26/why-nvidia-chose-go-to-rewrite-their-ai-infrastructure/",
    "source": "tonybai",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

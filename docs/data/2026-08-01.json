@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "使用 Go 语言开发Pi coding agent, 以AI自主的方式",
+   "url": "https://colobu.com/2026/08/01/build-pi-coding-agent-go-autonomous/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "pigo 是一个类似pi coding agent的ai coding agent，使用Go语言开发。 你可以通过下面的命令安装它: 1 curl -fsSL https://raw.githubusercontent.com/smallnest/pigo/master/install.sh | sh 在配置文件配置（推荐），或者命令行中输入参数也可以： 尝试了它的功能，你一定好奇，这样一个功能完备的ai coding agent是怎么快速开发出来的？ 开发这个项目主要有两个目的，而且这两个目的都达到了： 为Go生态圈提供一个小巧灵活，功能强大、易于扩展的Agent, 就像 Pi agent、Claude code那样。既可以作为coding agent日常使用，也可以作为SDK方便集成到Go程序中使用 通过真实的项目证明， goal-workflow 这套从需求到上线这套AI时代的软件开发工程方法非常有效，可以舒舒服服的开发中小型应用，而且也适合AI主导的项目后期的维护 所以本文想从这两个方面分享从零开发这个项目的经验，同学可以各取所取，从不同的关注点了解这个过程。",
+   "published": 1785550865,
+   "also": []
+  },
+  {
    "title": "前谷歌工程师万字拆解：AI替你写代码的时代，你更需要写好一份设计文档",
    "url": "https://tonybai.com/2026/08/01/how-to-write-an-effective-design-doc/",
    "source": "tonybai",
@@ -27,7 +36,16 @@
    "summary": "AI辅助编程正在改变工程师的日常工作方式，很多人已经很少亲自动手写设计文档了。但设计文档承载的核心工作——想清楚一个项目里真正难、真正贵的决策——依然只能靠工程师自己完成。前谷歌与微软工程师Michael Lynch在他的新书节选中，系统总结了设计文档应该包含哪些部分、什么时候该写、该投入多少精力，并给出了大量可直接套用的示例。本文基于这篇原文，为中文读者梳理出一套完整的设计文档写作框架，帮助工程师在AI时代继续保持对“好设计”的判断力。",
    "published": 1785531600,
    "also": []
+  },
+  {
+   "title": "一次制作终端版博客的经历",
+   "url": "https://mabbs.github.io/2026/08/01/terminal.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "在浏览器上用真的Linux访问博客会是什么样的感觉？",
+   "published": 1785513600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

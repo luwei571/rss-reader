@@ -1,0 +1,15 @@
+{
+ "date": "2020-09-07",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2020/09/07/go-race-detector-false-positive/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近写了一篇使用Go实现高效lock-free队列的[文章](使用 Go 实现 lock-free 的队列),主要是根据Maged M. Michael 和 Michael L. Scott 的论文中提到的两个算法，其中一个算法是利用两个lock实现分别控制head、tail实现的队列，算法都超级简单，所以使用Go实现起来也是非常的容易。 最近一位网友提了一个issue,发现使用go race detector很容易就报data race错误。上述论文已经发表了24年了，可以说久经学术界和工程界同仁的考验，但是这位网友也提供了可以重现的测试显示有data race问题，这是怎么回事呢？ Maged M. Michael 和 Michael L. Scott的two-lock queue算法的伪代码如下：",
+   "published": 1599449266,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

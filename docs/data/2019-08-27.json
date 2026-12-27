@@ -1,0 +1,15 @@
+{
+ "date": "2019-08-27",
+ "items": [
+  {
+   "title": "认识Hibernate",
+   "url": "https://www.kawabangga.com/posts/3678",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近工作的项目中，用的 ORM 技术是 Hibernate，学习了一下它的用法，正好 PyCon 上我有一个演讲主题是介绍 Django 的 ORM，可以拿来比较一下。这篇文章介绍了 Hibernate 的定位，基本的概念，以及用代码演示了如何使用 Hibernate。本文的内容参考了 jboss 上的一篇教程，所有的代码直接下载：hibernate-tutorials.zip Java 是一个面向对象的编程语言，数据库提供的数据结构只有 Table。所以我们在读写数据库的数据的时候不可避免的要进行结构的转换，保存数据的时候，将 Object 变成 Table 可以保存的形式，读回数据的时候要转换回来。 这样每次在读写数据的时候做转换，是非常重复的，开发成本很高。Hibernate 就是一个 对象/关系映射 的转换解决方案。在 Java 程序中，我们只写类，数据在保存的时候，Hibernate 负责将类的属性转换成 Table 的 Column。更确切的说，如果没有 Hibernate，我们就需要通过写 SQL 和用 JDBC 来跟数据库交互。",
+   "published": 1566889937,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

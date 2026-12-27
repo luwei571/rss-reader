@@ -1,0 +1,33 @@
+{
+ "date": "2017-07-07",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/07/07/select-vs-switch-in-golang/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "select 和 switch 是 Go语言中进行分支操作的两个方式，各有各的应用场景。 select只能应用于channel的操作，既可以用于channel的数据接收，也可以用于channel的数据发送。 如果select的多个分支都满足条件，则会随机的选取其中一个满足条件的分支， 如语言规范中所说：",
+   "published": 1499427070,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/07/07/golang-concurrency-tricks/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文地址: Golang Concurrency Tricks Golang concurrency model based on goroutines and channels is not free from sharp edges. This page intends both (1) to collect helpful guidelines for writing concurrent code in Go and (2) to bring up well known potential issues to attention.",
+   "published": 1499425101,
+   "also": []
+  },
+  {
+   "title": "Kong 源码分析：启动 | CatCoding",
+   "url": "http://catcoding.me/p/kong-intro-2/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2017-07-07 安装好 Kong 之后我们是用命令sudo ./bin/kong start -c kong.conf -vv来启动。其中 kong.conf 为配置文件，-vv选项打印出一些重要信息展示出来，方便发现问题。 可以看到./bin/kong是一个脚本，是用的#!/usr/local/openresty/bin/resty程序来执行，而 resty 是 OpenResty 的一个 Perl 可执行脚本。kong 的内容很简单，就是一个入口函数调用： require(\"kong.cmd.init\")(arg)",
+   "published": 1499356800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

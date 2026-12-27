@@ -1,0 +1,51 @@
+{
+ "date": "2014-12-15",
+ "items": [
+  {
+   "title": "The Evolution of eInk",
+   "url": "https://blog.codinghorror.com/the-evolution-of-eink/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Sure, smartphones and tablets get all the press, and deservedly so. But if you place the original mainstream eInk device from 2007, the Amazon Kindle, side by side with today’s model, the evolution of eInk devices is just as striking. Each of these devices has a 6 inch eInk",
+   "published": 1418632849,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/15/zookeeper-recipes-by-example-7/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Curator也提供ZK Recipe的分布式队列实现。 利用ZK的 PERSISTENTSEQUENTIAL节点， 可以保证放入到队列中的项目是按照顺序排队的。 如果单一的消费者从队列中取数据， 那么它是先入先出的，这也是队列的特点。 如果你严格要求顺序，你就的使用单一的消费者，可以使用leader选举只让leader作为唯一的消费者。 但是， 根据Netflix的Curator作者所说， ZooKeeper真心不适合做Queue，或者说ZK没有实现一个好的Queue，详细内容可以看 Tech Note 4， 原因有五： 尽管如此， Curator还是创建了各种Queue的实现。 如果Queue的数据量不太多，数据量不太大的情况下，酌情考虑，还是可以使用的。",
+   "published": 1418632540,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/15/zookeeper-recipes-by-example-6/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "使用Curator也可以简化Ephemeral Node (临时节点)的操作。 临时节点驻存在ZooKeeper中，当连接和session断掉时被删除。 比如通过ZooKeeper发布服务，服务启动时将自己的信息注册为临时节点，当服务断掉时ZooKeeper将此临时节点删除，这样client就不会得到服务的信息了。 PersistentEphemeralNode类代表临时节点。 通过下面的构造函数创建：",
+   "published": 1418630902,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/15/zookeeper-recipes-by-example-5/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "可以利用ZooKeeper在集群的各个节点之间缓存数据。 每个节点都可以得到最新的缓存的数据。 Curator提供了三种类型的缓存方式：Path Cache,Node Cache 和Tree Cache。 Path Cache用来监控一个ZNode的子节点. 当一个子节点增加， 更新，删除时， Path Cache会改变它的状态， 会包含最新的子节点， 子节点的数据和状态。 这也正如它的名字表示的那样， 那监控path。 实际使用时会涉及到四个类：",
+   "published": 1418628379,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/15/zookeeper-recipes-by-example-4/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这一篇文章我们将学习使用Curator来实现计数器。 顾名思义，计数器是用来计数的, 利用ZooKeeper可以实现一个集群共享的计数器。 只要使用相同的path就可以得到最新的计数器值， 这是由ZooKeeper的一致性保证的。Curator有两个计数器， 一个是用int来计数，一个用long来计数。 这个类使用int类型来计数。 主要涉及三个类。 SharedCount代表计数器， 可以为它增加一个SharedCountListener，当计数器改变时此Listener可以监听到改变的事件，而SharedCountReader可以读取到最新的值， 包括字面值和带版本信息的值VersionedValue。",
+   "published": 1418625594,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

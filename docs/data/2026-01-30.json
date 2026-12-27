@@ -2,6 +2,15 @@
  "date": "2026-01-30",
  "items": [
   {
+   "title": "hexo-rs：玩 Vibe Coding",
+   "url": "http://catcoding.me/p/hexo-rs/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "月底升级了 Copilot Pro+，月初额度重置，这几天可以放开用，想到什么就 vibe 一把。 我的博客跑在 Hexo 上很多年了。其实没什么大问题，就是每次看到那几百 MB 的 node_modules，心里总有点膈应——生成几百个静态 HTML，真的需要这么多依赖吗？但迁移到别的博客系统又懒得折腾，所以一直拖着。 这次干脆试试：能不能用 AI 一个下午撸一个 Rust 版的 Hexo？我的目标比较简单：生成跟原来一样的静态文件，兼容我现在用的主题就行。 我用的是 OpenCode + Opus 4.5。陆陆续续聊了一下午，产出了 hexo-rs 。能用，但还有些边边角角的问题。 Vibe Coding 的工具和体会以后再写，这篇主要聊 hexo-rs 的实现和踩过的坑。 技术选型 EJS 模板引擎 Hexo 主题基本都用 EJS 模板——就是把 JavaScript 嵌到 HTML 里，跟 PHP 差不多。 用 QuickJS 跑 JS，通过 quick-js crate 调用。好处是不用依赖 Node.js，坏处是 Windows 上编不过（ libquickjs-sys 挂了），所以暂时只支持 Linux 和 macOS。 其他 Markdown 用 pulldown-cmark ，代码高亮用 syntect ，本地服务器用 axum 。都是常规选择，没什么特别的。 踩…",
+   "published": 1769785200,
+   "also": []
+  },
+  {
    "title": "幻觉",
    "url": "https://wulujia.com/posts/illusion/",
    "source": "Luca's Blog",
@@ -29,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

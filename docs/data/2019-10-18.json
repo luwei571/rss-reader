@@ -18,7 +18,25 @@
    "summary": "介绍 -- 在过去的十年中， Go的errors are values的理念在编码实践中运行得也很良好。尽管标准库对错误处理的的支持很少（只有errors.New和fmt.Errorf函数可以用来构造仅包含字符串消息的错误），但是内置的error接口使Go程序员可以添加所需的任何信息。它所需要的只是一个实现Error方法的类型： type QueryError struct { Query str...",
    "published": 1571328000,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/notes-of-how-not-to-be-wrong",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "《魔鬼数学》是一本关于如何使用数学思维来分析生活中一些常见问题的书，英文原名为《How Not to Be Wrong》，即本书中包含的数学思维可帮助读者避免一些错误。 下面是一些我读过之后的一些笔记以及感想。 这本书的引言部分提了一个问题，即日常做各类数学题有什么意义？",
+   "published": 1571328000,
+   "also": []
+  },
+  {
+   "title": "为什么 Redis 选择单线程模型 - 面向信仰编程",
+   "url": "https://draven.co/whys-the-design-redis-single-thread/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "为什么这么设计（Why’s THE Design）是一系列关于计算机领域中程序设计决策的文章，我们在这个系列的每一篇文章中都会提出一个具体的问题并从不同的角度讨论这种设计的优缺点、对具体实现造成的影响。如果你有想要了解的问题，可以在文章下面留言。 Redis 作为广为人知的内存数据库，在玩具项目和复杂的工业级别项目中都看到它的身影，然而 Redis 却是使用单线程模型进行设计的，这与很多人固有的观念有所冲突，为什么单线程的程序能够抗住每秒几百万的请求量呢？这也是我们今天要讨论的问题之一。 除此之外，Redis 4.0 之后的版本却抛弃了单线程模型这一设计，原本使用单线程运行的 Redis 也开始选择性使用多线程模型，这一看似有些矛盾的设计决策是今天需要讨论的另一个问题。",
+   "published": 1571328000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

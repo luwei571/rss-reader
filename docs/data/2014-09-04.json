@@ -1,0 +1,24 @@
+{
+ "date": "2014-09-04",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/04/how-to-improve-performance-20-times/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "调优历程： 我是怎样将一个系统的性能提高20倍的? 最近从米国接收一个新的项目， 项目使用Spring + CXF 处理遵循行业规范的消息，并根据一定的规则将消息转发给其它的一个或者多个产品。 因为刚接手， 先对其进行功能的测试和测试其benchmark。 结果Beanchmark在AWS x3.xlarge机器上10个并发只能达到几十个TPS。 基于我前面的文章的对tomcat和其它框架的性能数据， 可以很自信的说， 这不科学。 经过一番紧张的基于性能考虑的调整，单台服务器终于达到了100个并发每秒能处理3000 多个的请求。 本篇文章不涉及公司内部的业务，仅仅从公开的通用的技术架构上讲述我是如何提高性能的。 本篇文章不会从产品的角度讨论调优前的性能是否合理。 这里假定它不是合理的，客户肯定不接受。 遇到这种现象， 首先考虑的一点是， 系统还有没有可以提升的空间？也就是说，基于当前的架构设计，系统是否的的确确只能支持当前的性能。 判断有没有提升的空间， 我们首先要review一下当前系统的架构， 并对此架构的性能基准Benchmark有一个粗略的估计， 再考虑业务逻辑对性能的影响，与当前的系统性能做一比较。",
+   "published": 1409790770,
+   "also": []
+  },
+  {
+   "title": "Standard Flavored Markdown",
+   "url": "https://blog.codinghorror.com/standard-flavored-markdown/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "In 2009, I lamented the state of Markdown: Right now we have the worst of both worlds. Lack of leadership from the top, and a bunch of fragmented, poorly coordinated community efforts to advance Markdown, none of which are officially canon. This isn’t merely incovenient for anyone trying to",
+   "published": 1409771190,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

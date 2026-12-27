@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/03/12/Concurrency-Utilities-Enhancements-in-Java-8-Java-9/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java 8 和 Java 9中 concurrent包有了一些改变， 本文对这些改变做了汇总。 增加了两个新接口和4个新类: 接口CompletableFuture.AsynchronousCompletionTask",
+   "published": 1520846051,
+   "also": []
+  },
+  {
    "title": "创业笔记 140：场景里的「时机」很重要",
    "url": "https://wulujia.com/startupnotes/startup-note-140/",
    "source": "Luca's Blog",
@@ -18,7 +27,34 @@
    "summary": "场景里的七个要素是： 是谁：人物，可以是相对主观的直觉性描述，行为属性（比如性格特征、生活习惯等）的重要性会大于人口属性（年龄、性别、学历等「统计学」意义上的描述； 在什么样环境里：考虑空间、设备等物理环境，物质、工具、金钱等约束条件，必要",
    "published": 1520841835,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/03/12/20-Examples-of-Using-Java%E2%80%99s-CompletableFuture/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在Java中异步编程，不一定非要使用rxJava, Java本身的库中的CompletableFuture可以很好的应对大部分的场景。 原文: 20 Examples of Using Java’s CompletableFuture, 作者 Mahmoud Anouti。 这篇文章介绍 Java 8 的 CompletionStage API和它的标准库的实现 CompletableFuture。API通过例子的方式演示了它的行为，每个例子演示一到两个行为。",
+   "published": 1520837568,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/03/12/Debugging-Go-Code-with-LLDB/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我一般调试Go程序都是通过log日志，性能调试的话通过 pprof 、trace、flamegraph等，主要是Go没有一个很好的集成的debugger,前两年虽然关注了delve，但是在IDE中集成比较粗糙，调试也很慢，所以基本不使用debugger进行调试， 最近看到滴滴的工程师分享的使用debugger在调试Go程序，我觉得有必要在尝试一下这方面的技术了。 本文翻译自 Debugging Go Code with LLDB, 更好的调试Go程序的工具是delve, 因为它是专门为Go开发， 使用起来也很简单，并且还可以远程调试。delve的命令还可参考： dlv cli，但是流行的通用的基础的debugger也是常用的手段之一。我在译文后面也列出了几篇其它关于go debug的相关文章，有兴趣的话也可以扩展阅读一下。 本文主要介绍应用于glang compiler 工具链的技术， 除了本文的介绍外，你还可以参考 LLDB 手册",
+   "published": 1520827778,
+   "also": []
+  },
+  {
+   "title": "不同角度看问题 - 从 Codable 到 Swift 元编程",
+   "url": "https://onevcat.com/2018/03/swift-meta/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "最近开设了一个小专栏，用来记录日常开发时遇到的问题和解决方案，同时也会收藏一些学习时记录的笔记，随想等。其中一些长文 (包括本文) 会首发于专栏，之后再同步到博客这边。虽然现在的文章还不多，但是因为计划更新比较勤快，所以适当进行收费，也算是对自己写作的一种鼓励和鞭笞。欢迎感兴趣的同学进行订阅，谢谢~",
+   "published": 1520813700,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/02/27/barbershop-problem/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "马上就二月二了，理发店就要忙活起来了，托尼、凯文、艾伦等老师的理发剪磨刀霍霍，把椅子擦亮，准备各位顾客的到来。 Sleeping barber problem是一个经典的goroutine交互和并发控制的问题，可以很好的用来演示多写多读的并发问题(multiple writers multiple readers)。 理发店问题最早是由计算机科学先驱 Edsger Dijkstra 在1965指出的，在 Silberschatz 和 Galvin 的 Operating Systems Concepts一书中有此问题的变种。",
+   "published": 1645951251,
+   "also": []
+  },
+  {
    "title": "为什么这个T类型实例无法调用*T类型的方法",
    "url": "https://tonybai.com/2022/02/27/go-addressable/",
    "source": "tonybai",
@@ -18,7 +27,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2022/02/27/go-addressable 近期在“Go语言第一课”专栏后台看到一位学员的一则留言，如下图： 由于有课程上下文，所以我这里将问题的上下文重新描述一下。 在专栏的第25讲，我们学习了Go语言提供的一个“语法糖”，比如下面这个例子： ``` type T struct { a int } func (t T) M1() ...",
    "published": 1645891200,
    "also": []
+  },
+  {
+   "title": "程序员如何做副业 | CatCoding",
+   "url": "http://catcoding.me/p/side-hustle-for-programmer/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2022-02-27 有些人问我程序员如何做副业。我有一些经验，但是并不算很多，因为我自己也在摸索中。我做过的副业包括： 下面我谈谈自己的一些思考和理解。",
+   "published": 1645891200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

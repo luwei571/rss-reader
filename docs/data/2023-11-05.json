@@ -1,0 +1,15 @@
+{
+ "date": "2023-11-05",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/11/05/inside-rust-mutex/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Mutex是最常用的一种同步原语，它提供了互斥锁的功能,多线程可以互斥访问共享数据以及通过锁保护临界区。Rust标准库提供了Mutex的实现，接下来我们看看它是怎么实现的。 Mutex包含三个字段。 一个是内部实现的锁(sys::Mutex)，根据不同的操作系统，可能选择不同的实现。 一个是poison，用来标记锁是否被破坏，是否中毒了。 最后一个是data，用来存储被保护的数据。",
+   "published": 1699189186,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

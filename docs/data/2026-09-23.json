@@ -9,7 +9,16 @@
    "summary": "本文基于开发者Thorsten Ball 2026年9月19日发布的观点，梳理并展开他对AI时代软件工程演化的16条判断：代码审查、单元测试、终端命令行这类“人工把关”环节正在失去存在的必要性；工程师的价值将从“写代码”迁移到“理解业务问题、判断何时上线、如何拿到反馈”；PM/设计/工程的传统三角分工面临瓦解；“好代码”的行业共识可能只是“人类协作时代”的历史产物，而非永恒真理。文章同时呈现了这些判断背后的逻辑链条，以及可能存在的争议点，帮助读者建立一个相对完整的分析框架，而不是简单站队。",
    "published": 1790114400,
    "also": []
+  },
+  {
+   "title": "Winlane：我的 Mac 工具箱",
+   "url": "http://catcoding.me/p/winlane/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "我在 macOS 上日常用得最多的软件是 contexts ，这是一个窗口 switcher，但这个软件似乎好几年都没更新了。我之前还发邮件去问过作者，他回复说一切都工作得很好，也没有什么新功能想法，所以就一直没更新。 然后某天我看到有的人用 Rust 实现了跨平台的输入法，于是我就起了个新坑，尝试用 AI 来帮我重新实现类似 Contexts 的工具，整个过程比较顺利，项目代码在 Winlane 。 Contexts 有很多配置项，但我只用它最核心的窗口切换功能。而做完这些基础功能之后我又忍不住继续把我日常依赖的一些小工具都重新实现成了 Winlane 里面的命令。主要有： Raycast : 这几乎是大部分人的选择，但我只用其中的部分核心功能，而 Raycast 的新版本越来越臃肿。我在 Winlane 里面实现了以下几个功能 (也许未来还会尝试兼容 Raycast 插件，但我目前好像对此需求不大)： 查找应用和文件 clipboard history snippets application shortcuts quicklinks open recent VS Code projects browser history emoji picker Caffeine ：需要时让 Mac 继续保持运行一段时间，避免休眠 Scroll Reverser : 让鼠标滚动的方向更自然…",
+   "published": 1790093139,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

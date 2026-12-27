@@ -2,6 +2,15 @@
  "date": "2005-08-28",
  "items": [
   {
+   "title": "Variable “foo” and Other Programming Oddities",
+   "url": "https://blog.codinghorror.com/variable-foo-and-other-programming-oddities/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "If you’ve ever viewed UNIX documentation, you’ve probably encountered variables foo and bar at some point. Here’s a Ruby example I found in the newsgroups: foo = 0 bar = 0 1.times do foo = 1 foo := 2 bar = foo+1 end puts foo, bar O’Reilly’s FooCamp",
+   "published": 1125230400,
+   "also": []
+  },
+  {
    "title": "怪癖接龙",
    "url": "https://wulujia.com/posts/blog-xfocus-1239/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

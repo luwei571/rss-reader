@@ -1,0 +1,33 @@
+{
+ "date": "2019-08-11",
+ "items": [
+  {
+   "title": "上海PyCon见！",
+   "url": "https://www.kawabangga.com/posts/3660",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "2019 PyCon 中国马上要开始了，今年是 Python 诞生30周年，所以 PyCon 组织的同学们非常卖力。 PyCon 中国官网地址 举办的形式和去年一样。有一个城市是主会场，其他城市是分会场。去年主会场是北京，今年是在上海，其他城市是分会场：北京、杭州、深圳、成都、南宁。主会场和分会场的区别是：主会场城市的演讲很多，分为 web、测试、运维主题等等，但是所有的主题是同时进行的，你需要挑自己感兴趣的主题去听；分会场不分主题，所有演讲是顺序进行的。",
+   "published": 1565512257,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/08/11/write-rust-rpc-service-in-the-easist-way/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "RPC是对进程内函数调用的分布式开展，它将进程内的函数调用，扩展成对远程机器上的相应的函数的调用。如何使用最少的代码，用最容易的方式调用远程函数呢？ 首先需要知道远程机器的IP地址和端口，然后呢，使用原先进程内的方式直接调用即可，这是最容易的RPC调用。容易不意味着功能简单，而是rpc库背后默默为你承担了序列化、网络传输、路由、服务调用、服务治理的功能。 rpcx秉承 Go 标准库简单而强大的设计理念，为 Rust 提供了一个原生的 rpc 库。",
+   "published": 1565493986,
+   "also": []
+  },
+  {
+   "title": "7天用Go从零实现Web框架Gee教程",
+   "url": "https://geektutu.com/post/gee.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言 从零实现Web框架教程(7 days implement golang web framework from scratch tutorial)，用 Go语言/golang 动手写Web框架，从零实现一个Web框架，以 Gin 为原型从零设计一个Web框架。",
+   "published": 1565489410,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "使用 uv 管理 Python 依赖",
+   "url": "https://oldj.net/posts/python-with-uv",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "我有一个运行了好几年的 Django 项目，之前一直在使用默认的 pip 管理和安装依赖，最近切换到了 uv ，感觉还不错，在这儿记录一下。 什么是 uv 根据官网的介绍，uv 是一个 Python 包以及项目管理器，非常快，使用 Rust 开发。 安装和管理依赖只是它的功能之一，除此之外，它还可以创建虚拟环境，即可以取代 pip + virtualenv 的功能。 我测试了一下，uv 确实比 pip 快了很多。在使用相同的镜像源，且都是纯净的 docker 环境下，使用 pip 安装项目的依赖花了约 88 秒，但使用 uv 只用了 13 秒。 不过，安装依赖并不是一个高频操作，多花一点时间一般不是什么痛点，uv 更吸引人的是它简化了很多工作，比如内置了 Python 多版本安装以及虚拟环境管理，且能保证环境的可复现性，这就让 Python 项目的开发和发布工作简单了很多。 uv 的安装和初始化 在 macOS 或 Linux 上，可以使用以下命令安装 uv： curl -LsSf https://astral.sh/uv/install.sh | sh Windows 上的命令如下： # On Windows. powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\" 安装…",
+   "published": 1764401160,
+   "also": []
+  },
+  {
    "title": "“香蕉、猴子和整片丛林”：我们是否深陷于 OOP 的“优雅”陷阱？",
    "url": "https://tonybai.com/2025/11/29/oop-the-worst-thing-that-happened-to-programming/",
    "source": "tonybai",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

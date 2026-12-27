@@ -1,0 +1,15 @@
+{
+ "date": "2015-07-19",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/a-simple-javascript-module-loader",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "大型网站项目中，JavaScript 按需加载是一个常见的需求。几年前，LABjs 曾经流行过一段时间，它的主要原理是创建一个 type=\"text/cache\" 的 script 标签，并在需要的时候将其更改为 type=\"text/javascript\"，从而动态并行地加载 JS 并控制其执行时间。 使用 LABjs 时，被引入的 JS 几乎不需要更改，使用非常方便。但它也有不足，最大的问题是它只是一个加载器，没有模块管理功能，而后者对大型前端项目非常重要。很快，随着 CommonJS、AMD、CMD 等规范的流行，Require.JS、SeaJS 等兼顾了 JS 文件按需加载以及模块化的加载器占据了更大的市场。LABjs 也在两三年前宣布停止开发，后来又说还会维护，只是不再添加新功能。 CommonJS 规范主要在 Node.JS 环境中使用，当然，现在也有 browserify、webpack 等工具可以让浏览器端的 JS 直接使用 CommonJS 规范。它们的原理一般是分析依赖关系，然后将所有依赖的 JS 打包为一个文件。（webpack 也可以实现动态按需加载。）",
+   "published": 1437235200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

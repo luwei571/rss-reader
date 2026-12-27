@@ -1,0 +1,42 @@
+{
+ "date": "2020-09-05",
+ "items": [
+  {
+   "title": "Package.swift toolchain 版本的选择",
+   "url": "https://onevcat.com/2020/09/swift-package-version/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "WWDC 2020 上 Swift Package Manager (SPM) 开始支持 Resource bundle 和 Binary Framework。对于 Package 的维护者来说，如果有需求，当然是应该尽快适配这些内容。首先要做的，就是将 Package.swift 中的 Swift Toolchain 版本改到最新的 5.3：只有最新的 tool chain 才具备这些功能。",
+   "published": 1599274800,
+   "also": []
+  },
+  {
+   "title": "Go 语言笔试面试题(实现原理)",
+   "url": "https://geektutu.com/post/qa-golang-2.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 笔试题，面试题，基础语法与内部实现原理，包括不限于垃圾回收机制(GC)、面向对象、并发编程等。",
+   "published": 1599261010,
+   "also": []
+  },
+  {
+   "title": "Go 语言笔试面试题(基础语法)",
+   "url": "https://geektutu.com/post/qa-golang-1.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 笔试题，面试题，基础语法与内部实现原理，包括不限于垃圾回收机制(GC)、面向对象、并发编程等。",
+   "published": 1599257410,
+   "also": []
+  },
+  {
+   "title": "Go 语言笔试面试题汇总",
+   "url": "https://geektutu.com/post/qa-golang.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 笔试题，面试题，基础语法与内部原理/实现，包括不限于垃圾回收机制(GC)、面向对象、并发编程等。",
+   "published": 1599250210,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

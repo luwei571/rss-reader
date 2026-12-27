@@ -1,0 +1,15 @@
+{
+ "date": "2016-05-22",
+ "items": [
+  {
+   "title": "Spark 性能优化——和 shuffle 搏斗",
+   "url": "https://www.raychase.net/3788",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "Spark 的性能分析和调优很有意思，今天再写一篇。主要话题是 shuffle，当然也牵涉一些其他代码上的小把戏。 以前写过一篇文章，比较了 几种不同场景的性能优化 ，包括 portal 的性能优化，web service 的性能优化，还有 Spark job 的性能优化。Spark 的性能优化有一些特殊的地方，比如实时性一般不在考虑范围之内，通常我们用 Spark 来处理的数据，都是要求异步得到结果的数据；再比如数据量一般都很大，要不然也没有必要在集群上操纵这么一个大家伙，等等。事实上，我们都知道没有银弹，但是每一种性能优化场景都有一些特定的 “大 boss”，通常抓住和解决大 boss 以后，能解决其中一大部分问题。比如对于 portal 来说，是页面静态化，对于 web service 来说，是高并发（当然，这两种可以说并不确切，这只是针对我参与的项目总结的经验而已），而对于 Spark 来说，这个大 boss 就是 shuffle。 首先要明确什么是 shuffle。Shuffle 指的是从 map 阶段到 reduce 阶段转换的时候，即 map 的 output 向着 reduce 的 input 映射的时候，并非节点一一对应的，即干 map 工作的 slave A，它的输出可能要分散跑到 reduce 节点 A、B、C、D …… X、Y、Z 去，就好像 shuffle…",
+   "published": 1463856518,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

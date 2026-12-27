@@ -1,0 +1,24 @@
+{
+ "date": "2008-04-21",
+ "items": [
+  {
+   "title": "C++学习杂记",
+   "url": "https://www.raychase.net/882",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "智能指针：auto_ptr 和 shared_ptr： auto_ptr 是个 pointer-like 对象，也就是所谓的 “智能指针”，其析构函数会自动调用。 std::auto_ptr<Investment> ptr1(new Investment()); //之后，如果： std::auto_ptr<Investment> ptr2(ptr1); //或者： ptr2=ptr1; //那么 ptr2 指向那个对象，ptr1 置空。 shared_ptr 类似，但它可以追踪有多少指针指向该对象，并在无指针指向时析构。 这时的拷贝： ptr2=ptr1; 结果则是两个指针指向同一对象。 auto_ptr 和 shared_ptr 一般都不要指向数组，否则它们只会析构掉数组首元素！ 类数组和数组动态申请： 类数组： class A{ public: A():a(0){ cout<<a; } A(int t):a(t){ cout<<a; } int a; }; void main(){ int p=3; A arr[2]={A(),A()}; A brr[2]={A(1),A(2)}; int n=1; A *a = new A[n]; } 数组的动态申请： int n; cin>>n; float *ar = new float[n]; //二维的： int **a=new i…",
+   "published": 1208793360,
+   "also": []
+  },
+  {
+   "title": "Everything I Needed to Know About Programming I Learned from BASIC",
+   "url": "https://blog.codinghorror.com/everything-i-needed-to-know-about-programming-i-learned-from-basic/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Edsger Dijkstra had this to say about Beginner’s All Purpose Symbolic Instruction Code: It is practically impossible to teach good programming style to students that have had prior exposure to BASIC; as potential programmers they are mentally mutilated beyond hope of regeneration. I’m sure he was exaggerating here",
+   "published": 1208779200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

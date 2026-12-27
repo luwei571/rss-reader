@@ -1,0 +1,33 @@
+{
+ "date": "2016-11-04",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/11/04/create-a-compressed-TCP-by-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "集群式、负载均衡的RPC框架 rpcx支持多种的序列化库，可以有效的减少消息体的大小，但是对于字符串或者图片的字节slice，明显还可以进一步的压缩，正如fasthttp作者valyala在他的新的开源项目httpteleport中描述的： 通过1G的带宽传输10G的数据 (夸张)。 为了在RPC的传输中减少传输的数据大小，我在不影响rpcx整体框架的基础上，参考了httpteleport的实现，对net.TCPConn进行了封装，实现了压缩/解压缩功能的net.Conn，可以有效的减少带宽，节省公司在带宽上的花费， 以下就是具体的实现。 首先介绍两种压缩格式。",
+   "published": 1478229737,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/11/04/vscode-Keyboard-Shortcuts-Reference/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Visual Code 1.7.1发布了，vscode team提供了一个pdf版本的快捷键指南，可以打印出来备用。 下图是 macOS的缩略图。 下面是三个常用操作系统的快捷键版本：",
+   "published": 1478225002,
+   "also": []
+  },
+  {
+   "title": "预加载与智能预加载（iOS） - 面向信仰编程",
+   "url": "https://draven.co/preload/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "前两次的分享分别介绍了 ASDK 对于渲染的优化以及 ASDK 中使用的另一种布局模型；这两个新机制的引入分别解决了 iOS 在主线程渲染视图以及 Auto Layout 的性能问题，而这一次讨论的主要内容是 ASDK 如何预先请求服务器数据，达到看似无限滚动列表的效果的。 这篇文章是 ASDK 系列中的最后一篇，文章会介绍 iOS 中几种预加载的方案，以及 ASDK 中是如何处理预加载的。 不过，在介绍 ASDK 中实现智能预加载的方式之前，文章中会介绍几种简单的预加载方式，方便各位开发者进行对比，选择合适的机制实现预加载这一功能。",
+   "published": 1478188800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2015-03-20",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/03/20/spark-new-kid-big-data-block/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "现在谈起大数据几乎等价于谈论Hadoop及其它的生态圈产品。但是现在一个下一代的计算框架已经长大，而且声名显赫。那就是Spark。你或许已经听说过它以及它的诸多好处。 自从发布之日起，Hadoop就被认为是Google大数据工具的等价实现。它帮助很多公司处理先前不可想象的大数据。围绕着它的两个主要部件(HDFS,分布式一致性的文件系统，和MapReduce, 分布式的计算框架), 一堆相关的工具涌现， 补充并提高它的功能。 现在我们已经有了注入系统(Kafka, Flume, …), SQL类的查询系统(Hive, Impala, Shark, ..)，非SQL类的查询系统(Cassandra, HBase, …), 分析系统框架(MapReduce, Pig, R-Hadoop, …) , 图数据模型(Giraph), 机器学习(Mahout, H20), 工作流框架(Oozie)等等. 然而,Hadoop也有它的局限。 Hadoop设计的目的是处理几个小时或者几天内的批处理数据。尽管做了种种努力使它变得更快， 也有一些工具如上面提到的工具科技将它的延迟降低到秒级，但是它仍然不能满足应用对时间延迟的需求，这些系统要求返回时间小于1秒。",
+   "published": 1426832328,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

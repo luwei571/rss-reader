@@ -9,7 +9,16 @@
    "summary": "作者是麦肯锡合伙人，几个合作者也都是。\\n本书主要观点是：资源革命即将发生，其之所以可能的原因是：工业技术和信息技术的结合，带来生产力的急剧提高，带来产量增加、消耗量降低。即用更少的资源做更多的事情。\\n",
    "published": 1511883526,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/11/28/TCP-Socket-Implementation-On-Golang/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: TCP Socket Implementation On Golang by Gian Giovani. 译者注: 作者并没有从源代码级别去分析Go socket的实现，而是利用strace工具来反推Go Socket的行为。这一方法可以扩展我们分析代码的手段。 源代码级别的分析可以看其实现: net poll,以及一些分析文章:The Go netpoller, The Go netpoller and timeout Go语言是我写web程序的首选， 它隐藏了很多细节，但仍然不失灵活性。最新我用strace工具分析了一下一个http程序，纯属手贱但还是发现了一些有趣的事情。",
+   "published": 1511867914,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

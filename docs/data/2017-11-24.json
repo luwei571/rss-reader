@@ -1,0 +1,15 @@
+{
+ "date": "2017-11-24",
+ "items": [
+  {
+   "title": "tmux外貌篇：让你的tmux更好看",
+   "url": "https://www.kawabangga.com/posts/2477",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "今天发现tmux的status竟然可以展示CPU的负载，然后查了一下tmux手册，发现tmux还有这么多好玩的东西我从来都没接触过。这篇文章讲一下tmux的options（由于是外貌篇，所以会重点讲有关外观的部分）。本文“授之以渔”，会告诉你怎么设置，而不是提供一个conf。 我的tmux外貌 本文所有命令皆为tmux命令，需要加上“tmux”前缀来运行。例如提到set-option，运行命令应该是tmux set-option，或者在命令模式运行（按下prefix+:）",
+   "published": 1511526020,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

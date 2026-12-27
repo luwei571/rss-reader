@@ -9,7 +9,16 @@
    "summary": "知乎 Live 运行一年多，在知识付费领域趟出了一条前人未走过的路。昨晚认真听了一堂「来跟知乎团队聊聊知识付费的新可能」（https://www.zhihu.com/lives/838470120962666496），做了些笔记。 什么是知",
    "published": 1510110574,
    "also": []
+  },
+  {
+   "title": "浅谈 Unicorn 的多进程模型 - 面向信仰编程",
+   "url": "https://draven.co/rack-unicorn/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "{% include related/rack.md %} 作为 Ruby 社区中老牌的 webserver，在今天也有很多开发者在生产环境使用 Unicorn 处理客户端的发出去的 HTTP 请求，与 WEBrick 和 Thin 不同，Unicorn 使用了完全不同的模型，提供了多进程模型批量处理来自客户端的请求。 Unicorn 为 Rails 应用提供并发的方式是使用 fork 创建多个 worker 线程，监听同一个 Socket 上的输入。",
+   "published": 1510070400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

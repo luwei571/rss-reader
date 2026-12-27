@@ -2,6 +2,24 @@
  "date": "2012-08-28",
  "items": [
   {
+   "title": "Io 语言导引",
+   "url": "https://www.raychase.net/661",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "第一次接触 Io 语言的时候我就被其简洁干净的语法打动了（如果你有编程语言的经验，也许 15 分钟就可以掌握大部分的语法），Io 语言的简单、灵活和对并发的良好支持都让人印象深刻。本文翻译自 Io 语言官网的 这篇文章 。 引言 总览 Io 语言是一门基于原型的动态语言，主要思想很大程度上受到了 Smalltalk（所有变量都是对象）、Self（基于原型）、NewtonScript（差异化继承）、Act1（并发行为特征）、Lisp（运行时可观测和修改代码）和 Lua（小巧可嵌入）的影响。 透视图 过去三十年编程语言研究的重心已经转移到了具备强大的表达力的高级语言（比如 Smalltalk），以及性能卓越的底层语言（比如 C）。结果就是一系列的中间语言（既不如 C 快，又不如 Smalltalk 那样有强大的表达力）诞生出来。Io 语言的目的通过高级动态语言的特性—— 运行时灵活性和极其简单的语法重新定位到语言表达能力上。在 Io 语言中，所有变量都是对象，所有变量都可以在运行时改变，包括“ 槽”（后文会提到）、方法和继承关系；所有代码都由表达式组成，可以在运行时任意查看和修改；所有表达式都由动态的信息发送机制组成，包括赋值结构和控制结构。执行上下文本身就是可激活的对象，比如方法、代码块和函数，通过一个可分配的域统一到一起。并发通过 actors 被设计成更容易实现，并且使用 cor…",
+   "published": 1346168413,
+   "also": []
+  },
+  {
+   "title": "WWDC 2012 Session笔记——219 Advanced Collection Views and Building Custom Layouts",
+   "url": "https://onevcat.com/2012/08/advanced-collection-view/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "这是博主的WWDC2012笔记系列中的一篇，完整的笔记列表可以参看这里。如果您是首次来到本站，也许您会有兴趣通过RSS，或者通过页面左侧的邮件订阅的方式订阅本站。",
+   "published": 1346165759,
+   "also": []
+  },
+  {
    "title": "Go程序设计语言(三)",
    "url": "https://tonybai.com/2012/08/28/the-go-programming-language-tutorial-part3/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2021-07-11",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/07/11/Programming-Language-Memory-Models/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是Russ Cox的第二篇Programming Language Memory Models。 如果你已经阅读了前一篇硬件内存模型,以及如果有Java内存模型或者C++内存模型的经验，本文还好理解，如果你没有相关经验，可能阅读起来比较费劲，建议先阅读一下相关的材料。论文有些词句比较难以理解，本人才学疏浅，有翻译不当之处欢迎批评指正。 编程语言内存模型回答了并行程序可以依靠什么行为以便它们的线程之间可以共享内存的问题。例如，考虑下面这个类似C语言的程序，其中x和done都从零开始：",
+   "published": 1626008012,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

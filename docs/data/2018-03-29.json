@@ -2,6 +2,33 @@
  "date": "2018-03-29",
  "items": [
   {
+   "title": "Vim缩进有关的设置总结",
+   "url": "https://www.kawabangga.com/posts/2817",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Vim的官方文档给出了4种常用的设置： 作为一个 Pythoner ，\\t 和空格混用的应该拉出去烧死。所以我推荐的配置是： 然后对于下列文件类型，4个空格太宽了，看起来比较累，可以换成2个空格。",
+   "published": 1522311730,
+   "also": []
+  },
+  {
+   "title": "TensorFlow入门(三) - mnist手写数字识别(可视化训练)",
+   "url": "https://geektutu.com/post/tensorflow-mnist-tensorboard-training.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "TensorFlow 入门系列文章，第三篇，mnist手写数字识别(可视化训练)。",
+   "published": 1522295484,
+   "also": []
+  },
+  {
+   "title": "Shell单引号、双引号和反引号的区别",
+   "url": "https://www.kawabangga.com/posts/2819",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "每次在shell用到引号的时候，都会因为用单引号还是双引号纠结不已。最近看了《Shell十三问》，终于弄清楚了它们的区别。 首先，反引号是明显与单双引号有区别的。放到这篇文章里面一起写可能是因为我觉得它的名字里面有引号二字吧。命令行是支持拼接的，而反引号的作用就是“执行反引号内的命令，将结果返回到字符串”。比如在下面的命令中，反引号内的命令就会先执行，得到结果a，然后反引号的内容会被执行结果替换，组合成最终命令cat a，执行。 这样就可以很方便地批量执行命令，例如删除所有docker的容器，可以使用：",
+   "published": 1522294374,
+   "also": []
+  },
+  {
    "title": "创业笔记 148：看映客招股说明书",
    "url": "https://wulujia.com/startupnotes/startup-note-148/",
    "source": "Luca's Blog",
@@ -11,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

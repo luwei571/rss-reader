@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "编译器，靠你了！使用类型改善状态设计",
+   "url": "https://onevcat.com/2024/11/type-as-state/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "在程序的开发和运行过程中，人往往是最不可靠的环节：一个不小心，逻辑错误（也就是 bug！）可能会悄然保留下来并进入最终的产品。与此相对，编译器要可靠得多。如果程序中存在错误，编译器通常会直接阻止生成产品。Swift 拥有非常强大的类型系统，通过它，我们可以尝试将一些运行时的逻辑“封装”到类型系统中，从而在编译期提前发现潜在的问题和错误。这种依靠类型系统来“保存”逻辑的设计方式可以称为类型状态。",
+   "published": 1731326400,
+   "also": []
+  },
+  {
    "title": "Gumroad",
    "url": "https://wulujia.com/posts/gumroad/",
    "source": "Luca's Blog",
@@ -27,7 +36,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2024/11/11/some-details-about-go-compilation 在Go开发中，编译相关的问题看似简单，但实则蕴含许多细节。有时，即使是Go专家也需要停下来，花时间思考答案或亲自验证。本文将通过几个具体问题，和大家一起探讨Go编译过程中的一些你可能之前未曾关注的细节。 > 注：本文示例使用的环境为Go 1.23.0、...",
    "published": 1731254400,
    "also": []
+  },
+  {
+   "title": "让 AI 当人生导师帮助寻找人生方向",
+   "url": "https://baoyu.io/blog/ai-life-coach-find-direction",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "让 AI 当人生导师帮助寻找人生方向的应用价值很大，在感觉迷茫的时候可以试试 让 AI 当人生导师帮助寻找人生方向的应用价值很大，在感觉迷茫的时候可以试试，提示词： sadf",
+   "published": 1731254400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

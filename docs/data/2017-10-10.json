@@ -1,0 +1,33 @@
+{
+ "date": "2017-10-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/10/10/Convert-Shadowsocks-into-an-HTTP-proxy/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "备用，不解释 1、 首先安装 polipo, 设置parent proxy to Ss: macosx运行",
+   "published": 1507620627,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/10/10/comparision-of-kv-datastore/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文转自饿了么的高级架构师陈东明(cadem)发布于云栖社区的文章: KV存储的对比。作者还整理了另外一篇文章: 存储系统的分类,列举了常见的一些kv存储模型和实现。 最近对各种KV存储进行一个比较，从存储引擎到存储引擎的类型，到单机版的kvstore，再到分布式kvstore集群。 Welcome to Oschina Tools website 类型名称语言备注应用在___dbengine排名出品berkeleyDBBTREE, HASH, QUEUE, RECNOC,JavaNo.9oracleWiredtigerbtree, LSMCmongodbNo.24WiredTiger/mongodbTokyo Cabinet /Kyoto Cabinetb+tree,hash tablenmdb,Kyoto TycoonNO.27/No.36FAL LabsLMDBbtreeCOpenLDAPsymasBoltDBbtreeGoLMDB的go版本leveldbLSMc++No.15googlegoleveldbLSMGoleveldb的go版本个人levigoLSMGoGo wrapper for LevelDB个人rocksdbLSMc++,javaNo.18facebookgorocksdbLSMGoGo wrapper for RocksDB个人mongo-rocksLSM…",
+   "published": 1507605148,
+   "also": []
+  },
+  {
+   "title": "如何从 MongoDB 迁移到 MySQL - 面向信仰编程",
+   "url": "https://draven.co/mongodb-to-mysql/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "最近的一个多月时间其实都在做数据库的迁移工作，我目前在开发的项目其实在上古时代是使用 MySQL 作为主要数据库的，后来由于一些业务上的原因从 MySQL 迁移到了 MongoDB，使用了几个月的时间后，由于数据库服务非常不稳定，再加上无人看管，同时 MongoDB 本身就是无 Schema 的数据库，最后导致数据库的脏数据问题非常严重。目前团队的成员没有较为丰富的 Rails 开发经验，所以还是希望使用 ActiveRecord 加上 Migration 的方式对数据进行一些强限制，保证数据库中数据的合法。 文中会介绍作者在迁移数据库的过程中遇到的一些问题，并为各位读者提供需要停机迁移数据库的可行方案，如果需要不停机迁移数据库还是需要别的方案来解决，在这里提供的方案用于百万数据量的 MongoDB，预计的停机时间在两小时左右，如果数据量在千万级别以上，过长的停机时间可能是无法接受的，应该设计不停机的迁移方案；无论如何，作者希望这篇文章能够给想要做数据库迁移的开发者带来一些思路，少走一些坑。 虽然这篇文章的重点是从 MongoDB 迁移到 MySQL，但是作者还是想简单提一下从 MySQL 到 MongoDB 的迁移，如果我们仅仅是将 MySQL 中的全部数据导入到 MongoDB 中其实是一间比较简单的事情，其中最重要的原因就是 MySQL 支持的数据类型是 MongoDB 的子…",
+   "published": 1507564800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

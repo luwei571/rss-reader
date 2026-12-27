@@ -1,0 +1,15 @@
+{
+ "date": "2015-08-14",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/14/netty-tcp-client-with-reconnect-handling/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "当我们用Netty实现一个TCP client时，我们当然希望当连接断掉的时候Netty能够自动重连。 Netty Client有两种情况下需要重连： 对于第一种情况，Netty的作者在stackoverflow上给出了解决方案， 对于第二种情况，Netty的例子uptime中实现了一种解决方案。 而Thomas在他的文章中提供了这两种方式的实现的例子。",
+   "published": 1439541369,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

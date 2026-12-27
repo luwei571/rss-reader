@@ -1,0 +1,24 @@
+{
+ "date": "2010-08-27",
+ "items": [
+  {
+   "title": "Vampires (Programmers) versus Werewolves (Sysadmins)",
+   "url": "https://blog.codinghorror.com/vampires-programmers-versus-werewolves-sysadmins/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Kyle Brandt, a system administrator, asks Should Developers have Access to Production? A question that comes up again and again in web development companies is: “Should the developers have access to the production environment, and if they do, to what extent?” My view on this is that as a whole",
+   "published": 1282886803,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/bresenham-algorithm",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "在我们内部开发使用的一个工具中，我们需要几乎从 0 开始实现一个高效的二维图像渲染引擎。比较幸运的是，我们只需要画直线、圆以及矩形，其中比较复杂的是画直线和圆。画直线和圆已经有非常多的成熟的算法了，我们用的是 Bresenham 的算法。 计算机是如何画直线的？简单来说，如下图所示，真实的直线是连续的，但我们的计算机显示的精度有限，不可能真正显示连续的直线，于是我们用一系列离散化后的点（像素）来近似表现这条直线。 接下来的问题就是如何尽可能高效地找到这些离散的点，Bresenham 直线算法就是一个非常不错的算法。",
+   "published": 1282838400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2024-03-12",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/03/12/high-speed-packet-transmission-in-go-from-net-dial-to-af-xdp/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文： High-Speed Packet Processing in Go: From net.Dial to AF_XDP by Andree Toonk. 推进Go的极限:从net.Dial到系统调用、AF_PACKET和极速AF_XDP。数据包发送性能的基准测试。 最近,我编写了一个Go程序,向数百万个IP地址发送ICMP ping消息。显然,我希望这个过程能尽可能快速高效地完成。因此,这促使我研究各种与网络栈交互和快速发送数据包的各种方法。这是一个有趣的旅程,所以在本文中,我将分享一些学习成果,并记录下来供将来参考:)你将看到,仅使用8个内核就可以达到1880万数据包/秒。这里还有一个GitHub仓库,其中包含了示例代码,可以方便地跟随学习。",
+   "published": 1710254364,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2017-02-16",
+ "items": [
+  {
+   "title": "RAC 中的双向数据绑定 RACChannel - 面向信仰编程",
+   "url": "https://draven.co/racchannel/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "之前讲过了 ReactiveCocoa 中的一对一的单向数据流 RACSignal 和一对多的单向数据流 RACMulticastConnection，这一篇文章分析的是一对一的双向数据流 RACChannel。 RACChannel 其实是一个相对比较复杂的类，但是，对其有一定了解之后合理运用的话，会在合适的业务中提供非常强大的支持能够极大的简化业务代码。 RACChannel 可以被理解为一个双向的连接，这个连接的两端都是 RACSignal 实例，它们可以向彼此发送消息，如果我们在视图和模型之间通过 RACChannel 建立这样的连接：",
+   "published": 1487174400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

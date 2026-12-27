@@ -2,6 +2,15 @@
  "date": "2014-01-04",
  "items": [
   {
+   "title": "java.util.concurrent 并发包诸类概览",
+   "url": "https://www.raychase.net/1912",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "java.util.concurrent 包的类都来自于 JSR-166 ：Concurrent Utilities，官方的描述叫做“The JSR proposes a set of medium-level utilities that provide functionality commonly needed in concurrent programs. ”。作者是大名鼎鼎的 Doug Lea，这个包的前身可以在 这里 找到，它最好的文档就是系统的 API 手册 。 当然，这里参考的 concurrent 包来自 JDK7，比最初 JDK1.5 的版本有了不少改进。我曾经在 《Java 多线程发展简史》 提到过，对于 Java 并发本身，在基础的并发模型建立以后，JSR-133 和 JSR-166 是贡献最大的两个，如觉必要，在阅读这篇文章之前，你可以先移步阅读这篇文章，能帮助在脑子里建立起最基础的 Java 多线程知识模型；此外，还有一篇是 《从 DCL 的对象安全发布谈起》 ，这篇文章相当于是对 JSR-133 规范的阅读理解。 这篇文章中，我只是简要地记录类的功能和使用，希望可以帮助大家全面掌握或回顾 Java 的并发包。当然，任何不清楚的接口和功能，JDK 的 API 手册是最好的参考材料，如果想更进一步，参透至少大部分类的实现代码，这会非常非常辛苦。 并发容器 这…",
+   "published": 1388817334,
+   "also": []
+  },
+  {
    "title": "2013小结",
    "url": "https://tonybai.com/2014/01/04/my-summary-of-2013/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "2013年的个人年终总结比以往来得晚了一些，至于原因，我也说不清楚，拖延症也罢，其他原因也罢，总之是晚了。 写年终小结已经有小几年了，风格一直如一，无非是老三样：工作得失、生活酸甜以及新年展望，今年也不利外。 **\\* 工作篇** 我们部门在所在行业里已经摸爬滚打了10多年了，经 历和见证了这个行业从诞生、增长、成熟到如今的衰退的整个过程。也正是由于处于行业的衰退期，2013年部门的运营十分艰难。...",
    "published": 1388764800,
    "also": []
+  },
+  {
+   "title": "正则表达式匹配和 NFA/DFA | CatCoding",
+   "url": "http://catcoding.me/p/regular-expression-matching-dfa/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2014-01-04 正则表达式匹配是一个经典问题，这里有一个问题。 实现 isMatch，其中。表示任意一个字符，*表示 0 个或者任一个前面的字符： 这是一个正则表达式问题的简化版本只有.和*，可以用递归来解决。正则表达式涉及到自动机理论，顺便再复习一下当年没好好学的东西。查找一番后发现了这篇 Russ Cox 写的文章非常好 (这家伙写了不少文章，xv6 里也有他的代码，现在在为 Go 项目工作)。于是我也尝试着用 DFA 来解决这个问题。",
+   "published": 1388764800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -2,6 +2,15 @@
  "date": "2018-04-10",
  "items": [
   {
+   "title": "Vim文件编码处理和重新打开乱码文件",
+   "url": "https://www.kawabangga.com/posts/2851",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Vim 中有两个与编码有关的变量，如果理解了基本就不会再为编码问题头疼了。 此外还有一个值，叫 fileencodings 是个复数。一般我们将这个值在 vimrc 中设置，Vim 打开一个文件的时候回根据 fileencodings 里面设置的顺序来猜测文件的编码。比如这样设置： 那么有时候 Vim 猜错了，打开的文件显示乱码怎么办呢？（ps：通常 Vim 打开文件的时候乱码是因为你的 fileencodings 里面没有写某个编码，所以 Vim 没有猜对。例如从上面的设置中删掉 gb18030 ，那么打开这种编码的文件的时候你会发现 fileencoding 的值是 latin1 ，而文件的显示是乱码）",
+   "published": 1523361613,
+   "also": []
+  },
+  {
    "title": "创业笔记 154：记录几个问题",
    "url": "https://wulujia.com/startupnotes/startup-note-154/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

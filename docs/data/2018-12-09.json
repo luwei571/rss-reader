@@ -1,0 +1,33 @@
+{
+ "date": "2018-12-09",
+ "items": [
+  {
+   "title": "HTTP 长连接",
+   "url": "https://www.kawabangga.com/posts/3322",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "本文介绍 HTTP 长连接的协议、历史，TCP 长连接，和一些客户端、服务器实现。 Disclaimer: 本文所引用的资料都会给出链接，如有疑问应该去原资料验证，如果存在错误请不吝指出。 HTTP/1.0 会为每一个 HTTP 请求都建立 TCP 连接，这样显然是很低效的，所以就有人想在同一个 TCP 连接上发送多个 HTTP 请求，这样就省掉后面 TCP 连接建立的三次握手了。这就是“长连接”，英文里面也有其他的名字：HTTP Persistent Connection，HTTP Keep-Alive，或 HTTP Connection Reuse。",
+   "published": 1544335974,
+   "also": []
+  },
+  {
+   "title": "How Does setState Know What to Do?",
+   "url": "https://overreacted.io/how-does-setstate-know-what-to-do/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "Dependency injection is nice if you don’t have to think about it.",
+   "published": 1544313600,
+   "also": []
+  },
+  {
+   "title": "从 Kubernetes 中的对象谈起 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-object-intro/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "上一篇文章中，我们其实介绍了 Kubernetes 的对象其实就是系统中持久化的实体，Kubernetes 用这些实体来表示集群中的状态，它们描述了集群中运行的容器化应用以及这些对象占用的资源和行为。 不过当我们想要了解 Kubernetes 的实现原理时，绕不开的其实就是 Kubernetes 中的对象，而在 Kubernetes 中，规格（Spec）和状态（Status）是用于描述 Kubernetes 对象的两个最重要的嵌套对象，在这篇文章中会重点介绍对象的规格和状态的使用方式和实现原理。 在真正展开介绍对象的规格和状态之前，我们首先需要介绍 Kubernetes 中所有对象都有的三个字段 apiVersion、kind 和 metadata，我们从一个常见的对象描述文件来展开介绍：",
+   "published": 1544284800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

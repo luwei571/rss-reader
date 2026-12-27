@@ -2,6 +2,33 @@
  "date": "2006-09-12",
  "items": [
   {
+   "title": "Vista and the Rise of the Flash Drives",
+   "url": "https://blog.codinghorror.com/vista-and-the-rise-of-the-flash-drives/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "In my recent Windows Vista performance investigation, I discovered the new ReadyBoost feature. ReadyBoost allows you to augment your PC’s performance using a USB flash memory drive. It’s very easy to use; just plug in a USB flash drive that’s 256 megabytes or larger, then navigate to",
+   "published": 1158062400,
+   "also": []
+  },
+  {
+   "title": "Optimizing method calls",
+   "url": "https://www.joelonsoftware.com/2006/09/12/optimizing-method-calls/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Avi Bryant describes a method for making method calls really fast, even if they do happen to be duck-typed. Cool! (Ruby’s still slow. Film at 11.)",
+   "published": 1158019763,
+   "also": []
+  },
+  {
+   "title": "Ruby Performance Revisited",
+   "url": "https://www.joelonsoftware.com/2006/09/12/ruby-performance-revisited/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Jack Herrington emailed me, in reference to the issue of Ruby on Rails performance, to write: I agree with you about unicode. And I agree that Rails… Read more “Ruby Performance Revisited”",
+   "published": 1158019762,
+   "also": []
+  },
+  {
    "title": "如何开启Apache的SSI支持",
    "url": "https://wulujia.com/posts/blog-xfocus-2076/",
    "source": "Luca's Blog",
@@ -20,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -2,6 +2,15 @@
  "date": "2005-10-28",
  "items": [
   {
+   "title": "Avoiding Booleans",
+   "url": "https://blog.codinghorror.com/avoiding-booleans/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Brad Abrams recently posted another great excerpt from the unfortunately named .NET Framework Standard Library Annotated Reference Volume 2: Avoid creating methods with Boolean parameters. Boolean parameters make calls harder to read and harder to write. Indeed. What is the difference between... Authorization(“foo”, true) Authorization(“foo”, false) Who knows?",
+   "published": 1130500800,
+   "also": []
+  },
+  {
    "title": "华为 3com 的安全走向中小城市/企业",
    "url": "https://wulujia.com/posts/blog-xfocus-1419/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

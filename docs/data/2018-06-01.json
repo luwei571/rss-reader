@@ -1,0 +1,15 @@
+{
+ "date": "2018-06-01",
+ "items": [
+  {
+   "title": "PyCon2018 Review (Part 1)",
+   "url": "https://www.kawabangga.com/posts/2912",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "像 npm 这种工具一般都会产生 .lock 文件的，将版本锁死。Python 并没有这种 lock 文件，这样的话我们部署的时候就有不确定性，可能最终的环境会和预期不一致（What do you want 和 What do you need 的问题）。有一种方案就是 pip freeze > requirements.txt ，但是这种导出的依赖是扁平的，你不是一个包是你项目的依赖，还是你所依赖的 Flask 的依赖的依赖。 所以就有了 Pipenv，使用它来安装，就会产生一个 Pipfile，放着人类可读的依赖包，每次安装之后就会自动产生一个 .lock 文件，是一个 json 格式的文件，对机器处理很友好。每一个依赖都带有 sha256 hash，可以将最终部署的环境锁定。此外，Pipenv 还带有很多非常 Nice 的功能，比如画依赖图、管理 venv、切换 Python 版本等等。需要注意的是，这和 setup.py 是完全不一样的东西，一个是应用的依赖管理，一个是库的打包（这个好问题是最后一位观众提出的）。 推荐指数：5 （讲了Python打包的历史，现场带有Nice的演示，所有的问题都有满意的回答，演讲思路清晰）",
+   "published": 1527862549,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

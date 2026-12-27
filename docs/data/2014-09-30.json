@@ -1,0 +1,24 @@
+{
+ "date": "2014-09-30",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/30/using-fastjson-as-JAX-RS-data-binding/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "FastJson是阿里巴巴的温少开发的一个JSON的序列化和反序列化的框架。 我前面的文章: Java序列化框架性能比较中也提到， 我使用第三方的序列化测试框架jvm-serializers表明， FastJson是最快的JSON序列化框架之一， 优于Jackson。 JAX-RS是一个Java编程语言的应用程序接口,支持按照 表象化状态转变 (REST)架构风格创建Web服务Web服务. JAX-RS使用了Java SE 5引入的Java 标注来简化Web服务客户端和服务端的开发和部署。 JAX-RS的实现包括： 如果项目中使用JAX-RS传递JSON格式的数据， 可以利用FastJson提高序列化的性能。 但是FastJson并没有提供JAX-RS的集成（ Issue #65, Issue #138 ）。",
+   "published": 1412055450,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/30/deploy-a-project-to-maven-central/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近准备将新开发的一个项目fastjson-jaxrs-json-provider发布的Maven central repository中（sonatype respository）, 这样其它人可以方便的下载编译好的库使用。 具体步骤可以参考官方文档。 搜索了一下，发现阿里的王福强的一篇文档介绍的很详细，特此转载记录以下。 原文地址： 发布开源项目到Maven Central",
+   "published": 1412054431,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

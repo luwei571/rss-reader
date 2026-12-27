@@ -2,6 +2,24 @@
  "date": "2014-10-20",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/10/20/java-bitwise-bitshift-operation/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这个是计算机的基础知识了。 +3的原码为00000011， -3的原码为10000011， 第一位是符号位。 +3的反码为00000011， -3的反码为11111100， 正数的反码是其本身，负数的反码是在其原码的基础上, 符号位不变，其余各个位取反.",
+   "published": 1413792996,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/10/20/java-buffer-basic/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java 1.4中在java.nio包中增加了Buffer类以及一些处理基本数据类型的子类(除了boolean型) ，用来提供为基本数据类型(primitive) 的数据提供一个容器。 何谓Buffer? Buffer 是一个线性的有限长度的特定基本数据的序列。 除了基础数据外，它还包括一些基础操作和属性， 比如capacity, limit 和 position。 实际使用中使用特定的子类来处理数据。每个子类都定义了两套get/put的操作。 数据也可以通过Channel的I/O操作如write,read 写入或者读出。 显然， Buffer只有写入了数据才可能有意义的数据读出。",
+   "published": 1413765560,
+   "also": []
+  },
+  {
    "title": "Golang跨平台交叉编译",
    "url": "https://tonybai.com/2014/10/20/cross-compilation-with-golang/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

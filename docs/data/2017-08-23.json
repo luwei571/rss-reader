@@ -2,6 +2,15 @@
  "date": "2017-08-23",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/08/23/Designing-a-Microservices-Architecture-for-Failure/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Designing a Microservices Architecture for Failure 翻译: 设计一个容错的微服务架构 by Jason Geng 微服务架构使得可以通过明确定义的服务边界来隔离故障。但是像在每个分布式系统中一样，发生网络、硬件、应用级别的错误都是很常见的。由于服务依赖关系，任何组件可能暂时无法提供服务。为了尽量减少部分中断的影响，我们需要构建容错服务，来优雅地处理这些中断的响应结果。 本文介绍了基于RisingStack 的 Node.js 咨询和开发经验构建和操作高可用性微服务系统的最常见技术和架构模式。",
+   "published": 1503466270,
+   "also": []
+  },
+  {
    "title": "创业笔记 79：转载一篇偏技术的文章",
    "url": "https://wulujia.com/startupnotes/startup-note-079/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

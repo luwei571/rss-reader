@@ -1,0 +1,15 @@
+{
+ "date": "2017-02-14",
+ "items": [
+  {
+   "title": "Ubuntu终端和Vim使用Solarized配色",
+   "url": "https://www.kawabangga.com/posts/1887",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Solarzed是我最喜欢的配色，这个配色最大的好处就是全平台。无论是Item2，bash，Vim还是Tmux，都一应俱全。可以在所有的工具上都达到统一。 在Vim中更改配色非常简单，只要下载好solarized.vim，然后在～/.vim中创建一个colors文件夹复制进去，就好了。然后在.vimrc中做如下配置，就可以使用。 但是在ubuntu中，这样配置好了之后，打开vim，会发现vim里面是灰蒙蒙的一片。这是因为终端的配色方案还没有修改，按照一下的步骤将终端的配色方案也更改为Solarized，就好了。",
+   "published": 1487082828,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

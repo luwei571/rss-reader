@@ -1,0 +1,51 @@
+{
+ "date": "2016-03-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/03/10/Summary-of-Architectures/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文地址：各大互联网公司架构演进之路汇总 by HollisChuang 请转载时务必保留文章的上述原始出处。",
+   "published": 1457581602,
+   "also": []
+  },
+  {
+   "title": "神奇的 BlocksKit （二） - 面向信仰编程",
+   "url": "https://draven.co/blockskit-2/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze 这篇文章『神奇的 BlocksKit』的第二部分，关于第一部分的内容在这里： 动态代理这部分可以说是 BlocksKit 的精华。它使用 block 属性替换 UIKit 中的所有能够通过代理完成的事件，省略了设置代理和实现方法的过程，让对象自己实现代理方法，而且这个功能的实现是极其动态的。",
+   "published": 1457539200,
+   "also": []
+  },
+  {
+   "title": "神奇的 BlocksKit （一） - 面向信仰编程",
+   "url": "https://draven.co/blockskit-1/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze 高能预警：本篇文章非常长，因为 BlocksKit 的实现还是比较复杂和有意的。这篇文章不是为了剖析 iOS 开发中的 block 的实现以及它是如何组成甚至使用的，如果你想通过这篇文章来了解 block 的实现，它并不能帮到你。 Block 到底是什么？这可能是困扰很多 iOS 初学者的一个问题。如果你在 Google 上搜索类似的问题时，可以查找到几十万条结果，block 在 iOS 开发中有着非常重要的地位，而且它的作用也越来越重要。",
+   "published": 1457539200,
+   "also": []
+  },
+  {
+   "title": "iOS 源代码分析 ---- Alamofire - 面向信仰编程",
+   "url": "https://draven.co/ios-yuan-dai-ma-fen-xi-alamofire/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "已经有几个月没有阅读著名开源项目的源代码了, 最近才有时间来做这件事情. 下面是 Github 主页上对 Alamofire 的描述 Elegant HTTP Networking in Swift",
+   "published": 1457539200,
+   "also": []
+  },
+  {
+   "title": "iOS 源代码分析 ---- MBProgressHUD - 面向信仰编程",
+   "url": "https://draven.co/ios-yuan-dai-ma-fen-xi-mbprogresshud/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "MBProgressHUD 是一个为 iOS app 添加透明浮层 HUD 的第三方框架. 作为一个 UI 层面的框架, 它的实现很简单, 但是其中也有一些非常有意思的代码. MBProgressHUD 是一个 UIView 的子类, 它提供了一系列的创建 HUD 的方法. 我们在这里会主要介绍三种使用 HUD 的方法. MBProgressHUD 提供了一对类方法 + showHUDAddedTo:animated: 和 + hideHUDForView:animated: 来创建和隐藏 HUD, 这是创建和隐藏 HUD 最简单的一组方法",
+   "published": 1457539200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

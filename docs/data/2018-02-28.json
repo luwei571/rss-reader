@@ -1,0 +1,15 @@
+{
+ "date": "2018-02-28",
+ "items": [
+  {
+   "title": "Python3 str混入bytes的解码问题",
+   "url": "https://www.kawabangga.com/posts/2767",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "问题：\"abc\\\\xe2\\\\x86\\\\x92\"是一个str，其中混入了一些被错误转义的字符，需要解码得到\"abc→\"，其中，b'\\xe2\\x86\\x92'.decode()会得到→。 \"abc\\\\xe2\\\\x86\\\\x92\"是一个str，其中\\\\是一个字符，前面一个反斜杠将后面一个转义了。所以这一共是15个字符。而我想要的事后面12个字符其实是表示一个utf-8编码的unicode字符。 Python提供了unicode-escape编码/解码器。可以编码/解码字面意思的unicode。编码的时候将\\xe2四个字节，转换成一个字节。解码的时候，将3个字节表示的一个unicode字符，先展开unicode的表示形式，例如\\u4f60，然后包括\\，一个字符占一个字节，一共6个字节。",
+   "published": 1519797098,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

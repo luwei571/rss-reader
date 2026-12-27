@@ -2,6 +2,15 @@
  "date": "2018-10-08",
  "items": [
   {
+   "title": "uWSGI socket 队列被占满的问题",
+   "url": "https://www.kawabangga.com/posts/3215",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "国庆之后第一天，同事在 uWSGI 的日志发现这样的东西： 真有意思，看日志的表面意思是 socket 的队列被占满了。 介绍一下我们的业务场景吧，这个 uWSGI 服务负责处理的 HTTP 请求大多数一个前端的应用发过来的，请求耗时会很长，最长可能到 2 分钟，最短 ms 级别。处理请求的耗时不稳定，请求的频率也不稳定，比如可能突然发过来很多耗时长的请求。",
+   "published": 1539001526,
+   "also": []
+  },
+  {
    "title": "创业笔记 190：我运营自己的知识星球这两年",
    "url": "https://wulujia.com/startupnotes/startup-note-190/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

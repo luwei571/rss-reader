@@ -1,0 +1,15 @@
+{
+ "date": "2017-11-21",
+ "items": [
+  {
+   "title": "Blog 安全问题小记",
+   "url": "https://www.raychase.net/4620",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近 Blog 遭遇了几个安全问题，折腾了几个钟头，在此记录一下。 最大的问题是 blog 访问时不时地出现 “502 bad gateway”，即便不出现，latency 也能达到接近三十秒。 于是登上 vps 去看原因，top 命令发现 CPU 都用完了。靠，十个 php-fpm 居然都在满功率工作。研究了一下，通常 php-fpm 在没有请求的时候是不应该占用那么多 CPU 资源的，而且 mysql 也高，似乎有人在访问网站，但是去 access log 里面却没找到东西： top - 02:08:12 up 56 min, 1 user, load average: 10.18, 9.41, 8.68 Tasks: 115 total, 11 running, 104 sleeping, 0 stopped, 0 zombie Cpu(s): 36.6%us, 10.4%sy, 0.0%ni, 0.0%id, 0.0%wa, 0.0%hi, 0.1%si, 53.0%st Mem: 766112k total, 682116k used, 83996k free, 239696k buffers Swap: 1572860k total, 2664k used, 1570196k free, 125412k cached PID USER PR NI VIRT RES SH…",
+   "published": 1511207421,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

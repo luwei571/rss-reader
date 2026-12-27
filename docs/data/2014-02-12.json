@@ -1,0 +1,15 @@
+{
+ "date": "2014-02-12",
+ "items": [
+  {
+   "title": "GWT 初体验",
+   "url": "https://www.raychase.net/2185",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近体验了一下 GWT（Google Web Toolkit） ，其实这个技术老早就有了，写 Java 代码，代码很像 AWT 或者 Swing，但是最后编译成一个 war 包，也就是说，没有啰嗦的 JavaScript、HTML 和模板语言，Java 从前到后通吃，常用的模块都被封装成组件了。虽说写起来代码还挺啰嗦的（写法上面居然不支持链式调用，这确实让我看不懂），而且也没有传统 Web 开发方式来得直观，但也算一种很有意思的开发方式，值得体验一下。网上有足够多的教程，要系统地学习， 官方文档是最好的材料 ，非常详尽。而我的方式，则更具个人风格一点，比较+吐槽，这可不是教程。 工程结构 我是用 Eclipse+Google 的全套插件建立起 GWT 工程的，这个过程很容易做到。Eclipse 里面选择“Install New Software”，然后输入 Google Update Site for Eclipse 4.3 的地址： https://dl.google.com/eclipse/plugin/4.3 。 我建立了一个 GWT 工程，取名为 GWTToy，它的结构（上面的 BrowserHistoryExample.java 是我临时建立起来的，并不是工程自动生成的代码）包括： 1. GWTToy.gwt.xml，这个是 GWT 的统一配置文件，模块都是使用 inhe…",
+   "published": 1392146236,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

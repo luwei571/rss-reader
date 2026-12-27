@@ -1,0 +1,24 @@
+{
+ "date": "2019-08-28",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/08/28/go-memory-leak-i-dont-think-so/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近遇到一个Go内存不释放的问题，记录一下测试和调研的情况。我到不把它归为Go内存泄漏的问题，因为它和一般的内存泄漏的方式不同。 Go程序可能会在一些情况下造成内存泄漏。go101网站总结了各种内存泄漏的情况，我在这里简单罗列一下： 写这篇文章的初衷是我在实现一个新项目的时候遇到一个问题。这个项目使用了一个缓存组件对请求的结果进行缓存，以提高请求的耗时。这个缓存组件对使用的最大内存进行了限制，比如缓存占用的最大内存为1GB。运行过程中可以对这个最大值进行调整，比如我们可以调整到100MB。在调整的过程中发现虽然最大内存从1GB调整到100MB之后，程序的RSS依然占用很大，一直是1GB+ ~ 2GB的内存，感觉内存并没有降下去。",
+   "published": 1566971109,
+   "also": []
+  },
+  {
+   "title": "Go语言动手写Web框架 - Gee第三天 前缀树路由Router",
+   "url": "https://geektutu.com/post/gee-day3.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言 从零实现Web框架教程(7 days implement golang web framework from scratch tutorial)，用 Go语言/golang 动手写Web框架，从零实现一个Web框架，以 Gin 为原型从零设计一个Web框架。本文介绍了如何用 Trie 前缀树实现路由 Route。支持简单的参数解析和通配符的场景。",
+   "published": 1566951010,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

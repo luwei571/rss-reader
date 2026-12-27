@@ -1,0 +1,15 @@
+{
+ "date": "2014-02-20",
+ "items": [
+  {
+   "title": "再谈榔头和钉子",
+   "url": "https://www.raychase.net/2261",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "不久前写过一篇 《给我一把榔头，满世界都是钉子》 ，从算法和数据结构的角度谈了谈对于问题和问题解决的工具这两方面我的看法；而最近看到了这样的代码，一个表格，单数行和双数行的样式不同，于是有程序员这样写道： var trs = $(\"#spreadSheet tr\"); for(var i=0; i<trs.size(); i++){ if(i%2) $(trs.get(i)).children(\"td\").css(\"color\", \"RED\"); else $(trs.get(i)).children(\"td\").css(\"color\", \"GREEN\"); } 从功能实现上看，这是一点都没有问题的，JQuery 这把 “榔头”，确实是把这个 “钉子” 给砸进墙里面去了。但问题在于，这是个图书钉，使用了一个建筑工地上用的超大号榔锤。样式的问题，当然优先考虑 CSS 去解决： #spreadSheet tr:nth-child(odd) td { color : GREEN; } #spreadSheet tr:nth-child(even) td { color : RED; } 这其实是一个很常见的问题，不同的榔头，应该用来解决不同的问题。类似这样的问题有很多，再比如下面这几组列表的混用： ul/li：无序列表 ol/li：有序列表 dl/dt/dd：普通列表 w3cshool…",
+   "published": 1392867590,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

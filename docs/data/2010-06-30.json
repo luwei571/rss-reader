@@ -1,0 +1,15 @@
+{
+ "date": "2010-06-30",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/javascript-maze-2",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "不久之前我发过一篇帖子，介绍如何用JavaScript在网页上绘制随机迷宮。当时迷宮是用 DOM 元素 div 堆出来的，通过控制一个个绝对定位的 div 的上、下、左、右四个边框形成了一个个的格子。最近学习了一下 HTML5，试着用 canvas 元素改进了一下，使得迷宮在支持 canvas 标签的浏览器（如Firefox、Chrome）下用 canvas 绘制，不支持 canvas 标签的浏览器（如IE6/7/8）下仍然使用原来的DOM绘制。 首先我们需要检测浏览器是否支持 canvas 标签，检测的方法很简单： 先尝试创建一个 canvas 元素，再获取它的 getContext 属性，如果浏览器不支持 canvas 标签，创建的元素的 getContext 属性为 undefined，我们知道，JavaScript 中，在任意值前面加两个感叹号可以将其转换为对应的布尔值。这样，我们就能知道浏览器是否支持 canvas 标签了，并且在后面的绘制过程中调用不同的方法。",
+   "published": 1277827200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

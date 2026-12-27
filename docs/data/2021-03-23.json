@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "你该如何为 Kubernetes 定制特性",
+   "url": "https://draven.co//cloud-native-kubernetes-extension",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1616457600,
+   "also": []
+  },
+  {
    "title": "对Go 1.16 io/fs设计的第一感觉：得劲儿！",
    "url": "https://tonybai.com/2021/03/23/io-fs-interface-is-an-excellent-design/",
    "source": "tonybai",
@@ -27,7 +36,25 @@
    "summary": "1\\. 设计io/fs的背景 Go语言的接口是Gopher最喜欢的语法元素之一，其隐式的契约满足和“当前唯一可用的泛型机制”的特质让其成为面向组合编程的强大武器，其存在为Go建立事物抽象奠定了基础，同时也是建立抽象的主要手段。 Go语言从诞生至今，最成功的接口定义之一就是io.Writer和io.Reader接口： type Writer interface { Write(p []byte) (...",
    "published": 1616428800,
    "also": []
+  },
+  {
+   "title": "亲自体验微信推送的制作感受",
+   "url": "https://mabbs.github.io/2021/03/23/wxpush.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "感谢大佬完成了最复杂的部分😂 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1616428800,
+   "also": []
+  },
+  {
+   "title": "你该如何为 Kubernetes 定制特性 - 面向信仰编程",
+   "url": "https://draven.co/cloud-native-kubernetes-extension/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "Kubernetes 是非常复杂的集群编排系统，然而哪怕包含丰富的功能和特性，因为容器的调度和管理本身就有较高的复杂性，所以它无法满足所有场景下的需求。虽然 Kubernetes 能够解决大多数场景中的常见问题，但是为了实现更加灵活的策略，我们需要使用 Kubernetes 提供的扩展能力实现特定目的。 每个项目在不同的周期会着眼于不同的特性，我们可以将项目的演进过程简单分成三个不同的阶段： 图 1 - 开源项目的演进",
+   "published": 1616428800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

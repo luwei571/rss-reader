@@ -1,0 +1,15 @@
+{
+ "date": "2018-07-20",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/07/20/totally-static-Go-builds/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在Docker化的今天， 我们经常需要静态编译一个Go程序，以便方便放在Docker容器中。 即使你没有引用其它的第三方包，只是在程序中使用了标准库net,你也会发现你编译后的程序依赖glibc,这时候你需要glibc-static库，并且静态连接。 不同的Go版本下静态编译方式还有点不同，在go 1.10下， 下面的方式会尽可能做到静态编译： 有一个提案请求给编译加一个static,如果接收了的话也许在将来的go中直接使用static。",
+   "published": 1532046978,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

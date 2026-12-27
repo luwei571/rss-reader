@@ -1,0 +1,15 @@
+{
+ "date": "2021-02-20",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/02/20/merge-dev-typeparams-to-master-during-Go-1-17/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "你也知道，Go 将在1.18 中正式支持泛型。依照Go每年发布两个版本的节奏，Go 1.18会在2022年春,也就是二月份左右发布，但是有可能你会在Go 1.17中尝鲜。 Go的泛型近一年来一直由Ian Lance Taylor(编译器大牛、Go核心成员)和Robert Griesemer（Go创始三巨头之一，Google V8、Chubby和HotSpot JVM的主要贡献者）等人开发，一直在dev.typeparams分支上做预研和开发工作。 由于泛型会对Go核心代码做大的修改，影响很多文件，所以我一直好奇将来dev.typeparams merge回master分支，以及他们怎么把如何管理冲突的？我们知道，Go master分支是当前的开发分支，2月份Go 1.16发布之后(也就是前几天)，master分支主要是Go 1.17分支的开发，核心开发人员也会对运行时、编辑器等核心代码做改动。如果两个分支都做了一些改动，将来merge一起就会有很多的冲突，这将是一件麻烦事。使用git+多分支开发的同学应该都深有感触。",
+   "published": 1613783205,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

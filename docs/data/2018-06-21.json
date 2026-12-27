@@ -2,6 +2,15 @@
  "date": "2018-06-21",
  "items": [
   {
+   "title": "部署 Django 项目背后的原理：为什么需要 Nginx 和 Gunicron这些东西？",
+   "url": "https://www.kawabangga.com/posts/2941",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "相信用过 Django 的同学一定会被 “Very easy to setup” 惊艳到。只要一行命令，就可以在 admin 界面看到一个完整的登陆注册。但是到了部署的时候，你一定会被网上复杂的部署教程搞的头晕，为啥本地开发这么简单，到了服务器却需要又是 Nginx，又是 uWSGI 这种东西呢？ 摘自The Full Stack Python Guide to Deployments 一书 本文试图解释这些程序在一个 Web 服务中扮演的角色，为什么部署 Python web程序需要它们。本文不介绍如何部署 Django 应用等，这一类教程网上有很多，读者可自行搜索。其中 Nginx 和 Apache 算是一类的，可以替换。Gunicorn 和 uWSGI 的角色是类似的。同理最后端的 Web 框架是一类的，比如 Django 和 Flask。本文的内容替换以上任意一个应该也适用。",
+   "published": 1529566969,
+   "also": []
+  },
+  {
    "title": "实践kubernetes ingress controller的四个例子",
    "url": "https://tonybai.com/2018/06/21/kubernetes-ingress-controller-practice-using-four-examples/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

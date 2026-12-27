@@ -1,0 +1,15 @@
+{
+ "date": "2014-05-09",
+ "items": [
+  {
+   "title": "Kiwi 使用进阶 Mock, Stub, 参数捕获和异步测试",
+   "url": "https://onevcat.com/2014/05/kiwi-mock-stub-test/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "Kiwi 是 iOS 的一个行为驱动开发 (Behavior Driven Development, BDD) 的测试框架，我们在上一篇入门介绍中简单了解了一些 iOS 中测试的概念以及 Kiwi 的基本用法。其实 Kiwi 的强大远不止如此，它不仅包含了基本的期望和断言，也集成了一些相对高级的测试方法。在本篇中我们将在之前的基础上，来看看 Kiwi 的这些相对高级的用法，包括模拟对象 (mock)，桩程序 (stub)，参数捕获和异步测试等内容。这些方法都是在测试中会经常用到的，用来减少我们测试的难度的手段，特别是在耦合复杂的情况下的测试以及对于 UI 事件的测试。",
+   "published": 1399603713,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

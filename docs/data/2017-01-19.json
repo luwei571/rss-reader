@@ -2,6 +2,24 @@
  "date": "2017-01-19",
  "items": [
   {
+   "title": "LeetCode 题目解答—— 第 311 到 371 题",
+   "url": "https://www.raychase.net/4077",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "[Updated on 9/22/2017] 如今回头看来，里面很多做法都不是最佳的，有的从复杂度上根本就不是最优解，有的写的太啰嗦，有的则用了一些过于 tricky 的方法。我没有为了这个再更新，就让它们去吧。 老规矩，跳过需要付费的题目。题目是越来越不好做，我尽量把自己的思路写下来。 371 Sum of Two Integers 51.9% Easy 368 Largest Divisible Subset 31.9% Medium 367 Valid Perfect Square 36.9% Medium 365 Water and Jug Problem 24.7% Medium 363 Max Sum of Rectangle No Larger Than K 30.6% Hard 357 Count Numbers with Unique Digits 44.2% Medium 355 Design Twitter 23.5% Medium 354 Russian Doll Envelopes 30.6% Hard 352 Data Stream as Disjoint Intervals 38.2% Hard 350 Intersection of Two Arrays II 42.6% Easy 349 Intersection of Two Arrays 44.…",
+   "published": 1484803140,
+   "also": []
+  },
+  {
+   "title": "编译安装Vim",
+   "url": "https://www.kawabangga.com/posts/1853",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "使用apt-get或者别的包管理工具安装的Vim可能不支持一些特性，比如python。通过vim --version可以查看所支持的所有特性。如果想要Vim支持Python或其他（即将Python编译进Vim），就需要重新编译。编译的步骤如下： 先在系统中安装好可能需要的库，如果你不知道准备什么，可以等到第三部configure报错的时候，缺少什么再回来安装。 依次执行下面的命令卸载。",
+   "published": 1484794736,
+   "also": []
+  },
+  {
    "title": "Kubernetes集群Dashboard插件安装",
    "url": "https://tonybai.com/2017/01/19/install-dashboard-addon-for-k8s/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,33 @@
+{
+ "date": "2024-06-09",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/09/rust-tips-81-90/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1717904188,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/09/rust-tips-61-80/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前几天有人问我关于智能指针的事。这里简单介绍一下 Rc<T> 智能指针的基础知识： 这是一篇关于 Rust 中的错误处理以及如何应用 anyhow 库的精彩文章： https://antoinerr.github.io/blog-website/2023/01/28/rust-anyhow.html",
+   "published": 1717904179,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/09/rust-tips-41-60/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "类似于 Go 语言中的通道（Go 的 channel），Rust 中的 std::sync::mpsc 提供了一种线程间安全地读写数据的机制: 在这个例子中，我们创建了一个通道，然后在一个线程中发送了一个字符串。在主线程中，我们等待接收这个字符串并打印它。 希望在编码过程中，让编译器和代码检查工具实时地指出并协助解决出现的问题吗？",
+   "published": 1717904171,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

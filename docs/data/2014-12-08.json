@@ -1,0 +1,24 @@
+{
+ "date": "2014-12-08",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/08/spark-programming-guide/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文档由colobu翻译自Spark官方文档 Spark Programming Guide，当前版本是1.1.1。 0.8.1版本由taobao技术部团队的月禾mm初审，以及微博上的Spark达人@crazyjvm复审。 0.8.1译文链接 总的来说，每一个Spark的应用，都是由一个驱动程序（driver program）构成，它运行用户的main函数，在一个集群上执行各种各样的并行操作。Spark提出的最主要抽象概念是弹性分布式数据集 (resilient distributed dataset,RDD)，它是元素的集合，划分到集群的各个节点上，可以被并行操作。RDDs的创建可以从HDFS(或者任意其他支持Hadoop文件系统) 上的一个文件开始，或者通过转换驱动程序（driver program）中已存在的Scala集合而来。用户也可以让Spark保留一个RDD在内存中，使其能在并行操作中被有效的重复使用。最后，RDD能自动从节点故障中恢复。",
+   "published": 1418020576,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/08/spark-quick-start/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本教程快速介绍了Spark的使用。 首先我们介绍了通过Spark 交互式shell调用API( Python或者scala代码)，然后演示如何使用Java, Scala或者Python编写独立程序。 你可以查看Spark编程指南了解完整的参考。 开始下面的快速入门之前，首先需要到Spark网站下载一份打包好的spark。 既然本教程中我们不使用HDFS,你可以随便下载一个适配任何Hadoop的版本的Spark。 本教程翻译时的Spark版本为1.1.1",
+   "published": 1418015568,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

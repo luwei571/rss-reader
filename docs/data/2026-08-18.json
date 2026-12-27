@@ -2,6 +2,15 @@
  "date": "2026-08-18",
  "items": [
   {
+   "title": "WonderPen 存储格式迁移历程",
+   "url": "https://oldj.net/posts/wonderpen-storage-evolution",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近几年我一直在开发写作软件 WonderPen ，去年我对 WonderPen 的底层数据存储格式做了一个重大重构，将原本使用 JSON 存储的数据迁移到了 SQLite 数据库。这儿回顾记录一下相关要点。 原本的方案 WonderPen 是一款写作应用，用户可以使用它写文章或笔记，以下统称为文档，一个非常底层的基础需求是如何存储这些文档。 在最早的设计中 WonderPen 功能不多，为了让系统尽可能简单以便尽早发布，我采用了 Markdown 文件来存储文档，每个文档就对应硬盘上的一个 Markdown 文件。 这个方案非常直观，也非常有效，不过，一段时间之后，我发现单纯的 Markdown 只适合记录文档内容，但真实写作场景中，每个文档还有很多额外信息需要记下来，比如基本的添加、修改时间、版本号，以及一些 WonderPen 特色功能（比如每个文档都有对应的备注、写作目标等等）。 虽然这些信息也可以使用 Markdown 头信息或自定义扩展格式来记录，但扩展和处理起来终究有一些不便。再加上 WonderPen 的设计目标并不是做一个 Markdown 编辑器，只是“刚好”选择了 Markdown 格式，且这些文档的原始文件都存储在被称为“文档库”的文件夹中，并不向用户直接暴露。于是，我索性激进一些，将文档的存储格式改为了 JSON 文件格式，一个文档对应一个 JSON 文件…",
+   "published": 1787053656,
+   "also": []
+  },
+  {
    "title": "新加坡的 OneService 是什么？",
    "url": "https://wulujia.com/posts/singapore-oneservice/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

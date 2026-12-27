@@ -1,0 +1,33 @@
+{
+ "date": "2004-11-18",
+ "items": [
+  {
+   "title": "Process.Start and Impersonation",
+   "url": "https://blog.codinghorror.com/processstart-and-impersonation/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Did you know that Process.Start always uses the security context of the parent ASP.NET process? I just found this out the hard way; Using Process.Start on “whoami.exe” always returns the ASPNET worker process no matter what I do. Some searching turned up this entry in Scott’",
+   "published": 1100779200,
+   "also": []
+  },
+  {
+   "title": "News",
+   "url": "https://www.joelonsoftware.com/2004/11/18/news-39/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Did you know… you can Ctrl+C to copy the text of a Windows popup error message box to the clipboard?",
+   "published": 1100736397,
+   "also": []
+  },
+  {
+   "title": "News",
+   "url": "https://www.joelonsoftware.com/2004/11/18/news-38/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Peter Ireland: 10 Reasons to Shy Away from Venture Capital. Seth Godin: “There’s never been a better time to start a business with no money. This manifesto… Read more “News”",
+   "published": 1100736396,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

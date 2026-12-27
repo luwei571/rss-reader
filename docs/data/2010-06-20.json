@@ -1,0 +1,15 @@
+{
+ "date": "2010-06-20",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/python-loop-else",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "绝大部分编程语言中都有条件判断语句，比如 if ... else ，在大部语言中，else 一般只在条件判断语句中出现，与 if 语句配套出现，不过在 Python 中，else 除了能与 if 这样的条件判断一起出现外，还能出现在 for、while 这样的循环语句中。 我们来看一个例子： 做一次循环，如果发现满足条件的字母则打印出提示信息，循环完了还没有发现则打印出另一条信息。我们需要设置一个额外的变量来记录是否找到了目标字符（程序中的 found 变量），在循环完成之后再做一个 if 判断。",
+   "published": 1276963200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

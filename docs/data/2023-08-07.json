@@ -1,0 +1,33 @@
+{
+ "date": "2023-08-07",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/08/07/go-design-pattern-prototype/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "*原型模式(Prototype Pattern)是创建型模式的一种，其特点在于通过“复制”一个已经存在的实例来返回新的实例,而不是新建实例。被复制的实例就是我们所称的“原型”，这个原型是可定制的。 如果你有一个对象，并希望生成与其完全相同或者类似的一个复制品，你该如何实现呢？首先你必须新建一个属于相同类的对象，或者类似的对象，然后你必须遍历原始对象的所有成员变量，并将成员变量值复制到新对象中。在Go生态圈中，我们常常使用下面的库来做这份工作。 当然你也可以自己实现转换的方法，最简单的方式就是：",
+   "published": 1691422130,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/08/07/deep-copy-in-go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在前一篇真实世界的Go设计模式 - 原型模式一文中，我们介绍了gorm作者张金柱的另一个库jinzhu/copier,它提供了对象数据深度复制的能力。 在和网友的交流中，有网友提到金柱的那个库不支持any类型的深度复制，也提到也有叫做DeepCopy库支持，但又不支持指针深度拷贝。真的是这么样，或者说当前还有这种现象么？我写了一个测试程序，分别对指针、map、slice和接口进行了测试，发现这些库其实都支持了各种类型的深度复制。代码太长我就不专门贴在这里了，大家可以访问下面的网址查看测试代码：https://go.dev/play/p/WoringjBHeZ . 当然，对于jinzhu/copier,你需要显示指定深度拷贝参数，否则使用默认的Copy还是不能够复制接口、map等对象。jinzhu/copier还提供不同类型的对象之间的复制，功能更强大，代码也就更复杂。",
+   "published": 1691421166,
+   "also": []
+  },
+  {
+   "title": "深入理解 Observation - 原理，back porting 和性能",
+   "url": "https://onevcat.com/2023/08/observation-framework/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "SwiftUI 遵循 Single Source of Truth 的原则，只有修改 View 所订阅的状态，才能改变 view tree 并触发对 body 的重新求值，进而刷新 UI。最初发布时，SwiftUI 提供了 @State、@ObservedObject 和 @EnvironmentObject 等属性包装器进行状态管理。在 iOS 14 中，Apple 添加了 @StateObject，它补全了 View 中持有引用类型实例的情况，使得 SwiftUI 的状态管理更加完善。",
+   "published": 1691367300,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

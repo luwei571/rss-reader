@@ -18,7 +18,16 @@
    "summary": "觉得有些同事的效率应该可以进一步提高，这就涉及时间管理了——我自己的时间管理是土办法： 把要做的事写在本子上； 做完。 要给同事传递的话，似乎不应该那么野路子，所以今天在微信读书里快速翻看了七八本涉及时间管理的书（主要看目录——这类书确实看",
    "published": 1550808645,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/02/22/how-to-find-cpu-cores-in-linux/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "以一台Linux服务器为例。这台Linux包括两颗Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz CPU, 单颗CPU包括 10 个 cpu core, 使用超线程包含20个逻辑cpu core， 具体的官方介绍: E5-2630 V4。 下面让我们通过Linux的命令来查找对应的参数，看看是否符合官方的介绍, 主要是查看/proc/cpuinfo的信息获得。 输出:",
+   "published": 1550803760,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

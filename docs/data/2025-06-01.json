@@ -2,6 +2,15 @@
  "date": "2025-06-01",
  "items": [
   {
+   "title": "墨问发布 OpenAI、社区版 mcp 和 chrome AI 剪藏助手",
+   "url": "https://macshuo.com/?p=1974",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "什么是 OpenAPI？ 简单来说，就是墨问提供了一系列接口，让开发者可以通过这 … Continue reading →",
+   "published": 1748787837,
+   "also": []
+  },
+  {
    "title": "创业笔记 834：风控的改进",
    "url": "https://wulujia.com/startupnotes/startup-note-834/",
    "source": "Luca's Blog",
@@ -18,7 +27,34 @@
    "summary": "前几天，脑子里冒了个想法：知识星球是不是有必要做一个 Blog，并且定期、长期更新。曾经知识星球是有个 Blog 的，但是很少更新，当时感觉价值不大。在一次安全评估审核中，做了个“减法”，砍掉了。 用“牌桌”的方法，如果写个提案，做 Blo",
    "published": 1748773918,
    "also": []
+  },
+  {
+   "title": "RSC for LISP Developers",
+   "url": "https://overreacted.io/rsc-for-lisp-developers/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "Quoting for modules.",
+   "published": 1748736000,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/06/01/go-synctest-solving-flaky-tests/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "英文来源： Go synctest: Solving Flaky Tests 要理解 synctest 解决的问题，我们首先必须认识核心问题：并发测试中的非确定性。 这个测试启动一个goroutine来修改共享变量。它将 shared 设为1，休眠1微秒，然后设为2。",
+   "published": 1748707200,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/06/01/go-1-25-overview/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.25标志着 Go 语言向前迈出了重要一步，其核心在于提升性能、优化开发者体验以及增强云原生就绪能力。此次发布在工具链、运行时、编译器和标准库等多个方面引入了一系列增强功能，旨在使 Go 应用程序更快、更高效，并更易于开发和部署，尤其是在容器化环境中。它还凸显了对安全性的承诺以及语言规范的持续完善。 本次发布围绕以下关键主题展开：性能优化、增强型开发者工具、云原生就绪、安全强化以及语言成熟度。以下表格概述了 Go 1.25的主要亮点，为繁忙的专业人士提供了快速参考，以便立即了解最关键的变更。 |工具增强|go vet 新分析器|新增 waitgroup 和 hostport 分析器|提升代码质量，帮助发现常见并发和网络地址构建错误| |并发/测试|testing/synctest 包|提供测试并发代码的支持，包括伪造时钟和 goroutine 等待机制|编写更可靠、确定性的并发应用测试| |云原生|容器感知 GOMAXPROCS|在 Linux 上自动根据 cgroup CPU 限制调整 GOMAXPROCS，并动态更新|优化容器资源利用，减少 CPU 节流，提升云环境性能| |安全强化|TLS SHA-1 禁用|TLS.2 握手默认禁用 SHA-1 签名算法|增强默认安全态势，符合行业最佳实践| |语言/运行时精炼|DWARF v5 调试信息|编译器和链接器生成 DWAR…",
+   "published": 1748707200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

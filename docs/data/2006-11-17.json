@@ -2,6 +2,15 @@
  "date": "2006-11-17",
  "items": [
   {
+   "title": "Computers are Lousy Random Number Generators",
+   "url": "https://blog.codinghorror.com/computers-are-lousy-random-number-generators/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "The .NET framework provides two random number generators. The first is System.Random. But is it really random? Pseudo-random numbers are chosen with equal probability from a finite set of numbers. The chosen numbers are not completely random because a definite mathematical algorithm is used to select them, but",
+   "published": 1163764800,
+   "also": []
+  },
+  {
    "title": "细节（一）",
    "url": "https://wulujia.com/posts/blog-xfocus-2222/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

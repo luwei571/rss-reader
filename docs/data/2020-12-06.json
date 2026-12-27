@@ -1,0 +1,33 @@
+{
+ "date": "2020-12-06",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2020/12/06/mutex-in-go-runtime/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我在极客时间上开了一门面向中高级Go程序员的课程：Go 并发编程实战课，有读者问Go channel中的实现中使用了mutex,这个mutex和标准库中的Mutex有什么不同？正好在百度厂内分享Go相关课程中有同事也提出了相同的问题，所以我专门写一篇文章介绍一下。 sync.Mutex是一个high level的同步原语，是为广大的Go开发者开发应用程序提供的一种数据结构，现在它的内部实现逻辑比较复杂了，包含spin和饥饿处理等逻辑，它底层使用了运行时的low level的一些函数和atomic的一些方法。 而运行时中的mutex是为运行时内部使用互斥锁而提供的一个同步原语，它提供了spin和等待队列，并没有去解决饥饿状态，而且它的实现和sync.Mutex的实现也是不一样的。它并没有以方法的方式提供Lock/Unlock,而是提供lock/unlock函数实现请求锁和释放锁。",
+   "published": 1607244155,
+   "also": []
+  },
+  {
+   "title": "Go Reflect 提高反射性能",
+   "url": "https://geektutu.com/post/hpg-reflect.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。本文介绍了反射的使用场景，并测试了反射的性能，以及某些场景下的替代方式。",
+   "published": 1607216400,
+   "also": []
+  },
+  {
+   "title": "读写锁和互斥锁的性能比较",
+   "url": "https://geektutu.com/post/hpg-mutex.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。介绍了读写锁(sync.RWMutex)和互斥锁(sync.Mutex)在不同的读写比情况下的性能开销。",
+   "published": 1607209200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2017-01-13",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/migrate-to-wordpress-com",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "这个博客已经存在 6 年多了，第一个版本是我用 Django 自己写的，后来发现要实现一个功能完善的博客需要花费很多时间，于是改用 WordPress 程序，运行在自己搭建的 VPS 上，前一段时间，因为担心自建 VPS 的安全问题，决定将博客迁移到 WordPress.com 官方服务上来。 迁移相对顺利，由于老博客使用的也是 WordPress 程序，只需要在后台将内容导出为一个 XML 文件，再在 WordPress.com 后台导入这个 XML 即可。 不过也遇到一些问题，其中一个是 WordPress.com 支持的插件有限，比如我原来使用的那个代码语法高亮的插件就不支持，导致新博客中的代码都只是纯 <pre>，而没有语法高亮。",
+   "published": 1484236800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

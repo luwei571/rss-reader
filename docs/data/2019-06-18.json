@@ -1,0 +1,24 @@
+{
+ "date": "2019-06-18",
+ "items": [
+  {
+   "title": "Gitops 的一些实践经验",
+   "url": "https://www.kawabangga.com/posts/3548",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "之前看过多很多讲 Gitops 概念的文章，今天终于看到一篇讲实践的（原文见这里），我觉得这篇文章很有参考价值，介绍了一些 gitops 实在会遇到的问题和工具，和大家分享一下。 建议所有跟基础设施有关的内容都放到一个仓库，包括有的团队、所有的项目。比如 kubernetes 的 template， infra as code 的平台，比如 terraform，比如 ansible playbooks，监控设施比如 grafana dashboards, alerts, 等等。 这样有哪些好处呢？",
+   "published": 1560873584,
+   "also": []
+  },
+  {
+   "title": "博客折腾记(二) - 对搜索引擎的理解",
+   "url": "https://geektutu.com/post/blog-experience-2.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "极客兔兔(Geektutu)的博客折腾记的第一篇，介绍博主对原创有价值的理解。",
+   "published": 1560787824,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

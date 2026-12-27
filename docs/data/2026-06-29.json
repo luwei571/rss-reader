@@ -2,6 +2,24 @@
  "date": "2026-06-29",
  "items": [
   {
+   "title": "我把775篇收藏塞进4MB向量库：一个比Karpathy Wiki更能\"翻箱底\"的RAG skill",
+   "url": "https://colobu.com/2026/06/29/chao-rag-wiki-personal-knowledge-base/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我把 775 篇收藏的文章塞进一个 4MB 的向量库，然后问它：\"我都收藏过哪些关于 loop engineering 的资料？\"三秒钟，它把散在六七篇文章里的观点拼成一段答案，每条都带出处。 这不是什么 SaaS 产品，是我自己写的一个 skill，叫 chao-rag-wiki 。今天聊聊它，顺便聊聊它背后那个问题：知识库越攒越大，你到底怎么\"读\"它? 得先从 Karpathy 的一个想法说起。",
+   "published": 1782743137,
+   "also": []
+  },
+  {
+   "title": "1000万文档塞进4GB内存，还比FAISS搜得快：turbovec 是怎么做到的",
+   "url": "https://colobu.com/2026/06/29/turbovec-10m-docs-4gb-faster-than-faiss/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "一千万条文档向量，用 float32 存要占 31 GB 内存。turbovec 把它压进 4 GB，搜起来还比 FAISS 快。 第一眼像是吹牛。它其实是 Google Research 一篇论文（TurboQuant）的工程落地，作者 Ryan Codrai 用 Rust 实现，配了 Python 绑定。下面先讲清楚它解决什么问题、为什么能做到这个效果，再上手跑一遍。 项目地址： https://github.com/RyanCodrai/turbovec",
+   "published": 1782743137,
+   "also": []
+  },
+  {
    "title": "创业笔记 946：沟通难",
    "url": "https://wulujia.com/startupnotes/startup-note-946/",
    "source": "Luca's Blog",
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

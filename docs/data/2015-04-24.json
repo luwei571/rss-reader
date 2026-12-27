@@ -1,0 +1,42 @@
+{
+ "date": "2015-04-24",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/04/24/microservice-design-patterns/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "英文原文: Microservice Design Patterns InfoQ的谢丽编译的： 微服务架构的设计模式 前不久，Java Code Geeks发表了一篇文章，分析单体应用与微服务的优缺点。近日，该网站又发表了一篇文章，提供了六种微服务架构的设计模式。 这是一种最常用也最简单的设计模式，如下图所示：",
+   "published": 1429866546,
+   "also": []
+  },
+  {
+   "title": "分清 C++的指针、引用和数组",
+   "url": "https://www.kawabangga.com/posts/1199",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "C++ 里面的指针常常使初学者感到困惑，尤其是和引用，常量，数组等组合起来的时候，一个变量是数组，还是指针，指针是常量，还是所指对象是常量就显得更模棱两可了，例如下面这些代码： 如果你也有类似的困惑的话，希望在读完本文之后，会有一个清晰的概念。 一个内存位置，保存一个值，内存位置也可以作为值，这就叫做指针。在事情变得复杂之前，我们可以确定两件事：一个变量保存的要么是地址，要么是值。现在，我们从最简单的概念开始：",
+   "published": 1429862386,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/04/24/Web-Frameworks-Benchmark-2015/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "翻译自InfoQ的 Web Frameworks Benchmark 2015 2014年TechEmpower发布了各种web框架做的benchmark结果 (参看我上一篇文章),这些web框架既包括web平台，还包括微框架(micro-frameworks). 一年过去了，TechEmpower又发布了新的测试结果， 可以看到前十名的web框架的性能又有了重要的变化。为了挑战最快的web框架比赛， 133位贡献者为测试框架提交了2,835 git commits, 一些框架显著提升了他们的RPS(responses per second),而其它的框架也得到了相应的提升。 本年度的benchmark测试测试了大约125个web框架， 运行在两种硬件环境上： Xeon E5 (和去年一样)和 Amazon C3.Large (Xeon E5-2680 2-vCPU 处理器，去年是M1.Large)。 所有的测试都运行在Linux上。 Benchmark测试执行不同类型的请求: 一个“Hello, World!” JSON 文本, 一条数据库记录, 多条数据库记录, 数据库中的所有记录，更新数据库记录，一个“Hello, World!”纯文本. 主要测试web框架对不同的测试类型的响应的不同。这里列出了前10名web框架以及一些知名框架对于JSON 请求的benchmark。 这里…",
+   "published": 1429839872,
+   "also": []
+  },
+  {
+   "title": "Your Password is Too Damn Short",
+   "url": "https://blog.codinghorror.com/your-password-is-too-damn-short/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I’m a little tired of writing about passwords. But like taxes, email, and pinkeye, they’re not going away any time soon. Here’s what I know to be true, and backed up by plenty of empirical data: * No matter what you tell them, users will always choose simple",
+   "published": 1429824654,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2014-04-21",
+ "items": [
+  {
+   "title": "程序的库设计",
+   "url": "https://www.raychase.net/2380",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近在 Stack Exchange 上面看到一个帖子，是问程序库设计的指导原则的，“ What guidelines should I follow while designing a library? ”，有趣的是，很多人都在谈论面向设计，各路 API 设计，还有程序语言设计，唯独搜索 “程序库设计”，无论中文还是英文，Google 还是百度都找不到太多内容。但是我想，没有程序员会否认库设计的重要性吧，我想在这里结合这个帖子谈谈我的想法。 在这个帖子里面，votes 最高的回答，提到了这样几类 tips，我在下面简要叙述一下，其中基础的部分包括： Pin Map，明确你期望库主要用来做什么，但不要把它定得太死，用户要可以比较方便地做出改变。 Working Library，一个工作的库，如果它连这点都达不到，一定要注明。没有人希望浪费时间在一个无法工作的程序库上面。 Basic Readme，清晰地描述库是用来做什么的，测试的情况等等。 Interfaces，接口必须清晰地定义，这可以帮助库的使用者。 Special Functions，特殊的功能，一定要注明，包括在 readme 文档中注明，以及在注释中注明。 Busy Waits，如果有一些场景需要使用 busy wait（我不知道怎么翻译），其过程中可能会出现异常，使用 interrupt 或者其它妥善的方法来处理。 C…",
+   "published": 1398013623,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

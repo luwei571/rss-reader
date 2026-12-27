@@ -1,0 +1,15 @@
+{
+ "date": "2014-01-13",
+ "items": [
+  {
+   "title": "数据挖掘学习笔记：分类、统计学习",
+   "url": "https://www.raychase.net/1951",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "ICDM（国际数据挖掘大会）2006 年从 18 种提名的数据挖掘算法中投票选出了十大算法。这 18 中提名数据挖掘算法分属 10 大数据挖掘主题，蓝色部分即为最终选出的十大算法： 分类（Classification） C4.5 CART K Nearest Neighbours Naive Bayes 统计学习（Statistical Learning） SVM EM 关联分析（Association Analysis） Apriori FP-Tree 链接挖掘（Link Mining） PageRank HITS 聚类（Clustering） K-Means BIRCH 袋装与推进（Bagging and Boosting） AdaBoost 序列模式（Sequential Patterns） GSP PrefixSpan 集成挖掘（Integrated Mining） CBA 粗糙集（Rough Sets） Finding Reduct 图挖掘（Graph Mining） gSpan 以下是其中关于分类和统计学习主题的笔记。 C4.5 C4.5 算法源于 ID3 算法，也是一种分类决策树算法，但是做了如下的改进： 1、用 “信息增益率” 代替 “信息增益” 来选择属性，克服了用信息增益选择属性时偏向选择取值多的属性的不足： 关于 “信息增益率”，先要理解 “信息增益（Info…",
+   "published": 1389575149,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

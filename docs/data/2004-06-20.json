@@ -1,0 +1,15 @@
+{
+ "date": "2004-06-20",
+ "items": [
+  {
+   "title": "The Tyranny of ElseIf",
+   "url": "https://blog.codinghorror.com/the-tyranny-of-elseif/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I don’t understand it. I’ve seen this phenomenon over and over in VB.NET, in code from experienced programmers: If dt.DayOfWeek = DayOfWeek.Sunday Then Return dt ElseIf dt.DayOfWeek = DayOfWeek.Monday Then Return dt.AddDays(6) ElseIf dt.DayOfWeek = DayOfWeek.Tuesday Then Return dt.AddDays(5) ElseIf",
+   "published": 1087732800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

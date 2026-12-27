@@ -1,0 +1,15 @@
+{
+ "date": "2017-02-23",
+ "items": [
+  {
+   "title": "VimScript学习笔记(8)：函数",
+   "url": "https://www.kawabangga.com/posts/1874",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Vim中使用function ... endfunction定义函数。 需要注意的是，Vim中的函数如果没有标明作用域（前缀s:），那么函数必须以大写字母开头。事实上，Vimer约定所有的函数都用大写字母开头，无论有没有作用域。 使用function!可以避免重复载入时候的冲突。",
+   "published": 1487829803,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

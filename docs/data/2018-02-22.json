@@ -18,7 +18,16 @@
    "summary": "在看 Steem 文档前，我脑子里曾经想象 Steem 应该是： 所有内容在链上； 创作者创造「有价值的内容」，近似于比特币挖矿，就能收获代币； 「有价值的内容」中，界定价值是难点。 最近看 Telegram、Steem，是在想知识星球里的",
    "published": 1519289585,
    "also": []
+  },
+  {
+   "title": "Linux 当前 shell 执行命令 | CatCoding",
+   "url": "http://catcoding.me/p/linux-source/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2018-02-22 Linux shell 执行脚本的时候一般是会 fork 出一个子 shell，这样在有的时候就不方便了，比如要 unset 当前 shell 的环境变量等， 这时候需要执行 . ./proxy_toggle.sh 或者 source ./proxy_toggle.sh。",
+   "published": 1519228800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -9,7 +9,43 @@
    "summary": "因为安全的缘故，我打开了 Github 的双因素认证，每次在新设备登录时，需要 Google 的“身份验证器”验证一次性口令。但前段时间我犯了个错误： 切换主力手机时，在新手机上启用了“身份验证器”——这相当于重新配置了 Github 的双",
    "published": 1581904900,
    "also": []
+  },
+  {
+   "title": "动手写分布式缓存 - GeeCache第七天 使用 Protobuf 通信",
+   "url": "https://geektutu.com/post/geecache-day7.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现分布式缓存 GeeCache 教程(7 days implement golang distributed cache from scratch tutorial)，动手写分布式缓存，参照 groupcache 的实现。本文介绍了使用 protobuf(protocol buffer) 进行节点间通信，编码报文，提高效率",
+   "published": 1581899400,
+   "also": []
+  },
+  {
+   "title": "动手写分布式缓存 - GeeCache第六天 防止缓存击穿",
+   "url": "https://geektutu.com/post/geecache-day6.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现分布式缓存 GeeCache 教程(7 days implement golang distributed cache from scratch tutorial)，动手写分布式缓存，参照 groupcache 的实现。本文介绍了缓存雪崩、缓存击穿与缓存穿透的概念，使用 singleflight 防止缓存击穿，实现与测试。",
+   "published": 1581894000,
+   "also": []
+  },
+  {
+   "title": "动手写分布式缓存 - GeeCache第五天 分布式节点",
+   "url": "https://geektutu.com/post/geecache-day5.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现分布式缓存 GeeCache 教程(7 days implement golang distributed cache from scratch tutorial)，动手写分布式缓存，参照 groupcache 的实现。本文介绍了为 GeeCache 添加了注册节点与选择节点的功能，并实现了 HTTP 客户端，与远程节点的服务端通信。",
+   "published": 1581888600,
+   "also": []
+  },
+  {
+   "title": "动手写分布式缓存 - GeeCache第四天 一致性哈希(hash)",
+   "url": "https://geektutu.com/post/geecache-day4.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现分布式缓存 GeeCache 教程(7 days implement golang distributed cache from scratch tutorial)，动手写分布式缓存，参照 groupcache 的实现。本文介绍了一致性哈希(consistent hashing)的原理、实现以及相关测试用例，一致性哈希为什么能避免缓存雪崩，虚拟节点为什么能解决数据倾斜的问题。",
+   "published": 1581883200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

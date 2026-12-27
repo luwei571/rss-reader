@@ -9,7 +9,25 @@
    "summary": "\\u3000简单到一个页面只有一个列表；简单到直接在列表点击“下载”无须查看详情，简单到整个首页没有一张图片；简单到全部软件加起来不超过100款，简单到软件列表没有“更多”也没有“翻页”，而是全部都列出来……\\n",
    "published": 1208181881,
    "also": []
+  },
+  {
+   "title": "Grails 引发的中文乱码问题",
+   "url": "https://www.raychase.net/97",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "在一个 Grails 项目里面，我想写一个过滤不良信息的 Service，而将过滤的规则放置在 xml 文件之中。 以下 xml 文件放置不良信息，包含单词、词组和句法，支持正则表达式： <filter> <words> <word>fuck</word> <word>kill</word> </words> <phrases> <phrase>asshole</phrase> </phrases> <grammars> <grammar>kick.*ass</grammar> <grammar>impud.nce</grammar> </grammars> </filter> 然后是一个完成过滤功能的 Service： classFilterService{ def private static node=newXmlParser().parse(newFile('./config/filter.xml')) static Stringfilter(Stringsource){ def substitution=node.substitution.text() def sensitive=[node.words.word*.text().join('|'), node.phrases.phrase*.text().join('|'), node.grammars.grammar*…",
+   "published": 1208164800,
+   "also": []
+  },
+  {
+   "title": "First Joel on Software conference",
+   "url": "https://www.joelonsoftware.com/2008/04/14/first-joel-on-software-conference/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Registration is now open for Business of Software 2008 (the first ever Joel on Software conference). Neil has lined up great speakers: Seth Godin, Business Week’s “Ultimate… Read more “First Joel on Software conference”",
+   "published": 1208131911,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

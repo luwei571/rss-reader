@@ -1,0 +1,24 @@
+{
+ "date": "2015-12-04",
+ "items": [
+  {
+   "title": "The Hugging Will Continue Until Morale Improves",
+   "url": "https://blog.codinghorror.com/the-hugging-will-continue-until-morale-improves/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I saw in today’s news that Apple open sourced their Swift language. One of the most influential companies in the world explicitly adopting an open source model – that’s great! I’m a believer. One of the big reasons we founded Discourse was to build an open source solution",
+   "published": 1449227825,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/12/04/Kafka-0-9-is-released/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "confluent的CTO Neha Narkhede女士在11月24日宣布 Apache Kafka 发布0.9版本。confluent是由apache kafka的创建者也就是LinkedIn开发Kafka的那个team成立的一家公司。这个版本提供了相当多的Feature和bug fix,具体的改动可以参看 523 JIRA 以下是0.9的主要的改动: 这次Kafka提供了三个安全特性。一是提供Kerberos 和 TLS 身份认证。而是提供了类似Unix-like权限系统，控制哪些用户可以访问数据。三是提供数据传输加密。 当然只有新的producer，consumer API和0.9的consumer实现才能使用这些安全特性。很抱歉的是老的API还是没有这些安全方面的控制。 当然这些安全特性实现了向下兼容的方式，不启动安全特性的用户不必担心性能的降低。 这只是第一版的安全特性，更多的安全控制会在将来的版本中提供。 Kafka成为一个非常流行的实时数据流系统。社区也写了很多的connector 比如 Camus,mongo-connector-kafka-doc-manager,couchbase-kafka-connector 等，但是由于各个厂家/社区/个人实现的项目，不统一，学习起来也有曲线,所以Kafka 0.9提供了一个新的Feature:Kafka Connect…",
+   "published": 1449194455,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

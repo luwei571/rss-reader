@@ -1,0 +1,42 @@
+{
+ "date": "2015-08-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/10/java-string-deduplication/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "从平均情况来看，应用程序中String对象会消耗大量的内存。这里面有一部分可能是重复(冗余)的－同样的字符串存在多个不同的实例(a!=b，但a.equals(b))。在实践中，许多字符串由于各种原因造成重复。 起初，JDK提供String.intern()方法处理字符串重复的问题。该方法的缺点是你需要找出哪些字符串需要驻留(interned)。这通常需要一个具备重复字符串查找功能的堆分析工具，比如YourKit profiler。尽管如此，如果使用恰当，字符串驻留会是一个强大的节省内存的工具－它允许你重用整个String对象（每个对象会在底层char[]的基础上增加24字节的额外开销）。 从Java 7 update 6开始，每个String对象都有自己私有的底层char[]。这样允许JVM做自动优化－如果底层的char[]数组从没有暴露给客户端，那么JVM就能去判断两个字符串的内容是否一致，进而将一个字符串底层的char[]替换成另一个字符串的底层char[]数组。 Java 8 update 20中引入的字符串去重特性就是用来做这个的，下面是它的工作原理： 下面是关于这个实现的一些重要结论： ###特性测试 这是我用来试验这一特性的一个测试类，这３个测试都需要运行到JVM抛出OOM，所以需要单独运行。 第一个测试会创建内容不同的字符串，如果你想模拟当堆中有大量字符串时，字符串去…",
+   "published": 1439192502,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/10/some-REST-best-practices/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文： Some REST best practices, 作者：Pierre-Olivier Bourgeois。 译文： 一些REST最佳实践, 译者： yongx 如今，REST APIs 已经非常普遍，几乎所有WEB应用都用到了它们。提供简单，一致，实用的API是种义务，方便其它人很容易的使用。即使下面的这些规范，在你看来很正常，我经常看到人们不遵守它。这是我写这篇文章的原因。 当你设计 RESTful API 时，下面是一些应该牢记的最佳规范。 免责声明：下面的这些规范是根据过去的经验，我认为最好的。如果你有别的想法，咱们邮件讨论。 API版本应该是必备的。这样API不会随时间过时。一种方法是把版本放到URL里（/api/v1...)",
+   "published": 1439184196,
+   "also": []
+  },
+  {
+   "title": "程序员很穷",
+   "url": "https://macshuo.com/?p=1328",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "程序员很穷，他们要么是显得很穷，要么是真的很穷。 前几天一位做市场的同事跑过来问 … Continue reading →",
+   "published": 1439174603,
+   "also": []
+  },
+  {
+   "title": "系统设计的典型分层和涉及的知识点",
+   "url": "https://www.raychase.net/3165",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "作为系统设计学习的一部分，不久前在梳理面试中典型的系统设计问题，发现大部分都可谓有套路可寻。我把思路梳理了一下，简单整理到下面这张图表里面： 对于其中的内容，稍微补充几句： 系统设计需要经验的积累，但也确确实实有章可循。问的问题考察的类型很集中，比如同步、异步，消息 push 和 pull，根据实际问题设计存储的数据结构，对于 scalability、availability 的认识等等。最喜欢被问到的问题，我在 《系统设计典型问题的思考》 这里列了几个。 pull on demand 和 push on change 是消息系统里两种极其典型的消息传播方式，基本上设计 twitter、weibo，xx 聊天系统等等，都要涉及到这个问题。这二者各有优劣，需要结合具体问题分析。 复杂的系统的 cache 的设计和 storage 的设计一样，往往需要考虑分层。比如说，存储分成 hot/warm/cold storage，读写性能和查询的灵活性依次降低，但是成本也依次降低。cache 的设计有时还需要引入 centralized cache 来帮助提高 hit ratio。 缓存的常见 design pattern ：Read-Through, Write-Through, Write-Behind, and Refresh-Ahead Caching。 服务端的设计最典型的就是分成三…",
+   "published": 1439150172,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

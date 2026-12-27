@@ -1,0 +1,15 @@
+{
+ "date": "2023-12-17",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/12/17/Less-Error-Prone-Loop-Variable-Scopin/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "说起每个程序员必犯的错误，那还得是\"循环变量\"这个错误了，就连Go的开发者都犯过这个错误，这个错误在Go的FAQ中也有提到What happens with closures running as goroutines?: 你可能期望能输出a、b、c这三个字符(可能顺序不同)，但是实际可能输出的是c、c、c。 这是因为循环变量的作用域是整个循环，而不是单次迭代，所以在循环体中使用的变量是同一个变量，而不是每次迭代都是一个新的变量。 这个错误有时候隐藏很深，即使没有goroutine，也有可能，比如下面的代码，并没有使用额外的goroutine和闭包，也是有问题的:",
+   "published": 1702805832,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

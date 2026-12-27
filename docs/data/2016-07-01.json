@@ -1,0 +1,15 @@
+{
+ "date": "2016-07-01",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/07/01/the-complete-guide-to-golang-net-http-timeouts/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "英文原始出处: The complete guide to Go net/http timeouts, 作者: Filippo Valsorda 当用Go写HTTP的服务器和客户端的时候，超时处理总是最易犯错和最微妙的地方之一。错误可能来自很多地方，一个错误可能等待很长时间没有结果，直到网络故障或者进程挂起。 HTTP是一个复杂的、多阶段(multi-stage)协议，所以没有一个放之四海而皆准的超时解决方案，比如一个流服务、一个JSON API和一个Comet服务对超时的需求都不相同， 往往默认值不是你想要的。",
+   "published": 1467356179,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

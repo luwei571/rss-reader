@@ -1,0 +1,24 @@
+{
+ "date": "2024-09-27",
+ "items": [
+  {
+   "title": "本地部署 Minikube + Docker 记录",
+   "url": "https://www.raychase.net/7724",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "我有 Mac 和 Windows，这些年折腾软件方面的环境 Linux 用得比较多，最近想安装一个 Kubernetes 的本地环境，本着 “生命不息，折腾不止” 的精神，打算在 Windows 上动手。了解到可以尝试 Minikube，在此简单记录一下。 首先得要安装 Docker，但是在 Windows 下跑 Docker 有两种方式，WSL（Windows Subsystem for Linux）或者 Hyper-V。我首先把这些 Windows 组件都勾上： 我两条路都去走了一下，为了使用 Hyper-V，我还去 BIOS 里面打开虚拟化支持的选项。不过，后来才知道，因为操作系统版本是 Windows 10 Home，虽说 Windows 上面跑 docker 有两种方式： 一种是使用 WSL 另一种是使用 Hyper-V 但在 Windows 10 Home 版本上只支持第一种。由于 Hyper-V 本质上是额外的虚拟机，而 WSL 更新，是虚拟化的 Linux 环境，是 Windows 操作系统原生支持的，性能要好一些。 其实，在 Docker 的设置里面也有说了： 可以列出所有 WSL（我使用的 WSL 2 ）目前支持的 Linux Distributions： wsl --list --online 可以选一两个自己熟悉的安装了体验一下： wsl --install…",
+   "published": 1727391128,
+   "also": []
+  },
+  {
+   "title": "用CF Vectorize把博客作为聊天AI的知识库",
+   "url": "https://mabbs.github.io/2024/09/27/rag.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "有了Cloudflare之后，什么都免费了！ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1727366400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

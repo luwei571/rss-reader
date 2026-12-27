@@ -1,0 +1,15 @@
+{
+ "date": "2024-08-13",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/08/13/string-bytes-benchmark/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "昨天公司群中同事提到 Go 1.22 中 string 和 bytes 的互转不需要再用 unsafe 那个包了，直接转就可以。我翻看了 Go 1.22 的 release notes 没找到相应的介绍，但是大家提到了 kubernetes 的 issue 中有这个说法： As of go 1.22, for string to bytes conversion, we can replace the usage of unsafe.Slice(unsafe.StringData(s), len(s)) with type casting []bytes(str), without the worry of losing performance. As of go 1.22, string to bytes conversion []bytes(str) is faster than using the unsafe package. Both methods have 0 memory allocation now.",
+   "published": 1723558594,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

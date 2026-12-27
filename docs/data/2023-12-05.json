@@ -2,6 +2,15 @@
  "date": "2023-12-05",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/12/05/two-bugs-of-uber-ratelimit/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近我的同事在使用uber-go/ratelimit这个限流库的时候，遇到了两个大bug。这两个bug都是在这个库的最新版本(v0.3.0)中存在的,而这个版本从7月初发布都已经过半年了，都没人提bug，难道大家都没遇到过么？ 我先前都是使用juju/ratelimit这个限流库的，不过我不太喜欢这个库的复杂的“构造函数”，后来尝试了uber-go/ratelimit这个库后，感觉SDK设计比较简单，而且使用起来也不错，就一直使用了。当时的版本是v0.2.0,而且我也不会设置它的slack参数，所以也相安无事。 最近我同事在做项目的时候，把这个库更新到最新的v0.3.0,发现在发包一段时间后，突然限流不起作用了，发包频率狂飙导致程序panic。 很容易通过下面一个单元测试复现这个问题：",
+   "published": 1701780938,
+   "also": []
+  },
+  {
    "title": "推荐个有趣有温度的小工具",
    "url": "https://wulujia.com/posts/recommend-a-warm-tool/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

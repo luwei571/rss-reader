@@ -1,0 +1,15 @@
+{
+ "date": "2020-03-19",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2020/03/19/Custom-JSON-Marshalling-in-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "编译自 Custom JSON Marshalling in Go。 我们知道，通过tag,可以有条件地实现定制Go JSON序列化的方式，比如json:\",omitempty\", 当字段的值为空的时候，我们可以在序列化后的数据中不包含这个值，而json:\"-\"可以直接不被JSON序列化,如果想被序列化key-，可以设置tag为json:\"-,\",加个逗号。 如果你为类型实现了MarshalJSON() ([]byte, error)和UnmarshalJSON(b []byte) error方法，那么这个类型在序列化反序列化时将采用你定制的方法。",
+   "published": 1584592240,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

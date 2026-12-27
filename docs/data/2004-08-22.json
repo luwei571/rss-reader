@@ -2,6 +2,15 @@
  "date": "2004-08-22",
  "items": [
   {
+   "title": "HTTP Compression and IIS 6.0",
+   "url": "https://blog.codinghorror.com/http-compression-and-iis-6-0/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "HTTP compression is the ultimate no-brainer. The network is really slow, and CPU time is effectively free and getting faster and, uh, “free-er” every day. Compression typically reduces plaintext size by 75 percent: that quadruples your throughput! Every website should be serving up HTTP compressed pages to clients",
+   "published": 1093176000,
+   "also": []
+  },
+  {
    "title": "ppt的三重境界",
    "url": "https://wulujia.com/posts/blog-xfocus-398/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

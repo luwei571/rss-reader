@@ -18,7 +18,70 @@
    "summary": "Go 语言的灵魂之问：当“简单”变得“复杂” - Tony Bai Tony Bai 一个程序员的心路历程 * Google Go语言编码风格规范 * Google Go语言编码风格规范：指南篇 * Google Go语言编码风格规范：决定篇 * Google Go语言编码风格规范：最佳实践篇 * Go语言第一课FAQ * Go语言进阶课FAQ * 关于我 * 我的技术专栏 * 文章列表 Go 语...",
    "published": 1757952000,
    "also": []
+  },
+  {
+   "title": "YC 编写的 Vibe Coding 指南",
+   "url": "https://baoyu.io/blog/yc-vibe-coding-guide",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "与 AI 结对编程，就像是拥有了一位虽然才华横溢、但偶尔会“走神”的实习生。它能在一小时内帮你完成过去需要一周才能搞定的工作，但有时也会在你项目的核心代码里悄悄埋下一个“惊喜”。 那么，如何才能驾驭好这位强大的编程伙伴呢？我们采访了多位利用 AI 编码的创始人，总结出了这套实用的“AI 协作编程指南”。",
+   "published": 1757952000,
+   "also": []
+  },
+  {
+   "title": "Codex system prompt （2025-09-16）",
+   "url": "https://baoyu.io/blog/codex-system-prompt-2025-09-16",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "- The user will provide a task. - The task involves working with Git repositories in your current working directory. - Wait for all terminal commands to be completed (or terminate them) before finishing.",
+   "published": 1757952000,
+   "also": []
+  },
+  {
+   "title": "揭秘科技巨头：如何衡量 AI 对软件开发的影响？",
+   "url": "https://baoyu.io/translations/how-tech-companies-measure-the-impact-of-ai",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "GitHub、谷歌、Dropbox、Monzo、Atlassian 等 18 家公司如何评估 AI 工具的真实效果？CTO Laura Tacho 独家深度解读",
+   "published": 1757952000,
+   "also": []
+  },
+  {
+   "title": "编程通缩",
+   "url": "https://baoyu.io/translations/programming-deflation",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "精灵已经从瓶子里被放出来了。我们不妨先接受一个前提：在 AI 的加持下，软件开发的成本、技能门槛和所需时间正在稳步下降。（这是一个值得深入探讨的话题，但我们改天再说。）",
+   "published": 1757952000,
+   "also": []
+  },
+  {
+   "title": "Summarize YouTube Video Prompt",
+   "url": "https://baoyu.io/blog/summarize-youtube-video-prompt",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "You are tasked with transforming YouTube video transcripts into comprehensive \"reading versions,\" essentially converting video content into a detailed blog post format. Your response should be automatically generated in the user's primary language or a language they specify.",
+   "published": 1757952000,
+   "also": []
+  },
+  {
+   "title": "打造生产级 AI 智能体系统：来自 Shopify Sidekick 的经验教训 (2025)",
+   "url": "https://baoyu.io/translations/building-production-ready-agentic-systems",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "在 Shopify，我们一直在打造Sidekick，一个由 AI 驱动的助手，帮助商家通过自然语言交互来管理他们的店铺。从分析客户群体到填写商品表单，再到驾驭复杂的后台界面，Sidekick 已经从一个简单的工具调用系统，演变成了一个复杂的 AI 智能体 (AI Agent) 平台。一路走来，我们在架构设计、评估方法和训练技术上学到了宝贵的经验，希望能与更广泛的 AI 工程社区分享。",
+   "published": 1757952000,
+   "also": []
+  },
+  {
+   "title": "从 Shopify 构建 Agent 的经验中可以学到的",
+   "url": "https://baoyu.io/blog/shopify-agent-building-experience",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Shopify 分享了他们构建 Agent 的经验，整体架构也是目前主流的 Agentic Loop，就是不停的循环，让大模型判断需要调用什么工具，Agent 去调用工具，根据调用工具的结果看是继续调用工具还是任务完成。",
+   "published": 1757952000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

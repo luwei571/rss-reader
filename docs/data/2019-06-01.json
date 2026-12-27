@@ -1,0 +1,15 @@
+{
+ "date": "2019-06-01",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/06/01/packet-capture-injection-and-analysis-gopacket/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Packet Capture, Injection, and Analysis with Gopacket by John Leon。 最近准备使用 gopackage 写个工具，搜索了相关的资料，这篇文章是值的推荐的一篇介绍 gopackage的文档，所以动手翻译了一下。 gopacket包为用C编写的libpcap提供了一个go包装器(译者按: 不仅如此，现在gopackage有多种捕获包的binding方式，比如PF_RING，AF_PACKET等)，但它不仅仅是一个简单的包装器。它提供了额外的功能，并利用了Go之类的接口，这使得它非常强大。",
+   "published": 1559394877,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

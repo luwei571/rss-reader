@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/16/atomic128/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我们已经知道，标准库中的 atomic 针对 int32/uint32、int64/uint64 提供了原子操作的方法和函数，但是如果针对 128 bit 的整数呢？ 当然使用128 bit 整数的原子操作的场景可能比较少，也不会有太多人有这个需求，但是如果我们需要对几个 32 bit、64 bit 变量进行原子操作吗， atomic128 可能就很有用。 tmthrgd/atomic128 在几年前提供了 atomic 128 的实验性功能，最后放弃了，但是他提供了一个思路，可以使用 CMPXCHG16B 指令为 AMD 64 架构的CPU 提供 atomic 128 功能。",
+   "published": 1718509349,
+   "also": []
+  },
+  {
    "title": "Gopher的Rust第一课：Rust的依赖管理",
    "url": "https://tonybai.com/2024/06/16/gopher-rust-first-lesson-managing-deps/",
    "source": "tonybai",
@@ -18,7 +27,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2024/06/16/gopher-rust-first-lesson-managing-deps 在上一章《Gopher的Rust第一课：Rust代码组织》中，我们了解了Rust的代码组织形式，知道了基于Cargo构建项目以及Rust代码组织是目前的标准方式，同时Cargo也是管理项目外部依赖的标准方法，而项目内部的代码组织则由Rust ...",
    "published": 1718467200,
    "also": []
+  },
+  {
+   "title": "Hackintosh使用体验",
+   "url": "https://mabbs.github.io/2024/06/16/hackintosh.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "使用Mac到底有些什么优势呢？ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1718467200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -2,6 +2,15 @@
  "date": "2016-12-26",
  "items": [
   {
+   "title": "一些前端框架的比较（下）——Ember.js 和 React",
+   "url": "https://www.raychase.net/4111",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这是前端框架比较和吐槽的第二篇。 Ember.js Ember.js 的 extend 的写法很类似于 JQuery 或者是 Backbone.js， 创建 Application，然后在它下面创建相应的 Model（Object）、Controller、Router、View 和 Template，这些都是非常类似的。但是它更为先进的地方在于，一些重复的样板代码，比如给 template 注入上下文并渲染，如果命名按照 CoC 的原则正确完成的话，都由框架自动完成，这就省去不少体力活 。CoC 还体现在 URL mapping 上面，比如”/books/book_id” 配置在 books.index 的 Router 里，Controller 就是 BooksIndexController，Router 就是 BooksRouter，Template 就是 books/index。 除了 CoC 这个亮点，在解耦方面，Router 里面设置区分里 resource 和 route 的概念，既清晰，又简洁。属性绑定是另一个和 Backbone.js 比强化了的地方，依然遵照 CoC 的原则，如果属性以 Binding 结尾，绑定属性就自动创建，而计算属性则（方法的输出和某些属性之间的依赖关系）使用 property 方法来显式建立关联。事件方面使用 observes 方法并传入属…",
+   "published": 1482756274,
+   "also": []
+  },
+  {
    "title": "创业笔记 21：换位",
    "url": "https://wulujia.com/startupnotes/startup-note-021/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

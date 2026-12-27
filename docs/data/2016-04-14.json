@@ -2,6 +2,42 @@
  "date": "2016-04-14",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/14/Golang-Channels/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Channel是Go中的一个核心类型，你可以把它看成一个管道，通过它并发核心单元就可以发送或者接收数据进行通讯(communication)。 它的操作符是箭头 <- 。 (箭头的指向就是数据的流向)",
+   "published": 1460626618,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/14/Golang-Generics-Proposal/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go泛型特性已经被讨论了多次了1, Andrew Gerrand现在把这个提案加入到了Go的issue列表中2，并标记为Go2标签。当然这不代表着要将泛型加入到Go中,而是演示一个完整的提案应该是什么样子。 Author: Ian Lance Taylor Created: January 2011",
+   "published": 1460624431,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/14/Futures-and-Promises-in-golang/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "其它语言中Future和Promise的概念大量存在， 比如Node.js、Scala、Java、C#、C++ 11、Scheme、Swift等，可以方便的实现异步执行和回调。但是在Go语言的世界里，我们是通过goroutine/channel实现这种类似的功能呢，goroutine之间可以通过channel进行通讯， 但是，如果我们还是想使用Future/Promise的功能的话，该如何实现呢？ Future，Promise或Delay是用于并发编程的一种设计模式。它们表示一个对象，这个对象用来作为一次计算结果的代理，而该结果开始的时候是未知的，因为计算还没有完成。Promise与Future的区别在于，Future是Promise的一个只读的视图，也就是说Future没有设置任务结果的方法，只能获取任务执行结果或者为Future添加回调函数。 下面演示了实现一个Go Future的实现。因为Go目前还没有泛型的概念，所以为了使代码更通用，我会使用interface{}代表一个通用的对象。",
+   "published": 1460614392,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/04/14/Amdahl-s-Law/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "阿姆达尔定律（英语：Amdahl's law，Amdahl's argument），一个计算机科学界的经验法则，因吉恩·阿姆达尔(Gene Amdahl)而得名。它代表了处理器平行运算之后效率提升的能力。 1967年计算机体系结构专家吉恩.阿姆达尔提出过一个定律阿姆达尔定律，说：在并行计算中用多处理器的应用加速受限于程序所需的串行时间百分比。譬如说，你的程序50%是串行的，其他一半可以并行，那么，最大的加速比就是2。不管你用多少处理器并行，这个加速比不可能提高。在这种情况下，改进串行算法可能比多核处理器并行更有效。 并行计算中的加速比是用并行前的执行速度和并行后的执行速度之比来表示的，它表示了在并行化之后的效率提升情况。",
+   "published": 1460598189,
+   "also": []
+  },
+  {
    "title": "Rancher使用入门",
    "url": "https://tonybai.com/2016/04/14/an-introduction-about-rancher/",
    "source": "tonybai",
@@ -11,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

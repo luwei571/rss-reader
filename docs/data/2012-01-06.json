@@ -1,0 +1,24 @@
+{
+ "date": "2012-01-06",
+ "items": [
+  {
+   "title": "观察者模式中，消息采用推和拉方式来传递的比较",
+   "url": "https://www.raychase.net/244",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "观察者模式，指的是定义一种对象间的一对多的关系，当一个对象的状态发生变化的时候，所有依赖于它的对象都将得到通知并更新自己。 现在要说的分歧在这里： “推” 的方式是指，Subject 维护一份观察者的列表，每当有更新发生，Subject 会把更新消息主动推送到各个 Observer 去。 “拉” 的方式是指，各个 Observer 维护各自所关心的 Subject 列表，自行决定在合适的时间去 Subject 获取相应的更新数据。 “推” 的好处包括： 1、高效。如果没有更新发生，不会有任何更新消息推送的动作，即每次消息推送都发生在确确实实的更新事件之后，都是有意义的。 2、实时。事件发生后的第一时间即可触发通知操作。 3、可以由 Subject 确立通知的时间，可以避开一些繁忙时间。 4、可以表达出不同事件发生的先后顺序。 “拉” 的好处包括： 1、如果观察者众多，Subject 来维护订阅者的列表，可能困难，或者臃肿，把订阅关系解脱到 Observer 去完成。 2、Observer 可以不理会它不关心的变更事件，只需要去获取自己感兴趣的事件即可。 3、Observer 可以自行决定获取更新事件的时间。 4、拉的形式可以让 Subject 更好地控制各个 Observer 每次查询更新的访问权限。 —————————————————————————————————————- 2…",
+   "published": 1325830200,
+   "also": []
+  },
+  {
+   "title": "How Trello is different",
+   "url": "https://www.joelonsoftware.com/2012/01/06/how-trello-is-different/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Just a few months ago, we launched Trello, a super simple, web-based team coordination system. The feedback has been overwhelmingly positive and adoption has been very strong,… Read more “How Trello is different”",
+   "published": 1325808854,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

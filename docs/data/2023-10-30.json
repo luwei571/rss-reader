@@ -2,6 +2,15 @@
  "date": "2023-10-30",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/10/30/iptables-and-operations-in-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "iptables 是 Linux 系统中的一个非常强大的防火墙工具，它可以用于过滤、修改、重定向和处理网络数据包。iptables 是基于 Netfilter 框架的，Netfilter 是 Linux 内核的一部分，它提供了在内核级别处理网络数据包的能力。 iptables 的主要功能包括： iptables 的规则是基于表和链的。表是规则的集合，链是表中的一个部分，它代表了数据包处理的一个阶段。iptables 有五个预定义的表：filter（用于数据包过滤）、nat（用于网络地址转换）、mangle（用于数据包修改）、raw（用于配置不进行连接跟踪的数据包）和security（用于强制访问控制）。iptables 是一个非常复杂和强大的工具，它需要深入的网络知识和 Linux 系统知识才能有效地使用。然而，对于网络管理员和系统管理员来说，学习和掌握 iptables 是非常有价值的，因为它可以提供非常强大和灵活的网络控制能力。",
+   "published": 1698672726,
+   "also": []
+  },
+  {
    "title": "国家的经济工具箱",
    "url": "https://zyzhang.com/%E5%9B%BD%E5%AE%B6%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%B7%A5%E5%85%B7%E7%AE%B1/",
    "source": "张智勇",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

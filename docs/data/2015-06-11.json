@@ -1,0 +1,60 @@
+{
+ "date": "2015-06-11",
+ "items": [
+  {
+   "title": "记一个愚蠢的bug",
+   "url": "https://www.kawabangga.com/posts/1260",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我们操作系统的大作业是模拟一个文件系统，我的想法是搞一个二进制文件出来，然后针对这个二进制文件模拟操作系统的管理方式。但是在 login 的时候，我就遇到了麻烦。这个bug我查到凌晨三点才发现，最后真是哭笑不得，觉得很有必要写一写。bug虽然很蠢，但是对我的教训却是很深啊。 我想要实现的是，将用户id和名字密码等信息永久地保存在一个二进制文件中。用的文件操作函数是 fwrite函数 和 fread函数，将一个用户结构体直接写到文件里面去，用到的时候再读出来。我的 user 结构体是这样写的： 然后就发现了这样的错误：登陆之前必须初始化文件，然后添加用户，删除用户，切换用户登陆都没有问题。但是一旦退出再次进行调试，保准会运行异常挂掉。不能做到永久存储。",
+   "published": 1434036269,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/06/11/Scala-PartialFunction/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "PartialFunction是Scala另一个有趣的函数，也非常的有用。 一个PartialFunction[A, B]类型的函数是一个一元函数，接收一个类型为A的参数，返回类型为B的值。但是X的值域可以不覆盖A的整个值域，可以只覆盖部分的值域。其中isDefinedAt可以测试是否一个值是否落在了定义的参数值域上。 如果用简单的白话来讲，就是一个PartialFunction只处理参数的一个子集。 即使对于a:A调用isDefinedAt返回true, 调用apply(a)也可能抛出异常，比如：",
+   "published": 1434010138,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/06/11/Scala-Future-and-Promise/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Futures 和 Promises是Scala的语言的功能加强： SIP-14。官方文档很好的介绍了这个功能。 Future提供了一个漂亮的方式提供并行执行代码的能力，高效且非阻塞。Future可以并发地执行，可以提供更快，异步，非阻塞的并发代码。 通常，future和promise都是非阻塞的执行，可以通过回调函数来获得结果。但是，你也可以通过阻塞的方式串行的执行Future。 本文主要编译于官方文档，以及参考了其它一些网上公开的资料。 一个Future会持有一个值，这个值在将来的某个时间点才可用，这个值通常是其它运算的结果： 因此，即使Future已经完成，也可能是下面的两种情况:",
+   "published": 1434010089,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/06/11/Scala-Either-Left-And-Right/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Scala中的Either是一个有趣的类，它代表两个可能的类型的其中一个类型的值。这两个值之间没有交集。 Either是抽象类，有两个具体的实现类: Left和Right。 Either可以作为scala.Option的替换，可以用scala.util.Left替换scala.None,用scala.Right替换scala.Some。 一般在时实践中使用scala.util.Left作为Failure,而scala.util.Right作为成功的值。 另一个类似的类是scala.util.Try 举个例子： 如果输入的值可以转换成Int类型，则结果result为Right(int),否则result为Left(String)。 你可以使用match处理结果。",
+   "published": 1434009970,
+   "also": []
+  },
+  {
+   "title": "开发者所需要知道的 iOS 9 SDK 新特性",
+   "url": "https://onevcat.com/2015/06/ios9-sdk/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "上善若水，人淡如菊。这里是王巍 (onevcat) 的博客，用来记录一些技术和想法，主要专注于 Swift 和 iOS 开发。",
+   "published": 1433985856,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/06/11/Socket-sharding-implemented-by-netty/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近Nginx发布了1.9.1版，其中一个新的特性就是支持socket的SO_REUSEPORT选项。这个socket的SO_REUSEPORT选项已经有许多现实世界的应用。对NGINX而言，它通过将连接均衡的分给多个进程以提升性能。SO_REUSEPORT已经在一些操作系统上实现了支持。这个选项允许多个socket监听同一个IP地址+端口。内核负载均衡这些进来的sockets连接，将这些socket有效的分片。 尽管Java很早就有一个特性请求：JDK-6432031，但是时至今日，Oracle JDK依然不支持这个选项，因此我们只能通过hack的方式在Java中使用此特性。 Google已经在内部服务器中开启了这个特性： SO_REUSEPORT Scaling Techniques for Servers with High Connection Rates 就像聂永的博客中所说：",
+   "published": 1433984870,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2020-02-14",
  "items": [
   {
+   "title": "Go Mock (gomock)简明教程",
+   "url": "https://geektutu.com/post/quick-gomock.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "gomock 是Go语言/golang 官方提供的mock库，用于在单元测试(unit tests) 中模拟一些依赖复杂，难以直接调用的场景，比如网络请求、数据库依赖和文件I/O等。本文介绍了 gomock 的使用方法，包括模拟参数(Any, Nil, Not, Eq)和返回值(Do, Return, DoAndReturn)，以及调用次数(Times) 和顺序(InOrder)，如何写可测试可mock的代码。",
+   "published": 1581694210,
+   "also": []
+  },
+  {
    "title": "创业笔记 328：收入和体验",
    "url": "https://wulujia.com/startupnotes/startup-note-328/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

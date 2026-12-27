@@ -2,6 +2,15 @@
  "date": "2026-10-24",
  "items": [
   {
+   "title": "被拆掉的 NSHostingView 还会再建一次 View",
+   "url": "https://onevcat.com/2026/10/nested-hosting-view/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "最近 Prowl 里出了一个有点诡异的 bug：切换到 Canvas 视图时，进入前选中的那个 tab，它在 Canvas 上对应的卡片是一片空白。其他卡片都好好的，切回 Default 或者 Shelf 视图，那个终端也完全正常，里面的 agent 该干嘛还在干嘛。只是 Canvas 上那一格，什么都画不出来。 最后的修复只有几行代码，但排查过程比预想中麻烦得多。尤其是中间发现了一件我之前完全没意识到的事：SwiftUI 居然会在一个 view 已经被 dismantle 之后，又去调用它下面的 makeNSView。这直接给人干懵了…甚至我第一次实际看到日志的时候，还以为是自己打错了。 最后踩到的根源是 SwiftUI 和 AppKit 混用时的一个生命周期问题，这里把排查过程记一下。 Surface 和它的宿主 先简单介绍一下 Prowl 里终端是怎么显示的。每个终端 pane 背后是一个 GhosttySurfaceView，它是一个长寿的 NSView，持有 Ghostty 的 surface 和背后的 shell 进程。用户在不同视图之间切换时，这个 view...",
+   "published": 1792821600,
+   "also": []
+  },
+  {
    "title": "大厨、厨房与餐馆：一文彻底搞懂 AI Agent 背后的“Harness”到底是什么",
    "url": "https://tonybai.com/2026/10/24/what-is-a-harness/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

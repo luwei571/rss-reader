@@ -1,0 +1,15 @@
+{
+ "date": "2017-02-25",
+ "items": [
+  {
+   "title": "从代理到 RACSignal - 面向信仰编程",
+   "url": "https://draven.co/racdelegateproxy/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "ReactiveCocoa 将 Cocoa 中的 Target-Action、KVO、通知中心以及代理等设计模式都桥接到了 RAC 的世界中，我们在随后的几篇文章中会介绍 RAC 如何做到了上面的这些事情，而本篇文章会介绍 ReactiveCocoa 是如何把代理转换为信号的。 从代理转换成信号所需要的核心类就是 RACDelegateProxy，这是一个设计的非常巧妙的类；虽然在类的头文件中，它被标记为私有类，但是我们仍然可以使用 -initWithProtocol: 方法直接初始化该类的实例。 从初始化方法中，我们可以看出 RACDelegateProxy 是一个包含实例变量 _protocol 的类：",
+   "published": 1487952000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

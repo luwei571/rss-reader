@@ -2,6 +2,15 @@
  "date": "2025-09-23",
  "items": [
   {
+   "title": "RISC-V from Scratch: Building a Virtual Machine",
+   "url": "http://catcoding.me/p/riscv-vm/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "I’ve always wanted to learn RISC-V. A few days ago, I finally got my hands dirty with it now. This post will guide you through the process of building a simple RISC-V VM from the ground up, using Rust as our implementation language. Understanding the Core Concepts Before writing any code, I need to grasp the fundamentals of RISC-V. RISC vs. CISC : RISC (Reduced Instruction Set Computing) architectures use a small, highly optimized set of instructions. This is in contrast to CISC (Complex Instruction Set Computing), which has a large number of complex instructions. RISC-V’s simplicity makes it…",
+   "published": 1758560054,
+   "also": []
+  },
+  {
    "title": "“可移植性”的隐藏成本：Go为何要重塑maphash并划定新的运行时边界？",
    "url": "https://tonybai.com/2025/09/23/go-maphash-portability-costs-and-runtime-boundaries/",
    "source": "tonybai",
@@ -9,7 +18,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/09/23/go-maphash-portability-costs-and-runtime-boundaries 大家好，我是Tony Bai。 对于大多数Go开发者来说，标准库似乎是一个浑然天成的整体。我们理所当然地使用着fmt、net/http和encoding/json，很少去思考它们内部的依赖关系和架构边界。然而，在标准...",
    "published": 1758556800,
    "also": []
+  },
+  {
+   "title": "当 AI 编程告别「拨号上网」时代，会发生什么？",
+   "url": "https://baoyu.io/translations/what-happens-when-coding-agents-stop-feeling-like-dialup",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "人类对新技术的适应速度快得惊人，这事儿想想还挺有意思的。就在几个月前，Claude Code 和其他 AI 智能体（AI Agent）还如同魔法一般。可现在呢，用它们的感觉越来越像 90 年代末用拨号调制解调器上网了。",
+   "published": 1758556800,
+   "also": []
+  },
+  {
+   "title": "AI炮制的“工作垃圾”，正在摧毁你的生产力",
+   "url": "https://baoyu.io/translations/ai-generated-workslop-is-destroying-productivity",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "尽管生成式AI在工作场所的使用激增，但大多数公司几乎看不到任何可衡量的投资回报率。一个可能的原因是，AI工具正被用来生产“工作垃圾”——这些内容表面光鲜，实则空洞无物。",
+   "published": 1758556800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2016-07-19",
+ "items": [
+  {
+   "title": "如何在 Objective-C 的环境下实现 defer - 面向信仰编程",
+   "url": "https://draven.co/defer/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze 这篇文章会对 libextobjc 中的一小部分代码进行分析，也是如何扩展 Objective-C 语言系列文章的第一篇，笔者会从 libextobjc 中选择一些黑魔法进行介绍。 对 Swift 稍有了解的人都知道，defer 在 Swift 语言中是一个关键字；在 defer 代码块中的代码，会在作用域结束时执行。在这里，我们会使用一些神奇的方法在 Objective-C 中实现 defer。",
+   "published": 1468857600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

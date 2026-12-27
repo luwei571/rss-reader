@@ -1,0 +1,24 @@
+{
+ "date": "2018-11-30",
+ "items": [
+  {
+   "title": "SRE&Devops 每周分享 Issue #3",
+   "url": "https://www.kawabangga.com/posts/3293",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Scaling Spark Streaming for Logging Event Ingestion 在 Airbnb，用户的每一次搜索、预订都会产生 log。这些 log 可以帮助 Airbnb 更懂客户，为顾客和房东提供更好的服务。这些数据也会驱动业务发展和产品迭代——因为他们会反过来影响机器学习的模型和搜索排名。 Airbnb 的日志处理是近乎实时的。客户端和服务器将事件发往 Kafka，Spark Streaming Job 会持续从 Kafka 读出来然后放到 Hbase 中做去重，然后每小时从 Hbase dump 到 Hive 中。",
+   "published": 1543555849,
+   "also": []
+  },
+  {
+   "title": "Why Do We Write super(props)?",
+   "url": "https://overreacted.io/why-do-we-write-super-props/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "There’s a twist at the end.",
+   "published": 1543536000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

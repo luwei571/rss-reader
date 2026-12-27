@@ -2,12 +2,30 @@
  "date": "2024-05-10",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/05/10/sqlx-a-brief-introduction/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "sqlx是一个用于扩展标准库database/sql的库，它提供了一些额外的功能，使得在Go中使用sql更加方便。sqlx的目标是保持database/sql的简单性，同时提供更多的功能。 sqlx 为 Go 的标准 database/sql 库提供了一组扩展。sqlx 中的 sql.Conn、sql.DB、sql.TX、sql.Stmt、sql.Rows、sql.Row 等版本都保留了底层接口不变，因此它们的接口是标准接口的超集。这使得将使用 database/sql 的现有代码库与 sqlx 集成相对容易。 主要的额外概念有：",
+   "published": 1715350125,
+   "also": []
+  },
+  {
    "title": "创业笔记 736：找 SEO 里的问题",
    "url": "https://wulujia.com/startupnotes/startup-note-736/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "昨天在百度里用 site:zsxq.com 搜索，找到相关结果数约 58,500 个，但我看到了一些问题，顺手写几个： 知识星球有那么多内容，为什么只收录了 58500？ 为什么从第一页开始，就有那么多奇奇怪怪的，都是“知识星球” Titl",
    "published": 1715298581,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/05/10/Linux-File-IO-using-Rust/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我们将尝试使用 Rust 来比较读取文件的各种不同方法。除了 wc -l 之外，我们将使用 criterion 对每个函数运行 10 次，然后取平均值。 以下基准测试的代码存放在 Benchmark code for Linux IO using Rust。 在以下代码中，BUFFER_SIZE 为 8192，NUM_BUFFERS 为 32。 原文: [# Linux File IO using Rust](Linux File IO using Rust (opdroid.org)) by opdroid",
+   "published": 1715297893,
    "also": []
   },
   {
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

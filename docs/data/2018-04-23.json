@@ -1,0 +1,24 @@
+{
+ "date": "2018-04-23",
+ "items": [
+  {
+   "title": "Strange and maddening rules",
+   "url": "https://www.joelonsoftware.com/2018/04/23/strange-and-maddening-rules/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "There’s this popular idea among developers that when you face a problem with code, you should get out a rubber duck and explain, to the duck, exactly how your code was supposed to work. Read more “Strange and maddening rules”",
+   "published": 1524494565,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/easy-fsm",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近一个前端项目中，我需要用有限状态机对代码逻辑进行管理。一开始想用 javascript-state-machine 这个库，后来注意到如果商用，它需要购买商业授权。然后又研究了一下 xstate，它的功能很完备，并且项目很活跃，但在研究了一番之后，发现它体积有一点大，压缩过之后也有 20K 以上。鉴于我的需求相对简单，同时对代码的体积有一定要求，于是便重新造了一个轮子：easy-fsm。 有限状态机（FSM，Finite State Machines）是表示有限个状态以及在这些状态之间的转移和动作等行为的数学模型，具体定义可看维基百科。GitHub 上有很多有限状态机的框架或者库，easy-fsm的特点是小巧精简，只保留最常用的核心功能，支持async/await，同时有完善的测试用例。 开关按钮组件可以视为有限状态机的一个极简单的例子。如下图，开关按钮的初始状态为off，可以通过turn_on操作转换到on状态，然后又可以通过turn_off操作回到off状态。",
+   "published": 1524412800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -18,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2026/02/24/go-vs-node-js-performance-rewrite-rashomon 大家好，我是Tony Bai。 在当今的后端开发圈，“用 Go/Rust 重写 Node.js/Python 项目”似乎成了一种政治正确。在许多开发者的刻板印象中，只要换上静态编译语言，性能就能获得“降维打击”般的提升。 然而，真实世...",
    "published": 1771862400,
    "also": []
+  },
+  {
+   "title": "同样的模型，为什么 Cursor 跑不过 Claude Code？",
+   "url": "https://baoyu.io/blog/2026-02-23/claude-code-vs-cursor",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "同样的 Claude 模型，在 Cursor 和 Claude Code 里效果差很多。问题不在模型，而在上下文管理、使用场景和数据飞轮三个结构性差异。当编程从「人写代码」变成「人指挥 Agent 写代码」，原生 CLI 工具天然比 IDE 里长出来的 Agent 更有优势。",
+   "published": 1771862400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

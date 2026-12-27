@@ -2,6 +2,24 @@
  "date": "2018-03-26",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/03/26/channel-patterns/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Channel是Go中的一种类型，和goroutine一起为Go提供了并发技术， 它在开发中得到了广泛的应用。Go鼓励人们通过Channel在goroutine之间传递数据的引用(就像把数据的owner从一个goroutine传递给另外一个goroutine), Effective Go总结了这么一句话： Do not communicate by sharing memory; instead, share memory by communicating. 在 Go内存模型指出了channel作为并发控制的一个特性：",
+   "published": 1522072835,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/03/26/distributed-hash-table/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文主要整理维基百科中英文和百度百科等资料，算是对 DHT 技术做一个综述，基本都是摘自参考资料中的文档。 分布式哈希表（distributed hash table，缩写DHT）是分布式计算系统中的一类，用来将一个键（key）的集合分散到所有在分布式系统中的节点。这里的节点类似哈希表中的存储位置。分布式哈希表通常是为了拥有大量节点的系统，而且系统的节点常常会加入或离开。 研究分布式哈希表的主要动机是为了开发点对点系统，像是Napster、Gnutella、BitTorrent及Freenet。这些系统使用分散在互联网上的各项资源以提供文件分享服务，特别在带宽及硬盘存储空间上受益良多。",
+   "published": 1522051365,
+   "also": []
+  },
+  {
    "title": "创业笔记 147：记一次太不愉快的就医体验",
    "url": "https://wulujia.com/startupnotes/startup-note-147/",
    "source": "Luca's Blog",
@@ -9,7 +27,16 @@
    "summary": "体验 托朋友帮忙，带孩子到他们创业的诊所就医，约了周六晚上七点。我和老婆孩子到诊所的时候是 6:20，考虑到诊所附近有巨多餐厅，可以在就医之后美美地吃顿好的，所以先去诊所等待。 6:30，接到短信提醒我们不要迟到； 7:05，询问护士，护士",
    "published": 1521997337,
    "also": []
+  },
+  {
+   "title": "(转)关于Neko与羽毛的记录",
+   "url": "https://mabbs.github.io/2018/03/26/neko.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "序： 吸取经验，为了每一个人的明天。 如果有一天我消失了，我想我是死在为自由而战的冲锋路上， 而这不是一个人的悲剧。 ——亚伦斯沃茨",
+   "published": 1521993600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

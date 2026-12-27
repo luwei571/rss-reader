@@ -1,0 +1,24 @@
+{
+ "date": "2020-03-12",
+ "items": [
+  {
+   "title": "使用 protocol 和 callAsFunction 改进 Delegate",
+   "url": "https://onevcat.com/2020/03/improve-delegate/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "2018 年 3 月的时候我写过一篇在 Swift 中如何改进 Delegate Pattern 的文章，主要思想是用遮蔽变量 (shadow variable) 声明的方式，来保证 self 变量可以被常时地标记为 weak。本文中，为了保证没有看过原文的读者能处在同一频道，我会先 (再次) 简单介绍一下这种方法。然后，结合 Swift 5.2 的新特性提出一些小的改进方式。",
+   "published": 1583974800,
+   "also": []
+  },
+  {
+   "title": "关于写小说的技巧探究",
+   "url": "https://mabbs.github.io/2020/03/12/novel.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "我可从来没写过小说啊…… Mayx's Home Page View My GitHub Profile About me",
+   "published": 1583942400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

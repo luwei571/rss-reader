@@ -1,0 +1,15 @@
+{
+ "date": "2022-06-25",
+ "items": [
+  {
+   "title": "无法 Patch",
+   "url": "https://www.kawabangga.com/posts/4706",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近在试图实现 pdir2 彻底 disable color 的 feature, 让它和其他 cli 的做法一样：在 stdout 是 TTY 的时候默认开启带有颜色的输出，在 stdout 不是 TTY 的时候不输出颜色，即没有颜色相关的 escape code. 这个 pull request 在这里。 实现比较简单，在非 TTY 的情况下，新建了一个 Fake 的 Color Render，没有做任何渲染，直接输出。 但是在测试的时候遇到了难题：之前的测试都是按照默认输出颜色来写的，而 pytest 运行的时候，显然是没有 TTY 的，我的代码改变了这个行为，导致 pytest 运行测试的时候，颜色都消失了。",
+   "published": 1656143649,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

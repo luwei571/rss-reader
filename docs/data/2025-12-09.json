@@ -2,6 +2,15 @@
  "date": "2025-12-09",
  "items": [
   {
+   "title": "How Fiber Network Works",
+   "url": "http://catcoding.me/p/how-fiber-works/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "I just got back from CKCon in beautiful Chiang Mai 🌴, where I gave a talk on the Fiber Network. To help everyone wrap their heads around how Fiber (CKB’s Lightning Network) actually moves assets, I hacked a visual simulation with AI. To my surprise, people didn’t just understand it—they loved it! 🎉 Here is the “too long; didn’t read” version. But first, go ahead and play with the dots yourself, 👉 Play the Simulation: fiber-simulation We all love Layer 1 blockchains like Bitcoin or CKB for their security, but let’s be honest: they aren’t exactly built for speed. Every transaction has to be shou…",
+   "published": 1765271159,
+   "also": []
+  },
+  {
    "title": "Go 的“最小惊讶原则”破功了吗？—— 一个vet 新提案引发的思考",
    "url": "https://tonybai.com/2025/12/09/vet-add-check-for-using-verb-q/",
    "source": "tonybai",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

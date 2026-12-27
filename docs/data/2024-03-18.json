@@ -2,6 +2,15 @@
  "date": "2024-03-18",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/03/18/execution-traces-2024/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go官方博客:More powerful Go execution traces by Michael Knyszek. runtime/trace包包含了一个强大的工具,可用于理解和调试Go程序。该功能允许我们在一段时间内对每个goroutine的执行进行跟踪。使用go tool trace命令(或优秀的开源工具gotraceui),我们就可以可视化和探索这些跟踪数据。 跟踪的魔力在于,它可以轻松揭示程序中一些通过其他方式很难发现的问题。例如,大量goroutine在同一个channel上阻塞导致的并发瓶颈,在CPU分析中可能很难发现,因为没有执行(execution)需要采样。但在执行跟踪中,执行的缺失将被清晰地呈现,而阻塞goroutine的堆栈跟踪会快速指出问题所在。",
+   "published": 1710768731,
+   "also": []
+  },
+  {
    "title": "Skool",
    "url": "https://wulujia.com/posts/skool/",
    "source": "Luca's Blog",
@@ -18,7 +27,16 @@
    "summary": "Problem 当前知识星球里有很多优质内容，但因为是私域付费内容，搜索引擎被挡在外，知识星球也得不到来自搜索引擎的流量。 希望能够通过合适的方式生成公开内容，并提交给搜索引擎 提高来自搜索引擎的访问 提高来自搜索引擎的付费 希望避免的问题",
    "published": 1710730111,
    "also": []
+  },
+  {
+   "title": "从明天起，做一个 Rust 程序员 | CatCoding",
+   "url": "http://catcoding.me/p/rust-bootcamp/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2024-03-18 3 月是怀念海子的月份： 从明天起，做一个 Rust 程序员，喂马、劈柴，周游世界。",
+   "published": 1710691200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

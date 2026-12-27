@@ -2,6 +2,15 @@
  "date": "2021-01-08",
  "items": [
   {
+   "title": "Go sync.Once",
+   "url": "https://geektutu.com/post/hpg-sync-once.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。sync.Once 是 Golang package 中使方法只执行一次的对象实现，作用与 init 函数类似，但也有所不同。本文还解释了 sync.Once 源码中,done 为什么作为第一个字段。",
+   "published": 1610060400,
+   "also": []
+  },
+  {
    "title": "通过实例理解Go标准库http包是如何处理keep-alive连接的",
    "url": "https://tonybai.com/2021/01/08/understand-how-http-package-deal-with-keep-alive-connection/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

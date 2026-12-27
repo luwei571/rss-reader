@@ -1,0 +1,33 @@
+{
+ "date": "2012-06-20",
+ "items": [
+  {
+   "title": "WWDC 2012 Session笔记——200 What is new in Cocoa Touch",
+   "url": "https://onevcat.com/2012/06/what-is-new-in-cocoa-touch/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "这是博主的WWDC2012笔记系列中的一篇，完整的笔记列表可以参看这里。如果您是首次来到本站，也许您会有兴趣通过RSS，或者通过页面下方的邮件订阅的方式订阅本站。",
+   "published": 1340203028,
+   "also": []
+  },
+  {
+   "title": "bsfl 指令和 Bitmap 的一个优化 | CatCoding",
+   "url": "http://catcoding.me/p/bsfl-bitmap/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2012-06-20 对于这个问题我们可以从最原始的做法开始，如果没找到 1 返回 0，如果第一位为 1 返回 1。所以代码很简单如下： 如何能做到更好呢？这里有一个 trick 使用一条指令来完成这个工作，具体可以参考Linux Kernel 里面这个 ffs的代码。我来简化一下就是这么一个函数：",
+   "published": 1340121600,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/updating-of-static-resource",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "如同 Steve Souders 在他的著作《高性能网站建设指南》中所说的，从网站性能的角度考虑，我们应该尽可能地让页面上不常更改的资源（有时也叫静态资源）在客户端缓存起来，比如图片、js、css 等，这样用户再次访问包含相同资源的页面时，这些资源就可以从本地缓存中读取，而不用再次从服务器请求，这会让页面更快加载，从而让用户体验更好。 随之而来的一个问题就是，这些不常更改的资源有时也会被更改，比如在某个 js 里可能需要增加一个新功能或修复一个 bug。当这些已经被客户端缓存了的资源有更新时，怎么让客户端加载新的版本呢？ 大多数情况下，这个问题可以通过在资源的 src 地址后面加个版本号或时间戳来解决，比如某个 js 原来的引用为：",
+   "published": 1340121600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

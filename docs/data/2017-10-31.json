@@ -1,0 +1,15 @@
+{
+ "date": "2017-10-31",
+ "items": [
+  {
+   "title": "几个系统设计问题的解决思路",
+   "url": "https://www.raychase.net/4581",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "曾经写过一些系统设计方面的思考（比如 这个 和 这个 ），但是最近准备面试，又接触了更多系统设计方面的问题。这里我想简单记录一些典型系统设计问题的思路。通过学习常见的系统，在心中形成一些问题解决的套路，以在思考和分析新问题的时候提供一些既定思路。很抱歉时间关系写得很简略，主要是提示一些思路和方向。 设计 Tweeter 两种常见模型的 trade off： Pull on demand: merge x timelines Push on change: async, read once to get them 缓存的设计，cache through 设计 Web crawler 分布式 queue，用来存放不断更新的需要爬虫完成的任务，典型的 N 个生产者+M 个消费者的模型 key value storage，用来存储已经完成的网页，爬下来的数据放在 S3 上 Quota 的使用：用来避免对某一个网站分配过多的资源 设计 Type Ahead 核心在于避免从磁盘中实时查询，所有查询必须最快命中内存中的数据结构，并且查询的效率必须是 O(1) 的 采用 Trie 树，并且每个节点都要有指向结果集的链接 这样的数据结构的生成和更新必须在一开始就初始化完成 设计邮件系统 核心在于存储层 schema 的设计，user id 作为 range key，email id 作为 prima…",
+   "published": 1509416524,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

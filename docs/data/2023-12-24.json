@@ -9,7 +9,25 @@
    "summary": "2023 年初开始，我看到了不少 AI 项目，当时脑子里的想法是： 做大模型很难。大模型就这么几家大厂在拼大力出奇迹，最后能留下两三家就不错了。 做垂直模型很难。绝大多数自以为“垂直”的模型，都未必有足够的壁垒，基本会被大模型吃掉。 做应用",
    "published": 1703428419,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/12/24/new-math-rand-in-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.22 就要在龙年春节期间发布了。Go 1.22的新特性包括了新的 math/rand 包。这个包的目标是提供一个更好的伪随机数生成器，它的 API 也更加简单易用。本文将介绍这个新的包的特性。 Go 1.22 release notes 正在编写之中，大家可以关注这个网页以便全面了解Go 1.22的变化，前几天有Gopher制作了一个交互式运行新特性代码的网页，也非常好，在reddit上关注度很高。今天这篇文章只关注于于math/rand/v2这个新的包。 其实大家对math/rand不是那么满意。 2017年，#20661 中提到math/rand.Read和crypto/rand.Read相近，导致本来应该使用crypto/rand.Read的地方使用了math/rand.Read，导致了安全问题。 2017年，#21835 中 Rob Pike 提议在Go 2中使用PCG Source。 2018年，#26263 中 Josh Bleecher Snyder 提议对math/rand进行彻底的重构。 2023年6月， Russ Cox基于先前的对math/rand的吐槽，以及和Rob Pike的讨论，建立了一个讨论(#60751),准备新建一个包math/rand/v2,重新设计和实现一个新的伪随机数的库讨论也很热烈，最后实现了一个提案#61716，这个提案最直接的…",
+   "published": 1703407520,
+   "also": []
+  },
+  {
+   "title": "如何在Linux容器内运行Android？",
+   "url": "https://mabbs.github.io/2023/12/24/android.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "原生运行Android肯定比虚拟机好！ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1703347200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

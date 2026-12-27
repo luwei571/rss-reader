@@ -1,0 +1,24 @@
+{
+ "date": "2014-12-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/10/spark-monitoring/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "有几种监控Spark应用的手段： WEB UI, metrics和外部手段 每个SparkContext启动一个Web UI， 缺省接口为4040,用来显示应用的有用信息， 包括: 使用浏览器打开 http://:4040 访问。 如果在同一个机器上运行SparkContext， 端口号连续加一4040 (4041, 4042, 等).",
+   "published": 1418179097,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/10/spark-configuration/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Spark可以在三个地方配置系统: Spark属性控制应用的大部分设置， 可以为不同的应用分别设置. 这些属性在SparkConf对象上设置， SparkConf被传给SparkContext. SparkConf允许你配置一些通用的属性(比如master URL 和应用名), 也可以通过set() 方法设置键值对. 例如，我们可以这样初始化一个应用: 在一些情况下你可能想避免在SparkConf上硬编码. 举例来说， 如果你想在不同的master上或者不同的内存上运行同样的应用， Spark允许你简单创建一个空的conf:",
+   "published": 1418175370,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,24 @@
  "date": "2017-05-04",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/05/04/golang-runtime-scheduler/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Golang调度器源码分析, 作者: 无心之祸 Goroutine的引入是为了方便高并发程序的编写。 一个Goroutine在进行阻塞操作（比如系统调用）时，会把当前线程中的其他Goroutine移交到其他线程中继续执行， 从而避免了整个程序的阻塞。 由于Golang引入了垃圾回收（gc），在执行gc时就要求Goroutine是停止的。通过自己实现调度器，就可以方便的实现该功能。 通过多个Goroutine来实现并发程序，既有异步IO的优势，又具有多线程、多进程编写程序的便利性。",
+   "published": 1493897245,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/05/04/go-scheduler/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是另一篇关于Go调度器(scheduler)的文章。 原文: GO SCHEDULER: MS, PS & GS by Uber工程师 Povilas。 网上已经有很多关于Go调度器的文章了， 比如Golang调度器源码分析,多看一些，可以加深记忆，也可以对比查看文章中是否有不准确的地方,更全面的了解Go的调度器。 我决定深入了解Go的内部机制， 因为很长时间没人写关于Go scheduler的文章了， 我觉得这是一个很有趣的知识点，所以让我们开始吧。",
+   "published": 1493886779,
+   "also": []
+  },
+  {
    "title": "创业笔记 57：列一些安全问题",
    "url": "https://wulujia.com/startupnotes/startup-note-057/",
    "source": "Luca's Blog",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

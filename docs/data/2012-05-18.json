@@ -1,0 +1,15 @@
+{
+ "date": "2012-05-18",
+ "items": [
+  {
+   "title": "OSCache 框架源码解析",
+   "url": "https://www.raychase.net/293",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "OSCache 是一个受到争议的开源缓存框架， OpenSymphony 网站已经关闭（OpenSymphony 可是诞生过 Quartz、WebWork、SiteMesh 和 OGNL 等数个非常有名的框架的）了，它也已经不维护了。在 JavaEE 的缓存框架领域，似乎已经是 EhCache 等其它支持分布式的缓存框架的天下了，OSCache 垂垂老矣？但是 OSCache 的源代码依然值得一读，一度作为最常用的缓存框架，代码量却不大，绝大部分类一天的时间就可以详详细细地阅读完。 统观 OSCache 的代码，我最关注其中的 base、algorithm、events、persistence、clustersupport、web、filter 和 tag 几个子包，接下会对这几个主要模块作介绍。 核心类和核心概念 cache factory ：AbstractCacheAdministrator，生产 Cache，同时管理用户配置的 config，配置监听器列表和 Cache 的绑定。子类 GeneralCacheAdministrator 是通用实现，子类 ServletCacheAdministrator 关联了一个 ServletContext，以实现在 Web 容器中的存储和传值（对于 session 的 scope，持久化时，存放路径上会建立一个 sessionID 的…",
+   "published": 1337355780,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

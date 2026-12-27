@@ -18,7 +18,43 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/09/12/go-constructor-pattern-guide 大家好，我是Tony Bai。 Go 语言的设计哲学崇尚简约与直白(straightforward)。其中，结构体字面量 (Struct Literal) 的存在，让我们可以用极其简单的方式创建数据结构。然而，在构建大型、复杂的系统时，这种简单性也可能成为一把双...",
    "published": 1757606400,
    "also": []
+  },
+  {
+   "title": "Claude Code 为何如此强大？Anthropic 万字长文揭秘 AI Agent 工具开发五大“心法”",
+   "url": "https://baoyu.io/blog/claude-code-anthropic-ai-agent-development",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Anthropic 的工程团队又发表了一篇 AI Agent 相关的技术文章——**《为 AI 智能体打造高效工具》**。他们家的文章我每篇都至少看三遍，绝对是学习 AI Agent 开发的必读材料，毕竟，目前地表最强的 Coding Agent Claude Code 就出自他们之手，全是宝贵的一手实战经验。",
+   "published": 1757606400,
+   "also": []
+  },
+  {
+   "title": "在 Netflix，我们反向运用了康威定律",
+   "url": "https://baoyu.io/translations/the-inverse-conway-maneuver",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "2020 年左右，当我刚加入 Netflix 平台团队时，我们提供的“可观测性 (Observability)”工具集由一系列用途各异的工具组成。",
+   "published": 1757606400,
+   "also": []
+  },
+  {
+   "title": "异步编程的崛起",
+   "url": "https://baoyu.io/translations/the-rise-of-async-programming",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "我工作中有一项常规任务，就是审查那些不是我亲手写的代码。一个 AI 智能体 (AI agent) 会接收一份详细的问题描述，然后编写代码（主要是 Typescript、Rust 和 Python）、添加测试，最后把修改提交到一个新的代码分支上。当一切准备就绪，需要审查时，我再介入。",
+   "published": 1757606400,
+   "also": []
+  },
+  {
+   "title": "为 AI 智能体打造高效工具——让 AI 智能体来帮忙",
+   "url": "https://baoyu.io/translations/writing-tools-for-agents",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "模型上下文协议（Model Context Protocol, MCP）可以让 AI 智能体（AI Agent）拥有数百种工具，去解决真实世界里的各种任务。但问题是，我们如何让这些工具发挥出最大的效用呢？ 在这篇文章里，我们将分享一些我们总结出来的，能有效提升各种 AI 智能体系统性能的独家秘诀 1。",
+   "published": 1757606400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

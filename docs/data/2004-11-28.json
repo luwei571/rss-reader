@@ -2,6 +2,15 @@
  "date": "2004-11-28",
  "items": [
   {
+   "title": "Custom AssemblyInfo Attributes",
+   "url": "https://blog.codinghorror.com/custom-assemblyinfo-attributes/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "To complement my previous post bemoaning the lack of respect for AssemblyInfo, I wanted to illustrate just how easy it is to add a few custom attributes to our AssemblyInfo file: Imports System Imports System.Reflection <Assembly: AssemblyCompany(\"Atwood",
+   "published": 1101643200,
+   "also": []
+  },
+  {
    "title": "照片：瞌睡虫夫妇",
    "url": "https://wulujia.com/posts/blog-xfocus-588/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

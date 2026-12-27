@@ -9,7 +9,34 @@
    "summary": "无论新人还是老手，在面对新产品选择时，都会犯错误。 拿我自己来说，最近两年，我启动过几个项目，还没有做成的，失败的倒有了一些。回过头看，如果在项目启动前就更加严谨地思考，以及参考成熟的思考框架，或许更好。 对小规模的技术创业团队而言，经典的创业框架或分析方法（比如完整的 Business Model Canvas...",
    "published": 1738930834,
    "also": []
+  },
+  {
+   "title": "思维链摘要系统提示词",
+   "url": "https://baoyu.io/blog/chain-of-thought-summary-system",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "A full system prompt for the new COT summariser.",
+   "published": 1738857600,
+   "also": []
+  },
+  {
+   "title": "以 DeepSeek R1 为例学习“推理型大语言模型 [译]",
+   "url": "https://baoyu.io/translations/understanding-reasoning-llms",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "**导读：** 这是一篇相当棒的科普文章，作者以 DeepSeek R1 为核心案例，围绕“推理型大语言模型（Reasoning LLMs）”这一主题，深入探讨了其定义、应用场景、优劣势及主要实现方法。文章背景是 2024 年以来大型语言模型在专业化方向上的快速发展，尤其在解题、数学证明、代码生成等需要多步推理的复杂任务上，如何用RL（强化学习）和SFT（监督微调）等方法打造“会思考”的模型。文中还详细解读了 DeepSeek R1 模型训练流程，包括纯RL、SFT+RL、以及利用蒸馏将大模型能力迁移到小模型。作者还介绍了一些低成本项目，如 Sky-T1、TinyZero 等，为有限资源下的研究者提供了新思路。通过这一系列方法对比，读者可以全面了解构建推理模型的关键技术、挑战与未来趋势。",
+   "published": 1738857600,
+   "also": []
+  },
+  {
+   "title": "喜欢看 arxiv 上论文的朋友推荐使用 alphaxiv 这个网站看论文，官方出品，集成了 AI 功能还免费",
+   "url": "https://baoyu.io/blog/alphaxiv-arxiv-paper-reader",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "喜欢看 arxiv 上论文的朋友推荐使用 alphaxiv.org 这个网站看论文，官方 arxiv labs 出品，集成了 AI 功能，你不仅可以基于某篇论文进行问答，还可以通过 @ 引用其他论文的章节，有些类似于 AI 代码编辑器 Cursor 中 @ 引用其他代码文件或里面的方法。",
+   "published": 1738857600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

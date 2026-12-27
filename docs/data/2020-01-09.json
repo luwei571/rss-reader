@@ -1,0 +1,24 @@
+{
+ "date": "2020-01-09",
+ "items": [
+  {
+   "title": "Go语言动手写Web框架 - Gee第七天 错误恢复(Panic Recover)",
+   "url": "https://geektutu.com/post/gee-day7.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言 从零实现Web框架教程(7 days implement golang web framework from scratch tutorial)，用 Go语言/golang 动手写Web框架，从零实现一个Web框架，以 Gin 为原型从零设计一个Web框架。本文介绍了如何为Web框架增加错误处理机制。",
+   "published": 1578531600,
+   "also": []
+  },
+  {
+   "title": "为什么 UDP 头只有 8 个字节 - 面向信仰编程",
+   "url": "https://draven.co/whys-the-design-udp-minimum-header/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "为什么这么设计（Why’s THE Design）是一系列关于计算机领域中程序设计决策的文章，我们在这个系列的每一篇文章中都会提出一个具体的问题并从不同的角度讨论这种设计的优缺点、对具体实现造成的影响。如果你有想要了解的问题，可以在文章下面留言。 UDP 与 TCP 两种传输协议是 IP 协议簇的核心成员，1980 年发布的 RFC 768 定义了 UDP 协议1，我们可以通过它在多个计算机连接构成的网络中传递数据。常见的 DNS 协议就可以使用 UDP 协议获取域名解析的结果2，我们在这一系列前面的 为什么 DNS 使用 UDP 协议 中曾经讨论过 DNS 使用的传输协议。 UDP 是能够传输数据的最简单的协议，它的协议首部（也称作协议头）只有 8 个字节，很多人，尤其是应届毕业生都能通过死机硬背暂时记住 UDP 协议头包含的内容，但是知道协议头的内容不代表我们真正理解背后的原因。本文会分析为什么只有 8 个字节的 UDP 协议能够传输数据，相信这篇文章能帮助你更好地理解 UDP 协议头中字段的作用。",
+   "published": 1578499200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

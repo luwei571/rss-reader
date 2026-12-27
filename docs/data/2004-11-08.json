@@ -2,6 +2,15 @@
  "date": "2004-11-08",
  "items": [
   {
+   "title": "Captcha Control Coda",
+   "url": "https://blog.codinghorror.com/captcha-control-coda/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I finally bit the bullet and formatted my ASP.NET CAPTCHA server control as a CodeProject article. This version of the control has a few significant improvements over the last version: * Optimized with use of HttpModule and Cache objects * Removed ViewState for Captcha text (this isn’t secure, doh) * Added",
+   "published": 1099915200,
+   "also": []
+  },
+  {
    "title": "ebay数据库的紧急升级 ;)",
    "url": "https://wulujia.com/posts/blog-xfocus-558/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

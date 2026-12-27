@@ -1,0 +1,15 @@
+{
+ "date": "2012-01-10",
+ "items": [
+  {
+   "title": "青蛙跳台阶问题的三种解法",
+   "url": "https://www.raychase.net/210",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "题目：一只青蛙一次可以跳 1 级台阶，也可以跳 2 级。求该青蛙跳上一个 n 级的台阶总共有多少种跳法。 这道题还被 ITEye 放在了博文视点杯有奖答题活动里面。 我提供三种解法。 1、递归求解： 青蛙每跳一次前，有这样三种情况： （1）只剩 1 级或 0 级台阶了，只能跳一步或者无法再跳了，那么这条路也走到了终点，走法的种类数可以加 1； （2）可以走 2 级台阶； （3）可以走 1 级台阶。 于是递归方法求解： 1 2 3 4 5 6 7 8 9 10 11 12 13 14 /** * 递归方法 */ public static int calc( int n) { return recursiveCalc(n, 0 ); } private static int recursiveCalc( int n, int total) { if ( 1 == n || 0 == n) return ++total; total = recursiveCalc(n - 1 , total); return recursiveCalc(n - 2 , total); } 2、概率论思路求解： 首先把问题抽象成简单的数学模型，设 2 步台阶跳了 x 次，1 步台阶跳了 y 次，那么： 2x + y = n 于是，当 x = i ，可知 x >= 0 ，且 x < n/2（向下取整），设…",
+   "published": 1326177420,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

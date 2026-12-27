@@ -2,6 +2,15 @@
  "date": "2008-09-03",
  "items": [
   {
+   "title": "看 JDK 源码，解几个疑问",
+   "url": "https://www.raychase.net/857",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "1、Java 定时器原理是怎么样的？ 解包 jdk_sec-1_5_0-src-jrl，在/j2se/src/share/classes/java/util 中找到 Timer 类。 private TaskQueue queue = new TaskQueue(); private TimerThread thread = new TimerThread(queue); 我找到了一个 Timer 的任务队列，找到了一个实际运行的线程类。 再来看看还有什么： private void mainLoop() { while (true) { try { TimerTask task; boolean taskFired; synchronized(queue) { // Wait for queue to become non-empty while (queue.isEmpty() && newTasksMayBeScheduled) queue.wait(); if (queue.isEmpty()) break; // Queue is empty and will forever remain; die // Queue nonempty; look at first evt and do the right thing long currentTime, execution…",
+   "published": 1220449680,
+   "also": []
+  },
+  {
    "title": "管理？服务？效率？",
    "url": "https://wulujia.com/posts/blog-baiduhi-2e420708/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

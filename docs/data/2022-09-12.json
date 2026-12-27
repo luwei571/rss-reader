@@ -2,6 +2,15 @@
  "date": "2022-09-12",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/09/12/go-synchronization-is-hard/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go一向以它的简单易学而著称，我也遇到过同学说只需半天就能掌握Go语言了，两三年的Go开发经验就称专家了。 想比较Rust等编程语言，Go语言的确容易上手，查看Go语言的规范你也会看到，它的语言规范相比较其它编程语言非常的简短，的确可以一个小时就可以读完。但是如果你深入了解这门语言(其它语言也是类似情况)，就会发现很多细节的地方，需要花谢心思和时间仔细琢磨琢磨。这不，我先来几道Go并发的源代码考考你，看看你能回答上来不？ 下面这段代码，是否可能输出1, 0?",
+   "published": 1662971785,
+   "also": []
+  },
+  {
    "title": "如何像gitlab-runner那样将Go应用安装为系统服务",
    "url": "https://tonybai.com/2022/09/12/how-to-install-a-go-app-as-a-system-service-like-gitlab-runner/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

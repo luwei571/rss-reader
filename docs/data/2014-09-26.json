@@ -2,6 +2,42 @@
  "date": "2014-09-26",
  "items": [
   {
+   "title": "java问答：终极父类（六）——等待/唤醒和接口",
+   "url": "https://www.kawabangga.com/posts/833",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Q：wait()，notify() 和 notifyAll() 是用来干什么的？ A：wait()，notify() 和 notifyAll() 可以让线程协调完成一项任务。例如，一个线程生产，另一线程消费。生产线程不能在前一产品被消费之前运行，而应该等待前一个被生产出来的产品被消费之后才被唤醒，进行生产。同理，消费线程也不能在生产线程之前运行，即不能消费不存在的产品，所以应该等待生产线程执行一个之后才执行。利用这些方法，就可以实现这些线程之间的协调。从本质上说，一个线程等待某种状态（例如一个产品被生产），另一个线程正在执行，知道产生了某种状态（例如生产了一个产品）。 Q：不同的 wait() 方法之间有什么区别？",
+   "published": 1411740167,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/26/hadoop-ecosystem-at-a-glance/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Hadoop是一个大规模的分布式可扩展的批处理大数据框架(PB级别)，可以运行于千台服务器的集群。 最近几年Hadoop生态圈持续成长。 涌现了很多的关于工具和框架的术语。 也有很多的组织基于Hadoop进行研究和创新， 使Hadoop变得越来越好，越来越容易。基于作者的几周的潜心研究， 他提供了一个思维脑图， 描绘了Hadoop的生态圈， 可以帮助我们了解Hadoop生态圈的全貌。 英文原址: Hadoop Ecosystem at a glance",
+   "published": 1411722156,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/26/best-free-website-speed-testing-tools/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "网站的加载速度在一定程度上来说是决定网站能否成功的关键。如果您是网站所有者，一定知道网站速度的重要性。因为没有人愿意为了打开一个网页而等老半天，换句话说，如果你的网站打开速度很慢，将流失大量的访客，甚至出现多米诺效应的不良影响。 英文原文: 10 Free Website Speed Tests 梦想天空翻译整理: 博客园 首先介绍的这款网站速度和性能测试工具出自 Google，通过分析网页内容来为开发者提供提升网站加载速的建议。PageSpeed 的测试包含移动设备和桌面设备两方面，使您的网页在所有设备上都能快速加载。",
+   "published": 1411693780,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/26/Emberjs-tips-tricks-and-best-practices/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Ember.js是一款用来创建炫酷的Web应用程序的JavaScript MV* 框架。 正像AngularJS，Backbone.js一样正在广泛的应用于现代的Web开发中, 知名用户包括 Yahoo!, Groupon, 和 ZenDesk. 总的来说， Ember.js还在推广之中， 国内使用它做开发的还比较少， 官方的文档也不是很完备。 所以这篇文章记录了我使用Ember中收集的一些技巧，诀窍和最佳实践， 并且会不断的更新。 想了解Ember.js和其它JavaScript框架的区别， 可以看这篇文章: AngularJS vs. Backbone.js vs. Ember.js。 Template： describes the user interface of your application by Handlebars。 Router： The router translates a URL into a series of nested templates, each backed by a model. Route: A route is an object that tells the template which model it should display. Model： A model is an object that stores persisten…",
+   "published": 1411693053,
+   "also": []
+  },
+  {
    "title": "Ubuntu Server 14.04安装docker",
    "url": "https://tonybai.com/2014/09/26/install-docker-on-ubuntu-server-1404/",
    "source": "tonybai",
@@ -11,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

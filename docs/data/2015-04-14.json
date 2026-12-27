@@ -1,0 +1,24 @@
+{
+ "date": "2015-04-14",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/04/14/Java-GC-memo/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文整理了JVM GC中的一些概念。 正文并没有一个主线，只是将GC一些不清楚的，其它文章中讲解的不清楚的地方记录下来。 在JVM垃圾回收的很多文章中，都会提到垃圾回收不是通过计数器的方式找出不再使用的对象，而是通过Root找引用，那么不是Root或者不被Root直接或者间接访问的对象都会被回收掉。 那么哪些对象是GC Root呢？ 以下对象被标记成Root:",
+   "published": 1428973915,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/04/14/G1-Getting-Started/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "铁锚翻译的Oracle介绍G1垃圾回收器的文章。 concurrent: 并发, 多个线程协同做同一件事情(有状态) parallel: 并行, 多个线程各做各的事情(互相间无共享状态)",
+   "published": 1428972053,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

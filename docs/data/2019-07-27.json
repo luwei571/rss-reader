@@ -1,0 +1,24 @@
+{
+ "date": "2019-07-27",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/07/27/How-TCP-Sockets-Work/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: How TCP Sockets Work by Evan Klitzke. 本文我将从上层介绍Linux上的TCP/IP栈是如何工作的，特别是socket系统调用和内核数据结构的交互、内核和实际网络的交互。写这篇文章的部分原因是解释监听队列溢出(listen queue overflow)是如何工作的，因为它与我工作中一直在研究的一个问题相关。 先从建好的连接开始开始介绍，稍后将解释新建连接是如何工作的。",
+   "published": 1564199248,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/switchhosts-v3-4",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "2011 年那个夏末写下 SwitchHosts! 第一行代码时，我完全没想到它将是我开始编程以来维护时间最长的一个项目，截止到目前，它已有了 8 年历史，而且看起来未来一段时间依然不会被废弃。 过去一年里我在这个项目上花的时间不多，倒是陆续收到一些 PR，于是最近挤出时间，合并了 PR，处理了一些比较严重的遗留问题，同时对 UI 做了一个比较大的升级，最后，将这些修改作为 v3.4.0 进行了发布。 v3.4 是一个值得记录的版本，虽然它仍然有很多问题，但在 UI 上它焕然一新，包括 Windows 版本在内的一些显示细节都进行了打磨调整，相信这个版本在体验上会更好一些。",
+   "published": 1564156800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

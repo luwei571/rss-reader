@@ -1,0 +1,24 @@
+{
+ "date": "2013-10-18",
+ "items": [
+  {
+   "title": "Java8 集合中的 Lambda 表达式",
+   "url": "https://www.raychase.net/1629",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "本文翻译自《 Java 8 Explained: Applying Lambdas to Java Collections 》。 Lambdas 表达式是 Java 8 的主题，在 Java 平台上我们期待了很久。但是，如果如果我们不在集合中使用它的话，就损失了很大价值。把现有接口迁移成为 lambda 风格接口的问题已经通过 default methods ，也就是 defender methods 解决了。在这篇文章里面我们来看一看 Java 集合里面的 批量数据操作 （bulk operation）。 批量操作 最初的变更文档已经说了，批量操作是 “给 Java 集合框架添加的用以批量操作数据的功能，而它是基于 lambda 函数实现的”。引用的话也就是在说，lambda 移植到 Java 8 对我来说的实际目的，就是它提供了一种新的使用集合的方式，这也是最重要的特性，表达式操作符可以并行执行，并且 lambda 是一个比常规表达式操作符更好的工具。 内部和外部的迭代 历史上，Java 集合是不能够表达内部迭代的，而只提供了一种外部迭代的方式，也就是 for 或者 while 循环。要描述内部迭代，我们需要用到 LambdaJ 这样的类库： List persons = asList(new Person(\"Joe\"), new Person(\"Jim\"), new Pers…",
+   "published": 1382100736,
+   "also": []
+  },
+  {
+   "title": "You Don’t Need Millions of Dollars",
+   "url": "https://blog.codinghorror.com/you-dont-need-millions-of-dollars/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Masters of Doom is the story of John Carmack and John Romero creating the seminal games Wolfenstein 3D, Doom, and Quake. It’s an amazing work on so many levels – but primarily because of the exhaustive research the author undertook to tell this story. To re-create the story of",
+   "published": 1382057755,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

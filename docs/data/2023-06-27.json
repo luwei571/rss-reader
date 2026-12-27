@@ -1,0 +1,15 @@
+{
+ "date": "2023-06-27",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/discourse-with-django-oauth2",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近搭建了一个 Discourse 论坛，尝试使用另一个已有的 Django 系统中的账号进行登录。踩了一些小坑，下面记录一下过程。 本文内容基于以下软件以及版本： Discourse 的安装比较顺利，基本上按官方说明操作即可。最好使用一台没有 Web 服务的机器，即 80 和 443 端口没有被占用，否则会有一些麻烦。",
+   "published": 1687795200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,33 @@
+{
+ "date": "2015-09-28",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/09/28/go-cross-compiling/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.5以前，交叉编译程序还是有一点麻烦的，你需要massive scripts t来编译和宿主机器不同的程序。 正如 comes with support for all architectures built in文章中介绍的， Go 1.5可就简单的多了，你只需设置 GOOS 和 **GOARCH ** 两个环境变量就能生成所需平台的Go程序。 比如使用下面的代码测试：",
+   "published": 1443420633,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/09/28/Golang-Serializer-Benchmark-Comparison/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "序列化库在网络传输，RPC，数据库访问等环境中经常用到，它的性能的好坏直接影响着整个产品的性能。 本文列出了几种高性能的Go语言的序列化库，并通过一个简单的无循环引用的数据结构测试它们的性能。 测试代码: gosercomp at github 03/14/2016 更新。 增加Thrift/Avro/Gencode的性能比较。 以golang自带的_encoding/json_和_encoding/xml_为基准，测试以下性能比较好的几种序列化库。",
+   "published": 1443418763,
+   "also": []
+  },
+  {
+   "title": "从构建和测试的效率说起",
+   "url": "https://www.raychase.net/3246",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近的工作总是在 EMR 上跑 Spark 的 job，从代码完毕到测试完毕的过程是这样的： 1. 本地测试： 构建 -> 本地 UT -> 观察分析结果，这一阶段可以发现逻辑问题 2. EMR 上执行测试： 上传最新构建到 S3 -> 准备 EMR 资源（包括计算资源和数据）-> 在 EMR 上执行 Spark job -> 观察分析结果，这一阶段可以发现在数据量较大的情况下才出现的问题 3. Workflow 集成测试（这个 workflow 是公司内部的一个管理 job 的工作流系统）： 启动 workflow -> 观察 job 状态 -> 等待 workflow 调度和资源分配 -> 等待 workflow 执行结束 -> 观察分析结果，这一阶段可以发现在 workflow 配置、参数等环境上的问题 现在回过头来看整个过程，基本上思路还是清晰的，但是，一开始不是。开始的时候我没有做第二步，直接从 UT 跨越到 workflow 上的测试，结果就是效率低下，大量的时间都在等待 workflow 的调度和资源分配，跑一次任务得等上一个半钟头以上才能看到结果。所以，经验教训就是，测试要有层次，简单的东西写了跑很方便，但是异步 job 这样的东西，特别是数据量大的时候，根据不同的测试成本分成不同的阶段，尽可能在测试成本最小的时候把能覆盖的待测试项全部覆盖了。跳过一个大的步骤多数情…",
+   "published": 1443386231,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

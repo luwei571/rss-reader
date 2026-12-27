@@ -9,7 +9,16 @@
    "summary": "这周五午间休息时无意中看了36kr发布的一篇文章：《开电脑与外星人尬聊？搜寻地外文明项目SETI@home的极客简史》，这是一篇译文，原文发表在《大西洋月刊》，题为“A Brief History of SETI@Home”，文章科普了SETI@HOME这一项目的简史。 SETI是“**Search for Extraterrestrial Intelligence**”，字面意思就是搜寻外星的智...",
    "published": 1498320000,
    "also": []
+  },
+  {
+   "title": "谈谈 MVX 中的 Controller - 面向信仰编程",
+   "url": "https://draven.co/mvx-controller/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "{% include related/mvc.md %} 在前两篇文章中，我们已经对 iOS 中的 Model 层以及 View 层进行了分析，划分出了它们的具体职责，其中 Model 层除了负责数据的持久存储、缓存工作，还要负责所有 HTTP 请求的发出等工作；而对于 View 层的职责，我们并没有做出太多的改变，有的只是细分其内部的视图种类，以及分离 UIView 不应该具有的属性和功能。 如果想要具体了解笔者对 Model 层以及 View 层的理解和设计，这是前面两篇文章的链接：谈谈 MVX 中的 Model 层、谈谈 MVX 中的 View 层",
+   "published": 1498320000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,24 @@
+{
+ "date": "2012-02-25",
+ "items": [
+  {
+   "title": "画圆画方的故事",
+   "url": "https://www.raychase.net/253",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这个故事最初是来自和发哥的一次聊天，他说了一些面向对象设计方面挺有意思的事情，包括 Double Dispatch（下面会提到），我根据我自己的体会和思考，把这些零散的片段重新整理成一个小故事，欢迎感兴趣的同学一起讨论。 有一个苦逼的程序员，叫做小 P。 有一天，老板给他传达了这样一个需求，根据用户不同的图像绘制事件，画出一个圆或者是画出一个方块来。 老板传达的图像绘制事件是这样的： interface DrawEvent { } class RoundDrawEvent implements DrawEvent { } class RectangleDrawEvent implements DrawEvent { } 小 P 说，这个问题很简单： public class Drawer { public void draw(DrawEvent event) { if (event instanceof RoundDrawEvent) { // 画圆 } else if (event instanceof RectangleDrawEvent) { // 画方 } else { System.out.print(\"error\"); } } } 这似乎没有任何难度，一下就做出来了，不过，用户心情一好，就要提新的需求，而苦逼的程序员面对用户新的需求，是不能退缩的。用户说，现在我要求系统…",
+   "published": 1330179840,
+   "also": []
+  },
+  {
+   "title": "符合iOS系统兼容性需求的方法",
+   "url": "https://onevcat.com/2012/02/iosversion/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "转载本文请保留以下原作者信息: 原作：OneV’s Den https://onevcat.com/2012/02/iosversion/",
+   "published": 1330178082,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

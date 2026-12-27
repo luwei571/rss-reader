@@ -1,0 +1,33 @@
+{
+ "date": "2013-03-29",
+ "items": [
+  {
+   "title": "我们消费信息还是被信息消费",
+   "url": "https://macshuo.com/?p=353",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "有人撰文说现在这个时代是个大时代，我的感受恰恰相反，现在我们每个人都处在一个平庸 … Continue reading →",
+   "published": 1364571866,
+   "also": []
+  },
+  {
+   "title": "Algorithm In Interview",
+   "url": "https://www.raychase.net/1285",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "The whole team talked about algorithm recently, since we found some leaked written exam questions on Internet so that online test became meaningless soon. On one hand we're thinking about how to contribute to the question bank, on the other hand it caused debating on algorithm significance and form. Here is a real example from Amazon online test. You can find it easily on Internet: Given an array with positive integers and another integer for example {7 2 4} and 9, you are required to generate an equation, by inserting operator add (\"+\") and minus (\"-\") among the array. The left side of equati…",
+   "published": 1364487325,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/one-thing-to-notice-about-new-image",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "本文源自 http://hi.baidu.com/meizz/blog/item/a0f4fc0ae9d8be1694ca6b05.html，但是不幸的是这篇文章已经不能访问了，因此我在这儿将它的要点整理一下。 网站分析中，我们经常会用 new Image() 的方式向服务器发送一条打点消息，例如： 这种方式简单易用，因而被广泛采用。但上面这段代码的问题是这个 new Image() 是一个没有引用的临时变量，随时可能被浏览器的垃圾回收机制回收。如果这个图片的 HTTP 请求尚未建立，那么在被回收时这个请求就会被取消，导致打点并没有真正发出。如果打点所在的页面比较复杂，浏览器垃圾回收机制可能会被频繁触发，那么这种方式打点的丢失率可能会高达 10% 以上。",
+   "published": 1364486400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,42 @@
+{
+ "date": "2021-01-29",
+ "items": [
+  {
+   "title": "数据中心的容错时钟对时 · OSDI '20",
+   "url": "https://draven.co//papers-sundial",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1611878400,
+   "also": []
+  },
+  {
+   "title": "纳秒级高性能日志系统 · ATC '18",
+   "url": "https://draven.co//papers-nanolog",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1611878400,
+   "also": []
+  },
+  {
+   "title": "数据中心的容错时钟对时 · OSDI '20 - 面向信仰编程",
+   "url": "https://draven.co/papers-sundial/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2020 年 OSDI 期刊中的论文 —— Sundial: Fault-tolerant Clock Synchronization for Datacenters1，该论文实现的 Sundial 可以在数据中心提供高精度的、容错的对时机制。在数据中心发生故障时，它也能够保证不同服务器的绝对时间差小于 ~100ns，比行业内的其他的系统好一到两个数量级，这里的 ~100ns 也被称为时间不确定性上限（Time-uncertainty Bound）。 我们在这里会先介绍论文中提到的时间不确定性上限，在最后会介绍 Sundial 的系统架构，包含对时频率和错误恢复两方面的设计。",
+   "published": 1611849600,
+   "also": []
+  },
+  {
+   "title": "纳秒级高性能日志系统 · ATC '18 - 面向信仰编程",
+   "url": "https://draven.co/papers-nanolog/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2018 年 ATC 期刊中的论文 —— NanoLog: A Nanosecond Scale Logging System1，该论文实现的 NanoLog 是高性能的日志系统，与 C++ 社区中的其他日志系统，例如：spdlog、glog 和 Boost Log 相比，它的性能可以高出 1 ~ 2 个数量级，我们在这篇文章中来简要分析 NanoLog 的设计与实现原理。 日志是系统可观测性的重要一环，相信很多工程师都有线上出问题临时加日志查问题的经历，作者刚刚又重新经历了这一过程，稍有经验的开发者都会在系统中加入很多日志方便生产环境的问题排查，更有经验的开发者会谨慎地在系统中（尤其是低延迟的实时系统）添加日志，因为打印日志这件看起来简单的事情实际上会带来很大的额外开销。",
+   "published": 1611849600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

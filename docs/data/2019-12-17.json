@@ -1,0 +1,24 @@
+{
+ "date": "2019-12-17",
+ "items": [
+  {
+   "title": "New Game!",
+   "url": "https://mabbs.github.io/2019/12/17/game.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "New Game?New 鸽子! Mayx's Home Page View My GitHub Profile About me",
+   "published": 1576512000,
+   "also": []
+  },
+  {
+   "title": "为什么 Redis 快照使用子进程 - 面向信仰编程",
+   "url": "https://draven.co/whys-the-design-redis-bgsave-fork/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "为什么这么设计（Why’s THE Design）是一系列关于计算机领域中程序设计决策的文章，我们在这个系列的每一篇文章中都会提出一个具体的问题并从不同的角度讨论这种设计的优缺点、对具体实现造成的影响。如果你有想要了解的问题，可以在文章下面留言。 虽然我们经常将 Redis 看做一个纯内存的键值存储系统，但是我们也会用到它的持久化功能，RDB 和 AOF 就是 Redis 为我们提供的两种持久化工具，其中 RDB 就是 Redis 的数据快照，我们在这篇文章想要分析 Redis 为什么在对数据进行快照持久化时会需要使用子进程，而不是将内存中的数据结构直接导出到磁盘上进行存储。 在具体分析今天的问题之前，我们首先需要了解 Redis 的持久化存储机制 RDB 究竟是什么，RDB 会每隔一段时间中对 Redis 服务中当下的数据集进行快照，除了 Redis 的配置文件可以对快照的间隔进行设置之外，Redis 客户端还同时提供两个命令来生成 RDB 存储文件，也就是 SAVE 和 BGSAVE，通过命令的名字我们就能猜出这两个命令的区别。",
+   "published": 1576512000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

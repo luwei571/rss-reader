@@ -18,7 +18,25 @@
    "summary": "如果\"共享 → 远程登录\"里选择了\"只允许这些用户…\"，系统会用 com.apple.access_ssh 做白名单。不在组里就会被 PAM 拒绝。 # 查看是否在白名单组 dseditgroup -o checkmember -m \"$USER\" com.apple.access_ssh # 不在的话加入（需要...",
    "published": 1742296500,
    "also": []
+  },
+  {
+   "title": "纽约时报揭秘揭秘AI时代背后的“超级工厂”，一座耗电超 60 万户家庭用电！",
+   "url": "https://baoyu.io/blog/ai-data-centers.html",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "当今推动人工智能（A.I.）发展的“发动机”，是一种叫做 GPU 的小型硅芯片（图形处理器）。它最初是为了视频游戏而设计的。",
+   "published": 1742227200,
+   "also": []
+  },
+  {
+   "title": "如果你感觉 2025 年职场不好混了，并不是错觉",
+   "url": "https://baoyu.io/translations/career-advice-2025",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "通过这篇文章，读者可以从一位资深技术领导者的视角，深入理解当前科技行业的变化趋势，并获得应对职业挑战的实用建议。",
+   "published": 1742227200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

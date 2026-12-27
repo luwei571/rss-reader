@@ -1,0 +1,15 @@
+{
+ "date": "2011-11-28",
+ "items": [
+  {
+   "title": "贫血模型和充血模型",
+   "url": "https://www.raychase.net/238",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这两个概念是早些时候 Martin Fowler 总结出来的两种常见模型设计类型，没有说谁好谁不好，为不同的模型类别选择合适的场景是设计者的工作。没有工具本身的问题，只有工具使用者的问题。 贫血模型 是指领域对象里只有 get 和 set 方法（POJO），所有的业务逻辑都不包含在内而是放在 Business Logic 层。 优点是系统的层次结构清楚，各层之间单向依赖，Client->（Business Facade）->Business Logic->Data Access Object。可见，领域对象几乎只作传输介质之用，不会影响到层次的划分。 该模型的缺点是不够面向对象，领域对象只是作为保存状态或者传递状态使用，它是没有生命的，只有数据没有行为的对象不是真正的对象，在 Business Logic 里面处理所有的业务逻辑，对于细粒度的逻辑处理，通过增加一层 Facade 达到门面包装的效果。 在使用 Spring 的时候，通常暗示着你使用了贫血模型，我们把 Domain 类用来单纯地存储数据，Spring 管不着这些类的注入和管理，Spring 关心的逻辑层（比如单例的被池化了的 Business Logic 层）可以被设计成 singleton 的 bean。 假使我们这里逆天而行，硬要在 Domain 类中提供业务逻辑方法，那么我们在使用 Spring 构造这样的数据…",
+   "published": 1322467500,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

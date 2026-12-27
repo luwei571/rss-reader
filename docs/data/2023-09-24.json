@@ -1,0 +1,33 @@
+{
+ "date": "2023-09-24",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/09/24/reread-the-io-Reader/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前几天，我们百度的同学分享了Go标准库中一段好玩的好玩的代码， net/http/response.go中一段检查HTTP的headser中Content-Length未设置的情况下，对http.Body的有趣的处理。 我们知道io.Reader提供了Read方法，并没有将读取的数据再塞回去的方法，而且对于流式的Reader,也绝无可能将数据塞回去。就像覆水难收一样，泼出去的水，没办法收回来了。 如果我们想从Reader读取一部分字节，做一些处理(一般是做一些检查)，然后想再让调用者从头开始读取咋办？",
+   "published": 1695565058,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/09/24/precise-rtt-for-ping/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在我上一篇文章mping: 使用新的icmp库实现探测和压测工具文章中，介绍了使用新的第三方库icmpx使用ping的功能,实现了mping这样一个高性能的探测和压测工具，并且还计算了往返时延指标(RTT, Round Trip Time)。 有时候，我们在做应用开发的时候，比如微服务调用的时候，也常常会计算程序的延时(latency)。 一般情况下，我们通过在应用层读取时间戳，计算两个时间戳的延时($t1 - t0$)，就可以得到时延，就足够了。通过观察这个数据，我们可以看到网络的时延情况(latency)和抖动(jitter)。但是有时候,我们想知道物理网络传输网络的时延是多少，比如北京A机房到B机房的时延，如果通过应用层的时间戳来计算，误差就太大了。为什么呢？",
+   "published": 1695539141,
+   "also": []
+  },
+  {
+   "title": "在树莓派4B上安装Ubuntu以及各种操作",
+   "url": "https://mabbs.github.io/2023/09/24/rpi-ubuntu.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "明明在普通的电脑上也能完成这些操作……😥 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1695484800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

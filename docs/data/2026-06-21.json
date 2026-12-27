@@ -2,6 +2,42 @@
  "date": "2026-06-21",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/21/karpathy-half-year-no-code-prologue/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "\"I don't think I've typed like a line of code probably since December, basically, which is an extremely large change.\" 从去年十二月起，我基本上一行代码都没写过，这是一个巨大的变化。 ——Andrej Karpathy，No Priors 播客，2026 年 3 月 2026 年春天的一个午后，Andrej Karpathy 坐在播客录制间里，用他标志性的、几乎不带任何修辞起伏的语调，说出了一句让整个软件行业安静下来的话。",
+   "published": 1782048027,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/21/how-llm-actually-works/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Machine Learning Transformers LLM Neural Networks AI 本文带你走一遍 LLM 的工作原理。现代 LLM 大多是由 transformer 块反复堆叠而成的，因此理解了 transformer 机制，你就掌握了大部分。 我将覆盖现代基于 transformer 的 LLM 内部的核心机制，避开那些复杂的数学。别误会，你应该学数学，但本文可以作为一个入门。",
+   "published": 1782011384,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/21/go-experimental-features-explained/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 在发布新版本时经常会附带实验性特性（experimental features）。 这些实验性特性有不同的形式：有时是标准库中全新的包，有时是编译器或运行时的改动，偶尔也可能是对 Go 行为的破坏性变更。 大多数情况下，实验性特性的目的是在某个功能正式进入 通用可用（general availability） 阶段、成为 Go 的永久组成部分之前，从用户那里获取真实世界的反馈。如果该特性导致性能退化，或收到社区的负面反馈，它可以在最终定稿前被修改——甚至被完全放弃。",
+   "published": 1782007527,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/21/amd64-microarchitecture-level-go-performance/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在 Go 1.17 之前，Go 编译器总是生成可由任何 64 位 x86 处理器执行的 x86 二进制文件。 Go 1.18 为 AMD64 引入了 4 个架构级别 。每个级别在编译器可以包含在生成的二进制文件中的 x86 指令集上有所不同： 例如，设置 GOAMD64=v3 将允许 Go 编译器在生成的二进制文件中使用 AVX2 指令（这在某些情况下可能会提高性能）；但是这些二进制文件将无法在不支持 AVX2 的旧 x86 处理器上运行。 Go 工具链也可能生成更新的指令，但会通过动态检查来确保它们只在支持的处理器上执行。例如，如果设置了 GOAMD64=v1，并且 CPUID 报告 POPCNT 指令可用，那么 math/bits.OnesCount 仍然会使用该指令。否则，它会回退到通用实现。 Go 工具链目前不生成任何 AVX512 指令。 不支持 SSE3 的平台不支持种族检测器。 64 位 Intel 和 AMD 处理器已经演进了几十年。当你为 64 位 Intel 或 AMD 处理器编译 Go 程序时，编译器默认面向的是一个将近 20 年前的指令集。生成的二进制文件几乎能在任何 x64 芯片上运行，但同时也放弃了自 2003 年以来添加的所有指令。",
+   "published": 1782005929,
+   "also": []
+  },
+  {
    "title": "上千程序员自爆 AI 的“卧槽时刻”：是推开神界大门，还是跌入黑盒地狱？",
    "url": "https://tonybai.com/2026/06/21/what-was-your-oh-shit-moment-with-genai/",
    "source": "tonybai",
@@ -11,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

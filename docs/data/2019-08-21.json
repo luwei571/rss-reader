@@ -2,6 +2,15 @@
  "date": "2019-08-21",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/08/21/decorator-pattern-pipeline-pattern-and-go-web-middlewares/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这篇文章想谈谈Go的装饰器模式、pipeline(filter)模式以及常见web框架中的中间件的实现方式。 修饰模式是常见的一种设计模式，是面向对象编程领域中，一种动态地往一个类中添加新的行为的设计模式。就功能而言，修饰模式相比生成子类更为灵活，这样可以给某个对象而不是整个类添加一些功能。 有时候我把它叫做洋葱模式,洋葱内部最嫩最核心的时原始对象，然后外面包了一层业务逻辑，然后还可以继续在外面包一层业务逻辑。",
+   "published": 1566401501,
+   "also": []
+  },
+  {
    "title": "增值类业务短信收发协议介绍",
    "url": "https://tonybai.com/2019/08/21/introduction-on-tech-protocol-of-transfering-value-added-sms/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

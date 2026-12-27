@@ -1,0 +1,15 @@
+{
+ "date": "2013-08-02",
+ "items": [
+  {
+   "title": "Memcached 调优",
+   "url": "https://www.raychase.net/1532",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "项目中有一个对实时响应性比较高的服务，引入了 Memcached 以减少延迟和减少数据库压力。但是期间遇到了一些问题，这里记录一些调优细节。 客户端选择 最开始我使用的是 Memcached Java Client ，但是最后放弃了，放弃原因包括： 有时会出现的 “No Thread For Socket” 异常，我记录在 这里 ； 它不支持 NOREPLY 模式（在这种模式下，更新缓存的 set 操作可以不需要 Memcached 服务端响应，这使得 set 操作非常非常快）。 现在我使用的是 XMemcached 。 统计信息 可以通过 nc 命令向 Memcached 服务端发送消息来获取统计信息，例如： echo \"stats settings\" | nc localhost 20200 | sort 但是，我更需要客户端的统计信息，尤其是缓存命中率，set 操作成功率等等。所以在客户端添加了一个简单的统计模块。每次处理用户请求的过程中，通常有两次向 Cache 服务端的提交 get 请求，很多情况下还有两次 set 请求，合计消耗 17ms，在把 set 请求改成 NOREPLY 模式以后，这个数减少到 10ms 以内。因此，对于实时性要求比较高的情形，请打开这个模式，或者干脆使用异步的 set。 服务端参数 可以使用-U 来使用 UDP 传输，但是收效不大。 -k 参数…",
+   "published": 1375444492,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

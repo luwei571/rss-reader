@@ -1,0 +1,24 @@
+{
+ "date": "2016-04-28",
+ "items": [
+  {
+   "title": "一种工作流心跳机制的设计",
+   "url": "https://www.raychase.net/3758",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近工作中一直和 SWF（Amazon 的 Simple Work Flow）打交道，在一个基于 SWF 的工作流框架上面开发和修 bug。SWF 的 activity 超时时间是 5 分钟，在 activity task 开始执行以后，activity worker 需要 主动发送心跳请求 告知 service 端：“我还活着，我还在干活”，如果出现超过 5 分钟（可以 配置 ）没有心跳，SWF 的 service 端就认为，你已经挂了，我需要把这个 activity 安排到别的 activity worker 上来执行了。借用 AWS 官网 的一张图： 每台机器上有若干个 activity task 在被执行。可以看到，在 activity 任务启动起来以后，需要用不断的心跳来告知 service 端任务还在进行，activity worker 还活着。这个 “汇报” 需要 activity worker 所在的 host 主动进行，这也是 SWF 的 service 端无状态（几年前 写过一点东西 介绍它）的基本要求之一。任务都是由 worker 端去 pull 的，这些行为也都是 worker 端主动触发的。 这个机制描述起来很简单，但是实际在相关设计实现的时候，有许多有趣和值得琢磨的地方。 在我手头的这个 workflow 里面，心跳机制是这样实现的： 有两个 queue…",
+   "published": 1461821901,
+   "also": []
+  },
+  {
+   "title": "你真的了解 load 方法么？ - 面向信仰编程",
+   "url": "https://draven.co/load/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze 因为 ObjC 的 runtime 只能在 Mac OS 下才能编译，所以文章中的代码都是在 Mac OS，也就是 x86_64 架构下运行的，对于在 arm64 中运行的代码会特别说明。 文章的标题与其说是问各位读者，不如说是问笔者自己：我真的了解 + load 方法么？",
+   "published": 1461772800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

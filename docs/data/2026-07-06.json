@@ -2,12 +2,30 @@
  "date": "2026-07-06",
  "items": [
   {
+   "title": "当编程变得不再有趣",
+   "url": "https://onevcat.com/2026/07/coding-not-funny-anymore/",
+   "source": "onevcat",
+   "category": "经典博客",
+   "summary": "我刚才用 dyld 的 __DATA，靠 __interpose 机制拦截了 malloc/calloc/realloc 及 malloc_zone_* 全家，现场编了一个动态库挂到你的 app 上。一旦进程内出现 FAIL_NOW 环境变量，所有 ≥100MB 的分配请求直接返回错误，配合一个 mock server 完整重现了你收到的崩溃栈。我现在有 100% 信心确认这个问题并给出修复 ── Fable 5 (xHigh effort) 面对一个我觉得如此棘手的问题时，Fable 5 在五分钟内轻而易举地使出一招偷天换日，留我独自在黑夜中瑟瑟发抖。这一刻，我仿佛看到了传说中的“神之一手”。 我从小是听着很多有关编程的故事长大的：比尔盖茨如何把 QDOS 改造成 MS-DOS，求伯君如何一个人用汇编写出 WPS，Linus Torvalds 又如何把一个“只是爱好”的内核丢到新闻组里，最后让它长成了支撑半个现代互联网的 Linux。这些故事都充满了魔力。 这种魔力一直陪伴着我，让我认为编程是一件非常“具有魔法”的事情：从 ASCII 字符组成的咒文开始，经过...",
+   "published": 1783336680,
+   "also": []
+  },
+  {
    "title": "自古不变的五大赚钱赛道",
    "url": "https://www.renhuali.cn/journals/31",
    "source": "华立博客",
    "category": "资讯",
    "summary": "本文由对古今志向落差的感慨切入，深入剖析了自古至今始终不变的五大核心赚钱赛道。内容从垄断全民刚需、金融与放贷、拿捏人性需求、利用信息与认知差、掌控规则制定权五个维度展开，通过对比古代与现代的具体商业形态，揭示了底层商业逻辑的跨时代共性。文章为读者提供了穿越周期的创富视角，具备较强的现实参考与启发价值。",
    "published": 1783306830,
+   "also": []
+  },
+  {
+   "title": "从零开始玩转循环 (Getting started with loops)",
+   "url": "https://baoyu.io/blog/2026-07-06/claudedevs-2074208949205881033",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "最近大家都在热议“设计循环 (designing loops)”，而不是简单地给你的写代码的 AI 智能体 (AI Agent) 下提示词。如果你在 X（原 Twitter）上逛一逛，想搞清楚“循环”到底是个啥，你会看到五花八门的答案。",
+   "published": 1783296000,
    "also": []
   },
   {
@@ -29,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

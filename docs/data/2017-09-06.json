@@ -1,0 +1,24 @@
+{
+ "date": "2017-09-06",
+ "items": [
+  {
+   "title": "认识Python的MetaClass",
+   "url": "https://www.kawabangga.com/posts/2311",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "本文主要介绍Python的MetaClass的用法。 MetaClass也是一个class，这个class继承自type，它用于生产新的class对象。定义class的时候，就会执行到MetaClass的__new__()代码。 从这里出发，我们需要一个新的class的时候，就可以使用MetaClass定义它的行为。本文介绍MetaClass的三种用法：",
+   "published": 1504687429,
+   "also": []
+  },
+  {
+   "title": "『浅入浅出』MongoDB 和 WiredTiger - 面向信仰编程",
+   "url": "https://draven.co/mongodb-wiredtiger/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "MongoDB 是目前主流的 NoSQL 数据库之一，与关系型数据库和其它的 NoSQL 不同，MongoDB 使用了面向文档的数据存储方式，将数据以类似 JSON 的方式存储在磁盘上，因为项目上的一些历史遗留问题，作者在最近的工作中也不得不经常与 MongoDB 打交道，这也是这篇文章出现的原因。 虽然在之前也对 MongoDB 有所了解，但是真正在项目中大规模使用还是第一次，使用过程中也暴露了大量的问题，不过在这里，我们主要对 MongoDB 中的一些重要概念的原理进行介绍，也会与 MySQL 这种传统的关系型数据库做一个对比，让读者自行判断它们之间的优势和劣势。 MongoDB 虽然也是数据库，但是它与传统的 RDBMS 相比有着巨大的不同，很多开发者都认为或者被灌输了一种思想，MongoDB 这种无 Scheme 的数据库相比 RDBMS 有着巨大的性能提升，这个判断其实是一种误解；因为数据库的性能不止与数据库本身的设计有关系，还与开发者对表结构和索引的设计、存储引擎的选择和业务有着巨大的关系，如果认为仅进行了数据库的替换就能得到数量级的性能提升，那还是太年轻了。",
+   "published": 1504627200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2013-12-28",
+ "items": [
+  {
+   "title": "从 DCL 的对象安全发布谈起",
+   "url": "https://www.raychase.net/1887",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "对于 DCL（Double Check Lock）情况下的对象安全发布，一直理解得不足够清楚；在通过和同事，以及和互联网上一些朋友的讨论之后，我觉得已经把问题搞清楚了。我把我对这个问题的理解简要记录在这里。 现在有代码 A： class T { private static volatile T instance; public M m; // 这里没有 final 修饰 public static T getInstance() { if (null == instance) { synchronized (T.class) { if (null == instance) { instance = new T(); instance.m = new M(); } } } return instance; } } 以及代码 B： class T { private static volatile T instance; public M m; // 这里没有 final 修饰 public static T getInstance() { if (null == instance) { synchronized (T.class) { if (null == instance) { T temp = new T(); temp.m = new M(); instance = tem…",
+   "published": 1388239537,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2017-10-13",
+ "items": [
+  {
+   "title": "理解Python的import",
+   "url": "https://www.kawabangga.com/posts/2340",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Python的import是一个使用非常频繁的操作，这是在一个模块中使用另一个模块的代码的操作（几乎所有的语言都有类似的语句）。import语句是最常用的方法，但不是唯一的方法，还有importlib.import_module() 和 __import__() 等。本文解释import语句。 import做了两件事情： 意味着，这两句是等价的：import package as pk 和 pg = __import__('package')",
+   "published": 1507867222,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

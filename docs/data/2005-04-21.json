@@ -2,6 +2,15 @@
  "date": "2005-04-21",
  "items": [
   {
+   "title": "The bloated world of Managed Code",
+   "url": "https://blog.codinghorror.com/the-bloated-world-of-managed-code/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Mark Russinovich recently posted a blog entry bemoaning the bloated footprint of managed .NET apps compared to their unmanaged equivalents. He starts by comparing a trivial managed implementation of Notepad to the one that ships with Windows: First notice the total CPU time consumed by each process. Remember, all I’",
+   "published": 1114084800,
+   "also": []
+  },
+  {
    "title": "TK，过来！",
    "url": "https://wulujia.com/posts/blog-xfocus-847/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

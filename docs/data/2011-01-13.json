@@ -1,0 +1,24 @@
+{
+ "date": "2011-01-13",
+ "items": [
+  {
+   "title": "JSConf 2010",
+   "url": "https://www.raychase.net/111",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "一年一度的 JSConf 大会又召开，这是 2010 的官网： http://2010.jsconf.us/ 其中的 Sliders 请看这里： http://devthought.com/2010/05/03/jsconf-2010-slides Chris Williams 和 Iterative Designs 创立了 JSConf ，这是 JavaScript 开发者的第一个专业会议。09 年其实还有 Mix09、Velocity09、YUIConf2009 等会议引人耳目。 来看看 JConf2010 都提到了哪些东西？ Google Chrome Frame 是一个 Google 浏览器的内嵌框架，大致是一个运行在客户端浏览器上面的插件，允许使用一些基于开放技术的新功能。 http://www.google.com/chromeframe 不过目前好像也就支持 IE6 以上的版本而已。 使用此插件，用户可以通过 Internet Explorer 的用户界面，以 Chrome 内核的渲染方式浏览网页。Chrome Frame 会把最新版的 Chrome Webkit 内核和 JavaScript 引擎注入到 IE 中。它将使用 Chrome 的 WebKit 引擎处理网页，另外也支持 IE 所没有的 HTML5 等其他 open web 技术。 当你要使用 Chrome…",
+   "published": 1294925820,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/lights-out-puzzle",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "熄灯游戏（Lights Out）是一个规则很简单的游戏，在一个 n * n 个格子的面板上，每个格子中有一个灯，灯有亮着和熄灭两种状态，初始状态下，所有的灯都是亮着的，点击某一个格子，会影响到那个格子以及它上、下、左、右四个相邻格子中的灯的状态，影响的规则为如果灯原来亮着则将其熄灭，如果原来熄灭则将其打开。游戏的目标是要将面板上所有的灯全部熄灭。如下图所示。 你也可以尝试一下我写的网页版熄灯游戏。 这个游戏的规则很简单，但如果不思考一下可能也不容易很快找到解，尤其当 n 比较大时。",
+   "published": 1294848000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

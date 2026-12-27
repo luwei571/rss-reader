@@ -1,0 +1,15 @@
+{
+ "date": "2018-07-25",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/07/25/exposing-go-on-the-internet/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这是 Cloudflare 的 Filippo Valsorda 2016年发表在Gopher Academy的一篇文章， 虽然过去两年了，但是依然很有意义。 先前 crypto/tls 太慢而net/http也很年轻， 所以对于Go web server来说， 通常我们明智的做法把它放在反向代理的后面， 如nginx等，现在不需要了。 在Cloudflare我们最近试验了直接暴漏纯Go的服务作为主机。 Go 1.8的net/http 和 crypto/tls 提供了稳定的、高性能并且灵活的功能。",
+   "published": 1532516955,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

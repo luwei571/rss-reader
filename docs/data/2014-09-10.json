@@ -1,0 +1,24 @@
+{
+ "date": "2014-09-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/10/ember-naming-conventions/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Ember.js定义了命名的规则， 相应的MVC javascript的名字应当遵循此规则， 并且依照此规则， 有些文件就可以省略。这篇文章整理了Ember的命名的约定规则， 有些官方文档给出了说明， 有些散落在其它文档以上网上的问答中。 有些甚至没有文档记录，Ember.js的文档还是很匮乏的。这篇文章很好的对命名约定(规则)做了一个总结。 Ember应用启动时， 它会寻找一下三个对象。 application将作为应用的主模版。 你可以在此模版设计你网站的整体布局。 比如顶部菜单栏， 底部版权声明等。 App.ApplicationController作为此模版的controller。 渲染application 模版前会首先调用App.ApplicationRoute的hook方法，如model,renderTemplate, setupController等。",
+   "published": 1410332794,
+   "also": []
+  },
+  {
+   "title": "关于 if (someobject != null) 的问题",
+   "url": "https://www.raychase.net/2560",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "以下内容来自于在 StackOverflow 上的 有一个有趣的讨论 ，说的话题很小，就是对于这样的对象为空的检查： if (someobject != null) { someobject.doCalc(); } 为了避免空指针异常，看起来也没什么不妥。不过代码里面一片一片的对象是否为空的判断，实在难看。 对象是否为空的契约 通常我们在定义 API 的时候，是遵循一些规矩的，这些规矩可以叫做规约，比如这样的接口： public Set<String> getCollections(); 通常情况下，或者说没有特殊说明的情况下，返回的 set 是不能为 null 的，如果没有元素，应当是一个 EmptySet 才对。接口上下游都遵守这样的规约了，那么一些防御性代码就可以省掉。所以严格来说，返回是否为空，应当加入到 API 的文档中去，在返回为空时，需要声明其特殊意义。对象为空，经常能够表达特殊含义： public void updateUser(User user); 比如这样的方法，要更新 user 的信息，user 有一个属性 age，类型 Integer，当它为空的时候，表示忽略该属性，不更新。如果使用原语类型 int 就需要使用某种特殊值了，没有 Integer 来得自然。 其他语言的改进 在 Groovy 中，使用问号这样一个语法糖，使得代码判空的逻辑得到最简化： def…",
+   "published": 1410291251,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

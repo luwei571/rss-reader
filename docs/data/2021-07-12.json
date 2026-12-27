@@ -1,0 +1,24 @@
+{
+ "date": "2021-07-12",
+ "items": [
+  {
+   "title": "如何提高缓存系统的内存利用率和可扩展性 · NSDI '21",
+   "url": "https://draven.co//papers-segcache",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "",
+   "published": 1626048000,
+   "also": []
+  },
+  {
+   "title": "如何提高缓存系统的内存利用率和可扩展性 · NSDI '21 - 面向信仰编程",
+   "url": "https://draven.co/papers-segcache/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2021 年 NSDI 期刊中的论文 —— Segcache: a memory-efficient and scalable in-memory key-value cache for small objects1，该论文实现的 Segcache 使用基于数据段的设计存储和管理缓存数据。Segcache 使用数据段（Segment）组织缓存中的数据，它会在固定大小的数据段中存储数据并提供以下三个特性： Segcache 在架构设计上主要遵循如下所示的三大设计原则：",
+   "published": 1626019200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

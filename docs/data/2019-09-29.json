@@ -1,0 +1,15 @@
+{
+ "date": "2019-09-29",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/09/29/rust-lib-per-week-structopt/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "标准库提供了std::env::args()用来获取命令行的参数，第一个值是程序的名称，这和其它语言中的获取参数的方式类似: 但是在产品开发的过程中，我们需要比较多的程序参数，并且需要一定的规则和校验，这个时候我们就需要使用其它的一些库对这些参数进行解析，比如structopt库。 structopt可以方便的将命令行参数解析为一个struct。",
+   "published": 1569727911,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

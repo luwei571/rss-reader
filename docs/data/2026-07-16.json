@@ -27,7 +27,25 @@
    "summary": "本文基于 Go 官方编译器与运行时团队的内部会议纪要（Issue #43930），深度前瞻了 Go 1.28 版本的技术路线图。文章梳理了三大核心演进方向：首先是语言人体工程学的持续改进，包括类型推断复合字面量的扩展与结构化 Struct Tag 的提案；其次是面向未来计算平台的强力布局，涵盖 SIMD 指令集的架构解耦与跨平台推进、Wasm 栈切换以及免 C 工具链的 Cgo 探索；最后是深入运行时的极限压榨，包括分片计数器的原生支持、泛型导出数据重构、Green Tea GC 落地后的可扩展性突破，以及利用 runtime.free 配合编译器主动释放内存以减轻 GC 压力。透过这份尚在讨论中的草案，我们得以一窥 Go 语言在追求极致性能与开发体验双赢道路上的坚实步伐。",
    "published": 1784149200,
    "also": []
+  },
+  {
+   "title": "四个流行的需求规划 Skill 的功能对比",
+   "url": "https://colobu.com/2026/07/16/four-requirement-planning-skills-comparison/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "有人问我 superpowers 和 Matt 的 skills 哪个更好？这问题不好答。在我看来两者没有谁明显压过谁，就像你争论少林、峨眉、青城、武当哪家功夫最强，各人有各人的判断。 但也不能光和稀泥。下面我挑了四个生成 SPEC/PRD 的技能，把它们的功能摆到一起比一比——不为分个高下，只想看清各自的脾气。 其中 prd 是我参考 ralph loop skill 改造的一个需求文档生成技能。 Skill 来源 brainstorming obra/superpowers grill-with-docs mattpocock/skills wayfinder mattpocock/skills prd smallnest/goal-workflow",
+   "published": 1784145654,
+   "also": []
+  },
+  {
+   "title": "Matt Pocock 的工作流：从一个模糊想法到可交付代码",
+   "url": "https://colobu.com/2026/07/16/matt-pocock-workflow-vague-idea-to-code/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "TypeScript 名师 Matt Pocock 开源了一套 Claude Code Skills（ https://github.com/mattpocock/skills）。据他在 X（Twitter）上的说明，这套 skills 的核心是 5 个命令串起来的一条主线： /grill-with-docs → /to-spec → /to-tickets → /implement → /code-review 即：先把想法拷问清楚 → 写成规范 → 拆成卡片 → 动手实现 → 双轴评审。 这套 skills 的问题在于文档跟不上功能，很多人拿到手不知道怎么用。我此前也搭过一套类似流程，并用这套 skills 开发了一个 Go 版本的 pi agent（ https://github.com/smallnest/pigo ，仓库里的 issues 都是这套 skill 生成的），因此对它的运作有一定了解。本文介绍这套流程。 安装命令： 1 npx skills add mattpocock/skills",
+   "published": 1784145654,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

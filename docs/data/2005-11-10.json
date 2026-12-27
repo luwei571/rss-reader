@@ -1,0 +1,15 @@
+{
+ "date": "2005-11-10",
+ "items": [
+  {
+   "title": "Please use .ToString() responsibly",
+   "url": "https://blog.codinghorror.com/please-use-tostring-responsibly/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I’ve seen this kind of code a lot recently: try { int i = 0; int x = 0; Console.WriteLine(i / x); } catch (Exception ex) { Console.WriteLine(ex.Message); } This results in the following output: Attempted to divide by zero. Unless there’s some compelling reason you need an ultra-terse",
+   "published": 1131624000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

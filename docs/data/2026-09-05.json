@@ -2,12 +2,30 @@
  "date": "2026-09-05",
  "items": [
   {
+   "title": "MySQL 和 PostgreSQL 中的时间戳：Go 和 Java 访问时的坑",
+   "url": "https://colobu.com/2026/09/05/mysql-postgresql-timestamp-go-java-pitfalls/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "同样叫 timestamp，MySQL 和 PostgreSQL 的含义完全不同：一个是绝对时刻，一个是墙钟时间，正好相反。踩坑重灾区，也是面试高频题。这篇文章把两者放在一起对齐比较，并且提供了 Go 语言和 Java 语言应用访问数据库时间类型字段的坑。 前四节讲数据库侧（类型语义与对照），后四节讲应用侧（时间从应用流到列的链路、Go 与 Java 驱动的行为、可直接抄的配置清单）。 一、先分清两种语义 一切混乱的根源是\"时间\"这个词同时指两样东西： 绝对时刻（instant） ：世界上唯一的一个瞬间，比如 2026-09-05 00:00:00 UTC 。下单、日志、消息发送用它。任何时区看到的都是同一个点，只是显示不同。 墙钟时间（wall time） ：挂钟上的读数，比如\"早上 9 点开会\"。不带时区就没有唯一时刻，但业务要的就是这个字面值：每天 9:00 的闹钟、营业时间、生日、定时任务。 四种数据库类型各占一边： 绝对时刻 墙钟时间 MySQL TIMESTAMP DATETIME PostgreSQL timestamptz timestamp 名字陷阱就在这张表里：MySQL 的 TIMESTAMP 对应 PG 的 timestamptz ，不是 PG 的 timestamp 。跨库迁移或写 ORM 时极易搞反。后面所有内容都是这张表的展开。",
+   "published": 1788609903,
+   "also": []
+  },
+  {
    "title": "从 Omarchy 截图，贴进远程 Mac 上的 herdr",
    "url": "https://wulujia.com/posts/omarchy-screenshot-remote-herdr/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "问题 我的日常是：坐在 Linux（Omarchy）前面，ssh 到 Mac，在 Mac 上跑 herdr，里面开 Claude Code / Codex。 在 Linux 上截图，想贴给 agent 看，贴不过去。没有报错，没有 [Image #1]，什么都没发生。 原因 SSH 只传文字。截图在 Linux ...",
    "published": 1788607525,
+   "also": []
+  },
+  {
+   "title": "如果你不能外包你的理解，你咋掌控AI写的那一大坨代码",
+   "url": "https://colobu.com/2026/09/05/control-ai-code-without-outsourcing-understanding/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "上一篇文章的结尾，我留了一个话题。 我引用了那句话： \"你可以外包你的思考，但是你不能外包你的理解。\" 有读者在后台问我：道理都懂，可 AI 一天给我生成的代码，比我自己一年写的都多。思考我可以外包给 AI，理解我肯定要自己消化——但是消化也得有时间和精力啊。生成是光速，理解是步行，AI拉的是一大坨，理解缺是要细嚼慢咽，这道题怎么解？",
+   "published": 1788604971,
    "also": []
   },
   {
@@ -65,5 +83,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

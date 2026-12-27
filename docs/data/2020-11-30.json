@@ -1,0 +1,15 @@
+{
+ "date": "2020-11-30",
+ "items": [
+  {
+   "title": "切片(slice)性能及陷阱",
+   "url": "https://geektutu.com/post/hpg-slice.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "Go 语言/golang 高性能编程，Go 语言进阶教程，Go 语言高性能编程(high performance go)。详细介绍了切片(slice) 常用的几种操作 append、copy 等的性能及原理。并且介绍了切片的陷阱，即什么情况下会产生大量内存被占用，而没法释放的情况。",
+   "published": 1606698000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

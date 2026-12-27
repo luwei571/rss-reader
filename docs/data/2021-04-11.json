@@ -1,0 +1,15 @@
+{
+ "date": "2021-04-11",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/04/11/support-websocket-in-rpcx/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "当前， rpcx支持tcp、kcp、quic、unix domain、http、jsonrpc 2.0等传输协议，并没有考虑websocket的支持，原因在于考虑到微服务更多的是企业内部服务之间的通讯，不太可能暴露给浏览器，企业内部大多采用tcp的方式传输，或者udp族(kcp、quic)方式的传输，但是还是有用户提出希望能支持websocket。 我想websocket可能还是会有一些场景下使用，比如游戏开发，移动端核服务端的通讯等等，所以经过慎重考虑，我决定在 rpcx 1.6.2版本中增加对websocket的支持。 基于rpcx良好的架构设计，实现对websocket的支持并不难。",
+   "published": 1618136361,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

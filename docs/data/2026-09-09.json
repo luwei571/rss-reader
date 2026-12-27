@@ -29,12 +29,30 @@
    "also": []
   },
   {
+   "title": "BPG 连接建立失败问题的答案和解析",
+   "url": "https://www.kawabangga.com/posts/7413",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "本文是 BPG 连接建立失败问题 一文的答案和解析。 抓包文件中有两处可疑的地方。 第一处是 BGP OPEN […] Continue reading... 相关文章: 重新认识 TCP 的握手和挥手：答案和解析 BGP 连接建立失败问题 Tcpdump 从 TCP_option_address 中根据真实 IP 过滤 四层负载均衡分析：GitHub GLB 一次内存引起的网络丢包问题排查",
+   "published": 1788943175,
+   "also": []
+  },
+  {
    "title": "VPS 从 NixOS 迁出后，我会选 Debian",
    "url": "https://wulujia.com/posts/20260909-nixos-server-debian/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "我有一些服务放在虚拟主机上，以前一直跑 NixOS。最近我把 NixOS desktop 都删掉了，服务器上的 NixOS 还在，但我已经不再每天碰它。 NixOS 的配置能进 Git，换机器能重建，升级和回滚也有边界。服务多、机器多、配置经常改时，这一套很有用。 我现在的 VPS 规模不大，服务也相对稳定。上服...",
    "published": 1788920832,
+   "also": []
+  },
+  {
+   "title": "PostgreSQL与MySQL的JSON类型及Go语言处理",
+   "url": "https://colobu.com/2026/09/09/postgresql-mysql-json-types-go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "关系型数据库存 JSON 早就不稀奇了，但把它用对没那么简单。你得先分清 PostgreSQL 里 json 和 jsonb 到底差在哪、什么时候该建什么索引，再决定 Go 代码里怎么读写才不别扭。这篇就把这几件事讲清楚，代码都能直接抄进项目。 一、三种类型的本质区别 维度 PostgreSQL json PostgreSQL jsonb MySQL json 存储形式 原始文本（逐字节保存） 分解后的二进制 分解后的二进制 保留空格/键序 保留 不保留 不保留 保留重复键 保留 只留最后一个 只留最后一个 写入速度 快（不解析） 稍慢（要解析） 稍慢（要解析） 查询速度 慢（每次重解析） 快 快 支持索引 否（需表达式索引） GIN 索引 函数索引 / 多值索引 去重/规范化 否 是 是 一句话选型： PostgreSQL 绝大多数场景直接用 jsonb 。只有当你需要\"原样存回、包括空格和键顺序\"这种审计类需求时才用 json 。 MySQL 只有 json 一种 （内部实现类似 jsonb，二进制存储、支持部分更新）。",
+   "published": 1788910969,
    "also": []
   },
   {
@@ -56,5 +74,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,42 @@
+{
+ "date": "2019-08-06",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/08/06/lifetimes-in-rust/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Understanding Lifetimes in Rust by Daniel P. Clark. 高级语言很方便地处理我们代码中的每个对象的存活的范围(scope), 我们不需要理解这些对象的生命周期。Rust同样为我们管理着生命周期，我们可以通过所有权(ownership)和借用(borrowing)对简单情况进行更多的控制,但是对于复杂的情况，我们需要在代码中给出识别标识，以便编译器能够理解更大的生命周期的范围。 简单的说，一切的一切归根结底都是为了在对象使用完之后就释放它。高级语言如Go、Ruby、Python等等，使用垃圾回收器在整个代码中扫描和标记对象，以查看它们是否准备好从内存中释放掉，并将对所有已标记可释放的对象执行释放操作。当你不再使用对象时，低级语言如C、汇编要求你手工释放它们。",
+   "published": 1565074603,
+   "also": []
+  },
+  {
+   "title": "机器学习笔试面试题 11-20",
+   "url": "https://geektutu.com/post/qa-ml-2.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "机器学习(machine learning)/深度学习(deep learning)/面试笔试题(interview questions)，吴恩达(Andrew Ng)机器学习课程(machine learning course)课后习题，CMU 考试题和答案。",
+   "published": 1565050210,
+   "also": []
+  },
+  {
+   "title": "Go 语言简明教程",
+   "url": "https://geektutu.com/post/quick-golang.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "一篇文章入门Go语言，Go语言(Golang)简明教程，Go语言入门教程，Go语言中文教程(golang tutorial)。Go 是一种静态强类型、编译型、并发型，并具有垃圾回收功能的编程语言。本文介绍了 Go 语言的安装、基本类型(字符串str，整型，数组，切片slice，字典 map 等)、控制流(if, for range, for循环, switch 等)、复杂类型(结构体 struct, 接口 interface，方法 method 等)，并发编程(sync, chan)，错误处理(panic, error)，Go Modules 引入第三方依赖，以及如何写测试代码(Unit Test)等。",
+   "published": 1565024400,
+   "also": []
+  },
+  {
+   "title": "C 语言的 typecheck | CatCoding",
+   "url": "http://catcoding.me/p/type_check_in_c/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2019-08-06 强类型的编程语言通常编译器自带一些类型检查，保证代码编译后不会出现类型方面的错误，比如 Rust 之类的甚至做了变量的生命周期检查，以防止内存出错或者未定义行为。常见的变成语言类型如下： 但是 C 为弱类型语言，弱类型语言，类型检查更不严格，如偏向于容忍隐式类型转换。譬如说 C 语言的 int 可以变成 double。这样的结果是：容易产生 forbidden behaviours。为了解决类似问题，Linux 内核中的这个宏比较有技巧。",
+   "published": 1565020800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

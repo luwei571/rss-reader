@@ -9,7 +9,16 @@
    "summary": "买了个红米K50，经过一番折腾，成功刷到欧版系统。记录一下步骤，主要是网络上的方案都不OK，这个方案是实操的，但老规矩，懒得上图，适合有点折腾经验的。 首先是解锁，分三步 打开开发者模式，方法网上找吧。 在http://www.miui.com/unlock/index.html下载解锁工具，在Bootloader模式(按住 声音down + 开机按扭)下，连接到解锁工具。 点解锁会提示等待168小时(7天)，7天后再点击解锁就可以了。 找到K50的欧版系统 1、既不需要Miflash，也不需要TWRP，前者是刷国内版本，后者是刷旧版手机。 2、确保要刷入的手机没有登陆小米账户，没有开启「找回手机」功能，然后拔下手机卡。 3、在https://sourceforge.net/projects/xiaomi-eu-multilang-miui-roms/files/xiaomi.eu/MIUI-STABLE-RELEASES/MIUIv13/，搜索「rub」，找到对应的版本下载。 4、解压缩之后，在Bootloader模式下，点击压缩包里的windows_fastboot_first_install_with_data_format.bat\\n既可，我特别使用Windows系统来执行，但貌似Mac和Linux也可以，但我没试过就不知道了。 激活手机需要连接能翻墙的Wifi。",
    "published": 1671636523,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/12/21/use-the-builtin-map-hasher/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前一段时间我尝试为orcaman/concurrent-map实现泛型的支持时，遭遇到为任意类型计算哈希值的问题，现在这个库也自己实现了泛型支持，你也可以看到它的哈希也没有好的办法，只能提供出一个函数对象让用户自己实现。当然你也可以参考[cornelk/hashmap/blob/36b3b9c2b7ec993f1ef12a6957d45826aca726e6/util_hash.go#L49)中的实现，但是它的实现既不全面也不高效？ 我们经常会在一些场景，比如特定的数据结构、cache等场景中使用这样一个哈希函数，那么如何为任务类型实现一个优雅高效的hash函数呢？其实Go运行时中map中就实现了。回想一下内建的map是不是支持泛型的？它的key可以是comparable类型(包括接口类型),内部实现中会把此类型的key计算一个哈希值，能不能吧它的hash函数拿出来使用？很遗憾，Go官方并没有想暴露出来这样的hasher的想法，它的代码也是不容易抽取整理成一个hasher函数。 今天看到一篇文章Hacking Go's Runtime with Generics,提供了一种方法，脑洞大开。没看之前确实没想到，看到之后才发觉这么简单有效，接下来我翻译了这么文章，赶快学习吧。",
+   "published": 1671614263,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

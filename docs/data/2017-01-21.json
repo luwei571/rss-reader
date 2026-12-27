@@ -1,0 +1,33 @@
+{
+ "date": "2017-01-21",
+ "items": [
+  {
+   "title": "配置lisp开发环境",
+   "url": "https://www.kawabangga.com/posts/1852",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "对lisp的支持，Emacs的是比较好，有Slime。后来，Vim也相应的出了Slimv，可能毕竟没有Emacs流行吧。一开始我的选择是Slimv，毕竟比较习惯vim了。但是安装这个插件遇到了很多问题。 官方教程是直接下载插件放到vim目录下安装，我偷懒直接用Vundle从github安装的，结果运行出错。去google一下，发现这个项目下面有一个和我一模一样的错误：SlimvInitBuffer not defined。这是由于Vim对函数前缀b：的错误，之前的版本是直接忽略掉的，但是从vim7.4之后，就有问题了。参考这个issue，删掉所有的:b前缀就可以解决，因为其实:b什么都没有做。删掉是没有错误了，大还是我的REPL还是没有出现。 只好回到官方toturials上面了。发现上面说vim是需要pyhton-enable的，我去vim查看了一下版本，发现我的vim没有支持python，支持的是python3，只好重新编译安装。编译安装的过程可以参考这里。其实也可以不必重新安装，使用update-alternatives，可以直接将vim指定到python2.",
+   "published": 1485010852,
+   "also": []
+  },
+  {
+   "title": "VimScript学习笔记(2)：自动命令",
+   "url": "https://www.kawabangga.com/posts/1859",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Vim的设置和mapping都是可以针对窗口单独设置的，区别与全局设置。 创建两个文件，依次输入下命令： 测试一下，发现<leader>d和<leader>x都能删除一行，映射成功。切换到另一个文件，就只有<leader>d能删除了，因为<leader>x映射前面有一个<buffer>，是“仅在当前Buffer里面生效的意思。",
+   "published": 1485010549,
+   "also": []
+  },
+  {
+   "title": "搬砖感悟",
+   "url": "https://www.kawabangga.com/posts/1820",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近年底了，职场上又有很多事情闹得沸沸扬扬。比如腾讯某部门年会出现的低俗活动，锤子某离职员工的吐槽等等，微信上也见有人说他们公司年会活动低俗之类的。 出现这种事情，挺让我震惊的，毕竟大公司，价值观应该是比较正的，竟然搞出这种事情来。其实，年会上这些“疯狂”的事情，归根结底是空虚的内心和工作得不到认同吧，要是一年都很忙，年底开个会，肯定正事都说不完。 虽然博主还没毕业，但是做到过的工作有七八份，兼职加全职。关于工作这件事，还是有点自己的想法的。",
+   "published": 1485007726,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

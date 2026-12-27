@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "使用 GitHub Action 自动更新 SSL 证书",
+   "url": "https://oldj.net/posts/update-ssl-with-github-actions",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "之前写过一篇 使用 acme.sh 申请 SSL 证书 的帖子，最近把这个流程放到了 GitHub Action 上自动化完成，在这儿记录一下要点。 GitHub Action 是托管在 GitHub 上的自动化服务，免费账户的私有仓库每月有 2000 分钟的运行额度，可以用来做很多运维、CI 相关的工作。 要使用 GitHub Action，只需在项目的根目录下的 .github/workflows 中创建一个 .yml 文件即可，比如新建一个 .github/workflows/renew-ssl.yml 。 基本设置 这个 action 的基本结构类似下面这样： name: Renew SSL Certificate on: schedule: - cron: '0 20 * * 0' # 每周一 UTC 20:00（北京时间 04:00） workflow_dispatch: # 支持手动触发 permissions: contents: read jobs: renew-cert: runs-on: ubuntu-latest steps: - name: Task name run: | YOUR SCRIPT 代码很直白，这儿就不多解释了，下面继续看最主要的任务步骤（steps）。 第一步：安装 acme.sh 我们要使用 acme.sh 来申请 SSL 证书，因此第…",
+   "published": 1775795681,
+   "also": []
+  },
+  {
    "title": "Ruby on Rails 之父最新访谈：AI 正在推高顶尖程序员的身价",
    "url": "https://tonybai.com/2026/04/10/rails-father-dhh-on-ai-and-programmer-value/",
    "source": "tonybai",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

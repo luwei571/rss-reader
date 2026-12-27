@@ -1,0 +1,15 @@
+{
+ "date": "2016-10-28",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/10/28/When-are-function-parameters-passed-by-value/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "依照Go的FQA, 函数的参数传递总是传值的(pass-by-value)： As in all languages in the C family, everything in Go is passed by value. That is, a function always gets a copy of the thing being passed, as if there were an assignment statement assigning the value to the parameter. For instance, passing an int value to a function makes a copy of the int, and passing a pointer value makes a copy of the pointer, but not the data it points to. (See a later section for a discussion of how this affects method receivers.) Map and slice values behave like pointers: they are descriptors that contain pointers to the underlying…",
+   "published": 1477632621,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

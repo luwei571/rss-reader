@@ -1,0 +1,15 @@
+{
+ "date": "2012-05-09",
+ "items": [
+  {
+   "title": "Backbone.js",
+   "url": "https://www.raychase.net/134",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "注：教程请参见 这里 （本文有很多内容都是从这里翻译的），官方网站在 这里 ；综合例子参见 这里 。 Backbone.js 是一个前端 MVC 框架，model 能够绑定键值对和自定义事件，集合具备可枚举方法的富 API，视图具备事件处理能力，并且可以通过 RESTful 的 JSON 接口和你已有的 API 通信。 View Backbone 里的视图就是用来反映数据模型的，可以监听事件并响应，通过利用 Underscore.js （这个真是一个牛逼哄哄的东西，自己看），还支持了 JavaScript 模板技术，把数据和模板分离开。 “el” 属性就是浏览器创建的一个 DOM 对象的引用，是供 backbone 渲染的画布，每一个 view 都会有这样一个属性，如果不存在，backbone 就会自己定义一个空的 div 来作为 el，现在把”el” 属性定义到 div#search_container，看： <div id=\"search_container\"></div> <script type=\"text/javascript\"> SearchView = Backbone.View.extend({ initialize: function(){ this.render(); }, render: function(){ //Pass variables in usin…",
+   "published": 1336543320,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

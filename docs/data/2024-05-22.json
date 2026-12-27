@@ -2,6 +2,15 @@
  "date": "2024-05-22",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/05/22/parse-tcp-timestamp-in-Rust/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前两篇文章介绍了C++和Go中利用TCP Option中的时间戳实现计算网络时延。基于“用Rust重写一切”的哲学，今天我们来看看Rust中如何做这个事情。夜深人静，再肝一篇关于网络编程的文章。 Rust中还没有和 gopacket一样功能强大的包，它的pcap用来捕获网络包没有问题，但是缺乏解析的能力，所以我们使用另外一个包pdu来实现网络包的解析。 当然rust生态圈中还有其他的包捕获库如pnet、包解析库如etherparse等，但是我选择了pcap和pdu，因为针对这篇文章的场景，它们用起来很顺手。",
+   "published": 1716387270,
+   "also": []
+  },
+  {
    "title": "拼多多 24Q1 财报不预估",
    "url": "https://zyzhang.com/%E6%8B%BC%E5%A4%9A%E5%A4%9A-24q1-%E8%B4%A2%E6%8A%A5%E4%B8%8D%E9%A2%84%E4%BC%B0/",
    "source": "张智勇",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

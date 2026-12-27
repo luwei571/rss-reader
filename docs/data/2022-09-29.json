@@ -1,0 +1,24 @@
+{
+ "date": "2022-09-29",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/09/29/Inside-the-Go-CPU-profiler/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Inside the Go CPU profiler,作者 Sümer Cip。我猜测 Felix Geisendörfer 肯定会进行评论，果不其然。 Go 是那种自带 profiler (分析器)的语言之一。它的运行时包含强大的自成一派的各种 profiler。其它语言，比如 Ruby、Python 和 Node.js, 它们也包含 profiler或者一些用来编写profiler的API，但是与Go的开箱即用的 profiler相比，它们提供的profiler功能有限。如果你想多了解Go提供的这些可观察工具的情况，我强烈推荐你阅读 Felix Geisendörfer的 The Busy Developer’s Guide to Go Profiling, Tracing and Observability。 作为一个好奇的工程师，我喜欢挖掘事物在底层上的工作方式，我一直想去学习Go CPU profiler底层·是怎么工作的。这篇文章就是此次探索的结果。每当我阅读Go运行时代码时，我总是学到到一些新东西，这次也不例外。",
+   "published": 1664453201,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/memories-of-an-elder",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "小学三四年级时，老爸带我去一位远亲家吃席，大概是嫁女之类的喜事。和我们关系最近的是这位远亲家中的长辈，当时他已经退休，正在老家颐养天年。 我们到得比较早，宴席还没开始，大人们三三两两地聚在一起聊天，我一个人也不认识，便在院中呆坐着等待开席。 过了一会儿，突然来了一个活，似乎是要锯一些木料，院子里的大人们就开始忙活了起来。我在一旁百无聊赖地看了一会儿，明白了诀窍，正好旁边还有一把空闲的锯子，便拿起，再拾来木料，也学着锯了起来。",
+   "published": 1664380800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

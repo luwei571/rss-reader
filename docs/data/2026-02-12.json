@@ -2,6 +2,15 @@
  "date": "2026-02-12",
  "items": [
   {
+   "title": "macOS 奇怪的安全扫码机制",
+   "url": "http://catcoding.me/p/apple-gatekeeper-scan/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "今天跑 Rust 编译器测试的时候又发现非常地慢，CPU 资源根本无法利用起来，我记得几年前碰到过这个问题，当时我写了篇 文章 分享出来，并发现很多人都有同样的困扰。 而我今天碰到的这个问题虽然现象一样，但解决方法又不同了。我不确定是 macOS 系统更新，亦或是我更新了 VS Code 造成的。 问题 复现脚本很简单，循环创建随机命名的 shell 脚本，然后对比首次和再次执行的耗时： # !/bin/bash rm - rf /tmp/speed_test mkdir - p /tmp/speed_test for i in { 1..10 } ; do FILENAME = $ ( openssl rand - hex 10 ) echo $' #!/bin/sh \\n echo Hello ' > \" /tmp/speed_test/ $ FILENAME .sh \" chmod a+x \" /tmp/speed_test/ $ FILENAME .sh \" FILE = \" /tmp/speed_test/ $ FILENAME .sh \" first = $ ( TIMEFORMAT = \" %R \" ; ( time $ FILE > /dev/null ) 2 >& 1 ) second = $ ( TIMEFORMAT = \" %R \" ; ( time $ FI…",
+   "published": 1770886552,
+   "also": []
+  },
+  {
    "title": "AI 垃圾代码泛滥？HashiCorp 创始人开源 Vouch：重构开源信任机制",
    "url": "https://tonybai.com/2026/02/12/ai-garbage-code-hashicorp-founder-vouch-rebuilding-open-source-trust/",
    "source": "tonybai",
@@ -18,7 +27,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2026/02/12/p2h-to-p2a2h-software-architecture-inversion-designing-for-agents 大家好，我是Tony Bai。 回顾过去 50 年的软件工程史，无论技术栈如何更迭——从汇编到 C，从 Web 到 Mobile，从单体到微服务——其核心的生产关系从未改变。 这种关系被称...",
    "published": 1770825600,
    "also": []
+  },
+  {
+   "title": "我们真的变成巫师了：OpenAI API 负责人谈 AI 如何重塑软件工程",
+   "url": "https://baoyu.io/blog/2026-02-12/sherwin-wu-ai-software-engineering",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "OpenAI API 负责人 Sherwin Wu 在 Lenny's Podcast 上的深度对话整理。从 95% 工程师用 Codex 写代码、100% Codex 代码库实验、巫师与魔法师学徒的比喻，到一人十亿美元公司的连锁效应、AI 部署为什么亏钱，以及未来 12-18 个月的方向预测。",
+   "published": 1770825600,
+   "also": []
+  },
+  {
+   "title": "OpenAI 智能体工程指南：10 条实战技巧和 3 种构建模式",
+   "url": "https://baoyu.io/blog/2026-02-12/skills-shell-tips",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "OpenAI 发布智能体工程实战手册，围绕技能（Skills）、Shell 工具和上下文压缩三个核心能力，总结 10 条生产级技巧和 3 种构建模式。来自 Glean 的案例数据显示，技能路由可将准确率提升 12 个百分点。",
+   "published": 1770825600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

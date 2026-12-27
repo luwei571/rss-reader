@@ -2,6 +2,24 @@
  "date": "2017-01-17",
  "items": [
   {
+   "title": "An Inferno on the Head of a Pin",
+   "url": "https://blog.codinghorror.com/an-inferno-on-the-head-of-a-pin/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Today’s processors contain billions of heat-generating transistors in an ever shrinking space. The power budget might go from: * 1000 watts on a specialized server * 100 watts on desktops * 30 watts on laptops * 5 watts on tablets * 1 or 2 watts on a phone * 100 milliwatts on an embedded",
+   "published": 1484653038,
+   "also": []
+  },
+  {
+   "title": "维护博客：手动升级wordpress，全站HTTPS",
+   "url": "https://www.kawabangga.com/posts/1834",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "最近wordpress升级到4.7了，我有点强迫症，一直都跟着最新的版本。以前很好，只要点击立即升级，马上就升级好了，现在不知道为什么，两个周之内我试过很多次，都是失败的。今天实在是受不了了，就手动更新了一下，记录一下更新的步骤。 期间我还遇到一个问题：admin首页的仪表盘都不见了！变成了四个空的框，也没有上面的“显示选项”按钮可以让我调出来内容。后来发现是wp-cache搞得，直接删除缓存，搞定。以后遇到问题都可以先删除缓存试一下。 升级好了之后，我打算部署全站https。这是2017年的计划之一。",
+   "published": 1484646823,
+   "also": []
+  },
+  {
    "title": "理解Kubernetes网络之Flannel网络",
    "url": "https://tonybai.com/2017/01/17/understanding-flannel-network-for-kubernetes/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

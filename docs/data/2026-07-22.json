@@ -27,7 +27,16 @@
    "summary": "Passkey（无密码登录）是应对网络钓鱼的终极方案，但其服务端实现一直因数据结构复杂、各家存储方案互不兼容而令开发者头疼。近日，Go 官方密码学库维护者 Filippo Valsorda 抛出了一项重磅提案：借鉴密码哈希（如 bcrypt）的成熟经验，将繁杂的 WebAuthn 凭证抽象并压缩为一行标准化的不透明字符串（passkey record），实现数据库无缝迁移与互操作。基于此格式，他还起草了一份有望并入 Go 1.28 标准库的 crypto/passkey 无状态 API，极大地简化了开发者的接入成本。此外，他还提出了一个反直觉的安全洞见：只要不将 Credential ID 作为数据库主键建索引，就能从根本上免疫 ID 碰撞攻击。该提案为大厂与个人开发者提供了一条兼顾极简与安全的 Passkey 落地新路径。",
    "published": 1784667600,
    "also": []
+  },
+  {
+   "title": "Graph Engineering：从Loop到Graph，以及 graph skill 的一次真实实践",
+   "url": "https://colobu.com/2026/07/22/graph-engineering-from-loop-to-graph/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "继 prompt engineering、context engineering、harness engineering、loop engineering 之后，2026 年 7 月又冒出来一个新词： graph engineering（图工程） 。 X 上照例吵成一团：有人说这是又一次新瓶装旧酒的炒作，\"图\"根本不是什么新东西；有人说循环（loop）已经过时，图才是 Agent 编排的终极形态。towards_AI 那篇《这该死的图工程到底是什么》给了一个很克制的判断： There is no new product called Graph. And loops are not going anywhere. loops versus graphs is the wrong argument. Graphs have loops. 这篇文章分三部分：先讲清楚图工程到底是什么（历史、概念、理论），再介绍一个把图工程做成可用工具的 skill —— goal-workflow 里的 /graph ，最后拿我自己正在跑的一个真实项目 pigo，看看 /graph 跑起来到底长什么样、产出什么东西。",
+   "published": 1784664051,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

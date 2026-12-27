@@ -1,0 +1,24 @@
+{
+ "date": "2020-10-17",
+ "items": [
+  {
+   "title": "Python 简明教程",
+   "url": "https://geektutu.com/post/quick-python.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "一篇文章入门 Python/Python3，Python简明教程，Python入门教程，Python中文教程(Python 3 tutorial)。Python 是一个易于学习、功能强大的编程语言，它拥有高效高级的数据结构和一种简单有效的面向对象编程的编程方法。本文介绍了 Python 的安装、基本类型/内置类型(字符串str，整型，数组，字典 dict 等)、控制流(if, for循环, while 等)、复杂类型(类 class, 方法 method 等)，函数式编程，面向对象编程，错误处理(try except finally)，pip 引入第三方依赖，以及如何写单元测试(unit test)等。",
+   "published": 1602936000,
+   "also": []
+  },
+  {
+   "title": "NVMe 固态硬盘与键值存储 KVell · SOSP '19 - 面向信仰编程",
+   "url": "https://draven.co/papers-kvell/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2019 年 SOSP 期刊中的论文 —— KVell: the Design and Implementation of a Fast Persistent Key-Value Store1，该论文实现的 KVell 是为现代 SSD 开发的键值存储系统，与使用 LSM 树（Log-structured merge-tree）或者 B 树的主流键值存储不同，KVell 为了充分利用新设备的性能并降低 CPU 的开销使用了完全不同的设计。 作为软件工程师，我们直接与硬件打交道的概率其实很少，大多数时间都会通过操作系统以和 POSIX 间接操作不同的硬件。虽然看起来过去 10 年磁盘等存储硬件的演变与更新非常缓慢，但是实际上：",
+   "published": 1602864000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

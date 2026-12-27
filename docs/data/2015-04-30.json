@@ -2,6 +2,24 @@
  "date": "2015-04-30",
  "items": [
   {
+   "title": "What is Trolling?",
+   "url": "https://blog.codinghorror.com/what-is-trolling/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "If you engage in discussion on the Internet long enough, you’re bound to encounter it: someone calling someone else a troll. The common interpretation of Troll is the Grimms’ Fairy Tales, Lord of the Rings, “hangs out under a bridge” type of troll. Thus, a troll is someone who",
+   "published": 1430381475,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/04/30/performance-data-collection/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "根据网上一些公开的资料和演讲，我收集了一些知名网站在大促的活动中的数据。 对于公司来讲，原则上这些数据应该都是保密的，所以以下数据不一定准确，仅供参考。 2012年11月11日，淘宝网和京东网为首的电商赚足了眼球，但是在疯狂的流量下，很多网站也都出现了问题，淘宝网络瘫痪，支付宝被\"抢瘫\"。而京东当天流量暴涨，服务器被大流量冲垮。 2012年 在2012年11月11日双11大促当天，天猫和淘宝迎接了1.47亿的用户访问，3000万人的购买，产生了近1亿笔支付订单。在零点的一瞬间，并发在线的用户数超过了1000万。除了满足双11的各种功能需求之外，如何在前期准备过程中对系统有一个完整准确的评估，如何有效推进各种优化和容灾预案，如何在活动当天各种紧急情况下正确决策，以及如何保证在顶级流量的冲击下整个网站的稳定、性能和用户体验，这是对技术团队的极大考验。 双11当天，天猫交易系统的峰值发生在第1个小时，当时系统每秒成功处理了1.3万的下单请求。系统峰值QPS（每秒查询数）为4万/秒，系统的平均响应时间在200毫秒。天猫的商品详情页面当天的系统访问数高达16亿次，峰值吞吐率达到了6.9万次访问/秒，并且在峰值时还保持了12毫秒的高响应能力。天猫搜索双11当天PV高达5.9亿，峰值吞吐率达到了1.4万次访问/秒。",
+   "published": 1430367888,
+   "also": []
+  },
+  {
    "title": "Go和HTTPS",
    "url": "https://tonybai.com/2015/04/30/go-and-https/",
    "source": "tonybai",
@@ -9,7 +27,16 @@
    "summary": "近期在构思一个产品，考虑到安全性的原因，可能需要使用到HTTPS协议以及双向数字证书校验。之前只是粗浅接触过HTTP（使用Golang开 发微信系列）。对HTTPS的了解则始于那次自行搭建ngrok服务，在那个过程中照猫画虎地为服务端生成了一些私钥和证书，虽然结果是好 的：ngrok服务成功搭建起来了，但对HTTPS、数字证书等的基本原理并未求甚解。于是想趁这次的机会，对HTTPS做一些深度挖掘。...",
    "published": 1430323200,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/code-heroes",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "曾经在网上看到过一个都市武侠的故事，篇幅不长，但很有趣，讲述了一群身怀绝技的普通人在现代都市中的生活。之后我就把这个故事忘了，直到很久以后突然想起，我问自己：如果我们生活在一个武侠世界，我们的生活可能会是什么样的？于是便有了《代码英雄传》这个故事。 故事不长，两万字左右，一般阅读速度约一小时能读完。内容纯属虚构，不过也有一些现实中的影子，比如故事中的三大诸侯分别以现实中的 BAT 三巨头为原型（当然，仅仅是原型，没有黑哪家的企图 ^_^）。 这是一个普通的武侠故事，当然，如果你了解一些编程，同时还对目前国内主要互联网公司有一定了解，或许会从中发现更多的笑（槽）点。",
+   "published": 1430323200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

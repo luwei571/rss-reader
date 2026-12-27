@@ -1,0 +1,15 @@
+{
+ "date": "2023-05-29",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/05/29/extends-sync-Once/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在Go 1.21中， 增加了和sync.Once有关的三个函数。sync.Once本身实现就非常简单了，新增加的这三个函数到底是干啥的？让我们一起来看看。 我们常常使用sync.Once实现单例模式，它也非常的高效。 下面的代码是官方的一个例子，运行它可以看到onceBody函数只会被执行一次:",
+   "published": 1685369207,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

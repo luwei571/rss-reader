@@ -2,12 +2,57 @@
  "date": "2026-05-12",
  "items": [
   {
+   "title": "开源本站博客系统 - Publa",
+   "url": "https://oldj.net/posts/hello-publa",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "自从 2010 年注册了域名 oldj.net 并架设了这个博客，一转眼已经 16 年了，这么长的时间足够发生很多事，比如杨过和小龙女都已经再次重逢了，本站也经历过了 N 次重构甚至推倒重来。最近，在 AI 的帮助之下，我重写了站点的后台，并决定将这个博客系统开源。 历程 这个博客最早的版本是使用 Django 写的，后台使用了 Django 自带的 admin，前台则使用 Django 的模板输出 HTML。 一段时间之后，我有点懒得继续改进，便迁移到了 WordPress。不得不说，WordPress 的功能非常完善，插件也很多，使用起来非常方便。 再后来，我担心自己维护的 WordPress 有安全问题，便一度将站点迁移到了 WordPress.com 官方服务。 不过，又一段时间后，我发现官方服务有不少限制，比如想在文章中插入数学公式需要升级高级会员，成本实在有点高，加上官方服务位于海外，访问总是有一点慢，于是又迁回了自已部署的 WordPress。 但很快，我发现使用 WordPress 时，如果启用了某些功能或者某些插件，站点仍然需要从海外下载文件，整个博客的访问速度也因此被拖慢，于是又起了自建的心思，花了一些时间，用 egg.js 重写了博客系统。 不过 egg.js 本质上来说仍是上一代框架，或者说是基于后端视角开发的框架，它很适合写后台服务或者传统网站，但对 Re…",
+   "published": 1778556299,
+   "also": []
+  },
+  {
    "title": "eink 手机重装后的工具清单",
    "url": "https://wulujia.com/posts/eink-phone-essential-apps/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "昨天重装了 eink 手机。安装后希望装少而精的几个工具即可： Telegram、Pocket Casts、Claude、Google Tasks、Brave、YouTube、微信读书、微信输入法、Slax Reader、Slax Note、Dropbox、Gemini、Spotify。",
    "published": 1778555449,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/12/karpathy-software-3-crossroads/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "旧程序员的消亡和新程序员的诞生 旧金山——2017年，一位名叫安德烈·卡帕西（Andrej Karpathy）的年轻人工智能研究员坐在特斯拉的办公室里，观察着一件奇怪的事情：他身边越来越多的代码不是人类写的，而是神经网络从数据中\"学\"出来的。他把这个发现写成了一篇文章，标题只有两个词——\"Software 2.0\"。 那篇文章后来成了硅谷被引用最多的技术论文之一。八年之后，卡帕西又来了。这一次，他在Y Combinator的AI创业学校登台，宣布了一个新的时代：Software 3.0。",
+   "published": 1778547927,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/05/12/karpathy-wiki-kills-rag/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "2026年4月4日，Andrej Karpathy 在 GitHub 上发布了一段不到3000字的文字。没有代码，没有论文，没有基准测试——只有一个想法。 五周之后，这段文字收获了超过5000颗 Star、5000次 Fork，以及评论区里660多条回复。十几个开源项目从中破土而出，一批创业公司以此为核心融资，YouTube 上出现了数十个深度解析视频，中文技术社区里\"LLM Wiki\"四个字的搜索量在一个月内翻了四十倍。 这一切发生得如此之快，以至于很多人还没来得及搞清楚一个问题：Karpathy 到底说了什么？",
+   "published": 1778544314,
+   "also": []
+  },
+  {
+   "title": "为什么资深开发者讲不清自己的专业能力",
+   "url": "https://baoyu.io/translations/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "资深开发者习惯用复杂度来解释问题，而业务里的其他人真正担心的是不确定性；以及在 AI 已经进入视野之后，这件事该怎么办。",
+   "published": 1778544000,
+   "also": []
+  },
+  {
+   "title": "AI 时代到底该怎么管一个工程团队",
+   "url": "https://baoyu.io/blog/2026-05-12/running-an-ai-native-engineering-org",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Fiona Fung 以 Claude Code 团队实践说明，AI 时代的软件工程不再卡在写代码，而是卡在验证、评审、跨职能协作和安全边界。真正需要重构的是流程、组织结构、知识共享方式和衡量指标。",
+   "published": 1778544000,
    "also": []
   },
   {
@@ -20,5 +65,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

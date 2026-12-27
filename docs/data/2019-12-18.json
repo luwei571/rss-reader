@@ -1,0 +1,15 @@
+{
+ "date": "2019-12-18",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/12/18/How-to-Cross-Compile-from-Mac-to-Linux-on-Rust/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "摘译自: Rust on Lambda, 其它参考: Cross-compiling a simple Rust web app、How to Cross-Compile from Mac to Linux on Rust、MUSL support for fully static binaries、Cross-compile and link a static binary on macOS for Linux with cargo and rust 目标是创建 x86_64-unknown-linux-musl 平台的应用程序，通过静态连接musl, 不再依赖glibc库。 在Linux上操作比较简单，执行下面的命令：",
+   "published": 1576669653,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

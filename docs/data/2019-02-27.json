@@ -1,0 +1,15 @@
+{
+ "date": "2019-02-27",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/02/27/1m-go-tcp-connection-2/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "上一篇epoll方式减少资源占用 介绍了测试环境以及epoll方式实现百万连接的TCP服务器。这篇文章介绍百万连接服务器的几种实现方式，以及它们的吞吐率和延迟。 这几种服务器的实现包括：epoll、multiple epoller、prefork 和 workerpool。 第一篇 百万 Go TCP 连接的思考: epoll方式减少资源占用 第二篇 百万 Go TCP 连接的思考2: 百万连接的吞吐率和延迟 第三篇 百万 Go TCP 连接的思考: 正常连接下的吞吐率和延迟",
+   "published": 1551266389,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

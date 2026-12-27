@@ -1,0 +1,42 @@
+{
+ "date": "2014-12-16",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/16/java-jvm-memory-model-and-garbage-collection-monitoring-tuning/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文由 ImportNew - 进林 翻译自 journaldev。 转载时对译文做了小的修改。 要了解Java垃圾收集机制，先理解JVM内存模型是非常重要的。今天我们将会了解JVM内存的各个部分、如何监控以及垃圾收集调优。 正如你从上面的图片看到的，JVM内存被分成多个独立的部分。广泛地说，JVM堆内存被分为两部分——年轻代（Young Generation）和年老代（Old Generation）。",
+   "published": 1418698137,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/16/zookeeper-recipes-by-example-summary/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "跟着实例学习ZooKeeper的用法提供了全面的例子， 演示了Curator在项目中的应用，全面的介绍了ZooKeeper的Recipe的实现， 以及CuratorFramework的基本用法。 都是独立的， 你可以挑选感兴趣的章节阅读，方便在需要的时候查找。 欢迎在评论中提供意见和建议以及内容的错误，我会及时的更新。 以下是各章节的汇总。 所有的代码都可以在github下载。",
+   "published": 1418696163,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/16/zookeeper-recipes-by-example-9/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "还记得Curator提供哪几个组件吗？ 我们不妨回顾一下： 前面的例子其实前五个组件都涉及到了， 比如Utilities例子的TestServer, Client里的CuratorZookeeperClient， Errors里的ConnectionStateListener等。 还有最后一个组件我们还没有介绍，那就是Curator扩展组件。 Recipes组件包含了丰富的Curator应用的组件。 但是这些并不是ZooKeeper Recipe的全部。 大量的分布式应用已经抽象出了许许多多的的Recipe，其中有些还是可以通过Curator来实现。 如果不断都将这些Recipe都增加到Recipes中， Recipes会变得越来越大。 为了避免这种状况， Curator把一些其它的Recipe放在单独的包中， 命名方式就是curator-x-,比如curator-x-discovery， curator-x-rpc。 本文就是介绍curator-x-discovery。",
+   "published": 1418693512,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/16/zookeeper-recipes-by-example-8/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前面的几篇文章介绍了一些ZooKeeper的应用方法， 本文将介绍Curator访问ZooKeeper的一些基本方法， 而不仅仅限于指定的Recipes， 你可以使用Curator API任意的访问ZooKeeper。 Curator框架提供了一套高级的API， 简化了ZooKeeper的操作。 它增加了很多使用ZooKeeper开发的特性，可以处理ZooKeeper集群复杂的连接管理和重试机制。 这些特性包括： Curator框架通过CuratorFrameworkFactory以工厂模式和builder模式创建CuratorFramework实例。 CuratorFramework实例都是线程安全的，你应该在你的应用中共享同一个CuratorFramework实例.",
+   "published": 1418687705,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

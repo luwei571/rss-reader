@@ -9,7 +9,25 @@
    "summary": "一直以来，不愿意接入苹果的 IAP，不仅仅是对 32% 的苹果税不满，也对整个 IAP 的体验不满。但是最近迫不得已，接入三天后，就遇到了无数抱怨，比如： 收费高，账期长； 支付失败（不知道怎么支付）； 支付失败（支付页面长期加载不出来）；",
    "published": 1581562963,
    "also": []
+  },
+  {
+   "title": "动手写分布式缓存 - GeeCache第三天 HTTP 服务端",
+   "url": "https://geektutu.com/post/geecache-day3.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现分布式缓存 GeeCache 教程(7 days implement golang distributed cache from scratch tutorial)，动手写分布式缓存，参照 groupcache 的实现。本文介绍了如何使用标准库 http 搭建 HTTP Server，为 GeeCache 单机节点搭建 HTTP 服务，并进行相关的测试。",
+   "published": 1581548400,
+   "also": []
+  },
+  {
+   "title": "动手写分布式缓存 - GeeCache第二天 单机并发缓存",
+   "url": "https://geektutu.com/post/geecache-day2.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现分布式缓存 GeeCache 教程(7 days implement golang distributed cache from scratch tutorial)，动手写分布式缓存，参照 groupcache 的实现。本文介绍了 sync.Mutex 互斥锁的使用，并发控制 LRU 缓存。实现 GeeCache 核心数据结构 Group，缓存不存在时，调用回调函数(callback)获取源数据。",
+   "published": 1581544800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,15 @@
+{
+ "date": "2012-07-06",
+ "items": [
+  {
+   "title": "网络图形标准",
+   "url": "https://www.raychase.net/558",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "前端绘图有几种方式，主流的网络图形标准有： VML，IE 支持； SVG，FF、Safari 和 Opera 支持； Canvas，HTML5 规范支持。 后端生成图形较为便捷，但是没法生成能够响应用户行为的动态图形（比如生成一个地图，用户点击地图上的某个城市，要显示城市信息，这通过后端图形生成很不容易做到），而且生成图形会吃掉服务端的性能。前端生成图形方面，有用 Applet、ActiveX（这两个都不是什么好东西），Flash 等等，但是现在，我们有纯文本的更好的选择。 下面会就这几种标准做一个介绍： VML Vector Markup Language（矢量标记语言）是一种 XML 语言，用于绘制矢量图形。1998 年 VML 建议书由微软、Macromedia 等向 W3C 提出审核。VML 遭到拒绝，因为 Adobe、Sun 等提出了 PGML 计划书。这两套标准后来合并成更具潜力的 SVG。尽管 VML 规格一度遭到 W3C 的拒绝，并为大多数使用者所遗弃，但微软依然将 VML 的标准规格实现到 Internet Explorer 5 及之后的版本。 这里 可以找到许多 VML 的例子。 以这段代码为例，在 IE 浏览器下将展示一个蓝色实心的椭圆 ： <html xmlns:v> <style>v\\:*{behavior:url(#default#VML);positi…",
+   "published": 1341505300,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

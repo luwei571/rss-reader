@@ -1,0 +1,15 @@
+{
+ "date": "2018-03-08",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/03/08/two-issues-in-go-development/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近碰到群里网友问如果检查网络连接的Timeout,联想最近看到的另一个问题， 在这篇文章统一记录一下。 自 Go 1.6开始， 所有的超时导致的网络错误都可以通过net.Error的Timeout()方法检查。 更早版本的Go并没有专门的检查Timeout方法。",
+   "published": 1520494370,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2016-02-23",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/02/23/1M-threads-microbenchmark/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Scala actor, goroutine, Erlang, C#, RxJava等框架和库的并行计算的性能 瑞士的金融软件工程师和创业者Alexander Temerev在github上创建了一个项目skynet ,用来测试各语言(框架)的多线程并行计算的性能，并得到了一些有用的数据。本文翻译整理自这个项目的说明。 测试并行性能的代码逻辑很简单：创建一个actor(goroutine,或者其它语言中类似的并发库)，它会创建10个子actor,然后每个子actor再创建10个子actor，一直这样创建下去，直到创建了1百万个actor，每个actor包含一个唯一的数字(0到999999)。然后最底层的actor把它们的数字返回给父actor，父actor计算总和后再把结果返回给它的父actor，一直返回直到根actor，这样根actor的包含数字就是0到999999的和，结果应该为499999500000。",
+   "published": 1456204965,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

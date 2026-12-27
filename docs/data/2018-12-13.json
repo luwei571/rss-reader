@@ -1,0 +1,24 @@
+{
+ "date": "2018-12-13",
+ "items": [
+  {
+   "title": "Why Do React Hooks Rely on Call Order?",
+   "url": "https://overreacted.io/why-do-hooks-rely-on-call-order/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "Lessons learned from mixins, render props, HOCs, and classes.",
+   "published": 1544659200,
+   "also": []
+  },
+  {
+   "title": "Nginx(ngx_lua) 过滤 10w 个 User ID",
+   "url": "https://www.kawabangga.com/posts/3350",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "今天的工作太刺激了，一天下来正好解决了一个有意思的问题。晚上来记录一下。 上次解决了当有很大的 HTTP body，在 ngx_lua 里面读不到的情况后，还留下一个解决性能问题。上次提到，我们对于用户的每一个请求，都要根据一个 json 形式的规则，来判断怎么样路由这个用户。为了让读者更明白这个问题，举几个例子： 此模块我是用 ngx_lua 写的，现在有问题的实现是这样的，将这个规则保存在 ngx.shared_dict 里面。每一个请求过来，我就解析成 lua 的 table，然后判断规则。我的测试环境是一台内网的服务器，单进程开 Nginx，wrk 测试是 1800~1900 request/sec。开启这个模块之后，只有 88 requests/sec，由于每一个请求都要经过这个模块，这样的延迟是无法接受的。",
+   "published": 1544632938,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

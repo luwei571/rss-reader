@@ -1,0 +1,15 @@
+{
+ "date": "2018-06-06",
+ "items": [
+  {
+   "title": "Gitlab自动部署方案（Systemd+nc）",
+   "url": "https://www.kawabangga.com/posts/2927",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Gitlab 的 CI 还是比较有好的，只要配置好一些 Shared Runner，所有的项目都可以共享这些 Runner 来跑 CI 了，这样比较节省资源，这些 Runner 勤勤恳恳地跑完了一个就去跑下一个。 但是 CD 自动部署稍稍有些麻烦，Gitlab 这边能做到的就是跑完所有的测试之后发送一个 Curl 通知，告诉 Build 所有的测试通过了，可以开始部署了。.gitlab-ci.yml 文件类似下面： 这样 Runner 在所有的 test stage 执行完了之后，就会执行 deploy 这个 stage。",
+   "published": 1528275844,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

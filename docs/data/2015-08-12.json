@@ -1,0 +1,15 @@
+{
+ "date": "2015-08-12",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/12/using-Eclipse-Memory-Analyzer-by-the-command-line/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近应用在测试中出现Out Of Memory的问题， 通过jmap查看，发现JVM heap全用满了。 有很多工具可以查看JVM堆的信息， 收费的比如JProfiler， YourKit，免费的如Oracle JDK自带的visualvm, jhat和Eclipse MAT。 这个应用安装在一台AWS上，没有图形界面， 内存也比较小，想通过VNC远程桌面启动visualvm或者MAT不可能，通过jhat分析dump出来的snapshot(大约4.3G)也很慢，半天没有分析完毕，这种办法也放弃。 最后通过MAT的命令行工具分析了dump出来的snapshot,查找到OOM的元凶。 首先通过jstat或者jmap查看heap信息,比如通过jmap查看： 最多的类的实例:",
+   "published": 1439363778,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

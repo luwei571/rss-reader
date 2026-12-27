@@ -1,0 +1,15 @@
+{
+ "date": "2023-10-19",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/10/19/better-http-server-routing-in-go-112/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "很多人为了使用Go web中更好的路由，会使用第三方的库 httprouter、gorilla/mux等。在明年的春节左右发布的Go 1.22中，Go官方终于对标准库中的http.ServeMux下手了，对它的功能进行了优化，终于可以抛弃第三方库了。 一个令人兴奋的提案预计将在Go 1.22中实现—— 增强标准库net/http包中默认HTTP服务多路复用器的模式匹配能力。 现有的多路复用器（http.ServeMux）提供了基本的路径匹配，但除此之外没有太多。这导致了一堆的第三方库实现了更强大的功能。",
+   "published": 1697726718,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

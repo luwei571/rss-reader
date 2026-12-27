@@ -1,0 +1,15 @@
+{
+ "date": "2018-05-09",
+ "items": [
+  {
+   "title": "浅入浅出智能合约 - 调用（三） - 面向信仰编程",
+   "url": "https://draven.co/smart-contract-invoke/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "当我们谈到 Ethereum 的智能合约时，很难不涉及 Solidity 的 ABI，这里的 ABI 就是一种与 Ethereum 生态系统中合约交互的标准方法。我们可以使用 ABI 从区块链外部调用合约（DApp）的提供的服务，也可以在合约中调用其他合约的函数。 在这篇文章中，我们将简单介绍 Ethereum 智能合约中的应用程序二进制接口（ABI）以及如何使用 ABI 调用其他智能合约中的函数。 当我们使用 Ethereum ABI 调用智能合约中的某些方法时，我们其实只需要关注 ABI 中的两方面内容，一是函数的选择器，二是参数的编码。",
+   "published": 1525795200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

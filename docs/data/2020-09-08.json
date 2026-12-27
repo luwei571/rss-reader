@@ -9,7 +9,25 @@
    "summary": "断断续续写了一年多的Go专栏：《改善Go语言编程质量的50个有效实践》今天终于正式上线了！- https://www.imooc.com/read/87 慕课专栏：《改善Go语言编程质量的50个有效实践》 Go语言是Google大牛团队(Robert Griesemer、Rob Pike以及Ken Thompson)设计的一种静态类型、编译型编程语言，支持垃圾回收和轻量级并发，它于2009年11月...",
    "published": 1599494400,
    "also": []
+  },
+  {
+   "title": "网络相关 | CatCoding",
+   "url": "http://catcoding.me/p/networking-notes/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2020-09-08 分为递归解析和迭代解析 https://blog.csdn.net/lycb_gz/article/details/11720247",
+   "published": 1599494400,
+   "also": []
+  },
+  {
+   "title": "数据布局服务与局部性管理 · OSDI '18 - 面向信仰编程",
+   "url": "https://draven.co/papers-akkio/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "『看看论文』是一系列分析计算机和软件工程领域论文的文章，我们在这个系列的每一篇文章中都会阅读一篇来自 OSDI、SOSP 等顶会中的论文，这里不会事无巨细地介绍所有的细节，而是会筛选论文中的关键内容，如果你对相关的论文非常感兴趣，可以直接点击链接阅读原文。 本文要介绍的是 2018 年 OSDI 期刊中的论文 —— Sharding the Shards: Managing Datastore Locality at Scale with Akkio1，这篇论文实现的 Akkio 能够在多个数据中心之间管理数据的局部性，显著地降低用户访问数据的延迟。Facebook 在 2014 年开始在生产环境中投入使用 Akkio，它可以降低 50% 的用户访问延迟、50% 的跨数据中心数据传输以及 40% 的存储空间。 图 1 - Akkio 架构",
+   "published": 1599494400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

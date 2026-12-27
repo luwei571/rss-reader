@@ -1,0 +1,15 @@
+{
+ "date": "2017-01-12",
+ "items": [
+  {
+   "title": "Python 为什么list不能作为字典的key？",
+   "url": "https://www.kawabangga.com/posts/1821",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "很多Python初学者经常会有这样的疑问，为什么Python有tuple（元组）和list（列表）两种类型？为什么tuple可以作为字典的key，list不可以？要理解这个问题，首先要明白python的字典工作原理。 在Python中，字典也就是一个个的“映射”，将key映射到value： 为了实现这个功能，Python必须能够做到，给出一个key，找到哪一个value与这个key对应。先来考虑一种比较简单的实现，将所有的key-value键值对存放到一个list中，每当需要的时候，就去遍历这个list，用key去和键值对的key匹配，如果相等，就拿到value。但是这种实现在数据量很大的时候就变得很低效。它的算法复杂度是O(n)，n是存放键值对的数量。（关于Hash表具体的工作原理，可以参考我的这篇文章。",
+   "published": 1484210038,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2016-10-08",
+ "items": [
+  {
+   "title": "Java优先队列(PriorityQueue)介绍",
+   "url": "https://www.kawabangga.com/posts/1690",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "队列(Queue)这种数据结构，是”先来先服务”(FIFO)的。 但是有的时候，我们需要对“优先级”高的对象先处理。或者说，我们想在队列中按照我们喜欢的样子排序。 Java 1.5，开始引入了优先队列（PriorityQueue）。 简单来说，要使用这个队列，那么放入队列的对象要实现Comparable接口。之后，队列在添加元素的时候，就会根据这个方法，放入合适的位置。取出的时候，会弹出排在最前面的元素。",
+   "published": 1475913673,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

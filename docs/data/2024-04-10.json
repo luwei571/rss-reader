@@ -1,0 +1,15 @@
+{
+ "date": "2024-04-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/04/10/a-generic-sync-Pool/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "池（sync.Pool）是一组可单独保存(Set)和检索(Get)的临时对象集合。 存储在池中的任何项都可能在任何时候自动移除而无需通知。如果池在移除项时持有该对象的唯一引用，那么这个对象可能会被释放掉。 池能够确保在多个goroutine同时访问时的安全性。",
+   "published": 1712706254,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2014-06-04",
+ "items": [
+  {
+   "title": "Hadoop 的 Secondary Sorting",
+   "url": "https://www.raychase.net/2441",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "这几天项目中使用 Hadoop 遇到一个问题，对于这样 key-value 的数据集合：id-biz object，对 id 进行 partition（比如根据某特定的 hash 算法 P），分为 a 份；使用数量为 b 的 reducer，在 reducer 里面要使用第三方组件进行批量上传；上传成文件，文件数量为 c，但是有两个要求： 上述 a、b、c 都相等，从而使得 每个 partition 的数据最终都通过 同一个 reducer 上传到 同一个 文件中去； 每个 reducer 中上传的数据要求 id 必须有序。 最开始，想到的办法是，为了保证 reducer 中的批量上传，需要使得传入 reducer 的 key 变成一个经过 hash 算法 A 计算得到的 index，这样就使得 reducer 中的 value 是一个包含了数个 biz boject 的集合的 iterator，从而实现在一次 reducer 调用中批量上传并且提交。在批量上传提交的过程中，按照每上限个（例如 1000 个）文件提交一次的办法进行，以保证内存占用控制在一定范围内。 如何保证有序？ Hadoop 在 Reduce 之前会自动对 key 排序，但是上述的情况实际是要根据 id 来给 value 排序（因为在 map 之后 key 已经变成 index 了），凡是涉及到要给 value…",
+   "published": 1401895884,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

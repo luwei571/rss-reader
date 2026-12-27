@@ -1,0 +1,15 @@
+{
+ "date": "2014-04-09",
+ "items": [
+  {
+   "title": "一段集合操作的不同语言表达",
+   "url": "https://www.raychase.net/2364",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "看到 这样一条微博 ，觉得挺有意思，就记录在这里： 所谓对比，Java 真是足够啰嗦： 图不清楚，我来再叙述一下。要做的事情就是，把原有列表里面的每个元素都变成大写的，再放到一个新列表里面去。 这是 Java7 的版本： List list = Arrays.asList(\"andy\", \"michael\", \"thomas\"); List list2 = new ArrayList<>(); for(String s : list) list2.add(s.toUpperCase()); 这是 Java8 的版本（移步阅读： 《Java8 集合中的 Lambda 表达式》 ）： List list = Arrays.asList(\"andy\", \"michael\", \"thomas\"); List list3 = list.stream().map((it)->it.toUpperCase()).collect(toList()); 但是它的意义更多的在于使用流式调用和闭包以后，编程范型的转变，对问题解决的描述方式的改变。习惯了以后，它阅读理解起来更加自然，这更接近面向对象的方法调用，接近函数式调用。至于代码，其实并没有省掉多少。 这是 C# 3.5+的版本： var list = new[]{\"andy\", \"michael\", \"thomas\"}.ToList(); var…",
+   "published": 1397008869,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

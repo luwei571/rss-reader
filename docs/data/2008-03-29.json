@@ -1,0 +1,24 @@
+{
+ "date": "2008-03-29",
+ "items": [
+  {
+   "title": "Just a Little Bit of Software History Repeating",
+   "url": "https://blog.codinghorror.com/just-a-little-bit-of-software-history-repeating/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I lived in the Denver area at the time Denver International Airport’s completely computer automated baggage system was unveiled in 1994. The troubled development of this system was big local news. The premise of Denver’s plan was as big as the West. The distance from a centralized baggage",
+   "published": 1206795600,
+   "also": []
+  },
+  {
+   "title": "在 Eclipse 中配置 Grails 工程",
+   "url": "https://www.raychase.net/58",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "1、环境变量： 配置 GRAILS_HOME，注意一定要配置到 build.xml 所在的文件夹: 2、Eclipse 装上 Groovy-Eclipse 插件，可以使用 link 方式。 3、导入 Grails 工程，并选中\"Copy projects into workspace\" 4、工程的属性中，选中： 这样就阻止了 groovy 文件被 Eclipse 编译成 class 文件。 5、工程属性的 Java Build Path 中，选择 Libraries，选择 Add Variable，添加变量 GRAILS_HOME，并将其中的所有文件夹内的所有 jar 文件全部引入工程 (可以使用 shift 键批量选中)： 6、在工程属性的 Java Compiler 的 Building 中，选中 Enable project specific settings，在最下面的 Filtered Resource 中，添加*.groovy 类型，类型之间使用逗号分隔，这样就能阻止编译器将 groovy 文件拷贝到 web-app/classes 文件夹中： 7、在 Window 的 Preference 中选择 General，其中 Editor 的 File Associations，添加 gsp 的文件类型，关联编辑器选择 jsp 文件的编辑器： 8、在 Window 的 Pr…",
+   "published": 1206749340,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

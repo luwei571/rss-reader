@@ -1,0 +1,24 @@
+{
+ "date": "2015-05-22",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/05/22/implement-C1000K-servers-by-spray-netty-undertow-and-node-js/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "事实上，最近我又增加了几个框架，现在包括 Netty, Undertow, Jetty, Spray, Vert.x, Grizzly 和 Node.js七种框架。 测试数据可以看下一篇文章: 七种WebSocket框架的性能比较 著名的 C10K 问题提出的时候, 正是 2001 年。这篇文章可以说是高性能服务器开发的一个标志性文档，它讨论的就是单机为1万个连接提供服务这个问题，当时因为硬件和软件的限制，单机1万还是一个非常值得挑战的目标。但是时光荏苒，随着硬件和软件的飞速发展，单机1万的目标已经变成了最简单不过的事情。现在用任何一种主流语言都能提供单机1万的并发处理的能力。所以现在目标早已提高了100倍，变成C1000k，也就是一台服务器为100万连接提供服务。在2010年,2011年已经看到一些实现C1000K的文章了，所以在2015年，实现C1000K应该不是一件困难的事情。 本文是我在实践过程中的记录，我的目标是使用spran-websocket，netty, undertow和node.js四种框架分别实现C1000K的服务器，看看这几个框架实现的难以程度，性能如何。开发语言为Scala和Javascript。",
+   "published": 1432281883,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/05/22/Mean-Mode-Median-and-Standard-Deviation/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近在使用Metrics测试服务器性能的时候，Histogram类型会统计下面的数据： 特地整理一下几个统计指标(平均值，众数，中值和标准差)的含义。 一般代表算术平均值。也就是： 比如",
+   "published": 1432260793,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

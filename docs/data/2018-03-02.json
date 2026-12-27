@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "理解Python的Iterable和Iterator",
+   "url": "https://www.kawabangga.com/posts/2772",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "今天看到一篇很有意思的文章，说Pyhton3的range是返回的什么？ 很多人都会不假思索的说，这还不简单，在Python2中range()会返回list，到了Python3range已经使用xrange替换，返回的是一个迭代器（Iterator）。 恭喜你，答错了。",
+   "published": 1519922567,
+   "also": []
+  },
+  {
    "title": "创业笔记 136：关于 DDoS",
    "url": "https://wulujia.com/startupnotes/startup-note-136/",
    "source": "Luca's Blog",
@@ -27,7 +36,16 @@
    "summary": "分布式拒绝服务攻击（英语：Distributed Denial of Service attack，缩写：DDoS），是用网络上多台设备，向目标发送大量请求，使目标主机或网络瘫痪的攻击方式。 今天下午，知识星球遭遇了一次 DDoS，造成了几",
    "published": 1519921166,
    "also": []
+  },
+  {
+   "title": "Docker compose 初始化失败问题 | CatCoding",
+   "url": "http://catcoding.me/p/docker-postgres-password/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2018-03-02 今天在 Docker Postgresql 用户名和密码授权的问题上花了一些时间，问题是： admin 的用户名和密码是可以在 docker-compose.yml 里设置的，通常我们可以配置为：",
+   "published": 1519920000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

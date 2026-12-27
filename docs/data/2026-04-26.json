@@ -2,6 +2,24 @@
  "date": "2026-04-26",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/04/26/hermes-agent-hidden-slash-commands/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Hermes Agent 提供了大量的斜杠命令和内置的Skill——不仅打通了 Telegram、Discord、飞书等多个消息平台，还在会话管理、技能系统和记忆机制上引入了不少新玩法。今天我把 Hermes 的斜杠命令体系完整梳理一遍，按使用频率分类，方便大家各取所需。 Hermes Agent 是由 Nous Research 打造的自改进 AI Agent，内置学习循环、跨会话记忆、技能系统、任务调度和多平台消息网关。支持 OpenRouter（200+模型）、Anthropic、OpenAI、GLM、MiniMax 等任意 LLM Provider，一条命令安装，Linux/macOS/WSL2/Termux 均可运行。 /new 开一个新会话，/reset 是别名。如果想换模型，直接 /new gpt-4o 或者 /new claude-opus 都可以，支持模糊匹配。",
+   "published": 1777189880,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/04/26/reinventing-wechat-blog-writing-workflow/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "写公众号最耗人的，常常不是内容本身，而是写完之后那一整套排版、预览、代码块、图片、复制发布的返工流程。wxeditor 不是普通 Markdown 编辑器，而是专门为微信公众号排版与发布场景重做的一套工具链。 大部分人苦微信公众号文章编辑器久矣！例如去年宝玉大佬的总结： 文章写完了，真正折磨人的事才刚刚开始。",
+   "published": 1777185492,
+   "also": []
+  },
+  {
    "title": "对话 Martin Kleppmann：DDIA 第二版揭秘，以及 AI 将如何颠覆分布式系统",
    "url": "https://tonybai.com/2026/04/26/interview-martin-kleppmann-ddia-2nd-edition-ai-distributed-systems/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

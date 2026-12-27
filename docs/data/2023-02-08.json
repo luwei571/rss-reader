@@ -2,6 +2,15 @@
  "date": "2023-02-08",
  "items": [
   {
+   "title": "向 #define int long long 说不",
+   "url": "https://blog.baoshuo.ren/post/say-no-to-define-int-long-long/",
+   "source": "宝硕博客",
+   "category": "个人博客",
+   "summary": "在算法竞赛社区中，经常能看见有人在代码中使用 #define int long long 来偷懒。这种做法会导致代码的可读性大大降低，并带来一些难以预料的问题。本文将从 C++ 标准定义的角度，解释为什么这种做法是不可取的。",
+   "published": 1675819265,
+   "also": []
+  },
+  {
    "title": "Go 1.20中值得关注的几个变化",
    "url": "https://tonybai.com/2023/02/08/some-changes-in-go-1-20/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -9,7 +9,25 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/11/25/who-killed-your-http-connection-traps-of-connection-pooling 大家好，我是Tony Bai。 你是否在生产环境中遇到过偶现的 EOF、connection reset by peer 或 unexpected end of stream 错误？ 你是否检查了代码...",
    "published": 1764000000,
    "also": []
+  },
+  {
+   "title": "在 Claude 开发者平台上引入高级工具使用能力",
+   "url": "https://baoyu.io/translations/anthropic-engineering-advanced-tool-use",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "AI 智能体的未来，在于模型能够跨越数百甚至数千种工具，实现无缝协作。想象一下：一个集成了 Git 操作、文件管理、包管理器、测试框架和部署流水线的 IDE 助手；或者一个能同时连接 Slack、GitHub、Google Drive、Jira、公司数据库以及数十个 MCP 服务器的运营协调员。",
+   "published": 1764000000,
+   "also": []
+  },
+  {
+   "title": "从第一性原理深度拆解 Claude Agent Skill",
+   "url": "https://baoyu.io/translations/claude-skills-deep-dive",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Claude 的 Agent `Skills`（技能）系统代表了一种精妙的、基于提示词（Prompt）的“元工具”架构。它通过注入专门的指令，极大地扩展了大语言模型（LLM）的能力。与传统的函数调用或代码执行不同，`Skills` 不编写可执行代码，而是通过 **提示词扩展（Prompt Expansion）** 和 **上下文修改（Context Modification）** 来改变 Claude 处理后续请求的方式。",
+   "published": 1764000000,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

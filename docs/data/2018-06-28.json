@@ -1,0 +1,24 @@
+{
+ "date": "2018-06-28",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/06/28/Error-response-from-daemon-error-creating-overlay-mount-to-var-lib-docker-overlay2/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近在centos7.1使用docker运行redis镜像，出现下面的错误： 在网上搜索一番后，一个可行的方案如下(改变storage driver类型， 禁用selinux): 把空的DOCKER_STORAGE_OPTIONS参数改为overlay:",
+   "published": 1530175544,
+   "also": []
+  },
+  {
+   "title": "Python3.7 dataclass 介绍",
+   "url": "https://www.kawabangga.com/posts/2959",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Python3.7 加入了一个新的 module：dataclasses。可以简单的理解成“支持默认值、可以修改的tuple”（ “mutable namedtuples with defaults”）。其实没什么特别的，就是你定义一个很普通的类，@dataclass 装饰器可以帮你生成 __repr__ __init__ 等等方法，就不用自己写一遍了。但是此装饰器返回的依然是一个 class，这意味着并没有带来任何不便，你依然可以使用继承、metaclass、docstring、定义方法等。 先展示一个 PEP 中举的例子，下面的这段代码（Python3.7）： @dataclass 会自动生成",
+   "published": 1530174155,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

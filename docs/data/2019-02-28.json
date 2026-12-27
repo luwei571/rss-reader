@@ -9,7 +9,34 @@
    "summary": "在「产品学徒」星球里，有一位朋友提问： 王小涛提问：知识星球是模仿 band 的模式吗？但感觉不一定仅限于知识社区吧，是否可能做成兴趣组织等？ 我的回答是： 在做知识星球之前，我们确实蛮仔细地看过 Band，觉得有不少可以借鉴的地方。 但是",
    "published": 1551369386,
    "also": []
+  },
+  {
+   "title": "我的线程池怎么没了？",
+   "url": "https://www.kawabangga.com/posts/3400",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "事情的背景是这样的：我们有一个系统 A，通过 HTTP 请求到系统 B，系统 B 处理这个请求需要很长时间，并且请求频率也不同，有时候请求多，有时候请求少，所以会先返回给 A “HTTP 200 OK”, 然后再在一个线程池中继续处理这个请求。B 是一个 uWSGI app，线程池也是在 uWSGI 中开的线程池。 我们发现有一些请求处理到一般就没了，没有处理完成。但是即没有返回值，也没有 Exception 在日志里面。有问题的任务日志大体是这样子的（日志的格式是时间、module 名称、进程 ID、线程ID）： 这个问题蛋疼的地方在于，没有 Exception 日志，线程就这么罢工了，转而去处理下一个任务了。而且出现的频率大约是 5 分钟一次，我们有一个 staging 环境，一天大约四五次。俗话说如果一个 BUG 能重现，那么就约等于解决了。而这个问题，是我想了好几天都不知道该怎么复现的。出现的时候转瞬即逝，没有留下一丝痕迹……",
+   "published": 1551367311,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/02/28/1m-go-tcp-connection-3/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这一篇文章介绍了I/O密集型服务器和计算密集型的服务器的两种场景，对多epoller服务器和goroutine-per-connection服务器两种服务器进行测试，连接数分别是5000、2000、1000、500、200和100。 第一篇 百万 Go TCP 连接的思考: epoll方式减少资源占用 第二篇 百万 Go TCP 连接的思考2: 百万连接的吞吐率和延迟 第三篇 百万 Go TCP 连接的思考: 正常连接下的吞吐率和延迟 相关代码已发布到github上: 1m-go-tcp-server。",
+   "published": 1551352901,
+   "also": []
+  },
+  {
+   "title": "详解 Kubernetes StatefulSet 实现原理 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-statefulset/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "在 Kubernetes 的世界中，ReplicaSet 和 Deployment 主要用于处理无状态的服务，无状态服务的需求往往非常简单并且轻量，每一个无状态节点存储的数据在重启之后就会被删除，虽然这种服务虽然常见，但是我们仍然需要有状态的服务来实现一些特殊的需求，StatefulSet 就是 Kubernetes 为了运行有状态服务引入的资源，例如 Zookeeper、Kafka 等。 这篇文章会介绍 Kubernetes 如何在集群中运行有状态服务，同时会分析这些有状态服务 StatefulSet 的同步过程以及实现原理。 StatefulSet 是用于管理有状态应用的工作负载对象，与 ReplicaSet 和 Deployment 这两个对象不同，StatefulSet 不仅能管理 Pod 的对象，还它能够保证这些 Pod 的顺序性和唯一性。",
+   "published": 1551283200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

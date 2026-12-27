@@ -2,6 +2,33 @@
  "date": "2020-03-08",
  "items": [
   {
+   "title": "动手写ORM框架 - GeeORM第三天 记录新增和查询",
+   "url": "https://geektutu.com/post/geeorm-day3.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 ORM 框架 GeeORM 教程(7 days implement golang object relational mapping framework from scratch tutorial)，动手写 ORM 框架，参照 gorm, xorm 的实现。实现新增(insert)记录的功能；使用反射(reflect)将数据库的记录转换为对应的结构体实例，实现查询(select)功能。",
+   "published": 1583629200,
+   "also": []
+  },
+  {
+   "title": "动手写ORM框架 - GeeORM第二天 对象表结构映射",
+   "url": "https://geektutu.com/post/geeorm-day2.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 ORM 框架 GeeORM 教程(7 days implement golang object relational mapping framework from scratch tutorial)，动手写 ORM 框架，参照 gorm, xorm 的实现。使用反射(reflect)获取任意 struct 对象的名称和字段，映射为数据中的表；使用 dialect 隔离不同数据库之间的差异，便于扩展；数据库表的创建(create)、删除(drop)。",
+   "published": 1583626800,
+   "also": []
+  },
+  {
+   "title": "动手写ORM框架 - GeeORM第一天 database/sql 基础",
+   "url": "https://geektutu.com/post/geeorm-day1.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天用 Go语言/golang 从零实现 ORM 框架 GeeORM 教程(7 days implement golang object relational mapping framework from scratch tutorial)，动手写 ORM 框架，参照 gorm, xorm 的实现。介绍了 SQLite 的基础操作（连接数据库，创建表、增删记录等），使用 Go 标准库 database/sql 操作 SQLite 数据库，包括执行(Exec)，查询(Query, QueryRow)。",
+   "published": 1583622000,
+   "also": []
+  },
+  {
    "title": "Go 1.14中值得关注的几个变化",
    "url": "https://tonybai.com/2020/03/08/some-changes-in-go-1-14/",
    "source": "tonybai",
@@ -9,7 +36,16 @@
    "summary": "可能是得益于2020年2月26日Go 1.14的发布，在2020年3月份的TIOBE编程语言排行榜上，Go重新进入TOP 10，而去年同期Go仅排行在第18位。虽然Go语言以及其他主流语言在榜单上的“上蹿下跳”让这个榜单的权威性饱受质疑:)，但Go在这样的一个时间节点能进入TOP 10，对于Gopher和Go社区来说，总还是一个不错的结果。并且在一定层度上说明：Go在努力耕耘十年后，已经在世界主流...",
    "published": 1583596800,
    "also": []
+  },
+  {
+   "title": "旧手机的N种用法",
+   "url": "https://mabbs.github.io/2020/03/08/oldphone.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "利用旧手机是废物利用呢还是强行增添价值？ Mayx's Home Page View My GitHub Profile About me",
+   "published": 1583596800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

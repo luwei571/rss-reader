@@ -2,6 +2,15 @@
  "date": "2021-10-06",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/10/06/replace-implementations-in-go-std-libs-at-runtime/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go标准库中有一些单例的实现，比如log包中默认的Logger、net.DefaultResolver, 这些对象提供了便利的方法，但是有的时候，我们需要做一些定制话的功能，需要更改这些对象， 甚至有的时候，我们需要更改标准库的特定方法，常规手段是不起作用的, 必须使用一些\"骇客\"的方式。 国庆北京连绵秋雨，整好我窝在家里，实现了一个原本想12月份实现的产品，在开发项目的过程中，也遇到了一些需要更改标准库默认行为的需求，所以在这方面做了一些探索，整理出这篇文章，以飨读者。 如果你想实现自己的一个日志库(事实上Go生态圈已经有很多很多的日志库了)，你可能想\"拦截\"标准库的默认的Log,这样你的代码，或者第三方代码中通过标准库log输出的日志都能通过你自己的日志库输入出来。",
+   "published": 1633492276,
+   "also": []
+  },
+  {
    "title": "Go语言之父谈Go编程语言与环境",
    "url": "https://tonybai.com/2021/10/06/the-go-programming-language-and-environment/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

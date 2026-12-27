@@ -2,6 +2,15 @@
  "date": "2015-01-23",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/01/23/run-spark-on-yarn/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Spark自0.6.0版本起就支持运行在 YARN (Hadoop 下一代产品) 上， 在后续的版本中逐步加强。 如果想在YARN上运行Spark， 需要下载内置YARN支持的Spark相应版本. 二进制的编译好的版本可以从Spark网站上下载。 如果想自己编译Spark,请参考Building Spark. 大部分的配置属性和其它发布方式的配置相同. 你可以查看Spark配置指南了解更多的信息. 下面的配置属性是Spark on YARN特有的。",
+   "published": 1421998043,
+   "also": []
+  },
+  {
    "title": "近期遇到的3个Golang代码问题",
    "url": "https://tonybai.com/2015/01/23/three-issues-about-go-code/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

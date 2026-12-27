@@ -1,0 +1,15 @@
+{
+ "date": "2017-10-14",
+ "items": [
+  {
+   "title": "我的WordPress全站HTTPS啦",
+   "url": "https://www.kawabangga.com/posts/2353",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "终于，本站的强制HTTPS已经开启了，所有的HTTP流量都会被强制转向HTTPS。 虽在早在去年我就申请了HTTPS证书，也更换了独立ip支持了HTTPS，但是并没有强制开启HTTPS，因为我发现根据网上的教程设置.htasccess会失败。后来发先用了really simple SSL插件可以做到http://kawabangga.com跳转到HTTPS，还能帮你将站内绝对路径的链接自动换成HTTPS，看起来不错，就没再管。但是一直有一个遗留问题就是，http://www.kawabangga.com是跳不过去的。 今天小红老师帮我调了一下，最后发现了问题所在。不得不说，姜还是老的辣，要是我自己调我觉得永远搞不定。",
+   "published": 1507913369,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

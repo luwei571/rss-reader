@@ -2,6 +2,15 @@
  "date": "2016-05-04",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/05/04/check-latest-dependencies-in-pom-xml/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "维护一个Maven管理的Java项目的时候，有的时候需要更新项目依赖的第三方的库，比如将Spring 3.2.16升级成Spring 4.2.5。我们可以通过Maven versions插件自动化的实现。 这个插件定义了非常多的goal: 也提供了三个reporting goal：",
+   "published": 1462329351,
+   "also": []
+  },
+  {
    "title": "部署devstack",
    "url": "https://tonybai.com/2016/05/04/deploy-devstack/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "新公司是一家数据与基础设施提供商(to B)。初来乍到，和这里的同事了解了一些云计算平台和大数据平台的技术栈。对于“新鲜”(only to me)的技术栈，自己总有一种折腾的冲动，于是就有了这一篇备忘性质的文章，记录一下自己部署devstack的步骤、遇到的问题和解决方法。 和诸多国内提供公有云的厂商一样，公司的云产品也是基于成熟的OpenStack云计算平台框架和组件搭建的，并做了一些定制。长久...",
    "published": 1462291200,
    "also": []
+  },
+  {
+   "title": "成熟的夜间模式解决方案 - 面向信仰编程",
+   "url": "https://draven.co/night/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "关注仓库，及时获得更新：iOS-Source-Code-Analyze 从开始写 DKNightVersion 这个框架到现在已经将近一年了，目前整个框架的设计也趋于稳定。 其实夜间模式的实现就是相当于多主题加颜色管理。而最新版本的 DKNightVersion 已经很好的解决了这个问题。",
+   "published": 1462291200,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

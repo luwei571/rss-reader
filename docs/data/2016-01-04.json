@@ -1,0 +1,15 @@
+{
+ "date": "2016-01-04",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/01/04/Scala-magic-functions/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Scala有一些语法糖，让一些特定名称的函数拥有一些特殊的能力。这些语法糖并没有专门的文档介绍，只是散落在不同的文章和教程中。本文整理里这些魔法函数，并通过例子演示它们的功能。 当类或对象有一个主要用途的时候，apply方法为你提供了一个很好的语法糖。比如a是一个对象， a.apply(x)则可以简化为a(x) unapply方法是抽取器(Extractor)，有人也翻译成提取器，经常用在模式匹配上。 我们一般都在伴生对象内定义apply,unapply方法，但是Trait,class内都可以定义这些方法。",
+   "published": 1451873896,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

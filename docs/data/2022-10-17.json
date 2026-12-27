@@ -2,6 +2,15 @@
  "date": "2022-10-17",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2022/10/17/a-first-look-at-arena/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go语言是一个极容易上手的语言，而且Go程序的优化套路基本上被大家莫得清清楚楚的，如果你有心，可以在互联网上搜出很多Go程序优化的技巧，有些文章可能只介绍了几个优化点，有些文章从CPU的架构到Slice预分配，再到通过pprof找性能的瓶颈点等等全面介绍Go程序的优化，所以说可见的手段基本上被大家摸得门清，最近老貘出了一道题，如下所示，可以看到大家对Go语言的优化已经摸的多深了。 Go 官方也没闲着。虽然Go语言创立之初也并没有目标要和C++语言打平性能，但是Go团队对Go语言的编译和运行时优化也一直在进行着。 最近，Go语言也正在新加两个性能优化的特性，一个是cmd/compile: profile-guided optimization, 这个提案已经被接受, 后续功能初步成型后我们再介绍。另外一个增加memory arena。",
+   "published": 1666016769,
+   "also": []
+  },
+  {
    "title": "通过实例理解Go内联优化",
    "url": "https://tonybai.com/2022/10/17/understand-go-inlining-optimisations-by-example/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -1,0 +1,33 @@
+{
+ "date": "2018-10-22",
+ "items": [
+  {
+   "title": "What does Stack Overflow want to be when it grows up?",
+   "url": "https://blog.codinghorror.com/what-does-stack-overflow-want-to-be-when-it-grows-up/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I sometimes get asked by regular people in the actual real world what it is that I do for a living, and here’s my 15 second answer: We built a sort of Wikipedia website for computer programmers to post questions and answers. It’s called Stack Overflow. As of",
+   "published": 1540205552,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/10/22/no-space-left-on-device-for-docker/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我有一台服务器上面部署了多个docker容器， 并且每个docker容器都往stderr中源源不断的输出日志，导致今天磁盘被占满了。搜索了一下，docker官方网站上提供了一篇解决方案的文章。 Docker容器在启动/重启的时候会往/var/lib/docker中写东西，如果你在启动docker容器遇到No space left on device的问题，可以按照下面的步骤进行清理相关的日志操作。 ** 1、 对/var/lib/docker/containers下的文件夹进行排序，看看哪个容器占用了太多的磁盘空间 **",
+   "published": 1540196488,
+   "also": []
+  },
+  {
+   "title": "高可用分布式存储 etcd 的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/etcd-introduction/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "在上一篇文章 详解分布式协调服务 ZooKeeper 中，我们介绍过分布式协调服务 Zookeeper 的实现原理以及应用，今天想要介绍的 etcd 其实也是在生产环境中经常被使用的协调服务，它与 Zookeeper 一样，也能够为整个集群提供服务发现、配置以及分布式协调的功能。 这篇文章将会介绍 etcd 的实现原理，其中包括 Raft 协议、存储两大模块，在最后我们也会简单介绍 etcd 一些具体应用场景。 etcd 的官方将它定位成一个可信赖的分布式键值存储服务，它能够为整个分布式集群存储一些关键数据，协助分布式集群的正常运转。",
+   "published": 1540137600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

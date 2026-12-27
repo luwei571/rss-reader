@@ -2,6 +2,15 @@
  "date": "2017-07-20",
  "items": [
   {
+   "title": "tmux、vim和系统剪切板公用问题",
+   "url": "https://www.kawabangga.com/posts/2194",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "vim的剪切板和系统公用问题一直是一大痛点，粘贴少数文本的时候尚可，但是剪切带有换行的时候就完全乱了，下一行总是比上一行多缩进一次。对于我这种主要用python的人来说，这简直太难受了。之前我一直忍着，今天实在忍不了了，想找个方案解决这个问题，单最终还是没解决。 其实vim可以将文本剪切/粘贴自寄存器的，有一个\"寄存器就和系统是公用的。在系统看vim --version是不是支持clipboard，如果没有的话，可以按照这里加上--with-clipboadrd重新编译一下vim。 我重新编译之后，发现clipboard那里已经是+了，但是发现还是不能粘贴到系统剪切板。才发现vim直接在终端模拟器下（比如我用的ITerm2）是支持的，但是在tmux下是不支持和系统剪切板公用的（发现tmux有很多不支持的地方，比如brew service）。查了一下，tmux也维护着一个剪切板（卧槽，幸亏iTerm2没有自己的剪切板），那么如果要实现vim到系统剪切板复制粘贴，要将vim和系统的剪切板通过tmux共享……",
+   "published": 1500553345,
+   "also": []
+  },
+  {
    "title": "解决Kubernetes 1.6.4 Dashboard无法访问的问题",
    "url": "https://tonybai.com/2017/07/20/fix-cannot-access-dashboard-in-k8s-1-6-4/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

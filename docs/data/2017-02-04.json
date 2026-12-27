@@ -1,0 +1,24 @@
+{
+ "date": "2017-02-04",
+ "items": [
+  {
+   "title": "VimScript学习笔记(3)：补位映射（Operator-Pending Mappings）",
+   "url": "https://www.kawabangga.com/posts/1864",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "这个Operator-Pending Mappings比较难翻译，字面意思是，一个操作要干什么，取决于后面跟的东西。比如g这个跳转命令，g后面跟个g就是跳到文章开头，如果跟个$就是跳到最后一个字符。本文说的Mappings，指的就是决定操作的后面的东西（movement）。可以这么想，这些命令后面需要跟一个变量，我们声明好这个变量（定义映射），然后用命令+变量的方式就可以调用了。 下面是一些类似命令的例子： 这个映射比较简单，和前面学到的映射没有很大区别。下面这个，将p映射为i(（在括号之内的意思）。",
+   "published": 1486213872,
+   "also": []
+  },
+  {
+   "title": "Pull-Driven 的数据流 RACSequence - 面向信仰编程",
+   "url": "https://draven.co/racsequence/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "ReactiveCocoa 在设计上很大程度借鉴了 Reactive Extension 中的概念，可以说 ReactiveCocoa 是 Rx 在 Objective-C 语言中的实现。 在 Rx 中主要的两个概念信号和序列都在 ReactiveCocoa 中有着相对应的组件 RACSignal 和 RACSequence，上一篇文章已经对前者有一个简单的介绍，而这篇文章主要会介绍后者，也就是 RACSequence。 虽然这篇文章主要介绍 RACSequence，但是在介绍它之前，笔者想先就推驱动（push-driven）和拉驱动（pull-driven）这两个概念做一点简单的说明。",
+   "published": 1486137600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

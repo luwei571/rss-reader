@@ -29,6 +29,15 @@
    "also": []
   },
   {
+   "title": "Fiber Network: 基于 CKB 实现的闪电网络",
+   "url": "http://catcoding.me/p/fiber-network-on-ckb/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "最近一年我在做 Fiber Network 这个新的开源项目，上个月底刚好 主网第一个版本发布 ： 这个项目的挑战还是挺大的，上主网只是一个新的开始。我在开发过程中学到了很多东西，这是我前段时间写的一篇关于 Fiber 的大致介绍。 Fiber 简介 Fiber 是基于 CKB 构建的闪电网络协议，旨在实现快速、安全且高效的链下支付解决方案。借鉴了比特币闪电网络的核心理念，Fiber 针对 CKB 的独特架构进行了深度优化，提供低延迟、高吞吐量的支付通道，适用于微支付和高频交易等场景。与传统的闪电网络不同，Fiber 拥有多项关键特性： 多资产支持 ：不再局限于单一币种，能够处理多种资产交易，为复杂的跨链金融应用铺平道路。 可编程性 ：基于 CKB 的图灵完备智能合约，支持更复杂的条件执行和业务逻辑，拓展了支付通道的应用边界。 跨链互操作性 ：原生设计支持与其他 UTXO 链（如比特币）的闪电网络交互，提升了链间资产流动性和网络兼容性。 更灵活的状态管理 ：得益于 CKB 的 Cell 模型，Fiber 可以更高效地管理通道状态，降低链下交互的复杂度。 在这篇文章中，我们将从源码层面介绍 Fiber 的整体架构和主要模块，以及项目的后续展望和规划。 前提知识 Rust, and actor framework ，Fiber 是一个完全由 Rust 编程语言所实现的项目，另外我们在实…",
+   "published": 1742086384,
+   "also": []
+  },
+  {
    "title": "体验Gemini Deep Research：以Go语言未来演进方向分析为例",
    "url": "https://tonybai.com/2025/03/16/gemini-deep-research-experience/",
    "source": "tonybai",
@@ -36,7 +45,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/03/16/gemini-deep-research-experience 基于大模型的AI已进入深度思考时代，以DeepSeek R1模型为代表的开源模型给主流AI厂商带来了巨大压力。其实早在2024年12月份，Google就在一篇名为“Try Deep Research and our new experimental mod...",
    "published": 1742054400,
    "also": []
+  },
+  {
+   "title": "为什么大部分公司根本不应该制定所谓的「AI 战略」？",
+   "url": "https://baoyu.io/translations/ai-strategy-mistakes-5db90efa",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "企业领导们害怕落后，纷纷冲向AI，但他们真的做对了吗？这位专家却不这么认为。 企业领导们害怕落后，纷纷冲向AI，但他们真的做对了吗？这位专家却不这么认为。 作者乔·佩帕德（Joe Peppard）是爱尔兰都柏林大学迈克尔·斯墨菲特商学院的教授兼学术主任。 如今，自从 ChatGPT 火爆全球之后，几乎所有公司都在喊同一句口号：“我们必须要有 AI 战略！”",
+   "published": 1742054400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

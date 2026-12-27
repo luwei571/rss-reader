@@ -1,0 +1,15 @@
+{
+ "date": "2024-06-08",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/06/08/rust-tips-21-40/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在 Rust 中，我们经常使用 Clone() 或 Copy()。这两者之间的区别是什么？ Copy：支持 Copy 的类型可以安全地通过字节复制的方式进行复制，可以类比 C 语言中的 memcpy 函数。 Clone：支持 Clone 的类型也可以被复制，但它通常需要执行一些逻辑操作来完成深拷贝。",
+   "published": 1717843902,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

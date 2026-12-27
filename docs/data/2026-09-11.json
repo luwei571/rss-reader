@@ -20,6 +20,15 @@
    "also": []
   },
   {
+   "title": "介绍 Expo Harmony —— 让 Expo 在 HarmonyOS 上轻松运行",
+   "url": "https://blog.baoshuo.ren/post/expo-harmony/",
+   "source": "宝硕博客",
+   "category": "个人博客",
+   "summary": "之前在校内为「福 uu」做鸿蒙化相关适配的时候就发现，Expo 生态在 HarmonyOS 上的支持几乎为零，反而是裸的 React Native 库倒是有不少第一方、第三方适配。但以 Expo 在 React Native 社区的风靡程度，理论上应该有这么一个项目去做一套很完善、开箱即用的 Expo 适配，于是就有了 Expo Harmony 这个项目。",
+   "published": 1789117200,
+   "also": []
+  },
+  {
    "title": "2002，宿舍里的网线",
    "url": "https://www.tortorse.com/archives/dorm-room-ethernet-2002/",
    "source": "愆伏",
@@ -36,7 +45,16 @@
    "summary": "Go 1.26 引入的实验性simd/archsimd包，让开发者第一次能用“看得懂的Go代码”直接调用AVX2/AVX512指令。Debian Code Search作者用它重写了服役7年的C语言TurboPFor压缩库，从76%的性能起步，最终借助AI发现的“位置汇编计数”技巧实现反超，删光了项目里最后一行cgo代码。",
    "published": 1789077600,
    "also": []
+  },
+  {
+   "title": "go time.After 优化",
+   "url": "https://colobu.com/2026/09/11/go-time-after-optimization/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这里给你一个典型的 循环内复用 timer 的例子,这是 NewTimer + Reset 最常见的使用场景: <",
+   "published": 1789070455,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

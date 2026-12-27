@@ -1,0 +1,24 @@
+{
+ "date": "2017-06-20",
+ "items": [
+  {
+   "title": "博客维护：速度优化，嵌入instagram",
+   "url": "https://www.kawabangga.com/posts/2139",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我对国内的服务提供商简直是醉了，之前Wordpress因为googleapis域名不能访问的原因，字体加载换成了360的，结果360这坑货说停就停了……后来又听说googleapis这域名在大陆可以访问了，就删掉了插件。今天发现从google加载字体还是慢的要死，无奈，这次谁都不信了，直接来最可靠的，去theme文件夹直接把那条link注释掉了（位置：theme/heatmap-adaptive/inc/theme-tags.php heatmapthemead_head_fonts），网站的速度提升一大块。 另外还发现ga（Google Analytics）加载的也很慢，很无奈，虽然非常喜欢Google的这个访问统计服务，但是毕竟也是在黑名单的，还是关掉吧。GA在我的网站上运行了约半年的时候，除了让我知道搜索引擎喜欢的东西，其实并没有什么卵用。哦对了，还让我知道……我的博客确实是没有什么人来看的……不过多少人来看不重要，认认真真的写，总会有读者的。最近在Python 为什么list不能作为字典的key？这篇文章收到一些很有价值的评论，很开心。 优秀的GA和惨淡的流量",
+   "published": 1497962249,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/06/20/what-s-new-in-Go-1-9/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "现在 Go 1.9 beta版已发布， 正式版预期在8月初发布，让我们先来看看你Go 1.9带来了那些新特性。 类型别名原本在1.8中加入的，但是临时发现有些问题，为了能全面的设计 type alias 被移到了 Go 1.9中了。 这个特性主要用在类型从一个package移动到另外一个package中的时候，导致的项目中对引入的路径不一致导致的问题， 比如原先 context是在golang.org／x/net/context包下，在Go 1.7中菜正式移到标准库context。",
+   "published": 1497935838,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

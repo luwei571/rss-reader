@@ -2,6 +2,15 @@
  "date": "2016-11-07",
  "items": [
   {
+   "title": "Java单例设计模式（Singleton）",
+   "url": "https://www.kawabangga.com/posts/1740",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "面向对象的程序设计中，有时候，我们需要一些对象只有一个，比如线程池（threadpool），缓存（cache），对话框，等等。这些示例也只能有一个，如果有很多个，就会造成数据不统一，资源使用过量的结果。 在Java中，使用“单例设计模式”最简单的方法是：在class中实例化一个对象；将构造函数私有化（没有公开的构造函数，用户就不能再创建另一个对象了）；提供通过class获得对象的方法（static）。 另外，如果这个对象比较耗资源，我们在程序中又不一定会用到它的话，那就太浪费了。所以一般我们会在程序用到单例的时候才第一次实例化这个对象。",
+   "published": 1478503905,
+   "also": []
+  },
+  {
    "title": "使用Ceph RBD为Kubernetes集群提供存储卷",
    "url": "https://tonybai.com/2016/11/07/integrate-kubernetes-with-ceph-rbd/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

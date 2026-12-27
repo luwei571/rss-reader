@@ -1,0 +1,15 @@
+{
+ "date": "2015-03-24",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/03/24/Best-Practices-of-Asynchronous-Programming-With-Java/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近异步编程非常流行， 主要是它能够在多核系统上提高吞吐率。异步编程是一种编程方式，可以提高对UI的快速响应。 Java中的异步编程模型提供了一致性的编程模型， 可以用来在程序中支持异步。 本文讨论了在使用Java执行异步操作应该遵循的最佳实践。 原文：Best Practices of Asynchronous Programming With Java 异步编程提供了一个非阻塞的，事件驱动的编程模型。 这种编程模型利用系统中多核执行任务来提供并行，因此提供了应用的吞吐率。此处吞吐率是指在单位时间内所做任务的数量。 在这种编程方式下， 一个工作单元将独立于主应用线程而执行， 并且会将它的状态通知调用线程：成功，处理中或者失败。",
+   "published": 1427177027,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

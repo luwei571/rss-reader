@@ -1,0 +1,24 @@
+{
+ "date": "2018-11-10",
+ "items": [
+  {
+   "title": "用 whitenoise 提供静态文件服务（Python）",
+   "url": "https://www.kawabangga.com/posts/3255",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Whitenoise 这个项目是一个符合 WSGI 标准的静态文件服务器，因为 WSGI 是可以嵌套的，所以 Whitenoise 可以和你原来的 WSGI 应用配合的很好，迁移成本很小，或者像 Django 这种项目有某种 middleware 机制，迁移就更方便了。本文介绍这个库的使用、为什么要用这个库（尽量说服你 ），以及买二赠一的源代码导读。 从文档掏出来的一个 QuickStart 如下： 可以看到，其实就是将你的 WSGI app 外面再包一层 WSGI app，即 WhiteNoise。",
+   "published": 1541842133,
+   "also": []
+  },
+  {
+   "title": "免费订阅一个属于自己的邮件日报",
+   "url": "https://mabbs.github.io/2018/11/10/email-sender.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "前几天，我给自己做了一个邮件订阅系统 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1541779200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

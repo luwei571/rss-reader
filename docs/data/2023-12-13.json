@@ -9,7 +9,16 @@
    "summary": "在上一篇文章推荐个有趣有温度的小工具的后台留言里，有说安卓不配拥有的，有说安卓不如狗的，作为一个以猫为宠的 App，我们决定挽救一下安卓的形象。所以呢，你们要的安卓版来了。 识别最后一张图片的二维码，可以看到 apk 的下载链接。 不过估计微信里装不了，我再发个链接：https://easyday.tealsee...",
    "published": 1702477541,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/12/13/learn-more-about-errors/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go 1.13 中errors包有了一些变化，这些变化是为了更好地支持Go的错误处理提案。Go 1.20中也增加了一个新方法，这个新方法可以代替第三方的库处理多个error，这篇文章将介绍这些变化。 因为原来的Go的errors中的内容非常的简单，可能会导致大家轻视这个包，对于新的变化不是那么的关注。让我们一一介绍这些新的方法。 如果一个err实现了Unwrap函数，那么errors.Unwrap会返回这个err的unwrap方法的结果，否则返回nil。 一般标准的error都没有实现Unwrap方法，比如io.EOF, 但是也有一小部分的error实现了Unwrap方法，比如os.PathError，os.LinkError、os.SyscallError、net.OpError、net.DNSConfigError等等。",
+   "published": 1702473069,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

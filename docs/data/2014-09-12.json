@@ -1,0 +1,15 @@
+{
+ "date": "2014-09-12",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/12/java-nio-epoll/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java NIO根据操作系统不同， 针对nio中的Selector有不同的实现： 所以毋须特别指定， Oracle jdk会自动选择合适的Selector。 如果想设置特定的Selector，可以属性： 自4.0.16起, Netty为Linux通过JNI的方式提供了native socket transport. 使用native socket transport很简单，只需将相应的类替换即可。",
+   "published": 1410486892,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

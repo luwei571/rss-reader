@@ -18,7 +18,16 @@
    "summary": "网络学校可以取代传统学校吗？\\n——从社会心理学的角度探讨\\n用1.5小时给女友弟弟整得（社会心理学）小论文。\\n概\\u3000要：针对网络学校将取代传统学校的舆论，本文认为网络学校不能满足人与人之间社交（人际关系）的需求；而且网络学校的学生之间没有相互的激励（从众），所以，网络学校不能取代传统学校。\\n关键词：网络学校\\u3000社会心理学\\u3000社交\\u3000从众\\n",
    "published": 1090508024,
    "also": []
+  },
+  {
+   "title": "Rethrowing Exceptions",
+   "url": "https://blog.codinghorror.com/rethrowing-exceptions/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "There’s a bit more subtlety to rethrowing exceptions than most developers realize. Although this topic is covered very nicely at The .NET Guy blog, here’s another example: Try session = smgr.getSession(_strDocbaseName) Catch ex As Exception If ex.Message.IndexOf(\"authentication failed\") > 0 Then Throw New Exception(\"more",
+   "published": 1090497600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

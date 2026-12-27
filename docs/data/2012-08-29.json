@@ -1,0 +1,15 @@
+{
+ "date": "2012-08-29",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/switch-hosts-with-vim",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "作为一名互联网工程师，日常工作中经常需要切换各种 hosts 绑定，为了让这个工作更容易一些，去年我写了一个小工具 SwitchHosts!。这个工具在 Windows 下表现良好，Linux 下也马马虎虎，但在 Mac 下就比较丑陋了，而且我一直没能搞定 wxPython 在 Mac 下的编译，因此这个程序一直没有 Mac 版。 最近一段时间，我也开始将日常工作环境搬到 Mac 上来，迫切需要一个方便切换 hosts 绑定的工具，但一直没有找到合适的。终于，在再一次搞不定 Mac 版的 SwitchHosts! 之后，我想到了万能的 Vim，一下子豁然开朗，很快就弄出了这个基于 Vim 的 hosts 切换方案。 首先，你的机子上需要安装了 Vim，如果用的是 Mac 系统，可以安装 MacVim。接着，为了能够显示 hosts 文件列表，需要安装 NERD tree 插件。然后，在你的 vim 配置中加入以下内容：",
+   "published": 1346169600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

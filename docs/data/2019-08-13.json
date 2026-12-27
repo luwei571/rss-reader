@@ -2,6 +2,15 @@
  "date": "2019-08-13",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/08/13/strategies-for-returning-references-in-rust/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Strategies for Returning References in Rust by Bryce Fisher-Fleig. 译者按: 这是 Fisher-Fleig 整理一篇关于从函数/方法中返回引用值的知识。 很显然，对于Rust初学者来说，很容易陷入无法返回函数内的本地变量的泥沼里，尤其是从其它编程语言如Java、Go转过来的程序员，在其它编程语言中很容易的编程方式却在Rust编程语言中行不通。这篇文章可以帮助你理解返回引用的各种方法，包括网友也提供的一些方法。 这次我会演示我在编程中经常和Borrow Checker有冲突的一些场景，提供一些修改代码以便成功编译的编程模式。",
+   "published": 1565696576,
+   "also": []
+  },
+  {
    "title": "创业笔记 285：短视频的一些观点",
    "url": "https://wulujia.com/startupnotes/startup-note-285/",
    "source": "Luca's Blog",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

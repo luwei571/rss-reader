@@ -2,6 +2,33 @@
  "date": "2026-09-21",
  "items": [
   {
+   "title": "从网文看独立开发",
+   "url": "https://oldj.net/posts/what-web-fiction-can-teach-us-about-indie-development",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "AI 让写软件的门槛大大降低了，于是这两年独立开发者和软件数量都有了一个爆发式的增长。但很多人一头扎进来之后，发现自己写的软件似乎没人用，也几乎没有赚到钱。 这个情况其实和隔壁的网文圈很类似，在网络小说平台发展起来之前，写小说并发布出版是一件门槛很高的事，通常只有专业人士或生花妙手才能完成，因此作家是一个很受人尊敬的头衔。 到了网络小说时代，写作并发布一部小说则变得非常简单，几乎没有门槛，比如番茄小说平台，只要认真写一个两万字的开头，基本都能签约过稿。据报告，2025 年国内的网络小说作者数已经超过了 3000 万。 但是，这 3000 万人大部分并没有赚到钱，辛辛苦苦写好的小说发布上线之后，可能只有十来个点击，有几个还是自己和朋友点的，原因无他，竞争太过激烈了。 于是，网文圈有很多小说写到一半作者断更了，有一小部分是因为架构设定不合理写不下去了，大部分则是因为实在没有回报，作者对这部作品失去信心了。这个情况各位开发者应该能理解，因为同样的事在独立开发者这边也每天都在发生。至于抄袭之类的事情，更是两边都司空见惯了。 当然，每个行都都会有一些顶流，网文界的大神也有年入上千万的，不过除去这些超级明星，这 3000 万网文作者中的大部分都无法仅靠写作养活自己，只能兼职写作，而全职作者中，大部分的收入也和上班差不多，只是时间安排相对自由了一些，如果能做到稳定月入过万，就已经属于比较成功的那…",
+   "published": 1789975544,
+   "also": []
+  },
+  {
+   "title": "jev 兼容",
+   "url": "https://colobu.com/2026/09/21/jev-compatibility/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "https://github.com/mizorewww/laya-mlx https://github.com/mizorewww/laya-coreml 要运行 aac6fef/laya-coreml 并提供 Type-Safe（类型安全） 兼容的 API，最有效的方法是结合 Python 的 laya_coreml 库，并利用 Pydantic 或 Python 3.10+ 的 TypedDict / Literal 对输入结构与返回概率进行严格的类型约束。 由于该模型不是生成文本的大模型，而是直接返回“选择题、评分或布尔判断”的概率，我们可以完美地用类型系统将模型输入输出锁死，从而在编译器或 IDE（如 VS Code / PyCharm）中获得完整的类型提示。 [1] 下面是为您编写的完整运行及 Type-Safe API 封装方案：",
+   "published": 1789948020,
+   "also": []
+  },
+  {
+   "title": "新AI模型 Jev 实战：概念、场景和两个实战",
+   "url": "https://colobu.com/2026/09/21/jev-ai-model-concepts-scenarios-hands-on/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "一、一个不写字的模型 9 月 15 日，一条推文在开发者社区里传开。 发帖人是 Diogo Almeida。他说自己参与发明了 ChatGPT，然后一直在问自己一个问题：为什么对话模型已经强到超人，AGI 还是没有出现？过去两年他\"隐身\"，用一种新的训练方法（RLCD）训出了一个新类型的模型，今天发布，名字叫 Jev。 他给出的数字：快 20–200 倍，便宜 40–400 倍。TypeSafe AI 同期宣布了 4000 万美元种子轮。 接下来几天，用 TechCrunch 的标题概括就是：\"一个来自 ChatGPT 发明者的新型 AI 模型，正在让开发者兴奋。\"Reddit 上 r/ArtificialInteligence 的帖子一天之内冲到 120+ 评论，标题是\"Jev / TypesafeAI is revolutionary as LLM's\"，正文第一句：\"Jev is insane.\"X 上 @0xCodila 说这是 AI 行业的\"互联网时刻\"，@akshay_pachaar 的总结是：\"我们一直拿 LLM 当锤子，敲每一个 AI 问题，哪怕是再简单不过的判断。Jev 用毫秒和零头的成本把这些判断接了过去。\"中文社区里，@Saccc_c 的推荐很直接：\"强烈建议大家都亲自试试 Jev，能让你的 Codex 操作速度提高 10 倍并省下大量 token。\" 同时，…",
+   "published": 1789946307,
+   "also": []
+  },
+  {
    "title": "测试超时卡死，却不知道是哪个 goroutine 在作妖？Go 官方提案：给每个测试自动打标签",
    "url": "https://tonybai.com/2026/09/21/go-testing-goroutine-labels-proposal/",
    "source": "tonybai",
@@ -20,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

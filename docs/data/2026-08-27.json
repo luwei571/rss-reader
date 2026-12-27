@@ -2,6 +2,15 @@
  "date": "2026-08-27",
  "items": [
   {
+   "title": "从零实现 GeekAgent —— Day8 权限与回滚",
+   "url": "https://geektutu.com/post/geekagent-day8.html",
+   "source": "极客兔兔",
+   "category": "个人博客",
+   "summary": "7天从零实现Agent教程，用 TypeScript 动手写一个最简单的 Agent/Harness。Day 8 给工具划边界，也给写入留后路：用 .geekagent/GeekAgent.json 划清权限与目录边界，再给每次文件写入保存最近状态——不该做的操作提前拦住，写错还能用 /undo 恢复。",
+   "published": 1787837400,
+   "also": []
+  },
+  {
    "title": "LongCat-Video-Avatar(视频生成框架) 1.5 安装与使用指南",
    "url": "https://www.renhuali.cn/journals/6",
    "source": "华立博客",
@@ -18,7 +27,16 @@
    "summary": "本文基于Danluu最新博客文章的实测数据，梳理了「AI编程语言效率鄙视链」话题的来龙去脉，重点分析了Rust在真实工程任务下的AI编程表现。数据显示，此前流传的「动态语言天生省Token」结论建立在极小规模题目上，一旦换成Zstd解码器、Pandoc这类真实工程任务，结论迅速站不住脚；而一份曾被用来证明「Rust的所有权模型拖累AI编程效率」的评测，其实源于测试脚本本身的Bug。文章同时讨论了内存安全的隐藏成本、语言流行度与Agent表现的相关性，为技术团队在AI辅助编程语言选型上提供更审慎的参考。",
    "published": 1787778000,
    "also": []
+  },
+  {
+   "title": "都不 code review 了， AI coding Agent 生成的垃圾代码怎么办？",
+   "url": "https://colobu.com/2026/08/27/no-code-review-ai-generated-garbage-code/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前几天老板问大家的代码有AI 的占比是多少，大家一致反馈 100%,尽管大家采用的方法论各不相同，但是最终都是没人手搓代码了。这是好事，说明 AI Coding Agent 已经不是一个辅助的角色，而是全面主导了我司的软件开发，相比其他公司也是这种情况。",
+   "published": 1787774449,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

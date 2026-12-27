@@ -2,6 +2,15 @@
  "date": "2024-03-07",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/03/07/implement-a-heap-in-go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在上一篇文章中，我吐槽了Go标准库的堆实现，基于“you can you up, no can no BB”的理论，这篇文章我来实现一个友好的堆。 我们使用堆的时候，一般希望有Heap这样一个对象，并且能指定它是“小根堆”或者\"大根堆\"。我们希望这个类型有Push和Pop方法，可以加入一个元素或者弹出(最小的)元素。 我们期望这个Heap支持泛型的，任何可以比较的类型都可以使用。",
+   "published": 1709818247,
+   "also": []
+  },
+  {
    "title": "写作的方法",
    "url": "https://wulujia.com/posts/writing-methods/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

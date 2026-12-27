@@ -2,6 +2,15 @@
  "date": "2005-01-07",
  "items": [
   {
+   "title": "Perceived Performance and Form.Paint",
+   "url": "https://blog.codinghorror.com/perceived-performance-and-formpaint/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "As a follow-up to my caution about exceptions in Form.Paint(), I wanted to illustrate why this technique is so effective. Let’s say you had a form with this code: Private IsFirstPaint As Boolean = True Private Sub DoWork() Cursor = Cursors.WaitCursor StatusBar1.Text = \"Loading...\" System.Threading.Thread.Sleep(",
+   "published": 1105099200,
+   "also": []
+  },
+  {
    "title": "网上购物，从此不花冤枉钱",
    "url": "https://zyzhang.com/%E7%BD%91%E4%B8%8A%E8%B4%AD%E7%89%A9%EF%BC%8C%E4%BB%8E%E6%AD%A4%E4%B8%8D%E8%8A%B1%E5%86%A4%E6%9E%89%E9%92%B1/",
    "source": "张智勇",
@@ -20,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

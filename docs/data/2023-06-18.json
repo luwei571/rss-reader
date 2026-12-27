@@ -11,12 +11,30 @@
    "also": []
   },
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2023/06/18/a-generic-sortedmap-in-go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我们知道， Go内建的map类型对于插入的元素并没有保持它们的插入顺序，遍历的时候也故意设置成随机的。因此，如果我们想让map保持元素的插入顺序，需要借助第三方的库才行，今天就给大家介绍一个这样的库OrderedMap。 其实在其他编程语言中，也有类似的数据结构，比如java中的 LinkedHashMap, python中的OrderedDict。 本文介绍如何使用Go语言实现这样的一种数据类型。注意我们要实现的是OrderedMap, 不是SortedMap或者TreeMap，SortedMap遍历的时候是按照Key的排序顺序遍历的，我们可以通过先获取所有的key并排序，再逐个访问对应的值。",
+   "published": 1687097691,
+   "also": []
+  },
+  {
    "title": "软件产品出海",
    "url": "https://wulujia.com/posts/software-going-global/",
    "source": "Luca's Blog",
    "category": "资讯",
    "summary": "2019 年，我们考虑将知识星球推到海外，但被疫情拦了三年。今年，我尝试认真地向已经出海东南亚的先行者学习，半年下来，记录了一些观点。这些观点大多来自创业、投资圈里的朋友，我就做些“软件产品试图出海东南亚”的摸索记录。 我先说目前我的想法： 知识星球不出海了。跟内容相关的产品，在国内外都会被强监管，尤其在当前复杂...",
    "published": 1687097145,
+   "also": []
+  },
+  {
+   "title": "学习 OpenAPI 的一点记录",
+   "url": "https://www.raychase.net/7260",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "我记得在毕业以前，就大致明白这样一件事情，系统之间、模块之间的交互，要确定协议，要定义接口，兜兜转转这些年过去了，我觉得对这件事情认识当然越来越深刻，也说不清其中的程度。最近做的项目中，开始大量地和 OpenAPI 打交道，一方面要最先使用 OpenAPI 来定义接口，让多个其他交互的模块都遵循它来开发，就是 “OpenAPI Driven Development” 的意思，这没啥特别的；但另一方面，系统中还需要把 Protobuf 接口定义转换成 HTTP 接口定义，并实施地使用 swagger-core 来动态创建 OpenAPI Spec ，这就比较好玩了。 gRPC 到 HTTP 的协议转换 先来说说这第二件，动态创建 OpenAPI Spec。我们的网关系统需要大量地涉足两种接口，一种是对内调用 gRPC 接口，需要使用 Protobuf 来描述它们；另一种则是对外开放 HTTP 接口，需要使用 OpenAPI 来描述它们。这就牵涉到了两个事情： 一个是需要设计一种机制，允许用户只用某一种描述语言（可以是 Protobuf，也可以是 OpenAPI）做出接口定义，然后这个定义会被自动转述为另一种接口定义语言，从而实现通过最少的配置，将两种接口都定义清楚了。技术实现上，我们使用了 Wire 。 第二个是对于任何一个从外部到来的 HTTP 请求，这个系统需要根据定义自动把他转…",
+   "published": 1687024896,
    "also": []
   },
   {
@@ -29,5 +47,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

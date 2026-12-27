@@ -1,0 +1,24 @@
+{
+ "date": "2015-09-21",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/09/21/goreq-A-simplified-golang-http-client/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "goreq是一个极其简单的流式golang http client。它是我寻找类似Java OKHttp库的golang http client库时创建的。 最原始的代码fork自gorequest，它实现了Node.js库SuperAgent类似的功能。但是gorequest有一些bug没有fix，用户也提出了一些新的特性没有支持。 我重构了代码，更正了一些bug，增加了新的特性，尤其是POST BODY现在可以支持任意类型， 不再局限于json或者form字符串格式。 因为改动比较大，不好提交pull requests,干脆创建了一个新的轮子。这就是这个项目的最初目的。 比如下面调用baidu API根据IP地址获取地理信息的例子： 支持 GET, POST, HEAD, PUT, DELETE, PATCH 等http method,而且都想HTTP GET一样简单， 比如下面的HTTP PUT:",
+   "published": 1442816829,
+   "also": []
+  },
+  {
+   "title": "Scala 的模式匹配",
+   "url": "https://www.raychase.net/3242",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近开始学习 Scala，相较于学习 Haskell 的过程来看，Scala 真是直观得多，友好得多，更容易上手。以前写过关于从熟悉的 Java 和 JavaScript 来逐步学习 Groovy 和 Haskell 的 文章 ，这以后再来学习 Scala 的话，就可以不断比较了。如果和我一样有 Java 经验的话但是从来没有接触过 Scala 的话，建议先阅读这篇文章， A Scala Tutorial for Java Programmers ，一边比较，一边熟悉，同时配套的还有这个， Scala for Java programmers – Joakim Ohlrogge & Enno Runne ，Youtube 上的视频，很直观，然后再从 Scala 官网的文档上面逐步涉入。 这里的模式匹配可能是历经函数式编程才引入的概念，是广泛存在于编程语言函数使用中的，而并非以前接触的 “正则表达式” 这样仅仅用于字符串处理的特性。在此之前，先来看看 Haskell 中的模式匹配，我在 这里 曾经举过这个阶乘的例子： factorial :: (Integral a) => a -> a factorial 0 = 1 factorial n = n * factorial (n - 1) 根本不需要多余的解释，一眼就看懂。模式匹配在这里起到了 if-else 的作用，对于逻辑的执行…",
+   "published": 1442768520,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2019-10-14",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/10/14/dive-into-Libra-set-up-a-local-libra-network/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前一篇文章深入Libra: 使用测试网络介绍了使用cli连接Libra的测试网络的方法，如果你想使用Libra搭建自己的联盟应用程序，你需要搭建自己的Libra网络。本文介绍了如何搭建一个私有网络。 Libra实现的是一个称为LibraBFT的共识算法，它是HotStuﬀ共识协议的改进版。它具有拜占庭容错功能，能够在3f + 1个结点间达成共识，可以抵御f 个结点的双花攻击和分叉攻击。该协议安全性证明简单，便于执行，而且性能较快。Libra系统通过3轮网络通信即可达成共识。支持每秒1000笔交易，每笔交易从产生到最终确认需要10秒钟。 HotStuff 算法论文由云计算公司 VMWare 的研究团队发表，其安全性及可用性已经过完整的数学证明。论文作者有 5 人，分别为 Maofan Yin、Dahlia Malkhi、Michael K. Reite、Guy Golan Gueta、Ittai Abraham。第一作者是尹茂帆（Ted Yin），可以在网上搜到对他的专访，",
+   "published": 1571022220,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2022-07-15",
+ "items": [
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/code-signing-with-electron-on-windows",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "代码签名是开发者对软件进行的数字签名，用户可根据签名确认开发者的身份，确保自己下载的版本来源可信且没有经过第三方篡改。 Electron 开发的应用也可以进行代码签名，其中 macOS 相对简单，可参见我之前写的《macOS 下 Electron 程序的签名及公证》，Windows 下有些麻烦，我也走了一些弯路才成功，在此记录一下。 Windows 下给应用程序做签名，需要一个签名证书，这个证书需要花钱购买。对比了多家证书服务商之后，我发现 CheapSSLSecurity 应该是最便宜的，似乎也没什么重大负面评论，最后便在这儿下了单。他们的速度很快，材料准备齐全的话，从下单到拿到证书最快只需要一天。",
+   "published": 1657814400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

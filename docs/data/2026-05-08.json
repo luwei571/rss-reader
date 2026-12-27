@@ -2,6 +2,24 @@
  "date": "2026-05-08",
  "items": [
   {
+   "title": "使用 Claude Code：HTML 难以置信的奇效",
+   "url": "https://baoyu.io/translations/2026-05-08/trq212-status-2052809885763747935",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "Markdown 已经成为 AI 智能体与我们交流的主要文件格式。它简单、轻量，具备一定的富文本能力且易于人工编辑。Claude 甚至已经极其擅长在 Markdown 文件里使用 ASCII 字符绘制图表。然而，随着 AI 越来越强大，HTML 开始展现出惊人的效果。",
+   "published": 1778198400,
+   "also": []
+  },
+  {
+   "title": "ghr：把开源维护工作搬进终端",
+   "url": "http://catcoding.me/p/ghr-dev/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "五一期间我看到 dhh 发的一个帖子推荐 GitHub TUI: ghui ，我安装试了一下，发现还需要安装 bun，另外功能看起来也不太够用。 我也看过 gh-dash ，这东西是 gh 的一个 extension，我试了一下同样感觉体验不好，于是手痒开始让 AI 帮我用 Rust 重新写一个。 最近在工作中也写过一个 Rust 的 TUI 工具，感觉 Rust 的生态已经很成熟了，写起来也很顺手。于是就有了 ghr 这个项目。 它的目标一开始很简单：我想少在 GitHub 网页里来回点。作为一个经常看 PR、review 代码、处理 notification 的人，我每天会重复很多小动作：打开 inbox，看谁 @ 了我，扫一眼 assigned PR，点进 diff，读评论，偶尔 checkout 到本地验证一下。 这些动作单独看都不复杂，但它们很碎。浏览器适合处理一次性的探索，不太适合让我连续地做几十个维护动作。于是 ghr 慢慢变成了一个终端里的 GitHub 工作台。如果你喜欢 lazygit，那么应该也会喜欢 ghr ，因为 lazygit 主要是针对 Git 相关的操作，而 ghr 主要是围绕 GitHub 上协作的 TUI，比如看 issue、comments、review 代码，merge PR 等等。我甚至想命名为 lazyhub，这样组合起来就是 GitHu…",
+   "published": 1778172286,
+   "also": []
+  },
+  {
    "title": "Bun 创始人带头“叛逃”：放弃 Zig，用 AI 把项目重写成 Rust？",
    "url": "https://tonybai.com/2026/05/08/bun-founder-abandons-zig-for-rust-ai-rewrite/",
    "source": "tonybai",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

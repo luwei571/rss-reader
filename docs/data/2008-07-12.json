@@ -2,6 +2,15 @@
  "date": "2008-07-12",
  "items": [
   {
+   "title": "Monkeypatching For Humans",
+   "url": "https://blog.codinghorror.com/monkeypatching-for-humans/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Although I love strings, sometimes the String class can break your heart. For example, in C#, there is no String.Left() function. Fair enough; we can roll up our sleeves and write our own function lickety-split: public static string Left(string s, int len) { if (len == 0 || s.Length",
+   "published": 1215864000,
+   "also": []
+  },
+  {
    "title": "我倒是觉得《赤壁》确实不错，及网上买赤壁电影票",
    "url": "https://zyzhang.com/%E6%88%91%E5%80%92%E6%98%AF%E8%A7%89%E5%BE%97%E3%80%8A%E8%B5%A4%E5%A3%81%E3%80%8B%E7%A1%AE%E5%AE%9E%E4%B8%8D%E9%94%99%EF%BC%8C%E5%8F%8A%E7%BD%91%E4%B8%8A%E4%B9%B0%E8%B5%A4%E5%A3%81%E7%94%B5%E5%BD%B1/",
    "source": "张智勇",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

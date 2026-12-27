@@ -1,0 +1,15 @@
+{
+ "date": "2018-09-02",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/09/02/generate-random-string-in-Go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "如何高效的产生一个随机字符串？这看似是一个简单的问题，但是icza却通过例子，逐步优化，实现了一个更高效的随机字符串的算法。这是来自的来自stackoverflow上的一个问题：How to generate a random string of a fixed length in Go?, 大家群策群力，提出了很好的方案和反馈，尤其是icza的回答。 本文翻译和整理自这条问答。 问题是这样的： 我想要一个Go实现的固定长度的随机字符串(包括大小写字母，但是没有数字)，哪种方式最快最简单？",
+   "published": 1535870509,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

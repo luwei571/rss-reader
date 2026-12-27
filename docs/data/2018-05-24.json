@@ -9,7 +9,16 @@
    "summary": "上一个版本的知识星球里，我们希望能够放出更多信息，帮助用户了解某个星球的价值（同时也让一些有待改进的星主感受到一点压力），我们做了个极其简单的评价功能： 用户在付费加入星球 7 天后，会提示他对星球进行评价。选择只有两个：满意、后悔，二选一",
    "published": 1527145796,
    "also": []
+  },
+  {
+   "title": "分布式定时任务的重复执行问题",
+   "url": "https://www.kawabangga.com/posts/2903",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "定时执行某项任务是非常常见的一个需求，简单的 crontabl 就可以完成。我们最近的一个 Django 项目中用了 Apscheduler 来调度定时任务，遇到了一些问题。 首先，Apscheduler 定位是一个依赖于你的应用的任务调度库，非常轻巧： That APScheduler is not a daemon or service itself, nor does it come with any command line tools. It is primarily meant to be run inside existing applications.",
+   "published": 1527137210,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

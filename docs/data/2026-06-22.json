@@ -2,6 +2,15 @@
  "date": "2026-06-22",
  "items": [
   {
+   "title": "Obr: a Web UI for My Obsidian Vault",
+   "url": "http://catcoding.me/p/obr-intro/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "A few years ago I built a tiny personal tool called Obweb . Its purpose was dead simple: open a browser, type a quick thought, and append it to my Obsidian notes. Then one day the VPS was shutdown for some reasons, I need to redeploy it on another VPS and it involve some extra boring stuff, such as rebind a sub-domain and configing on VPS. I’m too lazy for this. Obweb slowly became unmaintained since it was developed in JavaScript when I tried to pick some frontend stuff, and I hate JavaScript, luckly, I don’t need to learn it since AI is good at frontend. I tried going back to the official Ob…",
+   "published": 1782132672,
+   "also": []
+  },
+  {
    "title": "屠榜 CNCF！为什么在云原生时代，Go 语言能把 Java、C++ 和 Rust 堵在门外？",
    "url": "https://tonybai.com/2026/06/22/why-is-go-dominating-in-cncf-landscape/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2026/06/22/why-is-go-dominating-in-cncf-landscape 大家好，我是Tony Bai。 如果你去翻阅 CNCF（云原生计算基金会）的全景图（Landscape），你会发现一个极其震撼、甚至近乎垄断的现象： 从奠定容器时代基础的 **Docker**，到统治现代云编排的 **Kubernetes**...",
    "published": 1782057600,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2026/06/22/software-engineering-fifty-years-paradigm-shift/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "\"Same person. Different era. The difference is the tooling.\" 人未变，时代已改。拉开差距的，全在工具。 ——Garry Tan, Y Combinator 总裁 & CEO, 2026 年 卷首语用五个人的故事画出了一幅图景：Karpathy 半年没写代码，Amodei 预言 90% 代码将由 AI 完成，Garry Tan 的产出翻了 810 倍，Boris Cherny 不再写代码只审查代码，antirez 放下了亲手雕琢每一行的执念。这些信号指向同一个结论——软件工程正在经历自 1968 年这门学科诞生以来最深刻的一次范式转换。",
+   "published": 1782057600,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

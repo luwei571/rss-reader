@@ -1,0 +1,15 @@
+{
+ "date": "2019-02-23",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/02/23/1m-go-tcp-connection/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "前几天 Eran Yanay 在 Gophercon Israel 分享了一个讲座：Going Infinite, handling 1M websockets connections in Go, 介绍了使用Go实现支持百万连接的websocket服务器，引起了很大的反响。事实上，相关的技术在2017年的一篇技术中已经介绍： A Million WebSockets and Go, 这篇2017年文章的作者Sergey Kamardin也就是 Eran Yanay 项目中使用的ws库的作者。 第一篇 百万 Go TCP 连接的思考: epoll方式减少资源占用 第二篇 百万 Go TCP 连接的思考2: 百万连接的吞吐率和延迟 第三篇 百万 Go TCP 连接的思考: 正常连接下的吞吐率和延迟 相关代码已发布到github上: 1m-go-tcp-server。",
+   "published": 1550873439,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

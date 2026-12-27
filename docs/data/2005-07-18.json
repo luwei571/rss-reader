@@ -2,12 +2,30 @@
  "date": "2005-07-18",
  "items": [
   {
+   "title": "For Best Results, Don’t Initialize Variables",
+   "url": "https://blog.codinghorror.com/for-best-results-dont-initialize-variables/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I noticed on a few projects I’m currently working on that the developers are maniacal about initializing variables. That is, either they initialize them when they’re declared: private string s = null; private int n = 0; private DataSet ds = null; Or they initialize them in the constructor: class MyClass",
+   "published": 1121688000,
+   "also": []
+  },
+  {
    "title": "8848案的核心问题：以他人资源为自己谋图私利",
    "url": "https://zyzhang.com/8848%E6%A1%88%E7%9A%84%E6%A0%B8%E5%BF%83%E9%97%AE%E9%A2%98%EF%BC%9A%E4%BB%A5%E4%BB%96%E4%BA%BA%E8%B5%84%E6%BA%90%E4%B8%BA%E8%87%AA%E5%B7%B1%E8%B0%8B%E5%9B%BE%E7%A7%81%E5%88%A9/",
    "source": "张智勇",
    "category": "资讯",
    "summary": "\\u3000才知道8848案开审了。\\n除了8848的枪手，大概所有人都觉得8848真是太不要脸了，被告上法庭完全是咎由自取，落到现在的境地完全是活该；我一直反对“做站就是做人”，现在看来，似乎还是有一点道理的。\\n",
    "published": 1121676418,
+   "also": []
+  },
+  {
+   "title": "News",
+   "url": "https://www.joelonsoftware.com/2005/07/18/news-104/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "JD has a report and pictures from the Fog Creek Open House. Thanks to everyone who came! Also in attendance, deadprogrammer, whose website Deadprogrammer’s Cafe best illustrates,… Read more “News”",
+   "published": 1121645262,
    "also": []
   },
   {
@@ -20,5 +38,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

@@ -2,6 +2,15 @@
  "date": "2005-02-18",
  "items": [
   {
+   "title": "Improved Unhandled Exception behavior in .NET 2.0",
+   "url": "https://blog.codinghorror.com/improved-unhandled-exception-behavior-in-net-20/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "I recently posted a question about console apps and AppDomain.CurrentDomain.UnhandledException – specifically, why doesn’t it work as described in the MSDN documentation? I even filed an official bug report on this. I guess it worked, because Microsoft’s Jonathan Keljo was kind enough to explain this behavior in",
+   "published": 1108728000,
+   "also": []
+  },
+  {
    "title": "梦工厂……",
    "url": "https://wulujia.com/posts/blog-xfocus-754/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

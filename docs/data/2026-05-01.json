@@ -11,6 +11,15 @@
    "also": []
   },
   {
+   "title": "GitHeron：把网页标注写到 GitHub",
+   "url": "http://catcoding.me/p/githeron/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "最近写了一个 Chrome 插件，叫 GitHeron 。它想解决的问题很简单： Web highlights and clippings, synced to GitHub as Markdown. 我一直使用 Hypothesis 来同步冲浪记录，然后使用一个 Obsidian 插件 来同步到我的知识库。但 hypothesis 的浏览器插件体验不佳，时不时需要登录，选中文字打算做备注时又偶尔无法激活，我就想自己写个插件来解决这个问题。 GitHeron 的思路是直接使用 Github token 访问私有 repo，通过 API 把数据写入仓库。GitHub 当然不是传统意义上的数据库。但对个人工具来说，它已经提供了很多“数据库”才有的能力：同步、历史、权限、备份、API、跨设备访问。更重要的是，这些都完全是由自己控制的。 网页备注和高亮 GitHeron 最核心的功能是网页标注。 在网页上选中一段文字，按下快捷键 (默认 Ctrl+E )，就可以打开 note 编辑框。写完之后，这段文字会在页面上变成高亮。下次再打开同一个页面，GitHeron 会自动把之前的高亮恢复出来。 这件事听起来不复杂，但体验上很重要。很多阅读笔记工具只能把内容保存走，却不能在原网页上重新建立上下文。GitHeron 更在意的是“回到现场”：当你再次打开这篇文章时，能立刻看到自己上次为什么停在这里。…",
+   "published": 1777612106,
+   "also": []
+  },
+  {
    "title": "browser-use 团队又出了一个东西，叫 bux",
    "url": "https://wulujia.com/posts/bux-browser-use-box/",
    "source": "Luca's Blog",
@@ -36,7 +45,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2026/05/01/open-source-civil-war-bun-founder-predicts-ban-on-human-contributions 大家好，我是Tony Bai。 过去的一年，AI 编程的浪潮席卷了整个技术圈。但在这片繁荣之下，一场关于**“开源精神与 AI 伦理”**的深刻裂痕，正在悄然扩大。 就在前几天，这...",
    "published": 1777564800,
    "also": []
+  },
+  {
+   "title": "虚拟局域网的组网探索记录",
+   "url": "https://mabbs.github.io/2026/05/01/virtual-net.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "异地组网，有多少种选择？",
+   "published": 1777564800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

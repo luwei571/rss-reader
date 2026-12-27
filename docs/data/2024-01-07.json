@@ -2,6 +2,15 @@
  "date": "2024-01-07",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2024/01/07/concurrent-codes-in-Go-runtime-and-standard-library/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "这篇文章我们来了解一下隐藏在Go运行时中的一些并发原语， 因为运行时是底座和包循环依赖等原因，运行时中很少使用标准库中的并发原语，它有自己的并发原语。 在runtime/runtime2.go 定义了一个互斥锁，它的定义如下: 它可是运行时中的大红人了，在很多数据结构中都被广泛的使用，凡事涉及到并发访问的地方都会用到它，你在runtime2.go文件中就能看到多处使用它的地方，因为很多地方都在使用它，我就不一一列举了在runtime这个文件夹中搜mutex这个关键子就都搜出来了。",
+   "published": 1704606031,
+   "also": []
+  },
+  {
    "title": "Go语言之父的反思：我们做对了什么，做错了什么",
    "url": "https://tonybai.com/2024/01/07/what-we-got-right-what-we-got-wrong/",
    "source": "tonybai",
@@ -9,7 +18,16 @@
    "summary": "本文永久链接 – https://tonybai.com/2024/01/07/what-we-got-right-what-we-got-wrong 在《2023年Go语言盘点：稳中求新，稳中求变》和《Go测试的20个实用建议》两篇文章中，我都提到过已经退居二线的Go语言之父Rob Pike在Go开源14周年的那天亲自在GopherCon Australia 2023上发表了“What We G...",
    "published": 1704556800,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/in-memory-of-grandfather",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "爷爷生于 1924 年，今年是爷爷诞辰 100 周年。 1 爷爷受过良好的教育，解放前当过老师，在山村小学教书育人，也曾一腔热血，保护过被敌人追捕的游击队员。解放后，爷爷先在县法院工作，后转向水利、航运方向，参与主导了很多复杂的工程，并逐渐成为这个领域的知名专家。",
+   "published": 1704556800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

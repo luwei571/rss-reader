@@ -2,6 +2,15 @@
  "date": "2019-01-22",
  "items": [
   {
+   "title": "记一个 Python logging 多进程 rotate 问题",
+   "url": "https://www.kawabangga.com/posts/3382",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "线下环境的日志轮转一直工作的很奇怪，今天必须要解决一下了。 我们 Django 的 settings 里面 LOGGING 配置了日志轮转，满了 100M 就开新的文件。奇怪的是我每次去看日志，发现都有很多 log 才几 M，根本没到 100M 就“轮转”了。实际的配置简化如下。 这个配置基本上是没有问题的。我把 maxBytes 改成 30M，然后观察文件的大小。发现刚开始是正常的，/var/log/django.log 一直在打，逐渐到了 30M。这个时候神奇的事情发生了，到了轮转的时刻，旧日志被 rename 成了 django.log.1 ，然后又被 rename 成了 django.log.2 ，突然，十几个文件都开始写入了，这些文件 last_modify 时间一直在更新，也一直在变大。",
+   "published": 1548161795,
+   "also": []
+  },
+  {
    "title": "创业笔记 222：缩短付费周期？",
    "url": "https://wulujia.com/startupnotes/startup-note-222/",
    "source": "Luca's Blog",
@@ -9,7 +18,16 @@
    "summary": "有「缩短付费周期」的想法挺久了，今天有机会到滨海大厦请教，就提了这个问题：知识星球的付费周期一直是一年，如果将这个付费周期缩短到半年、季度甚至月，是不是合适？ 得到的几个需要思考的点： 粘性是否足够，一般情况下，时间越短，越难让用户养成习惯",
    "published": 1548157099,
    "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2019/01/22/Runtime-overhead-of-using-defer-in-go/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "对于Go语言的defer语句，或许你回经历一个 赞赏 --> 怀疑 --> 肯定 --> 再怀疑的一个过程，本文带你回顾一下defer的故事，以及如何在代码中使用defer语句。 Go语言增加的 defer 语句在简化代码方面确实用处多多， 尤其是对资源的释放等场景，提供了简便的代码方法。其实其它语言也有类似的语法或者语法糖， 比如Java就有try-with-resource语句，可以自动释放实现java.io.Closeable的对象。 比如下面的代码：",
+   "published": 1548151693,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

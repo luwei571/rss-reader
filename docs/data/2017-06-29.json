@@ -1,0 +1,24 @@
+{
+ "date": "2017-06-29",
+ "items": [
+  {
+   "title": "自定义git命令",
+   "url": "https://www.kawabangga.com/posts/2177",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我每天要用git敲很多命令，其中很多是重复了同样的流程。比如上班来到公司，先checkout到master，pull下来，checkout到自己的分支，rebase一下，以保证和master同步。我很懒，每天上班都在各种找办法偷懒，今天学到一招，可以自定义git命令。 自定义一个命令分三步： 下面举一个例子。我经常要做的操作是，提了一个PR，然后测试，review出现问题，改一下自己的commit，再提交一下。对于flake8和lint错误，一般用ammend，流程如下：",
+   "published": 1498724936,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2017/06/29/How-to-follow-HTTP-redirects-inside-nginx/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "利用Nginx很容易的配置反向代理和负载均衡的服务, 比如下面的配置： 它将客户端的请求转发给后台的三个服务器。 负载均衡的算法又多种， 比如轮询、least_conn、ip_hash、weight等算法，本文重点不介绍这方面的内容，而是下面的需求。 后端服务器可能返回 3XX的redirect的response, Nginx会把这个请求直接返回给客户端。现在我们的需求是让Nginx自己处理这个跳转，而客户端无感知。",
+   "published": 1498715871,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

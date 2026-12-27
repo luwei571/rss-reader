@@ -1,0 +1,24 @@
+{
+ "date": "2014-08-08",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/08/08/Java-bean-validation-spec-and-framework/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "JSR 303 – Bean Validation 是一个数据验证的规范。 2009年11月正式发布最终版本。 在任何时候，当你要处理一个应用程序的业务逻辑，数据校验是你必须要考虑和面对的事情。应用程序必须通过某种手段来确保输入进来的数据从语义上来讲是正确的。在通常的情况下，应用程序是分层的，比如表现层，业务层，持久化层等，很多时候同样的数据验证逻辑会出现在不同的层，这样就会导致代码冗余和一些管理的问题，比如说语义的一致性等。为了避免这样的情况发生，最好是将验证逻辑与相应的域模型进行绑定，为各个层提供统一的数据校验。 Bean Validation 为 JavaBean 验证定义了相应的元数据模型和 API。缺省的元数据是 Java Annotations，通过使用 XML 可以对Java注解信息进行覆盖和扩展。在应用程序中，通过使用 Bean Validation 或是你自己定义的 constraint，例如 @NotNull, @Max, @ZipCode， 就可以确保数据模型（JavaBean）的正确性。在JSR303规范中，constraint 可以附加到字段，getter 方法，类或者接口上面。对于一些特定的需求，用户可以很容易的开发定制化的 constraint。Bean Validation 是一个运行时的数据验证框架，在验证之后验证的错误信息会被马上返回。 Hibe…",
+   "published": 1407478996,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/08/08/Metrics-and-Spring-Integration/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Metrics可以为你的代码的运行提供无与伦比的洞察力。作为一款监控指标的度量类库，它提供了很多模块可以为第三方库或者应用提供辅助统计信息， 比如Jetty, Logback, Log4j, Apache HttpClient, Ehcache, JDBI, Jersey, 它还可以将度量数据发送给Ganglia和Graphite以提供图形化的监控。 Metrics提供了Gauge、Counter、Meter、Histogram、Timer等度量工具类以及Health Check功能。 将metrics-core加入到maven pom.xml中：",
+   "published": 1407475396,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

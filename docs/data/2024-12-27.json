@@ -18,7 +18,25 @@
    "summary": "简介最近在做一个项目，需要用到一个 ATmega2560Pro 模块开发板，于是就去淘宝上买了一个，售价很贵 60 元。 为什么要买这个模块呢？第一个原因是我也就 Arduino 软件熟悉一点，第二个原因是我需要用到三，四个串口。开始我是打算用软串口来实现的，结果在 Arduino pro mini 模块测试发现，软串口即使在 9600 波特率上，发的数据多一点就容易出乱码。没办法就只能用这么贵的",
    "published": 1735228800,
    "also": []
+  },
+  {
+   "title": "传统编程是手动档，在 Cursor 辅助下编程是自动档，用 Devin 的感觉是自动驾驶",
+   "url": "https://baoyu.io/blog/cursor-assisted-programming-autopilot",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "传统编程是手动档。在 Cursor 辅助下编程是自动档。用 Devin 的感觉是自动驾驶。 历史的车轮滚滚向前。毫不犹豫。 我大概率能经历，前端程序员从诞生到消亡的全过程。能见证一个职业的全过程，太幸运了。 —— by 玉伯",
+   "published": 1735228800,
+   "also": []
+  },
+  {
+   "title": "怎么能让ai更好的读我的prompt里 结构化数组对象数据呢？",
+   "url": "https://baoyu.io/blog/improve-ai-prompt-structured-data",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "由于上下文窗口的限制，所以无法给很长的内容，并且由于大语言模型并不擅长数学，所以它也无法帮助你基于你提供的结构化数据去做计算。这时候最好是大语言模型结合代码。并且不用担心，像 ChatGPT、Claude 都可以自动帮你生成代码去分析你提供的数据，当然你也可以自己去写代码去实现。",
+   "published": 1735228800,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T14:48:23+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

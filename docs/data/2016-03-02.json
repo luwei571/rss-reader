@@ -1,0 +1,15 @@
+{
+ "date": "2016-03-02",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/03/02/Java-Stream/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Stream是 Java 8新增加的类，用来补充集合类。 Stream代表数据流，流中的数据元素的数量可能是有限的，也可能是无限的。 Stream和其它集合类的区别在于：其它集合类主要关注与有限数量的数据的访问和有效管理(增删改)，而Stream并没有提供访问和管理元素的方式，而是通过声明数据源的方式，利用可计算的操作在数据源上执行，当然BaseStream.iterator() 和 BaseStream.spliterator()操作提供了遍历元素的方法。",
+   "published": 1456907480,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

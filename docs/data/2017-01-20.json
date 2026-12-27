@@ -2,6 +2,15 @@
  "date": "2017-01-20",
  "items": [
   {
+   "title": "VimScript学习笔记(1)：基本映射及常用功能",
+   "url": "https://www.kawabangga.com/posts/1855",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "使用echo可以打印出变量的名字，echom同样也是打印命令，但是使用messages查看的话，只有echom的内容才会显示。 把echo的内容添加到vimrc里面，再每次启动vim的时候，会看到像下面的信息： set的用法是:",
+   "published": 1484922969,
+   "also": []
+  },
+  {
    "title": "Kubernetes Dashboard集成Heapster",
    "url": "https://tonybai.com/2017/01/20/integrate-heapster-for-kubernetes-dashboard/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

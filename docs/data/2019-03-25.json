@@ -2,6 +2,24 @@
  "date": "2019-03-25",
  "items": [
   {
+   "title": "Name It, and They Will Come",
+   "url": "https://overreacted.io/name-it-and-they-will-come/",
+   "source": "Overreacted",
+   "category": "经典博客",
+   "summary": "A change starts with a story.",
+   "published": 1553472000,
+   "also": []
+  },
+  {
+   "title": "DNS 解析的原理",
+   "url": "https://www.kawabangga.com/posts/3407",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "提起 DNS，大家都知道是将域名映射成 IP 的一种协议。但是我花了很长时间才真正理解这个“映射”的过程。网上有很多介绍 DNS 的资料，但是遗漏了很多细节，比如都跨过了哪一些缓存，谁去真正发出查询的 packet。我们电脑要配置 DNS 服务器，如果你有网站的话，你会发现你的网站也有一个配置项叫 DNS 解析服务器，这两种服务器是一样的吗？还有一些图和资料是错误的，比如有些图画的是根域名服务器指向权威域名服务器，给人造成一种错觉是根服务器去查询了权威服务器。 本文试图用简单并且准确的图片和文字解释 DNS 查询的过程，以及一些我曾经有的困惑。如果有何 RFC 冲突的地方那肯定是我错了，请指正。 首先介绍一个 DNS，说白了它就是一个名字到 IP 的映射，因为像 64.202.189.170 这样的 IP 太难记了，所以就有了 DNS 这样的东西，好比是一个电话本，我们打电话（访问网页）的时候，就查一下这个名字（网络地址）对应什么样的 IP，然后拨出去。",
+   "published": 1553445016,
+   "also": []
+  },
+  {
    "title": "《培训行业这一年2018》讲了什么",
    "url": "https://zyzhang.com/%E3%80%8A%E5%9F%B9%E8%AE%AD%E8%A1%8C%E4%B8%9A%E8%BF%99%E4%B8%80%E5%B9%B42018%E3%80%8B%E8%AE%B2%E4%BA%86%E4%BB%80%E4%B9%88/",
    "source": "张智勇",
@@ -11,5 +29,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T14:31:20+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

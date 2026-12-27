@@ -1,0 +1,51 @@
+{
+ "date": "2014-09-05",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/05/java-8-performance-improvements-longadder-vs-atomiclong/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文由 ImportNew.com - 吴功伟 翻译自 palominolabs。 即将到来的Java8给在Java虚拟机上最广泛使用的语言带来了大量的新特性。或许最多提到的是Lambdas表达式，Scala和JRuby的爱好者们对此发出了终于来了的感叹。但是对于多线程应用更为重要的类是新增的LongAdder和DoubleAdder，在多线程下，原子实现比AtomicInteger和AtomicLong提供了更优越的性能。 一些简单的指标阐述了AtomicLong和LongAdder之间的性能不同点——测试下面这些指标，我们使用了可以访问Intel Xeon E5-2670所有8个核的m3.2xlarge EC2实例。 在单线程下，新的LongAdder慢了1/3,但是当多个线程在争着增加字段，LongAdder则显示出了自己的价值。注意到，每个线程所做的唯一事情就是试图增加计数——这是一个最极端形式的综合标准。这里的竞争比你在实际应用程序中可能看到的要高的多，但是有时候你确实需要这种共享计数器，而LongAdder带来了很大的帮助。",
+   "published": 1409900676,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/05/design-pattern-cheatsheet/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "虽然图已经很老了，但是很直观，有收藏价值。 更好的一个网站，详细的介绍设计模式： http://www.oodesign.com/ 另一个站点： http://www.javacamp.org/designPattern/ http://stackoverflow.com上一个帖子，总结了Java SE和 Java EE中实现的设计模式。 以及Design Patterns in the JDK 还有PDF版的 The Wikipedia example is IMHO a bit poor, lazy loading has actually completely nothing to do with the proxy pattern at all.",
+   "published": 1409894995,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/05/java-lambdas-hacking/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Java 8发布有一段日子， 大家关注Java 8中的lambda可能更早， 对Java 8中这一最重要的语言变化也基本熟悉了。这篇文章将深入研究Java 8中的lambda特性以及Stream接口等， 讨论一些深层次的技术细节。 比如， 一个lambda表达式序列化反序列化后， 对捕获的上下文变量的引用的情况。 Lambda表达式递归。 类方法的引用和实例方法的引用的区别。 菱形继承的问题。 Stream接口的Lazy和eager模式。 Lambda的性能。 尽管你已经很熟悉了， 我们还是先回顾一下lambda表达式的语法。 “A lambda expression is like a method: it provides a list of formal parameters and a body—an expression or block—expressed in terms of those parameters,” JSR 335",
+   "published": 1409893332,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/09/05/how-to-remove-unused-properties-in-pomxml/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在使用Maven管理项目时， 经常会增加一些属性在pom.xml文件中。 抽取这些属性的好处之一就是方便集中管理，可以容易升级依赖的版本。 有些依赖因为代码的重构而丢弃了，但是它使用的属性可能会遗漏在properties中。 如果在几十条的属性中找到不用的属性， 这是一个问题。 目前没有maven插件可以做这个How to find unused properties in a pom. 不过上面的链接提供了一个脚本如何查找到未用的属性， 然后手工删除。 有趣的是， 作者居然是我们公司的, 写这篇文章之前都没有发现。 另外， 再推荐另外一个好用的插件: maven-sortpom-plugin, 它可以帮助你排序你的依赖和属性。",
+   "published": 1409880526,
+   "also": []
+  },
+  {
+   "title": "Standard Markdown is now Common Markdown",
+   "url": "https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "Let me open with an apology to John Gruber for my previous blog post. We’ve been working on the Standard Markdown project for about two years now. We invited John Gruber, the original creator of Markdown, to join the project via email in November 2012, but never heard back.",
+   "published": 1409873037,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

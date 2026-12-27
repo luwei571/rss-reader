@@ -1,0 +1,15 @@
+{
+ "date": "2013-02-12",
+ "items": [
+  {
+   "title": "数据库范式总结",
+   "url": "https://www.raychase.net/1209",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "数据库表结构设计时，遵从一定的范式（NF，Normal Form）可以减少数据冗余和操作异常。 第一范式（1NF） 1NF 指的是每个属性值都是不可再分的。 满足 1NF 的关系被称为规范化的关系，1NF 也是关系模式应具备的最起码的条件。 比如有这样一张表 user 的两列： name phone_number phone_number 这一列只存储一个电话号码，如果一条数据同时存储了住宅电话和手机号码，比如：“010-65576558,13765556765”，那么这个属性是可以再分的，违背了 1NF。 第二范式（2NF） 2NF 要求去除局部依赖。 也就是说，表中的属性完全依赖于全部主键，而不是部分主键。 比方说 user 表包含下面几列： user_id name phone_number job_id job_description 其中 job_description 依赖于 job_id，而不是全部主键（user_id，job_id），所以违背了 2NF。这时可以把 job 部分单独抽取成一张 job 表，去除冗余。 第三范式（3NF） 3NF 要求消除非主属性对候选键的传递依赖。 比如 user 表现在组成如下： user_id name classification 仅有 user_id 是主键，用户姓名依赖于主键 user_id，根据姓名 name 来给用户分类…",
+   "published": 1360648896,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

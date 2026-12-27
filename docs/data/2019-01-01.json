@@ -1,0 +1,24 @@
+{
+ "date": "2019-01-01",
+ "items": [
+  {
+   "title": "编译脚本到二进制 | CatCoding",
+   "url": "http://catcoding.me/p/compile-script-to-binary-for-obfuscation/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2019-01-01 因为自己习惯使用 expect 脚本登录各种服务器，有一段时间因为要登录的服务器太多了，所以之前写过一个程序来管理各种 expect 脚本。实现思路是根据配置文件，用一个程序来动态生成脚本，执行完之后再删除。这样临时生成的文件里也是包含密码等信息的。最近突然想是不是可以直接写一个程序，把所有脚本类的程序转换为二进制可执行文件 1。我不想把密码之类的直接写在固定的脚本里面，所以密码也是被编译在可执行的二进制文件里的，这样能达到一些代码混淆的目的。 这个程序看起来有些好玩，所以先我先搜了一下是否之前有其他人这样做过。于是找到了 shc 这个开源程序，这个最初版本是 96 年用 C 写的，最终执行的时候还是用 execvp 调用解释器执行各种脚本。我使用了一下发现居然不支持 expect 之类的。然后想着自己写个玩玩，顺便再动手用用最近看得又心痒的 Rust，最后用搞出来一个初版：rhsc。",
+   "published": 1546272000,
+   "also": []
+  },
+  {
+   "title": "详解 Kubernetes Service 的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-service/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "在上一篇文章中，我们介绍了 Kubernetes 中 Pod 的实现原理，Pod 是 Kubernetes 中非常轻量的对象。 集群中的每一个 Pod 都可以通过 podIP 被直接访问的，但是正如我们所看到的，Kubernetes 中的 Pod 是有生命周期的对象，尤其是被 ReplicaSet、Deployment 等对象管理的 Pod，随时都有可能由于集群的状态变化被销毁和创建。 这也就造成了一个非常有意思的问题，当 Kubernetes 集群中的一些 Pod 需要为另外的一些 Pod 提供服务时，我们如何为提供同一功能服务的一组 Pod 建立一个抽象并追踪这组服务中节点的健康状态。",
+   "published": 1546272000,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

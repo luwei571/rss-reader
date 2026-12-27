@@ -1,0 +1,24 @@
+{
+ "date": "2010-08-02",
+ "items": [
+  {
+   "title": "一个小题目 | CatCoding",
+   "url": "http://catcoding.me/p/findsum/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2010-08-02 前些天在班级群里看到一个笔试题： 从 1 到 100000 中任意拿掉两个数字，把剩下的 99998 个数顺序打乱，并且放入数组 A 中。要求只扫描一遍，把这两个数找出来；可以使用最多不超过 5 个局部变量，不能使用数组变量，并且不能改变原数组的值。 也想不到什么更好的解法，原解法是顺序扫一边求得所有数的乘积 (mul_res)、和 (sum_res)。用 (N!)/mul_res 得到两个数的乘积，1 到 100000 的和减去 sum_res 得到两个数之和。解这个方程得到两个数。关键是 N！太大了，C 会溢出。刚开始想想乘积每次模 100000，后来写了一下还是不对的，因为模 100000 中可能就出现了 0，后面全为 0 了。最后想到这么一个办法，不过中间 除法和比较多。也许有更快的解法。 //1 到 100 000 #include <iostream> #include <math.h> using namespace std; #define N 100000 typedef long long LL; LL a; LL b; LL vec[N]; int cnt; LL MAX_MUL; void Find(const LL* vec) { int sum=0; LL mul=1; LL…",
+   "published": 1280678400,
+   "also": []
+  },
+  {
+   "title": "A*算法与 K-shortest path 问题 | CatCoding",
+   "url": "http://catcoding.me/p/astart-k-shortest-path/",
+   "source": "CatCoding",
+   "category": "个人博客",
+   "summary": "All about coding and writing 2010-08-02 那天师兄给面试，面到一道图算法题目，求图中两个点的前 K 短路径。当时觉得用 Dijkstra+heap 应该可以，不过也没想清楚。以前看到过这个，那时还没怎么仔细看图算法所以丢一边了，今天好好看了一下。简单一点的解法是用 Dijkstra+Astar。典型的题目就是POJ 2449。 再谈 A算法。A算法中的评估函数为 f(N)=cost(N)+h*(N)。其中 cost(N) 为从源点到 N 点的距离，h*(N) 为 N 点到终点的的一个评估路径长度，设 h(N) 为实际 N 点到终点的路径长度。只要满足条件：h*(N)<=h(N)，那么用这个评估函数找到最短路径。具体证明看这篇论文A Formal Basis for the Heuristic Determination of Minimum Cost Paths。其优势在于在选择每个路径 上的点的时候给予了 h(N) 这个启发，在搜索空间中尽量选择可能最有可能产生最优解的下一个状态，使得搜索的时间都相应地减少。A算法的思想也是贪心 的，Dijkstra 是 A的一个特例，当 h*(N)=0 时，A*就退化成了 Dijkstra 算法，那么就是盲目的扩展当前最短路径了。",
+   "published": 1280678400,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

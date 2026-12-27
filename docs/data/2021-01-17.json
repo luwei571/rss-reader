@@ -1,0 +1,24 @@
+{
+ "date": "2021-01-17",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2021/01/17/go-embed-tutorial/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go编译的程序非常适合部署，如果没有通过CGO引用其它的库的话，我们一般编译出来的可执行二进制文件都是单个的文件，非常适合复制和部署。在实际使用中，除了二进制文件，可能还需要一些配置文件，或者静态文件，比如html模板、静态的图片、CSS、javascript等文件，如何这些文件也能打进到二进制文件中，那就太美妙，我们只需复制、按照单个的可执行文件即可。 一些开源的项目很久以前就开始做这方面的工作，比如gobuffalo/packr、markbates/pkger、rakyll/statik、knadh/stuffbin等等，但是不管怎么说这些都是第三方提供的功能，如果Go官方能内建支持就好了。2019末一个提案被提出issue#35950,期望Go官方编译器支持嵌入静态文件。后来Russ Cox专门写了一个设计文档Go command support for embedded static assets, 并最终实现了它。 Go 1.16中包含了go embed的功能，而且Go1.16基本在一个月左右的时间就会发布了，到时候你可以尝试使用它，如果你等不及了，你也可以下载Go 1.16beta1尝鲜。",
+   "published": 1610866811,
+   "also": []
+  },
+  {
+   "title": "piCore的使用经历",
+   "url": "https://mabbs.github.io/2021/01/17/picore.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "不流行的发行版也很好用啊 Mayx's Home Page View My GitHub Profile About me",
+   "published": 1610812800,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

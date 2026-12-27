@@ -2,6 +2,15 @@
  "date": "2017-02-06",
  "items": [
   {
+   "title": "认识Django的Class-Based-View",
+   "url": "https://www.kawabangga.com/posts/1869",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "学习Django非常简单，几乎不用花什么精力就可以入门了。配置一个url，分给一个函数处理它，返回response，几乎都没有什么很难理解的地方。 写多了，有些问题才逐渐认识到。比如有一个view比较复杂，调用了很多其他的函数。想要把这些函数封装起来，怎么办？当然，可以用注释#------view------这样将函数隔离开，这种方法太low了，简直是在骗自己，连封装都算不上。 Python是一个面向对象的编程语言，如果只用函数来开发，有很多面向对象的优点就错失了（继承、封装、多态）。所以Django在后来加入了Class-Based-View。可以让我们用类写View。这样做的优点主要下面两种：",
+   "published": 1486390399,
+   "also": []
+  },
+  {
    "title": "创业笔记 33：从 URL 说起",
    "url": "https://wulujia.com/startupnotes/startup-note-033/",
    "source": "Luca's Blog",
@@ -18,7 +27,16 @@
    "summary": "首先，我不得不承认这篇文章有些标题党的味道^0^，但文章还是要继续写下去，备忘也好，能帮助到一些人也好。 在2016小结的时候，我说过：2017年要了解一些有关机器学习和人工智能(以下简称AI)方面的技术。如果有童鞋问：Why？我会告诉你：跟风。作为技术人，关注和紧跟业界最前沿的技术总是没错的。 2016年被业界普遍认为是AI这一波高速发展的元年，当然DeepMind的AlphaGo在这方面所起到...",
    "published": 1486310400,
    "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/electron-get-system-font-list-macos",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近在使用 Electron 开发的过程中遇到一个需求：用户想自定义界面以及编辑器的字体。这就需要在 Electron 中获取系统所有已安装的字体列表。 一开始我以为这个问题很简单，但遍历了 Electron 官网上的文档之后却没有找到相关 API，搜索了一圈也没有结果，同时，也没有找到 Node.js 对获取系统字体的支持，才发现这个问题可能还没有官方支持的解决方案。 下面记录一下我的处理方法，希望起到抛砖引玉的效果。",
+   "published": 1486310400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

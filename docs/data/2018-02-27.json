@@ -2,6 +2,15 @@
  "date": "2018-02-27",
  "items": [
   {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2018/02/27/go-addressable/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Go语言规范中规定了可寻址(addressable)对象的定义, For an operand x of type T, the address operation &x generates a pointer of type *T to x. The operand must be addressable, that is, either a variable, pointer indirection, or slice indexing operation; or a field selector of an addressable struct operand; or an array indexing operation of an addressable array. As an exception to the addressability requirement, x may also be a (possibly parenthesized) composite literal. If the evaluation of x would cause a run-time panic, then the evaluation of &x does too. 对于一个对象x, 如果它的类型为T, 那么&x则会产生一个类型为*T的指针，这个指针指向x, 这是这一段的第一句…",
+   "published": 1519728526,
+   "also": []
+  },
+  {
    "title": "创业笔记 135：白鸦产品课之二「价值」",
    "url": "https://wulujia.com/startupnotes/startup-note-135/",
    "source": "Luca's Blog",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

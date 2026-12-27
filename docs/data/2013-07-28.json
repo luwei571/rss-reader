@@ -1,0 +1,42 @@
+{
+ "date": "2013-07-28",
+ "items": [
+  {
+   "title": "Macintosh演化史（三）",
+   "url": "https://macshuo.com/?p=737",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "经常有读者提醒我，你还有好几个坑没填知道不？然后比着手指头说，第一个是你之前写过 … Continue reading →",
+   "published": 1375017980,
+   "also": []
+  },
+  {
+   "title": "Macintosh演化史（二）",
+   "url": "https://macshuo.com/?p=733",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "Mac OS 时代 注意，这个时代没有 X，有同学会问 X 是什么意思，X 就是 … Continue reading →",
+   "published": 1375017707,
+   "also": []
+  },
+  {
+   "title": "Macintosh演化史（一）",
+   "url": "https://macshuo.com/?p=728",
+   "source": "MacTalk-池建强",
+   "category": "个人博客",
+   "summary": "那篇谈程序员写作的文章收获一筐好评，但我自觉并非上乘之作。有位读者语重心长的告诉 … Continue reading →",
+   "published": 1375017350,
+   "also": []
+  },
+  {
+   "title": "使用堆外内存",
+   "url": "https://www.raychase.net/1526",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "有时候对内存进行大对象的读写，会引起 JVM 长时间的停顿，有时候则是希望最大程度地提高 JVM 的效率，我们需要自己来管理内存（看起来很像是 Java 像 C++祖宗的妥协吧）。据我所知，很多缓存框架都会使用它，比如我以前使用过的 EhCache（给它包装了个酷一点的名字，叫 BigMemory），以及现在项目中的 Memcached。在 nio 以前，是没有光明正大的做法的，有一个 work around 的办法是直接访问 Unsafe 类。如果你使用 Eclipse，默认是不允许访问 sun.misc 下面的类的，你需要稍微修改一下，给 Type Access Rules 里面添加一条所有类都可以访问的规则： 在使用 Unsafe 类的时候： Unsafe f = Unsafe.getUnsafe(); 发现还是被拒绝了，抛出异常： java.lang.SecurityException: Unsafe 正如 Unsafe 的类注释中写道： Although the class and all methods are public, use of this class is limited because only trusted code can obtain instances of it. 于是，只能无耻地使用反射来做这件事； Field f = Unsafe.clas…",
+   "published": 1375017140,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

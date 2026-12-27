@@ -1,0 +1,24 @@
+{
+ "date": "2018-03-09",
+ "items": [
+  {
+   "title": "Python对象序列化与反序列（Pickle）",
+   "url": "https://www.kawabangga.com/posts/2782",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "我们最近想要对爬虫拿到的下载结果进行存档，这个结果是一个Python对象（我们并不想简单的存一个HTML或json，想要让整个下载过程可以还原），于是就想到了用Python内置的pickle库（腌黄瓜库），序列化对象成bytes，需要的时候可以反序列化。 通过下面的代码可以简单了解pickle的用法和功能。 可以看到pickle的用法和json有点像，但是有几点根本区别：",
+   "published": 1520586506,
+   "also": []
+  },
+  {
+   "title": "一次Mongodb的admin数据库导致的事故",
+   "url": "https://www.kawabangga.com/posts/2784",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "Mongodb的gridfs一次插入数据的时候会自动创建几个索引，我们程序里面的账号没有createIndex权限，我需要手动创建一下。结果连接到mongo服务器之后忘记执行use xxxdb来切换数据库了，于是在admin数据库里面创建了一个索引，结果导出一边的程序报出来很多验证问题。 Mongo的admin数据库太脆弱了，只是创建一个索引就挂了。长个教训，以后千万不要手动修改它，更不要用admin保存数据。 反思一下，这次操作失误其实爆出我平时一些不好的习惯。",
+   "published": 1520580748,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

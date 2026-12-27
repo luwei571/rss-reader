@@ -9,7 +9,16 @@
    "summary": "假期里看的书里有一本《我在故宫修文物》，算是同名纪录片的采访手记，里面反复提到了「磨性子」这个词，比如单嘉玖口述的「磨刀刮纸就是磨你的性子」： 头三个月，师父给我一沓纸，一把马蹄刀，剔掉纸上的草棍、煤渣，不能弄破纸。实际上是练你刀的力度，因",
    "published": 1550286267,
    "also": []
+  },
+  {
+   "title": "详解 Kubernetes ReplicaSet 的实现原理 - 面向信仰编程",
+   "url": "https://draven.co/kubernetes-replicaset/",
+   "source": "面向信仰编程",
+   "category": "经典博客",
+   "summary": "Kubernetes 中的 ReplicaSet 主要的作用是维持一组 Pod 副本的运行，它的主要作用就是保证一定数量的 Pod 能够在集群中正常运行，它会持续监听这些 Pod 的运行状态，在 Pod 发生故障重启数量减少时重新运行新的 Pod 副本。 这篇文章会介绍 ReplicaSet 的工作原理，其中包括在 Kubernetes 中是如何被创建的、如何创建并持有 Pod 并在出现问题时重启它们。 在具体介绍 ReplicaSet 的实现原理之前，我们还是会先简单介绍它的使用，与其他的 Kubernetes 对象一样，我们会在 Kubernetes 集群中使用 YAML 文件创建新的 ReplicaSet 对象，一个常见的 ReplicaSet 的定义其实是这样的：",
+   "published": 1550246400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-25T13:27:51+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

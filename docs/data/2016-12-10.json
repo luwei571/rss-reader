@@ -1,0 +1,33 @@
+{
+ "date": "2016-12-10",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2016/12/10/Food-Chain-of-Premier-League/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "最近看到一篇新闻: 英超再现恐怖食物链!20强相生相克 今年用了14轮，对于足球和英超感兴趣的读者一定了解，所谓食物链是指A队胜过B队，B队胜过C队,……，N队也胜过A队，截止到英超第14轮，根据所有的队伍的胜负关系，一条最大的食物链已经形成，英超20队都加入到这个食物链中，相生相克。 我看到这篇新闻的时候，有一点点程序员的不由自主的想法，能否通过算法检查目前最大的食物链，以及能否将食物链罗列出来？这也算是算法解决实际问题的一个很好的例子吧。 很自然的，可以通过图来表示两队之间的已经比赛的关系，因为我们我们只考虑胜负关系，不考虑平局，所以可以使用有向图来表示。食物链可以单纯用胜或者负来表示，所以我们的有向图中以胜表示两个节点之间的关系。",
+   "published": 1481382206,
+   "also": []
+  },
+  {
+   "title": "Developers’ side projects",
+   "url": "https://www.joelonsoftware.com/2016/12/09/developers-side-projects/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "If you’re a developer working for software company, does that company own what you do in your spare time? Read more “Developers’ side projects”",
+   "published": 1481320827,
+   "also": []
+  },
+  {
+   "title": "Developers are Writing the Script for the Future",
+   "url": "https://www.joelonsoftware.com/2016/12/09/developers-are-writing-the-script-for-the-future/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "Last week I was invited to Slush in Helsinki, where I gave a keynote called “Developers are Writing the Script for the Future.” Here’s a 20 minute video… Read more “Developers are Writing the Script for the Future”",
+   "published": 1481308119,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -2,6 +2,15 @@
  "date": "2013-10-27",
  "items": [
   {
+   "title": "实际技术选型的考虑因素",
+   "url": "https://www.raychase.net/1638",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "最近在工作中我需要把数据从公共的 Data Warehouse（数据仓库）导出来，放到属于我们 team 自己账号的云端存储资源中去，然后再在我们的应用中查询这样的资源。需要导出数据是因为直接从 Data Warehouse 查询数据是一个缓慢而且异步的过程，而我们的应用数据查询需要实时性。现在要解决这个问题有一些 AWS 的服务可供我们可以选择，基本上分成了两大类： 第一类是存储和内容分发（Storage & Content Delivery）： CloudFront ：CloudFront 是用于内容分发给不同地区用户的，它在全球设有数个 “edge”，作为临近网络访问数据的入口。就如同大网站建立的 CDN 设备一样。这显然不是我需要的。 Glacier ：Glacier 非常用来适合存储不常用的、压缩的和备份的海量文件数据，在集中文件存储的服务中，它是最便宜的。比如存储日志、备案资料等等。当然，它牺牲了数据传输的性能和一致性。显然它也不适合我的场景。 S3 ：S3（Simple Storage Service）适合存储原始数据、大对象（单个上限 5Tb），费用比数据库服务低。如果我最终决定使用文件系统来存储数据，它是一个好的选择。另外，无论是 Glacier 还是 S3，层级概念上最大的以及都是地区级别的（在 Glacier 里面叫做 vault，在 S3 里面叫做 buck…",
+   "published": 1382841879,
+   "also": []
+  },
+  {
    "title": "关于程序员的构思能力的一些体会",
    "url": "https://tonybai.com/2013/10/27/some-experience-about-ideation-of-programmer/",
    "source": "tonybai",
@@ -11,5 +20,5 @@
    "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

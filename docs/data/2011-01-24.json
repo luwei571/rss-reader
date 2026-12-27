@@ -1,0 +1,24 @@
+{
+ "date": "2011-01-24",
+ "items": [
+  {
+   "title": "脚本语言可以做什么？说说 Ant、Maven 和 Gant",
+   "url": "https://www.raychase.net/863",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "本人也稍微用了一些脚本语言了，可是在同事的反馈给我的印象中， 脚本语言似乎从未得到正名，似乎总是寒酸和小打小闹的代名词 。我在做一个门户网站，身边有一些公司和某一些开发人员，总是对于页面上的技能很轻视，殊不知用户体验（也许我专指 UCD）恰恰是对用户影响最大的部分，对 Portal 来说，更胜于功能。同样类比，脚本语言亦扮演着看似无足轻重，但实际非常重要的作用。 脚本语言可以做什么？适合做什么？能想到的，似乎总是敏捷、快速、轻量的东西，说得冠冕堂皇一点，就是能把人从繁重的重复劳动中解脱出来；还有，就是很适合运行在客户端，做一些简单的解析和对用户体验的协助，这不也是因为它敏捷、快速和轻量吗？ 关于脚本语言，今天我不说浏览器端的 JavaScript、VBScript，不说操作系统的 bat、shell，就说说 Ant、Maven 和 Gant。 Ant Ant 是我用得最多的，任何的语言在编写的时候都要讲究条理、层次和逻辑，ant 作为诞生比较早的脚本语言，也是如此。其实严格说，ant 只不过是定义的一系列标签而已，非常简单的语法，把一个个标签嵌套起来，串起来使用即可。后来能够接触到一些动态语言，perl、ruby 等，这些语法就比 ant 要轻快得多了。 Ant 经常使用的功能：拷贝粘贴这一类的不说了，还有：打包（jar/war/tar/zip）、compile、concact、S…",
+   "published": 1295882040,
+   "also": []
+  },
+  {
+   "title": "Stack Overflow 2010 recap",
+   "url": "https://www.joelonsoftware.com/2011/01/24/stack-overflow-2010-recap/",
+   "source": "Joel on Software",
+   "category": "经典博客",
+   "summary": "(reposted from the Stack Overflow blog) 2010 was an absolutely amazing year here at Stack Overflow. We grew from 7 million visitors to over 16 million, putting… Read more “Stack Overflow 2010 recap”",
+   "published": 1295828041,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

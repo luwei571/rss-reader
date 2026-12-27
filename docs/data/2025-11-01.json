@@ -9,7 +9,97 @@
    "summary": "本文永久链接 – https://tonybai.com/2025/11/01/from-python-to-go-what-we-lost-and-gained 大家好，我是Tony Bai。 在当代软件工程师的职业生涯中，从一门动态语言（如 Python）转向一门静态语言（如 Go），已成为一条日益普遍的技术迁徙路径。这条路充满了新奇的发现，也伴随着对旧日“舒适区”的丝丝怀念。 近日，在 r/...",
    "published": 1761926400,
    "also": []
+  },
+  {
+   "title": "让博客永恒的探索",
+   "url": "https://mabbs.github.io/2025/11/01/mirrors.html",
+   "source": "Mayx 的博客",
+   "category": "个人博客",
+   "summary": "Mayx Forever Project – Phase II Mayx's Home Page View My GitHub Profile About me",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/one-line-claude-skill-deepseek/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "Claud Skills 虽好，但是只能使用在Claude 的工具中，想在我们自己的应用中使用Skill 还得想想办法。 上周我介绍了goskills, 支持在常见的LLM 中集成Claude Skills的能力。没两天百度厂内的同学就基于它做了提效的工具，自动为批量的表结构按照特定的要求创建创建“建表SQL”： 类似cat user.data | goskills。 这激发了我的灵感，当初做这个工具的时候我还没想到可以这么简化调用Claude Skills，这促使我进一步优化这个工具，产品化并发布v0.1.3版本，更方便下载使用。",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/codex-vs-gemini-vs-claude-code/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在 2025 年，市面上发布了几款可以直接通过终端访问的 AI 编程助手。Codex CLI、Gemini CLI 和 Claude Code 是其中几个热门名称，它们都将大型语言模型嵌入到命令行工作流程中。这些编程工具能够通过自然语言提示来生成和修复代码，能力着实令人惊叹。我们记录了对这三款工具在不同任务中的评估结果，以确定哪一个才是最实用的。 每款助手都基于先进的 AI 模型，如 o4-mini、Gemini 2.5 Pro 或 Claude Sonnet 4，旨在提高生产力。我们将它们放置在相同的环境中，并通过特定的指标在真实的编程任务中对它们进行测试。这些任务涵盖了从 Web 开发到 数据分析等多个领域，通过此评估，我们旨在清晰地展现每款助手的优势！ 命令行正迅速成为下一代 AI 编程助手的战场。包括 OpenAI、谷歌和 Anthropic 在内的公司都发布了先进的 CLI（命令行界面）AI 编程助手，每款工具都将强大且令人印象深刻的功能直接带入终端。但它们之间有何不同？哪一个最适合你的工作流程？让我们来详细了解一下这些工具。",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/godotenv-library-intro/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "godotenv 是一个 Go 语言库,用于从 .env 文件加载环境变量到应用程序中 1 。它是 Ruby dotenv 项目的 Go 移植版本 1 。 该库遵循十二要素应用方法论,将配置与代码分离。核心理念是:任何可能在部署环境之间变化的内容(如数据库资源句柄或外部服务凭证)都应该从代码中提取到环境变量中。 但在开发机器或运行多个项目的持续集成服务器上设置环境变量并不总是实用的。godotenv 在环境启动时从 .env 文件加载变量到 ENV 中。",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/langchain-mcp-powerful-combo/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "MCP技术毋须多言了，上半年火的一塌糊涂，现在进入冷静期了。 langchain 本身就很方便的集成进程内的工具，但是加上 MCP的功能，就如虎添翼，可以充分利用网上上万的MCP的服务。 langchain 自从上个月融资了1.25亿美元之后，资金充足，也更加有动力推进产品的演化，相继发布了langchain/langgraph 1.0的版本。 langchain 1.0中统一了agent的创建，使用create_agent代替之前的create_tool_calling_agent、create_react_agent、create_json_agent、create_xml_agent等。",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/life-of-network-packet-in-linux/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "从 write() 到 recv() 的实用导览。 你运行了 curl http://example.com，现在在终端里得到了一些 HTML，但实际上发生了什么？Linux 会让你的字节经过一套明确的步骤：选定一条路径，查找邻居的 MAC 地址，把包放在，请求网卡发送，然后在另一端执行反向的操作。 这篇文章尽量简单地解释这条路。如果你用过 Linux，运行过 curl，或者试过 ip addr，你完全有能够读懂这篇文章。不需要多么高深的背景。",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/go-zen-philosophy/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "不要炫技，要解决问题 代码首先要让人读懂 Go的接口和嵌入体现组合思想",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/Codex%20CLI%20vs%20Gemini%20CLI%20vs%20Claude%20Code%EF%BC%9A%20Which%20is%20the%20Best?/=",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "https://www.analyticsvidhya.com/blog/2025/08/codex-cli-vs-gemini-cli-vs-claude-code/ In 2025, several AI coding assistants have been released, which can be accessed directly from the terminal. Codex CLI, Gemini CLI, and Claude Code are some of the popular names that embed large language models into command-line workflows. These programming tools that can generate and fix code via natural language prompts are truly incredible. We document our evaluation of all three of these across different tasks to determine which is most useful. Each assistant is based on a sophisticated AI model like o4-min…",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/goskills-claude-skills-for-me/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "在去年年底Claude推出MCP的功能后，MCP热度维持了小半年，MCP开发和研究风生水起。一年后，Claude又推出了一个新的概念：Skills。 Claude 的各种应用(desktop、code cli、claude.ai等)现在可以使用 “Skills” 来改进其执行特定任务的方式。“Skills”是包含指令、脚本和资源的文件夹，Claude 应用可以根据需要加载这些文件夹。 Claude 应用只会在Skill与当前任务相关时才会使用该Skill。使用Skill后，克劳德可以更高效地完成特定任务，例如使用 Excel 或操作pdf。",
+   "published": 1761926400,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2025/11/01/donated-10-yuan-to-each-model-provider/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "我整理了几家大厂的模型服务的地址、文档和基本介绍，方便大家可以使用和参考。 当然还有其他一些厂商提供了通用的模型服务或自家的模型服务，就不一一介绍了，未来模型服务最终会集中到几家大厂手里。 官方网站上的操作还是很简洁的，不像有些云服务商搞得人晕头转向。你可以很方便的充值和创建API key。 我年初的时候充了10块钱，现在还剩8块多。 它提供了OPENAI兼容的API, 所以下面三个信息非常关键：",
+   "published": 1761926400,
+   "also": []
   }
  ],
- "generated_at": "2026-12-26T00:25:09+08:00"
+ "generated_at": "2026-12-27T23:03:07+08:00"
 }

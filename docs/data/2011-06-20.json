@@ -1,0 +1,33 @@
+{
+ "date": "2011-06-20",
+ "items": [
+  {
+   "title": "Performance is a Feature",
+   "url": "https://blog.codinghorror.com/performance-is-a-feature/",
+   "source": "Coding Horror",
+   "category": "经典博客",
+   "summary": "We’ve always put a heavy emphasis on performance at Stack Overflow and Stack Exchange. Not just because we’re performance wonks (guilty!), but because we think speed is a competitive advantage. There’s plenty of experimental data proving that the slower your website loads and displays, the less people",
+   "published": 1308584321,
+   "also": []
+  },
+  {
+   "title": "Javascript Memoizer",
+   "url": "https://www.raychase.net/116",
+   "source": "四火的唠叨",
+   "category": "个人博客",
+   "summary": "以下来自 John Hann 的实现，这段代码引起了我的注意，它用巧妙的方法把方法调用的结果缓存起来了。 代码解析： // memoize: 使用 memoization 来缓存的通用方法 // func: 要被缓存的方法 // context: 方法执行上下文 // Note: 方法必须是外部可访问的，参数是可字符序列化的 function memoize (func, context) { function memoizeArg (argPos) { //参数表示原始方法中参数的位置 var cache = {}; //这个缓存的 key 是参数，value 是执行结果 return function () { //返回一个函数闭包 if (argPos == 0) { //第一个参数，如果参数在缓存的 key 中不存在，就执行原始函数并且存储执行结果 if (!(arguments[argPos] in cache)) { cache[arguments[argPos]] = func.apply(context, arguments); } return cache[arguments[argPos]]; } else { //不是第一个参数，如果参数在缓存的 key 中不存在，就递归执行 memoizeArg 方法，原始方法中参数的位置-1 if (!(arguments…",
+   "published": 1308566640,
+   "also": []
+  },
+  {
+   "title": "oldj's blog",
+   "url": "https://oldj.net/posts/python-upload-file-via-form-post",
+   "source": "oldj's blog",
+   "category": "个人博客",
+   "summary": "最近要用 Python 模拟表单上传文件，搜索了一下常见的解决方案。 如果只是要模拟提交一个不包含文件字段的表单，实现起来是很简单的，但涉及到文件上传就有一点小复杂，需要自己对文件进行编码，或者使用第三方模块。 如果机器上有 PycURL，那么可以使用 PycURL 来上传文件。",
+   "published": 1308499200,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

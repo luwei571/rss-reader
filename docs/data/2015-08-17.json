@@ -1,0 +1,33 @@
+{
+ "date": "2015-08-17",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/17/netty-new-and-noteworthy-in-4-0/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文翻译自官方文档New and noteworthy in 4.0， 本文带你了解Netty 4.0的值得注意的改变和新特性，帮助你将应用程序从老的Netty迁移到最新的版本上。 Netty的包名从 org.jboss.netty 改成 io.netty， 因为 我们不再是JBoss.org的一份子了. 二进制的 JAR 文件被分成多个模块， 这样用户可以从类路径中排除不需要的特性. 当前的结构如下:",
+   "published": 1439792835,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/17/java-directbytebuffer/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "原文: Netty之Java堆外内存扫盲贴, 作者: 江南白衣 Java的堆外内存本来是高贵而神秘的东西，只在一些缓存方案的收费企业版里出现。但自从用了Netty，就变成了天天打交道的事情，毕竟堆外内存能减少IO时的内存复制，不需要堆内存Buffer拷贝一份到直接内存中，然后才写入Socket中。 好在，Netty所用的堆外内存只是Java NIO的 DirectByteBuffer类，通读一次很快。还有一些sun.misc.*的类木有源码，要自己跑去OpenJdk那看个明白。",
+   "published": 1439781313,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/08/17/snowball-arch/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文根据唐福林老师在“高可用架构”微信群所做的《股市风暴下的雪球架构改造经验分享》整理而成，转发请注明来自微信公众号ArchNotes。 唐福林，雪球首席架构师，负责雪球业务快速增长应对及服务性能与稳定架构优化工作。毕业于北京师范大学，硕士学位。之前曾任微博平台资深架构师，微博技术委员会成员。长期关注并从事互联网服务后端性能及稳定性架构优化工作。 雪球 聪明的投资者都在这里。",
+   "published": 1439778627,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2015-03-23",
+ "items": [
+  {
+   "title": "MacVim 配置攻略",
+   "url": "https://www.kawabangga.com/posts/1122",
+   "source": "卡瓦邦噶",
+   "category": "个人博客",
+   "summary": "网络上对于 Vim 的配置较为杂乱，所以我整理了一下我用到的所有配置，写了一个一站式的教程。这篇教程将从零开始，一步一步将你的 Vim 打造成一个好用的编辑器。本文包括： 这是现在我的 Vim 使用界面： GVim（图形界面）的安装：关于 Vim 的安装，你可以直接从 Vim.org 指定的链接来下载最新的版本。下载之后直接将其拖动到你的 /Application 目录中，就可以在应用程序界面看到 Vim 图标了。",
+   "published": 1427110124,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2015/03/23/kafka-internals/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "本文主要介绍了Kafka High level的代码架构和主要的类。 Kafka使用NIO自己实现了网络层的代码， 而不是采用netty, mina等第三方的网络框架。从性能上来讲，这一块的代码不是性能的瓶颈。 它采用IO多路复用和多线程下的Reactor模式,主要实现类包括SocketServer, Acceptor, Processor和RequestChannel。 Kafka的服务器由SocketServer实现,它是一个NIO的服务器，线程模型如下：",
+   "published": 1427079645,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

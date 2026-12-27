@@ -1,0 +1,87 @@
+{
+ "date": "2025-01-13",
+ "items": [
+  {
+   "title": "如果我们拥有世界上最好的产品工程组织，它会是什么样子？[译]",
+   "url": "https://baoyu.io/translations/the-best-product-engineering-org-in-the-world",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "2025 年 1 月 8 日的东京地区 Scrum Gathering 大会上所做主题演讲的文字记录。",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "Mac Mini G4 —— 最佳「经典」Macintosh 来怀旧游戏 [译]",
+   "url": "https://baoyu.io/translations/MacMiniG4-the-best-classic-macintosh-for-retrogaming",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "尽管我的第一台电脑是 Apple II，但我从来不是 Macintosh 用户，因为我家后来转用了 PC。不过通过阅读各种杂志，我对 Macintosh 这一系列的电脑也逐渐熟悉，并一直想给收藏添一台运行在 pre-OSX（OS X 之前版本）的 Macintosh。阻碍我的主要原因是，大多数老 Mac 都使用较为“奇葩”的接口，而且我也没有足够的空间来放置它们。",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "简单有效的将音频转成各式良好对话文本的方案",
+   "url": "https://baoyu.io/blog/audio-to-text-transcription-solution",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "昨天我花了点时间整理了一下 Twitter Space 音频的文稿：《AI编程革命：代码的未来，由AI重塑！》https://baoyu.io/blog/ai-programming-revolution 整个过程很简单有效，不仅把发言人和内容对应上了，还去掉了口癖、纠正了错别字，输出成了阅读友好的Markdown格式。也不要本机运行 Whisper 这样的模型。",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "o1 不是一个聊天模型（这正是它的意义）[译]",
+   "url": "https://baoyu.io/translations/o1-skill-issue",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "我为什么会从厌恶 o1，到现在每天用它来解决最重要的问题？因为我学会了如何正确使用它。",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "让 AI 给你当学生，你自己当老师教 AI",
+   "url": "https://baoyu.io/blog/teach-ai-student",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "看有人分享了个GPT用法：“看到一个用AI自学方法：网上找视频教程，用通义听悟转文字，结合其他基础资料喂给ChatGPT ，叫ChatGPT 开始给自己讲课。”我觉得这法子还不够好",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "问：写提示词的时候还需要角色设定吗？",
+   "url": "https://baoyu.io/blog/prompt-engineering-character-design",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "问：写提示词的时候角色设定还需要吗？ 如果想让大模型完成特定任务的时候 问：写提示词的时候角色设定还需要吗？ 如果想让大模型完成特定任务的时候 答：角色设定是否重要看模型看场景。 模型在GPT-4o以下依然重要；",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "问：是模型在限制 tokens 长度还是应用在限制？",
+   "url": "https://baoyu.io/blog/model-token-limit-program-or-model",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "问：模型支持的TOKEN数量是模型本身的限制还是调用模型的程序限制的呢？ 问：模型支持的TOKEN数量是模型本身的限制还是调用模型的程序限制的呢？ 答：模型会有上下文窗口长度限制，AI聊天应用也会有会话长度限制。 举例来说你的模型最大上下文窗口长度限制是 128K，但是通常应用程序不会让你输入的内容到128K，可能输入内容最多16K就不让你输入了，因为这个上下文窗口长度是针对输入和输出加起来的长度，所以要留一些空间给输出。",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "提示词不那么重要了吗？",
+   "url": "https://baoyu.io/blog/prompt-importance-diminished",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "问：宝玉老师，不知道我是不是没理解对，似乎之前微博中有提到提示词不那么重要了，怎么问产出结果不会相差太多。请问到底如何看待提示词工程呢，谢谢。",
+   "published": 1736697600,
+   "also": []
+  },
+  {
+   "title": "问：研发团队要怎么衡量ai coding带来的价值呢？",
+   "url": "https://baoyu.io/blog/ai-coding-value-measurement",
+   "source": "宝玉的分享",
+   "category": "经典博客",
+   "summary": "研发团队要怎么衡量ai coding带来的价值呢？ 这是个好问题：研发团队要怎么衡量ai coding带来的价值呢？ 答：从软件工程角度来说，我们要衡量一个工具带来的价值或影响，可以从几个角度来测量： 开发效率",
+   "published": 1736697600,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}

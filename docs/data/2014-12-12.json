@@ -1,0 +1,33 @@
+{
+ "date": "2014-12-12",
+ "items": [
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/12/zookeeper-recipes-by-example-3/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "分布式Barrier是这样一个类： 它会阻塞所有节点上的等待进程，知道某一个被满足， 然后所有的节点继续进行。 比如赛马比赛中， 等赛马陆续来到起跑线前。 一声令下，所有的赛马都飞奔而出。 DistributedBarrier类实现了栅栏的功能。 它的构造函数如下：",
+   "published": 1418373214,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/12/zookeeper-recipes-by-example-2/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "上一篇 跟着实例学习ZooKeeper的用法： Leader选举介绍了ZooKeeper Leader选举的两种用法，这一篇文章我们将介绍分布式锁(Lock)的实现。 分布式的锁全局同步， 这意味着任何一个时间点不会有两个客户端都拥有相同的锁。 首先我们先看一个全局可重入的锁。 Shared意味着锁是全局可见的， 客户端都可以请求锁。 Reentrant和JDK的ReentrantLock类似， 意味着同一个客户端在拥有锁的同时，可以多次获取，不会被阻塞。 它是由类InterProcessMutex来实现。 它的构造函数为：",
+   "published": 1418362021,
+   "also": []
+  },
+  {
+   "title": "鸟窝",
+   "url": "https://colobu.com/2014/12/12/zookeeper-recipes-by-example-1/",
+   "source": "鸟窝 colobu",
+   "category": "经典博客",
+   "summary": "ZooKeeper官方给出了使用zookeeper的几种用途。 在实际使用ZooKeeper开发中，我们最常用的是Apache Curator。 它由Netflix公司贡献给Apache，目前版本2.7.0。 相信你在使用ZK API开发时会遇到让人头疼的几个问题，ZK连接管理、SESSION失效等一些异常问题的处理，Curator替我们解决了这些问题，通过对ZK连接状态的监控来做出相应的重连等操作，并触发事件。 更好的地方是Curator对ZK的一些应用场景提供了非常好的实现，而且有很多扩充，这些都符合ZK使用规范。 它的主要组件为： Recipe 词典的意思是食谱,配方,美食菜谱,烹饪法， 延伸用法：某项计划或步骤来取得预先给定的结果。 在计算机领域没有合适的汉语对应，如果把ZooKeeper看成菜的话，recipe就相当于菜谱， 比如麻婆豆腐， 宫保鸡丁。",
+   "published": 1418345551,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-27T23:03:07+08:00"
+}
