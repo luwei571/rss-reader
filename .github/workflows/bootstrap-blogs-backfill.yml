@@ -1,6 +1,9 @@
 name: Bootstrap Personal Blogs Backfill
 
 on:
+  push:
+    paths:
+      - '.github/workflows/bootstrap-blogs-backfill.yml'
   workflow_dispatch:
 
 permissions:
