@@ -421,7 +421,7 @@ textarea::placeholder { color: #bdc1c6; }
         <button id="btn-rules-refresh" class="btn small" type="button">刷新</button>
       </div>
     </div>
-    <p class="hint">规则保存在仓库根目录 <code>rules.json</code>，仅在后台管理，不在阅读页前台显示：包含词用空格分隔且全部命中，屏蔽词任一命中即排除，分类留空表示全站。保存后会触发一次「仅重渲染」，约 1 分钟后统计更新；命中统计来自 <code>docs/rules.json</code>。</p>
+    <p class="hint">规则保存在仓库根目录 <code>rules.json</code>，仅在后台管理，不在阅读页前台显示：包含词用空格分隔且全部命中，屏蔽词任一命中即排除，分类留空表示全站。保存后会触发一次「仅重渲染并部署」，约 1 分钟后统计更新；命中统计来自站点根目录 <code>rules.json</code>（由 Actions 构建产物生成）。</p>
     <div id="rules-list" class="rules-list"></div>
     <div class="row">
       <button id="btn-add-rule" class="btn" type="button">+ 添加规则</button>
@@ -459,7 +459,7 @@ textarea::placeholder { color: #bdc1c6; }
       <button id="btn-save" class="btn primary" type="button">保存并立即更新</button>
       <span id="save-status" class="status"></span>
     </div>
-    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后 GitHub Pages 自动重建，1～2 分钟后阅读页生效。<br>「全量抓取」= 先保存当前订阅源配置，再触发 Backfill Blog Archive 工作流；它会自动识别站点结构并抓取全部历史文章，通常需要 1～5 分钟，完成后 GitHub Pages 自动重建。<br>如果页面里看不到「全量抓取」按钮，或保存时报 <code>sources.json does not match</code>，说明浏览器还在用旧缓存，请按 <b>Ctrl+F5</b> 强制刷新本页后再操作。</p>
+    <p class="footnote">「保存并立即更新」= 提交 sources.json 到 main 分支，并触发一次 Daily RSS Digest 工作流。抓取约 40 秒，随后由 Actions 构建并部署 GitHub Pages，1～2 分钟后阅读页生效。<br>「全量抓取」= 先保存当前订阅源配置，再触发 Backfill Blog Archive 工作流；它会自动识别站点结构并抓取全部历史文章，通常需要 1～5 分钟，完成后由 Actions 重新构建并部署 GitHub Pages。<br>如果页面里看不到「全量抓取」按钮，或保存时报 <code>sources.json does not match</code>，说明浏览器还在用旧缓存，请按 <b>Ctrl+F5</b> 强制刷新本页后再操作。</p>
   </section>
 </main>
 
@@ -2008,8 +2008,9 @@ textarea::placeholder { color: #bdc1c6; }
       var data = JSON.parse(b64decode(file.content));
       var statsData = null;
       try {
-        var sf = await api("GET", repoPath() + "/contents/docs/rules.json?ref=" + encodeURIComponent(state.branch || "main"));
-        statsData = JSON.parse(b64decode(sf.content));
+        var liveResp = await fetch("../rules.json?_=" + Date.now(), { cache: "no-store" });
+        if (!liveResp.ok) throw new Error("rules.json unavailable");
+        statsData = await liveResp.json();
       } catch (e) { statsData = null; }
       state.rulesStats = {};
       if (statsData && Array.isArray(statsData.rules)) {
@@ -2076,7 +2077,7 @@ textarea::placeholder { color: #bdc1c6; }
     try {
       setStatus(el, "正在提交 rules.json…");
       try {
-        await commitJsonFile("rules.json", payload, "chore: 后台更新站内规则");
+        await commitJsonFile("rules.json", payload, "chore: 后台更新站内规则 [skip ci]");
       } catch (err) {
         setStatus(el, "提交 rules.json 失败：" + err.message + permHint(err.message), "err");
         return;
@@ -2132,7 +2133,7 @@ textarea::placeholder { color: #bdc1c6; }
       setStatus(el, "正在读取远端 sources.json…");
       try {
         setStatus(el, "正在提交到 GitHub…");
-        await commitConfig(newCfg, "chore: 后台更新站点设置与订阅源");
+        await commitConfig(newCfg, "chore: 后台更新站点设置与订阅源 [skip ci]");
       } catch (err) {
         setStatus(el, "提交 sources.json 失败：" + err.message + permHint(err.message), "err");
         return;
@@ -2173,7 +2174,7 @@ textarea::placeholder { color: #bdc1c6; }
       }
       if (run.status === "completed") {
         if (run.conclusion === "success") {
-          setStatus(el, "全量抓取完成，GitHub Pages 正在重建，约 1～2 分钟后阅读页生效。", "ok");
+          setStatus(el, "全量抓取完成，Actions 正在部署 GitHub Pages，约 1～2 分钟后阅读页生效。", "ok");
         } else {
           setStatus(el, "全量抓取结束（" + (run.conclusion || "失败") + "），请到 GitHub Actions 查看 Backfill Blog Archive 日志。", "err");
         }
@@ -2203,7 +2204,7 @@ textarea::placeholder { color: #bdc1c6; }
     try {
       setStatus(el, "正在保存配置…");
       try {
-        await commitConfig(newCfg, "chore: 后台更新配置并准备全量抓取");
+        await commitConfig(newCfg, "chore: 后台更新配置并准备全量抓取 [skip ci]");
       } catch (err) {
         setStatus(el, "提交 sources.json 失败：" + err.message + permHint(err.message), "err");
         return;

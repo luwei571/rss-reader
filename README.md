@@ -20,9 +20,10 @@
 
 ```
 rss-reader/
-├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交生成结果
-├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填
-├─ .github/workflows/maintenance.yml # 后台「仅重渲染 / 重建搜索索引」触发的维护任务
+├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交数据快照 + 构建并部署 Pages
+├─ .github/workflows/deploy.yml    # push 到 main（代码/模板/数据变更）或手动触发：渲染并部署 Pages
+├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填（完成后部署 Pages）
+├─ .github/workflows/maintenance.yml # 后台「仅重渲染 / 重建搜索索引」触发的维护任务（完成后部署 Pages）
 ├─ .github/workflows/monthly-backup.yml # 每月数据备份发布到 GitHub Releases
 ├─ .github/workflows/issue-automation.yml # Issue 自动化入口（推荐源 / 反馈 / 版权分诊）
 ├─ .github/workflows/watchdog.yml  # 每日兜底：当天日报缺失时自动补跑
@@ -39,8 +40,8 @@ rss-reader/
 │  ├─ page.html                  # 页面模板
 │  ├─ style.css                  # 样式（会复制到 docs/static/）
 │  └─ reader.js                 # 全站搜索、筛选、关注、导入导出、外观设置
-└─ docs/                         # 生成产物，GitHub Pages 从这里托管
-   ├─ .nojekyll
+└─ docs/                         # 本地构建输出目录；Git 只跟踪 docs/data/
+   ├─ .nojekyll                 # 以下页面/静态资源由 Actions 构建进 Pages 产物，不提交
    ├─ index.html                 # 最新一期
    ├─ d/YYYY-MM-DD/              # 最近 N 天逐日页（默认 365 天，超出后并入年度页）
    ├─ archive/index.html         # 归档月历（按年份切换）
@@ -50,9 +51,9 @@ rss-reader/
    ├─ digest/week/YYYY-Www/      # 每周简报
    ├─ feed.xml / atom.xml / feed.json # 全站订阅源
    ├─ feed/                      # 分类订阅源与订阅索引页
-   ├─ data/YYYY-MM-DD.json       # 每日数据
-   ├─ data/source-health.json    # 每个 RSS 源的抓取健康状态（自动生成）
-   ├─ data/site-stats.json       # 站点体积 / 归档治理统计与历史快照
+   ├─ data/YYYY-MM-DD.json       # 每日数据（Git 跟踪）
+   ├─ data/source-health.json    # 每个 RSS 源的抓取健康状态（自动生成，Git 跟踪）
+   ├─ data/site-stats.json       # 站点体积 / 归档治理统计与历史快照（Git 跟踪）
    ├─ rules.json                 # 规则命中统计（由根目录 rules.json 生成）
    ├─ search/index.json          # 全站搜索索引清单
    ├─ search/YYYY-YYYY.json      # 按五年分片的搜索索引（按需加载）
@@ -72,7 +73,7 @@ python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
 python news.py --backfill-source "华立博客" --backfill-url "https://www.renhuali.cn/rss" --max-articles 3000
 ```
 
-打开 `docs/index.html` 即可预览。
+打开 `docs/index.html` 即可预览。`docs/` 下除 `docs/data/` 外都是可再生的构建产物，已在 `.gitignore` 中忽略，不需要提交。
 
 ## 部署步骤（公开仓库 + Pages 直接托管）
 
@@ -88,14 +89,21 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
    ```
 
 3. 仓库页 **Settings → Pages → Build and deployment**：
-   - Source 选 `Deploy from a branch`
-   - Branch 选 `main`，目录选 `/docs` → Save
-4. 等 1～2 分钟，访问 `https://<用户名>.github.io/rss-reader/`。
+   - **Source 选 `GitHub Actions`**（不要选 `Deploy from a branch`；旧版的 `main /docs` 分支部署已停用）
+   - 自定义域名（如 `reader.sceau.de`）仍在 Pages 设置中保留；`docs/CNAME` 由构建脚本生成进部署产物
+4. 到 **Actions → Deploy Pages → Run workflow** 手动运行一次；或在推送代码/模板后由 `Deploy Pages` 自动触发。完成后访问 `https://<用户名>.github.io/rss-reader/` 或自定义域名。
 5. （可选）把 `sources.json` 里的 `site.base_url` 改成上面的地址并提交，脚本会额外生成 `docs/feed.xml`，页面顶栏出现「RSS 订阅」入口。
-6. **Actions** 页确认 `Daily RSS Digest` 工作流已启用，手动点一次 `Run workflow` 验证。
+6. **Actions** 页确认 `Daily RSS Digest`、`Deploy Pages` 等工作流已启用，手动点一次 `Daily RSS Digest` 的 `Run workflow` 验证。
 7. 定时规则：`.github/workflows/daily.yml` 中 `cron: '0 23 * * *'`（UTC 23:00 = 北京时间次日 07:00）。改时间请换算成 UTC。
 
-> 说明：公开仓库 60 天无任何提交活动时，GitHub 会自动停用定时工作流。本站每天抓取后都会产生一次自动提交，通常能保持活跃；若收到停用邮件，到 Actions 页点 `Enable workflow` 即可。
+### 发布方式（Actions 构建并直接部署 Pages）
+
+- 生成的 HTML、CSS、JS、搜索索引、Feed、归档页与静态资源都**不再提交到 Git**；每天只提交 `docs/data/`（日报数据、来源健康、站点统计）和 `seen.json` 作为数据快照。
+- `Daily RSS Digest`、`Backfill Blog Archive`、`Site Maintenance` 在生成站点后，直接通过 `actions/upload-pages-artifact` + `actions/deploy-pages` 发布 `docs/`，不再依赖 `main` 分支的 Pages 构建。
+- `Deploy Pages` 在 `main` 上的代码、模板、`sources.json`、`rules.json` 或 `docs/data/**` 变更时自动重新渲染并部署；机器人自动生成的提交带有 `[skip ci]`，避免重复触发。
+- Pages 的 Source 必须是 **GitHub Actions**。如果部署失败，旧版本仍会保持在线；可在 Actions 里重新运行 `Deploy Pages`（或对应工作流）恢复。
+
+> 说明：公开仓库 60 天无任何提交活动时，GitHub 会自动停用定时工作流。本站每天抓取后仍会产生一次数据快照提交（`docs/data` 与 `seen.json`），通常能保持活跃；若收到停用邮件，到 Actions 页点 `Enable workflow` 即可。
 
 ## 配置说明（sources.json）
 
@@ -176,7 +184,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
 
 ## 自定义
 
-- 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），本地 `python news.py` 后提交即可。
+- 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），提交后 `Deploy Pages`（或后台触发的抓取/维护工作流）会重新构建并部署；本地可运行 `python news.py --render-only` 预览。
 - **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。不用时点「清除本机 Token」。
   - **订阅源管理**：在线增删改订阅源、来源启用 / 停用、上移 / 下移排序、改站名 / 每页条数 / 摘要长度 / 归档逐日保留天数；支持 **OPML 导出** 和 **OPML 导入**（按 RSS 地址去重合并，确认后点「保存并立即更新」生效）；点「保存并立即更新」提交 `sources.json` 并触发一次抓取。
   - **站内规则**：读写仓库 `rules.json`，可增删改规则名、包含词、屏蔽词、分类、启用状态，并展示 `docs/rules.json` 的命中统计；仅后台可见，保存后自动触发 `Site Maintenance` 的 `render` 任务。
@@ -185,7 +193,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
   - **来源健康**：异常源优先排序，支持查看历史趋势柱状和明细（含失败原因）。
   - 保留月度数据备份、项目状态与 README 徽章面板；只读权限的 Token 也能查看，但保存 / 触发工作流需要写权限。
 - 摘要长度：`sources.json` 里 `site.summary_limit`（默认 260 字），末尾的「查看全文 / 阅读全文 / Read more」等套话会自动去掉；抓取时还会给当天已收录条目补充更长摘要。
-- 改样式：编辑 `templates/style.css`，重新运行脚本（或 `--render-only`）。
+- 改样式：编辑 `templates/style.css` 并提交，`Deploy Pages` 会自动渲染并部署；本地可运行 `python news.py --render-only` 预览。
 - 改每期条数、摘要长度、保留天数：`news.py` 顶部常量 `SUMMARY_LIMIT`、`SEEN_DAYS`、`TITLE_MEMORY_DAYS`、`MAX_AGE_HOURS`。
 - 页面不设任何内部滚动条，侧栏和列表都随整页滚动，移动端自动变为单列（内容在上、侧栏在下）。
 
@@ -211,7 +219,7 @@ python news.py --backfill-source "华立博客" --backfill-url "https://www.renh
   - 后台登录后，「月度数据备份」卡片会列出最近 12 次备份、大小、下载 zip / SHA-256 / Release 链接；点「立即备份本月」触发工作流并轮询运行状态，点「刷新」重新读取 Releases。
   - 本地也可 `python scripts/monthly_backup.py --month 2026-12 --out-dir backup-out` 先生成离线包。
   - GitHub CLI：`gh workflow run monthly-backup.yml --repo luwei571/rss-reader --ref main`。
-- **恢复方法**：下载并解压 zip → 把 `data/` 下文件复制到 `docs/data/`，`sources.json`、`seen.json`、`rules.json` 复制到仓库根目录 → 执行 `python news.py --render-only` 重新生成页面 → 提交并推送到 `main`，等待 Pages 自动部署。可用 `certutil -hashfile rss-reader-data-YYYY-MM.zip SHA256` 与 `.sha256` 文件核对完整性。
+- **恢复方法**：下载并解压 zip → 把 `data/` 下文件复制到 `docs/data/`，`sources.json`、`seen.json`、`rules.json` 复制到仓库根目录 → 提交并推送到 `main`（`Deploy Pages` 会自动重新渲染并部署；也可到 Actions 手动运行 `Deploy Pages`）；无需提交生成的 HTML。可用 `certutil -hashfile rss-reader-data-YYYY-MM.zip SHA256` 与 `.sha256` 文件核对完整性。
 
 ### 2. README 状态徽章与后台状态面板
 
