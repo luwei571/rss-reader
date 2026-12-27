@@ -68,6 +68,7 @@ cd rss-reader
 python -m pip install -r requirements.txt
 python news.py                 # 抓取 + 生成 docs/
 python news.py --render-only   # 不抓取，仅按 docs/data 重新渲染页面
+python news.py --refill-today   # 补抓今天：忽略每源 limit，抓取全部源今天发布的条目
 
 # 全量抓取某个来源的历史文章（URL 可以是 RSS 地址，也可以是博客首页）
 python news.py --backfill-source "华立博客" --backfill-url "https://www.renhuali.cn/rss" --max-articles 3000

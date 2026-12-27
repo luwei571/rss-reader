@@ -1243,7 +1243,12 @@ def _health_entry(prev, src: dict, status: str, error: str, entries_count: int,
     }
 
 
-def collect(config, seen, now_ts: float, run_date: str) -> None:
+def collect(config, seen, now_ts: float, run_date: str, full_today: bool = False) -> None:
+    """抓取全部启用源。
+
+    full_today=True 时用于「补抓今天」：忽略每个源的 limit，抓取 RSS 中
+    今天（北京时间）发布的全部条目；日常定时任务仍保持每源 limit 条。
+    """
     recent_titles = [
         t["t"] for t in seen.get("titles", [])
         if now_ts - t.get("ts", 0) <= TITLE_MEMORY_DAYS * 86400
@@ -1297,10 +1302,11 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
                     if link:
                         fresh_summaries[norm_url(link)] = clean_summary(entry, summary_limit)
 
-                # 只取每个源当前最新的 limit 条：源顺序默认按发布时间倒序。
-                # 这样同一天重复运行是幂等的——不会把更早的旧文回填进来，
-                # 但当天新发布的文章会进入最新 N 条并被追加。
-                for entry in entries[:limit]:
+                # 日常定时任务只取每个源当前最新的 limit 条（源顺序默认按发布时间倒序）。
+                # 补抓今天（full_today）则忽略 limit，遍历 RSS 全部条目，只保留今天发布的文章。
+                today_start_ts = datetime.strptime(run_date, "%Y-%m-%d").replace(tzinfo=CST).timestamp()
+                entry_iter = entries if full_today else entries[:limit]
+                for entry in entry_iter:
                     title = clean_title(entry.get("title") or "")
                     link = (entry.get("link") or "").strip()
                     if not title or not link:
@@ -1309,7 +1315,10 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
                         continue
 
                     pub = entry_published(entry, now_ts)
-                    if pub < now_ts - MAX_AGE_HOURS * 3600:
+                    if full_today:
+                        if pub < today_start_ts:
+                            continue
+                    elif pub < now_ts - MAX_AGE_HOURS * 3600:
                         continue
                     if pub > now_ts + 86400:
                         pub = now_ts
@@ -1351,7 +1360,8 @@ def collect(config, seen, now_ts: float, run_date: str) -> None:
                     seen_urls[nu] = now_ts
                     kept += 1
 
-                print(f"[ok] {name}: 新增 {kept} 条")
+                mode_note = "（全量补抓今天）" if full_today else ""
+                print(f"[ok] {name}: 新增 {kept} 条{mode_note}")
         except Exception as exc:
             status = "failed"
             error = str(exc) or "抓取失败"
@@ -3657,6 +3667,8 @@ def main() -> None:
                         help="不抓取，只补翻最近 N 天已有数据里的英文条目")
     parser.add_argument("--translate-days", type=int, default=3,
                         help="配合 --translate-only：补翻最近几天（默认 3，最多 30）")
+    parser.add_argument("--refill-today", action="store_true",
+                        help="补抓今天：忽略每个源 limit，抓取所有源今天发布的全部条目")
     args = parser.parse_args()
 
     config = load_json(SOURCES_FILE, None)
@@ -3685,7 +3697,7 @@ def main() -> None:
 
     if not args.render_only:
         seen = load_json(SEEN_FILE, {"urls": {}, "titles": []})
-        collect(config, seen, now_ts, day_str)
+        collect(config, seen, now_ts, day_str, full_today=args.refill_today)
 
         cutoff = now_ts - SEEN_DAYS * 86400
         seen["urls"] = {k: v for k, v in seen.get("urls", {}).items() if v >= cutoff}
