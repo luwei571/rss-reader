@@ -1,4 +1,4 @@
-name: Apply Frequent Crawl Schedule (Temporary)
+name: Apply Frequent Crawl Config (Temporary)
 
 on:
   push:
@@ -21,17 +21,13 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
 
-      - name: Apply schedule, limits and docs updates
+      - name: Apply sources and docs updates
         run: |
           set -e
-          curl -fsSL "https://aka.doubaocdn.com/s/Me2XRw3Zwl" -o .github/workflows/daily.yml
           curl -fsSL "https://aka.doubaocdn.com/s/P9UjY4piUQ" -o sources.json
           curl -fsSL "https://aka.doubaocdn.com/s/U1nmsvmrxp" -o README.md
           python - <<'PY'
           import json
-          text = open('.github/workflows/daily.yml', encoding='utf-8').read()
-          assert "cron: '0 */2 * * *'" in text
-          assert 'Check content changes' in text
           cfg = json.load(open('sources.json', encoding='utf-8'))
           limits = {s.get('limit') for s in cfg['sources']}
           print('sources:', len(cfg['sources']), 'limits:', sorted(limits))
@@ -39,16 +35,16 @@ jobs:
           print('validation ok')
           PY
 
-      - name: Commit configuration
+      - name: Commit config
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .github/workflows/daily.yml sources.json README.md
+          git add sources.json README.md
           if git diff --cached --quiet; then
             echo "No configuration changes to commit"
             exit 0
           fi
-          git commit -m "chore: crawl RSS every 2 hours and raise per-source limit [skip ci]"
+          git commit -m "chore: raise per-source RSS limit and update docs [skip ci]"
           for attempt in 1 2 3; do
             if ! git pull --rebase origin main; then
               git rebase --abort 2>/dev/null || true
