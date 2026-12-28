@@ -2,8 +2,7 @@ name: Daily RSS Digest
 
 on:
   schedule:
-    - cron: '0 23 * * *'    # UTC 23:00 = 北京时间次日 07:00（主任务）
-    - cron: '30 2 * * *'    # UTC 02:30 = 北京时间 10:30（兜底：主任务被延迟/丢弃时补跑）
+    - cron: '0 */2 * * *'    # UTC 每 2 小时 = 北京时间每 2 小时整点
   workflow_dispatch:
 
 permissions:
@@ -55,12 +54,40 @@ jobs:
           d = json.loads(p.read_text(encoding="utf-8"))
           n = len(d.get("items", []))
           print(f"今天 ({today}) 共 {n} 条")
-          if n == 0:
-              print("今天没有任何条目，视为抓取失败")
-              sys.exit(1)
+          PY
+
+      - name: Check content changes
+        id: changes
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          python - "$TODAY" <<'PY'
+          import json, os, pathlib, subprocess, sys
+          today = sys.argv[1]
+          day_path = pathlib.Path("docs/data") / f"{today}.json"
+          after_items = json.loads(day_path.read_text(encoding="utf-8")).get("items", []) if day_path.exists() else []
+          health_path = pathlib.Path("docs/data/source-health.json")
+          after_health = json.loads(health_path.read_text(encoding="utf-8")) if health_path.exists() else {}
+
+          def git_json(path):
+              try:
+                  return json.loads(subprocess.check_output(["git", "show", f"HEAD:{path}"], text=True))
+              except Exception:
+                  return {}
+
+          before_items = git_json(f"docs/data/{today}.json").get("items", [])
+          before_health = git_json("docs/data/source-health.json")
+
+          def statuses(data):
+              return {k: v.get("status") for k, v in (data.get("sources") or {}).items() if isinstance(v, dict)}
+
+          changed = before_items != after_items or statuses(before_health) != statuses(after_health)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"changed={'true' if changed else 'false'}\n")
+          print("items before:", len(before_items), "after:", len(after_items), "changed:", changed)
           PY
 
       - name: Commit data snapshot
+        if: steps.changes.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -86,9 +113,11 @@ jobs:
           fi
 
       - name: Configure Pages
+        if: steps.changes.outputs.changed == 'true'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       - name: Upload Pages artifact
+        if: steps.changes.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: docs
@@ -96,5 +125,6 @@ jobs:
           include-hidden-files: true
 
       - name: Deploy to GitHub Pages
+        if: steps.changes.outputs.changed == 'true'
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
