@@ -23,19 +23,20 @@ jobs:
 
       - name: Apply schedule, limits and docs updates
         run: |
+          set -e
           curl -fsSL "https://aka.doubaocdn.com/s/Me2XRw3Zwl" -o .github/workflows/daily.yml
           curl -fsSL "https://aka.doubaocdn.com/s/P9UjY4piUQ" -o sources.json
           curl -fsSL "https://aka.doubaocdn.com/s/U1nmsvmrxp" -o README.md
           python - <<'PY'
-          import json, yaml
-          y = yaml.safe_load(open('.github/workflows/daily.yml', encoding='utf-8'))
-          crons = y[True]['schedule'] if True in y else y['on']['schedule']
-          print('crons:', crons)
+          import json
+          text = open('.github/workflows/daily.yml', encoding='utf-8').read()
+          assert "cron: '0 */2 * * *'" in text
+          assert 'Check content changes' in text
           cfg = json.load(open('sources.json', encoding='utf-8'))
           limits = {s.get('limit') for s in cfg['sources']}
           print('sources:', len(cfg['sources']), 'limits:', sorted(limits))
-          assert any(c.get('cron') == '0 */2 * * *' for c in crons)
           assert limits == {10}
+          print('validation ok')
           PY
 
       - name: Commit configuration
