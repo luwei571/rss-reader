@@ -763,6 +763,81 @@ def fetch_feed_auto(url: str):
     return parsed
 
 
+SINA_TECH_ARTICLE_RE = re.compile(r"/20\d{2}-\d{2}-\d{2}/doc-[^/]+\.s?html$", re.I)
+
+
+def _is_sina_tech_article(url: str) -> bool:
+    """判断链接是否属于新浪科技的文章页（含迁移到 finance.sina.com.cn/tech/ 的地址）。"""
+    try:
+        p = urlsplit(url)
+    except Exception:
+        return False
+    host = p.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if host != "tech.sina.com.cn" and not (host.endswith(".sina.com.cn") and "/tech/" in p.path):
+        return False
+    return bool(SINA_TECH_ARTICLE_RE.search(p.path))
+
+
+def _fetch_sina_tech_summary(url: str, summary_limit: int) -> str:
+    if summary_limit <= 0:
+        return ""
+    res = http_get(url, max_bytes=256 * 1024, timeout=10, retries=0)
+    if res.get("error") or res.get("status", 0) != 200:
+        return ""
+    try:
+        parser = parse_html_features(decode_body(res.get("body", b""), res.get("content_type", "")))
+        raw = parser.meta.get("og:description") or parser.meta.get("description") or ""
+        return truncate_summary(html_to_text(raw), summary_limit) if raw else ""
+    except Exception:
+        return ""
+
+
+def fetch_sina_tech_entries(url: str, limit: int = 6, summary_limit: int = SUMMARY_LIMIT) -> list:
+    """自定义解析新浪科技首页列表，返回与 RSS entry 兼容的条目（不依赖已停更的 RSS）。"""
+    res = http_get(
+        url, max_bytes=MAX_HTML_BYTES, timeout=20, retries=1,
+        accept="text/html,application/xhtml+xml,*/*;q=0.8",
+    )
+    if res.get("error"):
+        raise ValueError(res.get("error") or "请求失败")
+    if res.get("status", 0) != 200:
+        raise ValueError(f"HTTP {res.get('status')}")
+    text = decode_body(res.get("body", b""), res.get("content_type", ""))
+    parser = parse_html_features(text)
+    base = res.get("url") or url
+    seen = set()
+    entries = []
+    now_ts = int(time.time())
+    for link in parser.links:
+        href = (link.get("href") or "").strip()
+        title = clean_title(link.get("text") or "")
+        if not href or not title or len(title) < 4:
+            continue
+        absu = strip_fragment(urljoin(base, href))
+        if not is_safe_url(absu) or not _is_sina_tech_article(absu):
+            continue
+        nu = norm_url(absu)
+        if nu in seen:
+            continue
+        seen.add(nu)
+        pub = date_from_url(absu) or now_ts
+        if pub > now_ts:
+            pub = now_ts
+        entries.append({
+            "title": title,
+            "link": absu,
+            "summary": "",
+            "published_parsed": time.gmtime(pub),
+        })
+    entries.sort(key=lambda e: calendar.timegm(e["published_parsed"]), reverse=True)
+    enrich_n = min(len(entries), max(1, int(limit or 0)), 15)
+    for entry in entries[:enrich_n]:
+        entry["summary"] = _fetch_sina_tech_summary(entry["link"], summary_limit)
+    return entries
+
+
 class PageExtractor(HTMLParser):
     """轻量 HTML 解析：标题、meta、feed 链接、普通链接、段落、time、JSON-LD。"""
 
@@ -1289,8 +1364,16 @@ def collect(config, seen, now_ts: float, run_date: str, full_today: bool = False
         error = ""
 
         try:
-            feed = fetch_feed_auto(url)
-            entries = feed.entries or []
+            parser_name = (src.get("parser") or "").strip()
+            if parser_name == "sina_tech":
+                entries = fetch_sina_tech_entries(
+                    url,
+                    limit=300 if full_today else limit,
+                    summary_limit=summary_limit,
+                )
+            else:
+                feed = fetch_feed_auto(url)
+                entries = feed.entries or []
             if not entries:
                 status = "empty"
                 error = "没有解析到条目"

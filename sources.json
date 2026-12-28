@@ -49,6 +49,14 @@
       "enabled": true
     },
     {
+      "name": "新浪科技",
+      "url": "https://tech.sina.com.cn/",
+      "category": "国内科技",
+      "limit": 6,
+      "enabled": true,
+      "parser": "sina_tech"
+    },
+    {
       "name": "量子位",
       "url": "https://www.qbitai.com/feed",
       "category": "AI 前沿",
