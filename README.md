@@ -6,7 +6,7 @@
 [![Site Maintenance](https://github.com/luwei571/rss-reader/actions/workflows/maintenance.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/maintenance.yml)
 [![CodeQL](https://github.com/luwei571/rss-reader/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/luwei571/rss-reader/actions/workflows/codeql.yml)
 
-一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每天定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
+一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每 2 小时定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
 
 - 在线地址：<https://reader.sceau.de/>（GitHub Pages 默认地址：<https://luwei571.github.io/rss-reader/>）
 - 管理后台：<https://reader.sceau.de/admin/>
@@ -20,7 +20,7 @@
 
 ```
 rss-reader/
-├─ .github/workflows/daily.yml     # 每天定时抓取 + 提交数据快照 + 构建并部署 Pages
+├─ .github/workflows/daily.yml     # 每 2 小时抓取 + 有新内容时提交数据快照 + 构建并部署 Pages
 ├─ .github/workflows/deploy.yml    # push 到 main（代码/模板/数据变更）或手动触发：渲染并部署 Pages
 ├─ .github/workflows/backfill.yml  # 后台「全量抓取」按钮触发的历史文章回填（完成后部署 Pages）
 ├─ .github/workflows/maintenance.yml # 后台「仅重渲染 / 重建搜索索引」触发的维护任务（完成后部署 Pages）
@@ -98,7 +98,7 @@ python news.py --backfill-category "个人博客,经典博客" --max-articles 30
 4. 到 **Actions → Deploy Pages → Run workflow** 手动运行一次；或在推送代码/模板后由 `Deploy Pages` 自动触发。完成后访问 `https://<用户名>.github.io/rss-reader/` 或自定义域名。
 5. （可选）把 `sources.json` 里的 `site.base_url` 改成上面的地址并提交，脚本会额外生成 `docs/feed.xml`，页面顶栏出现「RSS 订阅」入口。
 6. **Actions** 页确认 `Daily RSS Digest`、`Deploy Pages` 等工作流已启用，手动点一次 `Daily RSS Digest` 的 `Run workflow` 验证。
-7. 定时规则：`.github/workflows/daily.yml` 中 `cron: '0 23 * * *'`（UTC 23:00 = 北京时间次日 07:00）。改时间请换算成 UTC。
+7. 定时规则：`.github/workflows/daily.yml` 中 `cron: '0 */2 * * *'`（UTC 每 2 小时 = 北京时间每 2 小时整点）。改时间请换算成 UTC。
 
 ### 发布方式（Actions 构建并直接部署 Pages）
 
@@ -107,7 +107,7 @@ python news.py --backfill-category "个人博客,经典博客" --max-articles 30
 - `Deploy Pages` 在 `main` 上的代码、模板、`sources.json`、`rules.json` 或 `docs/data/**` 变更时自动重新渲染并部署；机器人自动生成的提交带有 `[skip ci]`，避免重复触发。
 - Pages 的 Source 必须是 **GitHub Actions**。如果部署失败，旧版本仍会保持在线；可在 Actions 里重新运行 `Deploy Pages`（或对应工作流）恢复。
 
-> 说明：公开仓库 60 天无任何提交活动时，GitHub 会自动停用定时工作流。本站每天抓取后仍会产生一次数据快照提交（`docs/data` 与 `seen.json`），通常能保持活跃；若收到停用邮件，到 Actions 页点 `Enable workflow` 即可。
+> 说明：公开仓库 60 天无任何提交活动时，GitHub 会自动停用定时工作流。本站有新内容时会提交数据快照（`docs/data` 与 `seen.json`）；若长时间没有新增，请到 Actions 页确认工作流仍处于启用状态。
 
 ## 配置说明（sources.json）
 
@@ -125,8 +125,8 @@ python news.py --backfill-category "个人博客,经典博客" --max-articles 30
     ]
   },
   "sources": [
-    { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 6, "enabled": true }
-    // name 来源名；url RSS 地址；category 分类标签；limit 每期最多取该源最新几条；enabled=false 时不抓取、不在页面显示
+    { "name": "少数派", "url": "https://sspai.com/feed", "category": "国内科技", "limit": 10, "enabled": true }
+    // name 来源名；url RSS 地址；category 分类标签；limit 每期最多取该源最新几条（当前默认 10）；enabled=false 时不抓取、不在页面显示
   ]
 }
 ```
