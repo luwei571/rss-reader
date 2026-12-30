@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T00:45:13+08:00",
+ "generated_at": "2026-12-31T02:46:09+08:00",
  "last_run": {
   "date": "2026-12-31",
-  "started_at": "2026-12-31T00:42:40+08:00",
-  "finished_at": "2026-12-31T00:45:13+08:00",
-  "duration_ms": 152576,
+  "started_at": "2026-12-31T02:43:53+08:00",
+  "finished_at": "2026-12-31T02:46:09+08:00",
+  "duration_ms": 135432,
   "total": 90,
   "ok": 89,
   "empty": 0,
   "failed": 1,
-  "new_items": 61
+  "new_items": 41
  },
  "sources": {
   "少数派": {
@@ -18,9 +18,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:41+08:00",
-   "last_success_at": "2026-12-31T00:42:41+08:00",
-   "duration_ms": 1023,
+   "last_attempt_at": "2026-12-31T02:43:55+08:00",
+   "last_success_at": "2026-12-31T02:43:55+08:00",
+   "duration_ms": 1026,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -78,7 +78,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 1023,
+     "ms": 1026,
      "error": ""
     }
    ]
@@ -89,11 +89,11 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:42+08:00",
-   "last_success_at": "2026-12-31T00:42:42+08:00",
-   "duration_ms": 1201,
+   "last_attempt_at": "2026-12-31T02:43:56+08:00",
+   "last_success_at": "2026-12-31T02:43:56+08:00",
+   "duration_ms": 1086,
    "entries": 20,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -147,9 +147,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 1,
+     "new": 0,
      "entries": 20,
-     "ms": 1201,
+     "ms": 1086,
      "error": ""
     }
    ]
@@ -160,11 +160,11 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:44+08:00",
-   "last_success_at": "2026-12-31T00:42:44+08:00",
-   "duration_ms": 1953,
+   "last_attempt_at": "2026-12-31T02:43:56+08:00",
+   "last_success_at": "2026-12-31T02:43:56+08:00",
+   "duration_ms": 760,
    "entries": 60,
-   "new_items": 10,
+   "new_items": 1,
    "consecutive_failures": 0,
    "history": [
     {
@@ -218,9 +218,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 10,
+     "new": 1,
      "entries": 60,
-     "ms": 1953,
+     "ms": 760,
      "error": ""
     }
    ]
@@ -231,11 +231,11 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:54+08:00",
-   "last_success_at": "2026-12-31T00:42:54+08:00",
-   "duration_ms": 9639,
-   "entries": 33,
-   "new_items": 0,
+   "last_attempt_at": "2026-12-31T02:44:04+08:00",
+   "last_success_at": "2026-12-31T02:44:04+08:00",
+   "duration_ms": 7348,
+   "entries": 82,
+   "new_items": 10,
    "consecutive_failures": 0,
    "history": [
     {
@@ -265,9 +265,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 0,
-     "entries": 33,
-     "ms": 9639,
+     "new": 10,
+     "entries": 82,
+     "ms": 7348,
      "error": ""
     }
    ]
@@ -278,9 +278,9 @@
    "category": "AI 前沿",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:55+08:00",
-   "last_success_at": "2026-12-31T00:42:55+08:00",
-   "duration_ms": 1311,
+   "last_attempt_at": "2026-12-31T02:44:05+08:00",
+   "last_success_at": "2026-12-31T02:44:05+08:00",
+   "duration_ms": 1569,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -338,7 +338,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 1311,
+     "ms": 1569,
      "error": ""
     }
    ]
@@ -349,9 +349,9 @@
    "category": "软件工具",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:56+08:00",
-   "last_success_at": "2026-12-31T00:42:56+08:00",
-   "duration_ms": 452,
+   "last_attempt_at": "2026-12-31T02:44:06+08:00",
+   "last_success_at": "2026-12-31T02:44:06+08:00",
+   "duration_ms": 440,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -409,7 +409,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 452,
+     "ms": 440,
      "error": ""
     }
    ]
@@ -420,11 +420,11 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:57+08:00",
-   "last_success_at": "2026-12-31T00:42:57+08:00",
-   "duration_ms": 1234,
+   "last_attempt_at": "2026-12-31T02:44:07+08:00",
+   "last_success_at": "2026-12-31T02:44:07+08:00",
+   "duration_ms": 1044,
    "entries": 20,
-   "new_items": 2,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -478,9 +478,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 2,
+     "new": 0,
      "entries": 20,
-     "ms": 1234,
+     "ms": 1044,
      "error": ""
     }
    ]
@@ -491,11 +491,11 @@
    "category": "商业科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:42:59+08:00",
-   "last_success_at": "2026-12-31T00:42:59+08:00",
-   "duration_ms": 2144,
+   "last_attempt_at": "2026-12-31T02:44:09+08:00",
+   "last_success_at": "2026-12-31T02:44:09+08:00",
+   "duration_ms": 2473,
    "entries": 6,
-   "new_items": 6,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -549,9 +549,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 6,
+     "new": 0,
      "entries": 6,
-     "ms": 2144,
+     "ms": 2473,
      "error": ""
     }
    ]
@@ -562,9 +562,9 @@
    "category": "商业科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:02+08:00",
-   "last_success_at": "2026-12-31T00:43:02+08:00",
-   "duration_ms": 2297,
+   "last_attempt_at": "2026-12-31T02:44:12+08:00",
+   "last_success_at": "2026-12-31T02:44:12+08:00",
+   "duration_ms": 2667,
    "entries": 17,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -622,7 +622,7 @@
      "status": "ok",
      "new": 0,
      "entries": 17,
-     "ms": 2297,
+     "ms": 2667,
      "error": ""
     }
    ]
@@ -633,9 +633,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:03+08:00",
-   "last_success_at": "2026-12-31T00:43:03+08:00",
-   "duration_ms": 1408,
+   "last_attempt_at": "2026-12-31T02:44:13+08:00",
+   "last_success_at": "2026-12-31T02:44:13+08:00",
+   "duration_ms": 1361,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -693,7 +693,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 1408,
+     "ms": 1361,
      "error": ""
     }
    ]
@@ -704,9 +704,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:03+08:00",
-   "last_success_at": "2026-12-31T00:43:03+08:00",
-   "duration_ms": 506,
+   "last_attempt_at": "2026-12-31T02:44:14+08:00",
+   "last_success_at": "2026-12-31T02:44:14+08:00",
+   "duration_ms": 344,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -764,7 +764,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 506,
+     "ms": 344,
      "error": ""
     }
    ]
@@ -775,8 +775,8 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:04+08:00",
-   "last_success_at": "2026-12-31T00:43:04+08:00",
+   "last_attempt_at": "2026-12-31T02:44:14+08:00",
+   "last_success_at": "2026-12-31T02:44:14+08:00",
    "duration_ms": 215,
    "entries": 30,
    "new_items": 0,
@@ -846,9 +846,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:04+08:00",
-   "last_success_at": "2026-12-31T00:43:04+08:00",
-   "duration_ms": 325,
+   "last_attempt_at": "2026-12-31T02:44:14+08:00",
+   "last_success_at": "2026-12-31T02:44:14+08:00",
+   "duration_ms": 318,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -906,7 +906,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 325,
+     "ms": 318,
      "error": ""
     }
    ]
@@ -917,9 +917,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:04+08:00",
-   "last_success_at": "2026-12-31T00:43:04+08:00",
-   "duration_ms": 184,
+   "last_attempt_at": "2026-12-31T02:44:14+08:00",
+   "last_success_at": "2026-12-31T02:44:14+08:00",
+   "duration_ms": 169,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -977,7 +977,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 184,
+     "ms": 169,
      "error": ""
     }
    ]
@@ -988,9 +988,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:04+08:00",
-   "last_success_at": "2026-12-31T00:43:04+08:00",
-   "duration_ms": 259,
+   "last_attempt_at": "2026-12-31T02:44:15+08:00",
+   "last_success_at": "2026-12-31T02:44:15+08:00",
+   "duration_ms": 273,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1048,7 +1048,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 259,
+     "ms": 273,
      "error": ""
     }
    ]
@@ -1059,9 +1059,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:05+08:00",
-   "last_success_at": "2026-12-31T00:43:05+08:00",
-   "duration_ms": 661,
+   "last_attempt_at": "2026-12-31T02:44:15+08:00",
+   "last_success_at": "2026-12-31T02:44:15+08:00",
+   "duration_ms": 581,
    "entries": 958,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1119,7 +1119,7 @@
      "status": "ok",
      "new": 0,
      "entries": 958,
-     "ms": 661,
+     "ms": 581,
      "error": ""
     }
    ]
@@ -1130,9 +1130,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:06+08:00",
-   "last_success_at": "2026-12-31T00:43:06+08:00",
-   "duration_ms": 514,
+   "last_attempt_at": "2026-12-31T02:44:16+08:00",
+   "last_success_at": "2026-12-31T02:44:16+08:00",
+   "duration_ms": 469,
    "entries": 6,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1190,7 +1190,7 @@
      "status": "ok",
      "new": 0,
      "entries": 6,
-     "ms": 514,
+     "ms": 469,
      "error": ""
     }
    ]
@@ -1201,9 +1201,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:06+08:00",
-   "last_success_at": "2026-12-31T00:43:06+08:00",
-   "duration_ms": 259,
+   "last_attempt_at": "2026-12-31T02:44:16+08:00",
+   "last_success_at": "2026-12-31T02:44:16+08:00",
+   "duration_ms": 233,
    "entries": 50,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1261,7 +1261,7 @@
      "status": "ok",
      "new": 0,
      "entries": 50,
-     "ms": 259,
+     "ms": 233,
      "error": ""
     }
    ]
@@ -1272,9 +1272,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:07+08:00",
-   "last_success_at": "2026-12-31T00:43:07+08:00",
-   "duration_ms": 878,
+   "last_attempt_at": "2026-12-31T02:44:17+08:00",
+   "last_success_at": "2026-12-31T02:44:17+08:00",
+   "duration_ms": 920,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1332,7 +1332,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 878,
+     "ms": 920,
      "error": ""
     }
    ]
@@ -1343,9 +1343,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:08+08:00",
-   "last_success_at": "2026-12-31T00:43:08+08:00",
-   "duration_ms": 1299,
+   "last_attempt_at": "2026-12-31T02:44:18+08:00",
+   "last_success_at": "2026-12-31T02:44:18+08:00",
+   "duration_ms": 1209,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1403,7 +1403,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 1299,
+     "ms": 1209,
      "error": ""
     }
    ]
@@ -1414,9 +1414,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:10+08:00",
-   "last_success_at": "2026-12-31T00:43:10+08:00",
-   "duration_ms": 2166,
+   "last_attempt_at": "2026-12-31T02:44:20+08:00",
+   "last_success_at": "2026-12-31T02:44:20+08:00",
+   "duration_ms": 2254,
    "entries": 50,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1474,7 +1474,7 @@
      "status": "ok",
      "new": 0,
      "entries": 50,
-     "ms": 2166,
+     "ms": 2254,
      "error": ""
     }
    ]
@@ -1485,9 +1485,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:12+08:00",
-   "last_success_at": "2026-12-31T00:43:12+08:00",
-   "duration_ms": 1403,
+   "last_attempt_at": "2026-12-31T02:44:22+08:00",
+   "last_success_at": "2026-12-31T02:44:22+08:00",
+   "duration_ms": 1876,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1545,7 +1545,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 1403,
+     "ms": 1876,
      "error": ""
     }
    ]
@@ -1556,9 +1556,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:12+08:00",
-   "last_success_at": "2026-12-31T00:43:12+08:00",
-   "duration_ms": 670,
+   "last_attempt_at": "2026-12-31T02:44:23+08:00",
+   "last_success_at": "2026-12-31T02:44:23+08:00",
+   "duration_ms": 676,
    "entries": 129,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1616,7 +1616,7 @@
      "status": "ok",
      "new": 0,
      "entries": 129,
-     "ms": 670,
+     "ms": 676,
      "error": ""
     }
    ]
@@ -1627,9 +1627,9 @@
    "category": "资讯",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:13+08:00",
-   "last_success_at": "2026-12-31T00:43:13+08:00",
-   "duration_ms": 690,
+   "last_attempt_at": "2026-12-31T02:44:23+08:00",
+   "last_success_at": "2026-12-31T02:44:23+08:00",
+   "duration_ms": 570,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1679,7 +1679,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 690,
+     "ms": 570,
      "error": ""
     }
    ]
@@ -1690,11 +1690,11 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:36+08:00",
-   "last_success_at": "2026-12-31T00:43:36+08:00",
-   "duration_ms": 22895,
+   "last_attempt_at": "2026-12-31T02:44:43+08:00",
+   "last_success_at": "2026-12-31T02:44:43+08:00",
+   "duration_ms": 20044,
    "entries": 30,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -1740,9 +1740,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 1,
+     "new": 0,
      "entries": 30,
-     "ms": 22895,
+     "ms": 20044,
      "error": ""
     }
    ]
@@ -1753,9 +1753,9 @@
    "category": "商业科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:37+08:00",
-   "last_success_at": "2026-12-31T00:43:37+08:00",
-   "duration_ms": 1492,
+   "last_attempt_at": "2026-12-31T02:44:45+08:00",
+   "last_success_at": "2026-12-31T02:44:45+08:00",
+   "duration_ms": 1588,
    "entries": 30,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1805,7 +1805,7 @@
      "status": "ok",
      "new": 0,
      "entries": 30,
-     "ms": 1492,
+     "ms": 1588,
      "error": ""
     }
    ]
@@ -1816,11 +1816,11 @@
    "category": "商业科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:39+08:00",
-   "last_success_at": "2026-12-31T00:43:39+08:00",
-   "duration_ms": 1571,
+   "last_attempt_at": "2026-12-31T02:44:46+08:00",
+   "last_success_at": "2026-12-31T02:44:46+08:00",
+   "duration_ms": 843,
    "entries": 30,
-   "new_items": 9,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -1866,9 +1866,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 9,
+     "new": 0,
      "entries": 30,
-     "ms": 1571,
+     "ms": 843,
      "error": ""
     }
    ]
@@ -1879,11 +1879,11 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:43+08:00",
-   "last_success_at": "2026-12-31T00:43:43+08:00",
-   "duration_ms": 4363,
+   "last_attempt_at": "2026-12-31T02:44:47+08:00",
+   "last_success_at": "2026-12-31T02:44:47+08:00",
+   "duration_ms": 1318,
    "entries": 100,
-   "new_items": 6,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -1929,9 +1929,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 6,
+     "new": 0,
      "entries": 100,
-     "ms": 4363,
+     "ms": 1318,
      "error": ""
     }
    ]
@@ -1942,9 +1942,9 @@
    "category": "AI 前沿",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:46+08:00",
-   "last_success_at": "2026-12-31T00:43:46+08:00",
-   "duration_ms": 2318,
+   "last_attempt_at": "2026-12-31T02:44:49+08:00",
+   "last_success_at": "2026-12-31T02:44:49+08:00",
+   "duration_ms": 2106,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -1994,7 +1994,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 2318,
+     "ms": 2106,
      "error": ""
     }
    ]
@@ -2005,9 +2005,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:47+08:00",
-   "last_success_at": "2026-12-31T00:43:47+08:00",
-   "duration_ms": 1142,
+   "last_attempt_at": "2026-12-31T02:44:50+08:00",
+   "last_success_at": "2026-12-31T02:44:50+08:00",
+   "duration_ms": 1020,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2057,7 +2057,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 1142,
+     "ms": 1020,
      "error": ""
     }
    ]
@@ -2068,9 +2068,9 @@
    "category": "商业科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:49+08:00",
-   "last_success_at": "2026-12-31T00:43:49+08:00",
-   "duration_ms": 2265,
+   "last_attempt_at": "2026-12-31T02:44:53+08:00",
+   "last_success_at": "2026-12-31T02:44:53+08:00",
+   "duration_ms": 2339,
    "entries": 30,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2120,7 +2120,7 @@
      "status": "ok",
      "new": 0,
      "entries": 30,
-     "ms": 2265,
+     "ms": 2339,
      "error": ""
     }
    ]
@@ -2131,11 +2131,11 @@
    "category": "软件工具",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:51+08:00",
-   "last_success_at": "2026-12-31T00:43:51+08:00",
-   "duration_ms": 1683,
+   "last_attempt_at": "2026-12-31T02:44:55+08:00",
+   "last_success_at": "2026-12-31T02:44:55+08:00",
+   "duration_ms": 2276,
    "entries": 10,
-   "new_items": 3,
+   "new_items": 9,
    "consecutive_failures": 0,
    "history": [
     {
@@ -2181,9 +2181,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 3,
+     "new": 9,
      "entries": 10,
-     "ms": 1683,
+     "ms": 2276,
      "error": ""
     }
    ]
@@ -2194,9 +2194,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:52+08:00",
-   "last_success_at": "2026-12-31T00:43:52+08:00",
-   "duration_ms": 1448,
+   "last_attempt_at": "2026-12-31T02:44:57+08:00",
+   "last_success_at": "2026-12-31T02:44:57+08:00",
+   "duration_ms": 1592,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2246,7 +2246,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 1448,
+     "ms": 1592,
      "error": ""
     }
    ]
@@ -2257,9 +2257,9 @@
    "category": "软件工具",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:53+08:00",
-   "last_success_at": "2026-12-31T00:43:53+08:00",
-   "duration_ms": 1084,
+   "last_attempt_at": "2026-12-31T02:44:58+08:00",
+   "last_success_at": "2026-12-31T02:44:58+08:00",
+   "duration_ms": 1072,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2309,7 +2309,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 1084,
+     "ms": 1072,
      "error": ""
     }
    ]
@@ -2320,9 +2320,9 @@
    "category": "软件工具",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:53+08:00",
-   "last_success_at": "2026-12-31T00:43:53+08:00",
-   "duration_ms": 247,
+   "last_attempt_at": "2026-12-31T02:44:58+08:00",
+   "last_success_at": "2026-12-31T02:44:58+08:00",
+   "duration_ms": 272,
    "entries": 30,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2372,7 +2372,7 @@
      "status": "ok",
      "new": 0,
      "entries": 30,
-     "ms": 247,
+     "ms": 272,
      "error": ""
     }
    ]
@@ -2383,9 +2383,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:56+08:00",
-   "last_success_at": "2026-12-31T00:43:56+08:00",
-   "duration_ms": 2155,
+   "last_attempt_at": "2026-12-31T02:45:00+08:00",
+   "last_success_at": "2026-12-31T02:45:00+08:00",
+   "duration_ms": 2071,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2435,7 +2435,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 2155,
+     "ms": 2071,
      "error": ""
     }
    ]
@@ -2446,9 +2446,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:56+08:00",
-   "last_success_at": "2026-12-31T00:43:56+08:00",
-   "duration_ms": 155,
+   "last_attempt_at": "2026-12-31T02:45:00+08:00",
+   "last_success_at": "2026-12-31T02:45:00+08:00",
+   "duration_ms": 162,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2498,7 +2498,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 155,
+     "ms": 162,
      "error": ""
     }
    ]
@@ -2509,9 +2509,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:56+08:00",
-   "last_success_at": "2026-12-31T00:43:56+08:00",
-   "duration_ms": 373,
+   "last_attempt_at": "2026-12-31T02:45:00+08:00",
+   "last_success_at": "2026-12-31T02:45:00+08:00",
+   "duration_ms": 324,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2561,7 +2561,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 373,
+     "ms": 324,
      "error": ""
     }
    ]
@@ -2572,9 +2572,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:58+08:00",
-   "last_success_at": "2026-12-31T00:43:58+08:00",
-   "duration_ms": 1884,
+   "last_attempt_at": "2026-12-31T02:45:03+08:00",
+   "last_success_at": "2026-12-31T02:45:03+08:00",
+   "duration_ms": 2378,
    "entries": 12,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2624,7 +2624,7 @@
      "status": "ok",
      "new": 0,
      "entries": 12,
-     "ms": 1884,
+     "ms": 2378,
      "error": ""
     }
    ]
@@ -2635,9 +2635,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:43:58+08:00",
-   "last_success_at": "2026-12-31T00:43:58+08:00",
-   "duration_ms": 322,
+   "last_attempt_at": "2026-12-31T02:45:03+08:00",
+   "last_success_at": "2026-12-31T02:45:03+08:00",
+   "duration_ms": 335,
    "entries": 15,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2687,7 +2687,7 @@
      "status": "ok",
      "new": 0,
      "entries": 15,
-     "ms": 322,
+     "ms": 335,
      "error": ""
     }
    ]
@@ -2698,9 +2698,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:00+08:00",
-   "last_success_at": "2026-12-31T00:44:00+08:00",
-   "duration_ms": 1449,
+   "last_attempt_at": "2026-12-31T02:45:04+08:00",
+   "last_success_at": "2026-12-31T02:45:04+08:00",
+   "duration_ms": 1352,
    "entries": 5,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2750,7 +2750,7 @@
      "status": "ok",
      "new": 0,
      "entries": 5,
-     "ms": 1449,
+     "ms": 1352,
      "error": ""
     }
    ]
@@ -2761,9 +2761,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:02+08:00",
-   "last_success_at": "2026-12-31T00:44:02+08:00",
-   "duration_ms": 1901,
+   "last_attempt_at": "2026-12-31T02:45:06+08:00",
+   "last_success_at": "2026-12-31T02:45:06+08:00",
+   "duration_ms": 1905,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -2813,7 +2813,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 1901,
+     "ms": 1905,
      "error": ""
     }
    ]
@@ -2824,11 +2824,11 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:04+08:00",
-   "last_success_at": "2026-12-31T00:44:04+08:00",
-   "duration_ms": 2458,
+   "last_attempt_at": "2026-12-31T02:45:11+08:00",
+   "last_success_at": "2026-12-31T02:45:11+08:00",
+   "duration_ms": 4998,
    "entries": 20,
-   "new_items": 2,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -2874,9 +2874,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 2,
+     "new": 0,
      "entries": 20,
-     "ms": 2458,
+     "ms": 4998,
      "error": ""
     }
    ]
@@ -2887,11 +2887,11 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:13+08:00",
-   "last_success_at": "2026-12-31T00:44:13+08:00",
-   "duration_ms": 8978,
+   "last_attempt_at": "2026-12-31T02:45:13+08:00",
+   "last_success_at": "2026-12-31T02:45:13+08:00",
+   "duration_ms": 1388,
    "entries": 20,
-   "new_items": 3,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -2937,9 +2937,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 3,
+     "new": 0,
      "entries": 20,
-     "ms": 8978,
+     "ms": 1388,
      "error": ""
     }
    ]
@@ -2950,9 +2950,9 @@
    "category": "开发者",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:15+08:00",
-   "last_success_at": "2026-12-31T00:44:15+08:00",
-   "duration_ms": 2030,
+   "last_attempt_at": "2026-12-31T02:45:15+08:00",
+   "last_success_at": "2026-12-31T02:45:15+08:00",
+   "duration_ms": 2053,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3002,7 +3002,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 2030,
+     "ms": 2053,
      "error": ""
     }
    ]
@@ -3013,9 +3013,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:16+08:00",
-   "last_success_at": "2026-12-31T00:44:16+08:00",
-   "duration_ms": 467,
+   "last_attempt_at": "2026-12-31T02:45:15+08:00",
+   "last_success_at": "2026-12-31T02:45:15+08:00",
+   "duration_ms": 392,
    "entries": 100,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3065,7 +3065,7 @@
      "status": "ok",
      "new": 0,
      "entries": 100,
-     "ms": 467,
+     "ms": 392,
      "error": ""
     }
    ]
@@ -3076,9 +3076,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:17+08:00",
-   "last_success_at": "2026-12-31T00:44:17+08:00",
-   "duration_ms": 883,
+   "last_attempt_at": "2026-12-31T02:45:17+08:00",
+   "last_success_at": "2026-12-31T02:45:17+08:00",
+   "duration_ms": 1377,
    "entries": 30,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3120,7 +3120,7 @@
      "status": "ok",
      "new": 0,
      "entries": 30,
-     "ms": 883,
+     "ms": 1377,
      "error": ""
     }
    ]
@@ -3131,9 +3131,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:18+08:00",
-   "last_success_at": "2026-12-31T00:44:18+08:00",
-   "duration_ms": 1303,
+   "last_attempt_at": "2026-12-31T02:45:18+08:00",
+   "last_success_at": "2026-12-31T02:45:18+08:00",
+   "duration_ms": 1383,
    "entries": 30,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3175,7 +3175,7 @@
      "status": "ok",
      "new": 0,
      "entries": 30,
-     "ms": 1303,
+     "ms": 1383,
      "error": ""
     }
    ]
@@ -3186,9 +3186,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:18+08:00",
-   "last_success_at": "2026-12-31T00:44:18+08:00",
-   "duration_ms": 385,
+   "last_attempt_at": "2026-12-31T02:45:18+08:00",
+   "last_success_at": "2026-12-31T02:45:18+08:00",
+   "duration_ms": 390,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3230,7 +3230,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 385,
+     "ms": 390,
      "error": ""
     }
    ]
@@ -3241,9 +3241,9 @@
    "category": "国内科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:20+08:00",
-   "last_success_at": "2026-12-31T00:44:20+08:00",
-   "duration_ms": 1933,
+   "last_attempt_at": "2026-12-31T02:45:20+08:00",
+   "last_success_at": "2026-12-31T02:45:20+08:00",
+   "duration_ms": 1639,
    "entries": 40,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3285,7 +3285,7 @@
      "status": "ok",
      "new": 0,
      "entries": 40,
-     "ms": 1933,
+     "ms": 1639,
      "error": ""
     }
    ]
@@ -3296,9 +3296,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:20+08:00",
-   "last_success_at": "2026-12-31T00:44:20+08:00",
-   "duration_ms": 139,
+   "last_attempt_at": "2026-12-31T02:45:20+08:00",
+   "last_success_at": "2026-12-31T02:45:20+08:00",
+   "duration_ms": 143,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3348,7 +3348,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 139,
+     "ms": 143,
      "error": ""
     }
    ]
@@ -3359,9 +3359,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:21+08:00",
-   "last_success_at": "2026-12-31T00:44:21+08:00",
-   "duration_ms": 321,
+   "last_attempt_at": "2026-12-31T02:45:20+08:00",
+   "last_success_at": "2026-12-31T02:45:20+08:00",
+   "duration_ms": 263,
    "entries": 10,
    "new_items": 1,
    "consecutive_failures": 0,
@@ -3411,7 +3411,7 @@
      "status": "ok",
      "new": 1,
      "entries": 10,
-     "ms": 321,
+     "ms": 263,
      "error": ""
     }
    ]
@@ -3422,11 +3422,11 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:21+08:00",
-   "last_success_at": "2026-12-31T00:44:21+08:00",
-   "duration_ms": 641,
+   "last_attempt_at": "2026-12-31T02:45:21+08:00",
+   "last_success_at": "2026-12-31T02:45:21+08:00",
+   "duration_ms": 315,
    "entries": 20,
-   "new_items": 3,
+   "new_items": 2,
    "consecutive_failures": 0,
    "history": [
     {
@@ -3472,9 +3472,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 3,
+     "new": 2,
      "entries": 20,
-     "ms": 641,
+     "ms": 315,
      "error": ""
     }
    ]
@@ -3485,9 +3485,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:21+08:00",
-   "last_success_at": "2026-12-31T00:44:21+08:00",
-   "duration_ms": 177,
+   "last_attempt_at": "2026-12-31T02:45:21+08:00",
+   "last_success_at": "2026-12-31T02:45:21+08:00",
+   "duration_ms": 97,
    "entries": 50,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3537,7 +3537,7 @@
      "status": "ok",
      "new": 0,
      "entries": 50,
-     "ms": 177,
+     "ms": 97,
      "error": ""
     }
    ]
@@ -3548,9 +3548,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:22+08:00",
-   "last_success_at": "2026-12-31T00:44:22+08:00",
-   "duration_ms": 247,
+   "last_attempt_at": "2026-12-31T02:45:21+08:00",
+   "last_success_at": "2026-12-31T02:45:21+08:00",
+   "duration_ms": 209,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3600,7 +3600,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 247,
+     "ms": 209,
      "error": ""
     }
    ]
@@ -3611,9 +3611,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:22+08:00",
-   "last_success_at": "2026-12-31T00:44:22+08:00",
-   "duration_ms": 169,
+   "last_attempt_at": "2026-12-31T02:45:21+08:00",
+   "last_success_at": "2026-12-31T02:45:21+08:00",
+   "duration_ms": 152,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3663,7 +3663,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 169,
+     "ms": 152,
      "error": ""
     }
    ]
@@ -3674,9 +3674,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:22+08:00",
-   "last_success_at": "2026-12-31T00:44:22+08:00",
-   "duration_ms": 380,
+   "last_attempt_at": "2026-12-31T02:45:22+08:00",
+   "last_success_at": "2026-12-31T02:45:22+08:00",
+   "duration_ms": 351,
    "entries": 21,
    "new_items": 1,
    "consecutive_failures": 0,
@@ -3726,7 +3726,7 @@
      "status": "ok",
      "new": 1,
      "entries": 21,
-     "ms": 380,
+     "ms": 351,
      "error": ""
     }
    ]
@@ -3737,11 +3737,11 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:23+08:00",
-   "last_success_at": "2026-12-31T00:44:23+08:00",
-   "duration_ms": 325,
+   "last_attempt_at": "2026-12-31T02:45:22+08:00",
+   "last_success_at": "2026-12-31T02:45:22+08:00",
+   "duration_ms": 420,
    "entries": 30,
-   "new_items": 0,
+   "new_items": 1,
    "consecutive_failures": 0,
    "history": [
     {
@@ -3787,9 +3787,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 0,
+     "new": 1,
      "entries": 30,
-     "ms": 325,
+     "ms": 420,
      "error": ""
     }
    ]
@@ -3800,9 +3800,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:23+08:00",
-   "last_success_at": "2026-12-31T00:44:23+08:00",
-   "duration_ms": 94,
+   "last_attempt_at": "2026-12-31T02:45:22+08:00",
+   "last_success_at": "2026-12-31T02:45:22+08:00",
+   "duration_ms": 87,
    "entries": 5,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3852,7 +3852,7 @@
      "status": "ok",
      "new": 0,
      "entries": 5,
-     "ms": 94,
+     "ms": 87,
      "error": ""
     }
    ]
@@ -3863,11 +3863,11 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:24+08:00",
-   "last_success_at": "2026-12-31T00:44:24+08:00",
-   "duration_ms": 964,
+   "last_attempt_at": "2026-12-31T02:45:24+08:00",
+   "last_success_at": "2026-12-31T02:45:24+08:00",
+   "duration_ms": 1517,
    "entries": 20,
-   "new_items": 3,
+   "new_items": 10,
    "consecutive_failures": 0,
    "history": [
     {
@@ -3913,9 +3913,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 3,
+     "new": 10,
      "entries": 20,
-     "ms": 964,
+     "ms": 1517,
      "error": ""
     }
    ]
@@ -3926,9 +3926,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:24+08:00",
-   "last_success_at": "2026-12-31T00:44:24+08:00",
-   "duration_ms": 211,
+   "last_attempt_at": "2026-12-31T02:45:24+08:00",
+   "last_success_at": "2026-12-31T02:45:24+08:00",
+   "duration_ms": 133,
    "entries": 15,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -3978,7 +3978,7 @@
      "status": "ok",
      "new": 0,
      "entries": 15,
-     "ms": 211,
+     "ms": 133,
      "error": ""
     }
    ]
@@ -3989,11 +3989,11 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:25+08:00",
-   "last_success_at": "2026-12-31T00:44:25+08:00",
-   "duration_ms": 1002,
+   "last_attempt_at": "2026-12-31T02:45:24+08:00",
+   "last_success_at": "2026-12-31T02:45:24+08:00",
+   "duration_ms": 668,
    "entries": 100,
-   "new_items": 4,
+   "new_items": 3,
    "consecutive_failures": 0,
    "history": [
     {
@@ -4039,9 +4039,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 4,
+     "new": 3,
      "entries": 100,
-     "ms": 1002,
+     "ms": 668,
      "error": ""
     }
    ]
@@ -4052,11 +4052,11 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:25+08:00",
-   "last_success_at": "2026-12-31T00:44:25+08:00",
-   "duration_ms": 365,
+   "last_attempt_at": "2026-12-31T02:45:25+08:00",
+   "last_success_at": "2026-12-31T02:45:25+08:00",
+   "duration_ms": 197,
    "entries": 20,
-   "new_items": 1,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -4102,9 +4102,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 1,
+     "new": 0,
      "entries": 20,
-     "ms": 365,
+     "ms": 197,
      "error": ""
     }
    ]
@@ -4115,9 +4115,9 @@
    "category": "AI 前沿",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:26+08:00",
-   "last_success_at": "2026-12-31T00:44:26+08:00",
-   "duration_ms": 442,
+   "last_attempt_at": "2026-12-31T02:45:25+08:00",
+   "last_success_at": "2026-12-31T02:45:25+08:00",
+   "duration_ms": 377,
    "entries": 1492,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4167,7 +4167,7 @@
      "status": "ok",
      "new": 0,
      "entries": 1492,
-     "ms": 442,
+     "ms": 377,
      "error": ""
     }
    ]
@@ -4178,9 +4178,9 @@
    "category": "海外科技",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:26+08:00",
-   "last_success_at": "2026-12-31T00:44:26+08:00",
-   "duration_ms": 172,
+   "last_attempt_at": "2026-12-31T02:45:25+08:00",
+   "last_success_at": "2026-12-31T02:45:25+08:00",
+   "duration_ms": 163,
    "entries": 12,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4230,7 +4230,7 @@
      "status": "ok",
      "new": 0,
      "entries": 12,
-     "ms": 172,
+     "ms": 163,
      "error": ""
     }
    ]
@@ -4241,9 +4241,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:26+08:00",
-   "last_success_at": "2026-12-31T00:44:26+08:00",
-   "duration_ms": 452,
+   "last_attempt_at": "2026-12-31T02:45:26+08:00",
+   "last_success_at": "2026-12-31T02:45:26+08:00",
+   "duration_ms": 401,
    "entries": 100,
    "new_items": 1,
    "consecutive_failures": 0,
@@ -4285,7 +4285,7 @@
      "status": "ok",
      "new": 1,
      "entries": 100,
-     "ms": 452,
+     "ms": 401,
      "error": ""
     }
    ]
@@ -4296,9 +4296,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:27+08:00",
-   "last_success_at": "2026-12-31T00:44:27+08:00",
-   "duration_ms": 542,
+   "last_attempt_at": "2026-12-31T02:45:26+08:00",
+   "last_success_at": "2026-12-31T02:45:26+08:00",
+   "duration_ms": 537,
    "entries": 100,
    "new_items": 2,
    "consecutive_failures": 0,
@@ -4340,7 +4340,7 @@
      "status": "ok",
      "new": 2,
      "entries": 100,
-     "ms": 542,
+     "ms": 537,
      "error": ""
     }
    ]
@@ -4351,9 +4351,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:27+08:00",
-   "last_success_at": "2026-12-31T00:44:27+08:00",
-   "duration_ms": 489,
+   "last_attempt_at": "2026-12-31T02:45:26+08:00",
+   "last_success_at": "2026-12-31T02:45:26+08:00",
+   "duration_ms": 443,
    "entries": 100,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4395,7 +4395,7 @@
      "status": "ok",
      "new": 0,
      "entries": 100,
-     "ms": 489,
+     "ms": 443,
      "error": ""
     }
    ]
@@ -4406,9 +4406,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:28+08:00",
-   "last_success_at": "2026-12-31T00:44:28+08:00",
-   "duration_ms": 423,
+   "last_attempt_at": "2026-12-31T02:45:27+08:00",
+   "last_success_at": "2026-12-31T02:45:27+08:00",
+   "duration_ms": 433,
    "entries": 100,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4450,7 +4450,7 @@
      "status": "ok",
      "new": 0,
      "entries": 100,
-     "ms": 423,
+     "ms": 433,
      "error": ""
     }
    ]
@@ -4461,9 +4461,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:28+08:00",
-   "last_success_at": "2026-12-31T00:44:28+08:00",
-   "duration_ms": 512,
+   "last_attempt_at": "2026-12-31T02:45:27+08:00",
+   "last_success_at": "2026-12-31T02:45:27+08:00",
+   "duration_ms": 448,
    "entries": 100,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4505,7 +4505,7 @@
      "status": "ok",
      "new": 0,
      "entries": 100,
-     "ms": 512,
+     "ms": 448,
      "error": ""
     }
    ]
@@ -4516,9 +4516,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:29+08:00",
-   "last_success_at": "2026-12-31T00:44:29+08:00",
-   "duration_ms": 363,
+   "last_attempt_at": "2026-12-31T02:45:28+08:00",
+   "last_success_at": "2026-12-31T02:45:28+08:00",
+   "duration_ms": 350,
    "entries": 100,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4560,7 +4560,7 @@
      "status": "ok",
      "new": 0,
      "entries": 100,
-     "ms": 363,
+     "ms": 350,
      "error": ""
     }
    ]
@@ -4571,9 +4571,9 @@
    "category": "经济财经",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:29+08:00",
-   "last_success_at": "2026-12-31T00:44:29+08:00",
-   "duration_ms": 415,
+   "last_attempt_at": "2026-12-31T02:45:28+08:00",
+   "last_success_at": "2026-12-31T02:45:28+08:00",
+   "duration_ms": 394,
    "entries": 100,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4615,7 +4615,7 @@
      "status": "ok",
      "new": 0,
      "entries": 100,
-     "ms": 415,
+     "ms": 394,
      "error": ""
     }
    ]
@@ -4626,9 +4626,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:30+08:00",
-   "last_success_at": "2026-12-31T00:44:30+08:00",
-   "duration_ms": 958,
+   "last_attempt_at": "2026-12-31T02:45:29+08:00",
+   "last_success_at": "2026-12-31T02:45:29+08:00",
+   "duration_ms": 911,
    "entries": 136,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4662,7 +4662,7 @@
      "status": "ok",
      "new": 0,
      "entries": 136,
-     "ms": 958,
+     "ms": 911,
      "error": ""
     }
    ]
@@ -4673,9 +4673,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:31+08:00",
-   "last_success_at": "2026-12-31T00:44:31+08:00",
-   "duration_ms": 937,
+   "last_attempt_at": "2026-12-31T02:45:29+08:00",
+   "last_success_at": "2026-12-31T02:45:29+08:00",
+   "duration_ms": 395,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4709,7 +4709,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 937,
+     "ms": 395,
      "error": ""
     }
    ]
@@ -4720,9 +4720,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:31+08:00",
-   "last_success_at": "2026-12-31T00:44:31+08:00",
-   "duration_ms": 298,
+   "last_attempt_at": "2026-12-31T02:45:30+08:00",
+   "last_success_at": "2026-12-31T02:45:30+08:00",
+   "duration_ms": 251,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4756,7 +4756,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 298,
+     "ms": 251,
      "error": ""
     }
    ]
@@ -4767,9 +4767,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:32+08:00",
-   "last_success_at": "2026-12-31T00:44:32+08:00",
-   "duration_ms": 882,
+   "last_attempt_at": "2026-12-31T02:45:31+08:00",
+   "last_success_at": "2026-12-31T02:45:31+08:00",
+   "duration_ms": 868,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4803,7 +4803,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 882,
+     "ms": 868,
      "error": ""
     }
    ]
@@ -4814,9 +4814,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:34+08:00",
-   "last_success_at": "2026-12-31T00:44:34+08:00",
-   "duration_ms": 1915,
+   "last_attempt_at": "2026-12-31T02:45:32+08:00",
+   "last_success_at": "2026-12-31T02:45:32+08:00",
+   "duration_ms": 1632,
    "entries": 15,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4850,7 +4850,7 @@
      "status": "ok",
      "new": 0,
      "entries": 15,
-     "ms": 1915,
+     "ms": 1632,
      "error": ""
     }
    ]
@@ -4861,9 +4861,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:38+08:00",
-   "last_success_at": "2026-12-31T00:44:38+08:00",
-   "duration_ms": 4013,
+   "last_attempt_at": "2026-12-31T02:45:34+08:00",
+   "last_success_at": "2026-12-31T02:45:34+08:00",
+   "duration_ms": 2238,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4897,7 +4897,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 4013,
+     "ms": 2238,
      "error": ""
     }
    ]
@@ -4908,9 +4908,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:39+08:00",
-   "last_success_at": "2026-12-31T00:44:39+08:00",
-   "duration_ms": 1371,
+   "last_attempt_at": "2026-12-31T02:45:36+08:00",
+   "last_success_at": "2026-12-31T02:45:36+08:00",
+   "duration_ms": 1316,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4944,7 +4944,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 1371,
+     "ms": 1316,
      "error": ""
     }
    ]
@@ -4955,9 +4955,9 @@
    "category": "个人博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:44:40+08:00",
-   "last_success_at": "2026-12-31T00:44:40+08:00",
-   "duration_ms": 899,
+   "last_attempt_at": "2026-12-31T02:45:36+08:00",
+   "last_success_at": "2026-12-31T02:45:36+08:00",
+   "duration_ms": 738,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -4991,7 +4991,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 899,
+     "ms": 738,
      "error": ""
     }
    ]
@@ -5002,12 +5002,12 @@
    "category": "经典博客",
    "status": "failed",
    "error": "HTTP 522",
-   "last_attempt_at": "2026-12-31T00:45:00+08:00",
+   "last_attempt_at": "2026-12-31T02:45:56+08:00",
    "last_success_at": "2026-12-30T22:51:35+08:00",
-   "duration_ms": 19872,
+   "duration_ms": 19761,
    "entries": 0,
    "new_items": 0,
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "history": [
     {
      "date": "2026-12-28",
@@ -5038,7 +5038,7 @@
      "status": "failed",
      "new": 0,
      "entries": 0,
-     "ms": 19872,
+     "ms": 19761,
      "error": "HTTP 522"
     }
    ]
@@ -5049,9 +5049,9 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:00+08:00",
-   "last_success_at": "2026-12-31T00:45:00+08:00",
-   "duration_ms": 297,
+   "last_attempt_at": "2026-12-31T02:45:57+08:00",
+   "last_success_at": "2026-12-31T02:45:57+08:00",
+   "duration_ms": 457,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5085,7 +5085,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 297,
+     "ms": 457,
      "error": ""
     }
    ]
@@ -5096,9 +5096,9 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:01+08:00",
-   "last_success_at": "2026-12-31T00:45:01+08:00",
-   "duration_ms": 196,
+   "last_attempt_at": "2026-12-31T02:45:57+08:00",
+   "last_success_at": "2026-12-31T02:45:57+08:00",
+   "duration_ms": 279,
    "entries": 20,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5132,7 +5132,7 @@
      "status": "ok",
      "new": 0,
      "entries": 20,
-     "ms": 196,
+     "ms": 279,
      "error": ""
     }
    ]
@@ -5143,8 +5143,8 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:01+08:00",
-   "last_success_at": "2026-12-31T00:45:01+08:00",
+   "last_attempt_at": "2026-12-31T02:45:57+08:00",
+   "last_success_at": "2026-12-31T02:45:57+08:00",
    "duration_ms": 299,
    "entries": 50,
    "new_items": 0,
@@ -5190,9 +5190,9 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:02+08:00",
-   "last_success_at": "2026-12-31T00:45:02+08:00",
-   "duration_ms": 619,
+   "last_attempt_at": "2026-12-31T02:45:58+08:00",
+   "last_success_at": "2026-12-31T02:45:58+08:00",
+   "duration_ms": 852,
    "entries": 5,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5226,7 +5226,7 @@
      "status": "ok",
      "new": 0,
      "entries": 5,
-     "ms": 619,
+     "ms": 852,
      "error": ""
     }
    ]
@@ -5237,9 +5237,9 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:02+08:00",
-   "last_success_at": "2026-12-31T00:45:02+08:00",
-   "duration_ms": 148,
+   "last_attempt_at": "2026-12-31T02:45:58+08:00",
+   "last_success_at": "2026-12-31T02:45:58+08:00",
+   "duration_ms": 187,
    "entries": 15,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5273,7 +5273,7 @@
      "status": "ok",
      "new": 0,
      "entries": 15,
-     "ms": 148,
+     "ms": 187,
      "error": ""
     }
    ]
@@ -5284,9 +5284,9 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:02+08:00",
-   "last_success_at": "2026-12-31T00:45:02+08:00",
-   "duration_ms": 209,
+   "last_attempt_at": "2026-12-31T02:45:59+08:00",
+   "last_success_at": "2026-12-31T02:45:59+08:00",
+   "duration_ms": 221,
    "entries": 10,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5320,7 +5320,7 @@
      "status": "ok",
      "new": 0,
      "entries": 10,
-     "ms": 209,
+     "ms": 221,
      "error": ""
     }
    ]
@@ -5331,9 +5331,9 @@
    "category": "经典博客",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:02+08:00",
-   "last_success_at": "2026-12-31T00:45:02+08:00",
-   "duration_ms": 149,
+   "last_attempt_at": "2026-12-31T02:45:59+08:00",
+   "last_success_at": "2026-12-31T02:45:59+08:00",
+   "duration_ms": 145,
    "entries": 59,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5367,7 +5367,7 @@
      "status": "ok",
      "new": 0,
      "entries": 59,
-     "ms": 149,
+     "ms": 145,
      "error": ""
     }
    ]
@@ -5378,11 +5378,11 @@
    "category": "知乎",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:03+08:00",
-   "last_success_at": "2026-12-31T00:45:03+08:00",
-   "duration_ms": 1354,
+   "last_attempt_at": "2026-12-31T02:46:00+08:00",
+   "last_success_at": "2026-12-31T02:46:00+08:00",
+   "duration_ms": 1371,
    "entries": 30,
-   "new_items": 2,
+   "new_items": 0,
    "consecutive_failures": 0,
    "history": [
     {
@@ -5412,9 +5412,9 @@
     {
      "date": "2026-12-31",
      "status": "ok",
-     "new": 2,
+     "new": 0,
      "entries": 30,
-     "ms": 1354,
+     "ms": 1371,
      "error": ""
     }
    ]
@@ -5425,9 +5425,9 @@
    "category": "知乎",
    "status": "ok",
    "error": "",
-   "last_attempt_at": "2026-12-31T00:45:05+08:00",
-   "last_success_at": "2026-12-31T00:45:05+08:00",
-   "duration_ms": 1467,
+   "last_attempt_at": "2026-12-31T02:46:01+08:00",
+   "last_success_at": "2026-12-31T02:46:01+08:00",
+   "duration_ms": 1442,
    "entries": 4,
    "new_items": 0,
    "consecutive_failures": 0,
@@ -5461,7 +5461,7 @@
      "status": "ok",
      "new": 0,
      "entries": 4,
-     "ms": 1467,
+     "ms": 1442,
      "error": ""
     }
    ]
