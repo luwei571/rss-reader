@@ -1,0 +1,581 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "title": "潜伏26年！Linux曝高危提权漏洞：无需密码即可获取root权限",
+   "url": "https://news.mydrivers.com/1/1177/1177158.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月31日消息，腾讯云安全中心发布安全通告，Linux核心组件Glibc被披露存在本地权限提升漏洞，漏洞编号为CVE-2026-136270，风险等级为高危。 本地攻击者在满足相关利用条件的情况下，可无需输入密码获取Linux系统最高级别的root权限。 Glibc是GNU发布的C标准运行库，也是Linux操作系统最基础的核心组件之一，大量应用程序及运行库均依赖Glibc提供的基础功能。 此次漏洞源于Glibc中gettext处理字符编码相关环境变量时存在安全缺陷，可能引发内存越界读取和格式字符串漏洞，进而导致本地权限提升。 根据腾讯云公布的影响范围，Glibc 2.2至2.44版本均受到影响，涉及Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch Linux等多个主流Linux发行版。 目前，该漏洞的技术细节及概念验证程序（PoC）均已公开。 需要注意的是，该漏洞属于本地权限提升漏洞，并非无需任何权限即可从互联网远程入侵，攻击者需要事先具备一定的本地访问权限。 目前，Glibc官方已发布修复补丁，腾讯云建议受影响用户及时开展安全自查，安装相应安全更新。 对于暂时无法升级的用户，可通过限制高权限程序的调用、移除不必要的语言翻译包、加强异常程序运行监控等方式降低风险。 此外，腾讯云提醒用户在升级前做好数据备份，避免影响正常业务运行。",
+   "published": 1798676328,
+   "also": []
+  },
+  {
+   "title": "海思揭秘星闪Mesh三大优势：抗干扰更强、多设备同步、响应更快",
+   "url": "https://news.mydrivers.com/1/1177/1177157.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月31日消息，上海海思近日正式向开发者开放星闪Mesh，并详细介绍了其在智能家居场景下的三大核心优势：高稳定性、多设备一致性和快速响应。 针对传统Mesh无线智能家居方案中容易受到干扰、多设备联动不同步、控制响应慢等痛点， 星闪Mesh通过统一组网、统一调度、统一时间，将全屋智能设备连接成一张网络。 首先是抗干扰能力，传统Mesh拥有3个主广播信道，而星闪Mesh拥有37个候选信道，在复杂无线环境下拥有更大的信道选择空间。 在模拟干扰环境下，传统Mesh的累计中断时长约为星闪Mesh的8.2倍。 同时，传统Mesh采用竞争式收发机制，多设备同时通信时容易出现消息冲突，而星闪Mesh由主节点统一分配发送时隙，让设备有序收发数据，提高大量设备并发通信时的稳定性。 其次是多设备联动的一致性，例如同时控制多盏智能灯具时，传统Mesh方案会因指令传输时间不同，导致灯具亮起的时间或亮度变化存在差异。 星闪Mesh则通过统一时间源，让各个设备提前完成时间同步，并按照约定时刻执行指令，实现控制一排灯就像控制一盏灯一样的效果。 最后是响应速度，传统Mesh采用多路广播转发方式，在网络繁忙时容易出现拥堵，影响设备响应速度。 星闪Mesh采用主节点分层组网架构，让设备就近接入，并按照选定路径转发消息，控制指令基本能够在两跳内送达，减少不必要的中继转发。 目前，星闪Mesh已正式向开发者开放，相…",
+   "published": 1798675594,
+   "also": []
+  },
+  {
+   "title": "iOS 27.4泄露新机秘密：苹果将简化iPhone 18相机键",
+   "url": "https://news.mydrivers.com/1/1177/1177156.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月31日消息， 爆料人士pdfu在iOS 27.4 Beta版中发现，苹果可能会简化新款iPhone的相机控制键，取消滑动调节参数等操作，仅保留基础的相机启动和拍摄功能。 早在去年就有爆料称苹果计划调整iPhone 18系列的相机控制键设计，不过今年秋季发布的iPhone 18 Pro系列并未落实这一调整，其相机控制键的操作方式与上一代保持一致。 目前iPhone的相机控制键支持多种操作，用户按下按键即可快速启动相机，在按键表面滑动手指可以浏览不同的设置选项，轻按即可选择相应设置，还能快速调节变焦、曝光等参数。 虽然苹果在iPhone 18 Pro系列的宣传中弱化了这些功能，但并未将其取消。结合iOS 27.4中出现的新线索来看， 苹果可能会率先在iPhone 18标准版或iPhone 18e上采用简化版相机控制键，使其回归传统的相机快门键设计。 按照目前曝光的信息，苹果将在2027年上半年推出iPhone 18、iPhone 18e和iPhone Air 2三款新品，其中iPhone 18e将首次配备相机控制键。 考虑到iPhone 18和iPhone 18e的产品定位低于Pro系列，苹果通过简化相机控制键的结构来降低硬件成本，也符合其产品差异化策略。 值得注意的是，iOS 27.4预计将于2027年1月底或2月初正式推送，时间早于上述三款新品的预计发布时间，新系统中的…",
+   "published": 1798675561,
+   "also": []
+  },
+  {
+   "title": "2027年安卓首款万元直板机皇！三星Galaxy S27系列发布会定档2月",
+   "url": "https://news.mydrivers.com/1/1177/1177155.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月31日消息， 据科技媒体SamMobile报道，三星预计将于2027年2月17日举行Galaxy Unpacked新品发布会，正式推出Galaxy S27系列旗舰。 该系列预计包含Galaxy S27、Galaxy S27+、Galaxy S27 Pro和Galaxy S27 Ultra四款机型， 其中定位最高的Galaxy S27 Ultra将成为2027年安卓阵营首款万元级直板机皇。 据悉，三星Galaxy S27系列将继续首发高通定制版旗舰平台，其完整名称为Snapdragon 8 Elite Extreme Gen 6 for Galaxy，即第六代骁龙8超级至尊版三星定制版。 这颗芯片采用台积电2nm工艺制程，集成高通自研Oryon八核心CPU，配备16MB Oryon FlexCache缓存。相比常规版本，三星定制版的CPU超大核主频由5.01GHz提升至5.1GHz，其余核心频率保持不变。 值得一提的是，三星Galaxy S27系列仍将延续双芯片策略，部分市场的机型将搭载三星自研Exynos 2700处理器，而Galaxy S27 Ultra预计在全球市场统一采用高通定制版旗舰平台。 除了处理器升级，三星Galaxy S27 Ultra还将采用6.9英寸2K直屏，使用新一代发光材料，峰值亮度预计达到3000尼特，同时搭载第二代防窥屏技术，改善开启防窥模式后…",
+   "published": 1798675329,
+   "also": []
+  },
+  {
+   "title": "苹果也难挡内存涨价潮！曝三星内存供货提价约30%：苹果已接受",
+   "url": "https://news.mydrivers.com/1/1177/1177154.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月31日消息，据韩国《首尔经济日报》报道，三星电子已向苹果提出将移动DRAM内存供货价格上调约30%的要求，苹果据称已经接受。 与此同时，SK海力士也正在与客户进行移动DRAM供货合同谈判，部分客户已表现出接受类似幅度涨价的意愿。 市场研究机构群智咨询（Sigmaintell）预计，2027年第一季度，4GB LPDDR4X和12GB LPDDR5X移动内存的合约价格将分别环比上涨21%和13%。 这意味着在今年第四季度涨幅有所放缓后，手机内存价格将再次迎来两位数增长。 不过，这轮涨价并非源于智能手机需求复苏，而是由于AI服务器持续挤占存储芯片产能。 随着人工智能基础设施建设加速，三星、SK海力士等存储巨头正将更多产能分配给利润率更高的HBM高带宽内存和服务器级DDR5内存，导致移动DRAM供应进一步收紧。 值得注意的是，与手机内存持续涨价不同，主要用于存储照片、视频及应用程序的NAND闪存价格已经出现松动。 群智咨询预计，明年第一季度256GB UFS 3.1闪存合约价格将环比下跌8%，16GB eMMC 5.1闪存价格下跌16%，512GB消费级SSD价格也将下跌4%。 这主要是由于消费电子终端需求疲软，手机厂商缩减采购规模，优先消化现有库存，导致普通NAND闪存供应逐渐宽松。 对于手机厂商而言，闪存价格回落有望缓解部分物料成本压力，但内存价格持续上涨仍将对明年新机的…",
+   "published": 1798675260,
+   "also": []
+  },
+  {
+   "title": "雷军宣布小米近期开源Xiaomi-Robotics-2模型：推动机器人从演示走向干活",
+   "url": "https://news.mydrivers.com/1/1177/1177153.htm",
+   "source": "快科技",
+   "category": "国内科技",
+   "summary": "快科技12月30日消息，今日小米正式发布新一代通用机器人基座模型Xiaomi-Robotics-2，这是国内首个实现开放场景“开箱即用”的具身智能模型。 小米创办人雷军表示， 小米计划于近期全面开源Xiaomi-Robotics-2模型。我们相信，这将进一步推动通用机器人从“能演示”走向“真干活”。 据小米官方介绍，Xiaomi-Robotics-2仅凭一个模型、一套权重，就能在训练中从未见过的环境里，根据自然语言指令完成超过200项开放任务，实现零样本泛化，涵盖柔性物体操作、铰链机构开合、工具使用等多种精细操作。 在六项复杂操作任务测试中，Xiaomi-Robotics-2平均每项任务仅使用不足2小时的微调数据，平均成功率就超过了同等数据量下最优基线模型的两倍，与使用5倍数据的Xiaomi-Robotics-1和π0.5持平。 在实际应用中，Xiaomi-Robotics-2驱动机器人完成了20小时连续工业作业挑战，并在家庭环境中自主完成了历时超过25分钟的衣物送洗与收纳任务。 看似简单的衣物收纳，实际上包含数十个相互关联的操作步骤。由于衣物在抓取、提起和展开过程中不断改变形态，机器人需要实时调整双臂动作，还要在衣物抓取、洗衣机门开合、衣柜门开合等不同操作之间灵活切换。 这不仅考验机器人的精细操作能力，还要求模型具备长程任务规划能力，能够根据前一步的实际执行结果调整后续动作，直至…",
+   "published": 1798670864,
+   "also": []
+  },
+  {
+   "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+   "url": "http://www.geekpark.net/news/376182",
+   "source": "极客公园",
+   "category": "国内科技",
+   "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是， AI 将根据每个人的需求，一句话帮你生成 App 。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。 但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。 12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Developers 放出了一项新功能，可以直接在你的 iPhone 上构建并预览 iPhone App。 OpenAI 公告里的功能演示画面｜图片来源：OpenAI 现在，只要在手机或电脑上用文字描述想做的应用，ChatGPT 里负责写代码的 Codex 就会接手，聊天窗口旁边直接给出实时预览，能边聊边改，不用先去配置苹果的开发工具 Xcode。 消息发出 9 小时后，这条帖子的查看次数已经到了约 270 万，有约 1 万人点了收藏。 OpenAI 开发者账号发布的帖子｜图片…",
+   "published": 1798648855,
+   "also": []
+  },
+  {
+   "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
+   "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "Honor looks to be jumping headfirst into the wide phone trend, with two major releases early in 2027, according to one leak. more…",
+   "published": 1798647837,
+   "also": [],
+   "title_zh": "荣耀800和荣耀Magic V7泄露，两者看起来都不错而且宽",
+   "summary_zh": "据一份泄露的消息称，荣耀似乎将率先进入广泛的手机趋势，并将在 2027 年初发布两款主要产品。更多的…"
+  },
+  {
+   "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
+   "url": "https://www.ithome.com/1/050/063.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 31 日消息，据工信微报， 今年前 11 个月我国移动互联网流量达 4187 亿 GB ，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，同比增长 14%。 前 11 个月，通信业整体运行平稳。电信业务总量平稳增长，新型基础设施建设有序推进，5G、千兆、物联网等用户规模持续扩大，移动互联网接入流量较快增长。前 11 个月， 电信业务收入累计完成 1.57 万亿元 ，同比下降 2.8%。按照上年不变价计算的电信业务总量同比增长 7.1%。 ▲ 电信业务收入和电信业务总量累计增速 IT之家从工信微报了解到，截至 11 月末，三家基础电信企业及中国广电的移动电话用户达到 18.53 亿户，比上年末净增 2658 万户。其中， 5G 移动电话用户达到 13.3 亿户 ，比上年末净增 1.26 亿户，占移动电话用户的 71.8%。 另外，截至 11 月末，三家基础电信企业发展移动物联网终端用户 31.1 亿户， 比上年末净增 2.22 亿户 。互联网电视（IPTV、OTT）用户达到 4.06 亿户，比上年末减少 205.9 万户。",
+   "published": 1798647521,
+   "also": []
+  },
+  {
+   "title": "电动皮卡市场，要把爆发了？",
+   "url": "https://www.huxiu.com/article/4918609.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月29日，国家发改委、财政部发布2027年“两新”政策，首次将新能源皮卡纳入全国性汽车消费补贴范围，与新能源乘用车享受相同的补贴标准。 个人消费者直接新购新能源皮卡，可以获得车价6%的补贴，最高1.3万元。置换更新和报废更新分别补贴车价的8%和12%，最高补贴1.5万元和2万元。 27天前，比亚迪刚刚将在海外销售了两年多的插电混动皮卡SHARK引入中国市场，纳入方程豹品牌，售价21.68万元。 按照这个价格计算，符合条件的个人消费者直接购买，恰好可以拿满1.3万元补贴。 比亚迪将这款车的国内上市地点选在了成都。就在发布会前一天，成都正式放宽皮卡通行限制，登记为轻型多用途货车的皮卡，可以正常通行城市高架和隧道，新能源号牌皮卡还不受尾号限行措施的约束。 郑州日产的动作更快。12月1日零时，新政生效，郑州日产锋坦车队随即驶入成都城区，成为解禁后首批进城的皮卡车队。 与汽车企业密集布局新能源皮卡形成反差的，是国内皮卡市场持续两年的销量下滑。 2026年前11个月，国内皮卡终端销量只有20.7万辆，同比下降11%。与此同时，中国汽车企业已经向海外市场出口了近40万辆皮卡。 一个在海外迅速扩张、在国内持续萎缩的汽车品类，能否借助电动化打开新的消费市场？ 01中国生产的皮卡，六成卖给了外国人 国家发改委、财政部公布汽车消费补贴政策的前一…",
+   "published": 1798647509,
+   "also": []
+  },
+  {
+   "title": "印尼急了，开始挖越南工厂的墙角",
+   "url": "https://www.huxiu.com/article/4918603.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 今年，印度尼西亚中爪哇省省长艾哈迈德·卢特菲，专程跑了一趟越南招商。 在越南待了三天，他拿到了9.7万亿印尼盾的投资承诺。其中，接近一半来自一家中国企业。 12月14日，这笔投资有了新进展。全球最大的针织服装制造商之一申洲国际，在印尼中爪哇省肯达尔工业园举行了新工厂的奠基仪式。 这家来自浙江宁波的企业，计划在当地投资2.5亿美元，创造约1万个就业岗位。全面达产后，工厂每天可以生产30万件服装。 申洲国际是耐克、阿迪达斯、优衣库等国际品牌的重要供应商，也是较早在越南大规模投资建厂的中国服装制造企业。 对印尼地方政府来说，越南已经成了一个值得专程前往的招商目的地。那里聚集着大量拥有海外建厂经验、国际品牌订单和成熟生产管理体系的中国企业。 为了争取这些企业的下一座工厂，印尼政府还准备了一份颇有分量的招商礼物。 11月21日，经过近十年的谈判，印尼与欧盟正式签署全面经济伙伴关系协定（CEPA）。据《南华早报》12月23日报道，协定将于2027年1月1日起实施，欧盟将立即取消90.4%印尼商品税目的进口关税，未来15年，这一比例将提高至98.4%。 越南在六年多前就已经获得了类似的待遇。 2025年，欧盟从印尼进口了187亿欧元的商品，从越南进口的商品则达到约639亿欧元。 印尼的经济体量接近越南的三倍，人口接近越南的三倍，对欧…",
+   "published": 1798647060,
+   "also": []
+  },
+  {
+   "title": "孔子没说的那一半",
+   "url": "https://www.huxiu.com/article/4918605.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主 人走了，她留下的问题没有跟着走。 调查还在进行，是非曲直终会有认定，本文不判个案。只想问一件不必等结论的事：我们教会了孩子答题、抵达、相信回报，为什么没人教过她，尺子被没收的时候、退路太贵的时候、一句贬损迎面砸来的时候，该怎么办？ 《论语》里有一段人人会背的话，课本只取了上半句。这篇文章，想把下半句读出来。 事实分三堆 2026年12月21日，华为一名22岁的女员工在深圳员工宿舍坠亡。她叫许艺馨，香港中文大学（深圳）会计学专业2026届毕业生，9月入职华为财经，定级14A，一个许多应届硕士才拿得到的职级。 事发时，她还在试用期。12月25日晚，深圳龙岗警方发布通报：排除刑事案件可能，相关情况仍在调查中。 家属随后公开了她生前的备忘录与聊天记录，指控带教长期打压：三个多月只给过两次实质辅导，请教代码被甩来几百页文档，得到的答复是“新来的都会了，你还不会呀”。 这些是家属的单方陈述，调查尚无结论。与此同时，“买咖啡缓和关系却无人敢收”之类的细节正在全网流传，未见可靠证实。 事实其实分三堆：已证实的，指控待核的，无从查证的。热搜不做分拣，它把三堆倒进同一口锅，熬出一个情绪浓稠的故事。而写字的人第一件功课，恰恰是把三堆重新分开。 这不是冷漠，是对一个已经无法开口的人，最后的公道。 一把尺子的失效 入职华为之前，许艺馨的人生是一份标准答案。…",
+   "published": 1798646973,
+   "also": []
+  },
+  {
+   "title": "2026，中国细胞治疗产业迎来历史性转折｜年度观察",
+   "url": "https://www.huxiu.com/article/4918598.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 医线Insight ，制图：医线Insight，作者：雨山，原文标题：《2026，中国细胞治疗产业迎来历史性转折｜年度观察》 2026年，注定是中国细胞治疗产业发展史上值得记录的一年。 5月1日，国务院第818号令正式施行；6月22日，全球首款实体瘤CAR-T产品在中国获批上市。 11月14日，首款CAR-T产品进入国家基本医保目录；12月4日，国家药监局发布优化细胞与基因治疗药品审评审批的新政。 四个标志性事件，分别指向监管、技术、支付与产业化四个关键环节。 过去十余年，中国细胞治疗产业经历过资本狂热、监管整顿、技术突围，也经历过商业化不及预期、融资困难与企业经营承压。 在资本市场上，细胞治疗曾经是最具想象力的医疗赛道之一。 在临床端，细胞治疗被寄予攻克癌症、修复组织器官、治疗难治性疾病的厚望；在消费市场上，干细胞抗衰、免疫细胞存储等概念又衍生出庞大的商业想象空间。 然而，中国细胞治疗产业真正缺乏的是一条从实验室走向临床、从临床走向支付、从支付走向规模化商业应用的完整路径。 2026年，这条路径正在逐渐清晰。 01 双轨并行 产业底层逻辑重构 如果要为2026年的中国细胞治疗产业选择一个年度关键词，818号令无疑是最重要的。 同时，5月1日正式施行的《生物医学新技术临床研究和临床转化应用管理条例》，为符合条件的生物医学新技术建立了区别于传统药品注册上市的临床…",
+   "published": 1798646973,
+   "also": []
+  },
+  {
+   "title": "[软件更新播报] GIMP 、 Notepad++、 Telegram Desktop 等 44 款更新",
+   "url": "https://www.ruancan.com/p/492970.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "GIMP、Notepad++、Telegram Desktop、Pydio Cells、FeedMe、Home Assistant、ReadYou、mpv、Ollama、Windows Terminal等44款软件发布新版，更新要点汇总。",
+   "published": 1798646900,
+   "also": []
+  },
+  {
+   "title": "系统说减负了，谁在替它付成本？",
+   "url": "https://www.huxiu.com/article/4918599.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 系统说减负了，谁在替它付成本？ 数字行政负担不只是少跑一次窗口，还包括举证、重复填报、耗竭退出，以及AI样本对真实民意的替代 摘要：线上化减少的是窗口排队，不一定是个人的总负担。当填报、举证、等待和反复沟通被转移到用户端，\"不申诉\"可能不是满意，而是耗竭；当AI生成的反馈被当成真实样本，政策看到的可能只是系统愿意接收的声音。 一、界面上的减负：从少跑窗口到重复举证 过去办一件事，可能要跑窗口、排队、交材料、等答复。现在很多流程搬到线上，表面上看，人不用再反复跑大厅。但新的成本也跟着出现：注册账号、记密码、上传证件、填写重复信息、截图、录屏、保留回执、反复补材料、等待人工审核，还要在不同系统之间切换。 数字化降低的，往往只是流程成本：窗口、纸张、排队、人工受理。它没有自动降低个人核验成本——找材料、整理证据、学习系统、反复沟通、承担失败风险、等待结果。系统可以把前者压缩，却可能把后者转移给用户。 但只做这个二分还不够。更该问的是：按责任规则，这笔成本本应由谁承担，承担它的人还有没有真实拒绝或平等协商的余地。一条本该由系统共享、由部门之间核验的信息，被改成\"请用户自行上传证明\"，花的钱没变多，账单却换了人。判据不在\"哪一类成本降了\"，在\"账单推给了谁\"。 于是核心问题变成：系统说减负了，谁在替它付成本？ 先把两种极端一起放一边。不主张数字…",
+   "published": 1798646749,
+   "also": []
+  },
+  {
+   "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+   "url": "https://www.ithome.com/1/050/062.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 1 月 1 日公布。 领取链接：《 蟹蟹寻宝奇遇 》 IT之家附《蟹蟹寻宝奇遇》游戏简介： 一款在摇摇欲坠的世界里的类魂冒险游戏。 你作为寄居蟹克里尔，需要将周围的垃圾用作外壳，以抵御比你大很多倍的敌人的攻击。踏上史诗般的寻宝之旅，去买回被收回了的贝壳，并发现被污染的海洋背后的黑暗秘密。 垃圾还是宝藏？ 在这个海底社会，垃圾不仅是一种生活方式，更是一种宝贵的资源，从时尚到武器，它能被用于各种用途。但随着垃圾的出现，一种被称为“污泥”的神秘感染也随之而来，这可能会给整个海洋带来厄运。 向自然学习 当克里尔探索海洋时，他将获得各种鲜味招式，即从海洋居民那里学会的强力攻击。比如用螳螂虾压倒性的力量打击你的敌人，或者用可怕的博比特虫诱捕他们等等。 未知的深处 海洋的深度超乎想象。在藻森林、珊瑚礁、沙堡城市、甚至深不可测的深海战壕的黑暗中奋力前行，所有这一切都是为了找回你珍贵的背壳。 按你自己的节奏玩 《Another Crab's Treasure》旨在为新的类魂玩家提供简易的体验，同时为硬核粉丝带来挑战。无论你投入多少时间、无论你的技能水平如何，都能享受到乐趣。游戏为寻求更简易体验的玩…",
+   "published": 1798646728,
+   "also": []
+  },
+  {
+   "title": "SpaceX想用605颗卫星，给月球接上网",
+   "url": "https://www.huxiu.com/article/4918600.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业科技",
+   "summary": "本文来自微信公众号： NASA爱好者 ，作者：Vger 北京时间12月30日凌晨，SpaceX发文称，人类已准备好建立月球永久性驻留，他们正在开发Lunarlink，以连接未来的探索者和自我生长的城市。 Lunarlink基于Starlink用于连接地球上数百万人的技术，将提供地球与月球之间的通信骨干网，并实现月球表面任何地方以及地月空间的高速连接。 想象一下，一艘载人飞船正驶向月球。地面工程师在查看发动机数据，乘组在接收更新后的着陆区影像。与此同时，月背的一辆探测车刚钻取岩芯，等待把照片发给地球上的地质学家。 这三份数据，出发地、目的地和能等多久都不一样。SpaceX想用Lunarlink的网络，把这些需求一起接下来。 据路透社2026年12月29日报道，SpaceX已向美国联邦通信委员会（FCC）提交申请，拟部署605颗卫星。公司在项目介绍中称，Lunarlink将借鉴星链（Starlink）的技术，为月面和地月空间提供高速连接，服务未来的探险者和能够持续扩建的月球城市。 先看这605颗卫星怎么分工 288颗｜绕月 服务月面用户。着陆器、月球车和基地可以把数据先送往飞越上空的卫星。 317颗｜地月空间 服务往返途中的星舰等航天器。飞船离开近地轨道后，仍有通信需求。 把两组数字放在一起看，地月航路本身就是SpaceX设想中的一个市场。即使月面还没有常住居民，只要货运飞船、载人飞船…",
+   "published": 1798646704,
+   "also": []
+  },
+  {
+   "title": "哈勃发现一颗正被母星磁虹吸的行星",
+   "url": "https://www.solidot.org/story?sid=86301",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不足地球的 15 倍，意味着其庞大的大气层最终可能会完全蒸发殆尽，仅剩一个致密的岩石内核。",
+   "published": 1798646487,
+   "also": []
+  },
+  {
+   "title": "Free App Turns Your MacBook Into an Accordion",
+   "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/",
+   "source": "MacRumors",
+   "category": "海外科技",
+   "summary": "A new Mac app called Lidcordion lets you play your MacBook like an accordion, with the lid doubling as the instrument's bellows. To play, you hold the MacBook sideways and press the keys with one hand while opening and closing the lid with the other. Pressing a key alone produces no sound. The faster you move the lid, the louder the note gets. The app relies on the lid angle sensor Apple introduced with the 16-inch MacBook Pro in 2019. Lidcordion's developer, Nithin Aruswamy, credits Sam Henri Gold for figuring out how to read the sensor. Gold's LidAngleSensor utility can make a MacBook sound…",
+   "published": 1798646440,
+   "also": [],
+   "title_zh": "免费应用程序将您的 MacBook 变成手风琴",
+   "summary_zh": "一款名为 Lidcordion 的新 Mac 应用程序可让您像手风琴一样演奏 MacBook，而盖子还可充当乐器的风箱。要玩，您按住..."
+  },
+  {
+   "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+   "url": "https://www.ithome.com/1/050/061.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。 Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭相关员工的模型访问权限， 并叫停利用 Anthropic 模型训练 Grok 的项目 。十余名 SpaceX 现任、前员工受访时称，一年多以来，SpaceX 一直借助 Anthropic 的模型优化 Grok，每次被 Anthropic 封禁后都会寻找新的规避办法。 IT之家从报道获悉，SpaceX 曾计划收集 100 万个 Anthropic 模型完成编程任务的逐步示例，最终在收集约 10 万个示例后停止。此后， 特斯拉部分工程师恢复了 Claude 使用权限，但参与 Grok 训练的 SpaceX 员工被永久切断访问权限 。",
+   "published": 1798646321,
+   "also": []
+  },
+  {
+   "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+   "url": "https://www.ithome.com/1/050/060.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。 AnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中，发现了疑似与索尼下一代游戏主机有关的芯片代号，其中 ATLite1 已标记为 B0 修订版本。 驱动中出现的相关条目包括 ATLite1 B0 和 ATLite3。由于 AMD 此前曾使用 Lite 后缀命名游戏主机 GPU，例如 PS5 的 GPU 代号为 Navi10Lite，因此他推测这两款芯片将与索尼下一代游戏硬件有关。 其中，两种不同配置可能分别对应传闻中的 PS6 家用主机 Orion，以及 PS6 掌机 Canis。不过，目前索尼和 AMD 均未确认这些代号与 PlayStation 硬件之间存在关联。 另外，ATLite1 已经出现 B0 修订标记。芯片研发通常以 A0 代表首个实体版本，而 B0 则意味着芯片经过初步测试后进行了重要修订，通常涉及问题修复和设计改进。 索尼目前尚未公布 PS6 的正式发布时间。IT之家此前报道，索尼集团总裁兼 CEO 十时裕树 12 月 17 日在接受瑞穗证券高级分析师 Yasuo Nakane 采访时表示，PS5 目前表现良好，索尼没有必要积极推动新一代主机换…",
+   "published": 1798646279,
+   "also": []
+  },
+  {
+   "title": "Three of Garmin’s best budget watches are still $50 off this week",
+   "url": "https://9to5google.com/2026/12/30/three-of-garmins-best-budget-watches-are-still-50-off-this-week/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "The Garmin Forerunner 70, Forerunner 170, and Forerunner 170 Music are still on sale, giving you a great reason to begin your 2027 fitness journey early. more…",
+   "published": 1798646249,
+   "also": [],
+   "title_zh": "Garmin 的三款最便宜的手表本周仍有 50 美元折扣",
+   "summary_zh": "Garmin Forerunner 70、Forerunner 170 和 Forerunner 170 Music 仍在促销，为您提供充分的理由开始您的 2027 年健身之旅……"
+  },
+  {
+   "title": "伊朗称一艘油轮在霍尔木兹海峡以东起火",
+   "url": "https://www.jiemian.com/article/15507456.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "当地时间12月30日，伊朗军队海军称，当天下午，又有一艘油轮在霍尔木兹海峡以东触雷起火。伊朗军队海军表示，该油轮此前关闭了识别与定位系统，且试图通过霍尔木兹海峡时未与伊朗武装部队进行协调。算上该船，从昨晚至今，已有5艘油轮在这一区域起火。（央视新闻）",
+   "published": 1798646226,
+   "also": []
+  },
+  {
+   "title": "胡塞武装称一天内对沙特实施4次军事行动",
+   "url": "https://www.jiemian.com/article/15507449.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "当地时间12月30日，也门胡塞武装发言人叶海亚·萨雷亚发表声明说，胡塞武装当天实施了4次军事行动。声明说，第一次行动打击了沙特首都利雅得的8号发电站；第二次行动打击了吉达港；第三次行动打击了吉赞经济港及港内一艘油轮；第四次行动打击了艾卜哈国际机场。（央视新闻）",
+   "published": 1798646184,
+   "also": []
+  },
+  {
+   "title": "2026 年度总结：AI 给我带来压迫、迷茫、无力的一年",
+   "url": "https://juejin.cn/post/7724970283995906075",
+   "source": "掘金",
+   "category": "开发者",
+   "summary": "2026年职场与气温双冷。AI从代码提示跃升为能操作电脑的Agent，重创初级岗位，全面AI化。同行裸辞被裁，公司借AI压榨；技术贬值，学习停滞。年过30前路迷茫，幸无负债有存款，容错率只在一念间。",
+   "published": 1798646027,
+   "also": []
+  },
+  {
+   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+   "published": 1798645398,
+   "also": [],
+   "title_zh": "假期结束后善待自己吗？ Oura Ring 5 和 RingConn Gen 3 的比较",
+   "summary_zh": "虽然两者都有很多功能，但也存在一些差异，可能会让其中一个更适合您。"
+  },
+  {
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 13 # Comments: 5",
+   "published": 1798645371,
+   "also": [],
+   "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+   "summary_zh": "文章网址：https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ 评论网址：https:/…"
+  },
+  {
+   "title": "SpaceX 计划建造月球通信网络",
+   "url": "https://www.solidot.org/story?sid=86300",
+   "source": "Solidot",
+   "category": "国内科技",
+   "summary": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位于地月空间之间的卫星。申请文件未披露 Lunarlink 的预计成本或融资方案。SpaceX 表示，Lunarlink 有望在未来几年内降低月球探测任务的成本。",
+   "published": 1798645232,
+   "also": []
+  },
+  {
+   "title": "拓竹 CEO 陶冶回应大疆前员工竞业纠纷，晒出自己与大疆签的竞业协议、名单涉 202 家企业",
+   "url": "https://www.ithome.com/1/050/059.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，针对大疆前员工跳槽拓竹引发的竞业纠纷，拓竹 CEO 陶冶 12 月 30 日晚在知乎发文回应。 公开资料显示，陶冶曾在大疆工作约八年，先后担任动力系统部门经理、Mavic Pro 产品经理及消费级无人机事业部负责人。2020 年，陶冶离开大疆，创立 3D 打印企业拓竹科技。 陶冶表示，大疆试图通过自由定义“竞争”来决定你的员工怎么选择职业发展路径。陶冶还公布了自己在大疆签署过的竞业协议，“不做解读”，供外界评判。 深圳市劳动人事争议仲裁委员会此前作出裁决，认定三名大疆前员工在持续领取竞业补偿金的情况下，入职与大疆存在实质性竞争关系的深圳硬件企业，须向大疆全额返还竞业补偿金并支付违约金。 据第一财经报道，上述深圳硬件企业为拓竹科技。12 月 28 日，拓竹内网发布公告，确认相关争议涉及公司员工。公告称，仲裁裁决要求相关员工支付一两百万元的违约金，但这并非最终结果，公司将支持相关员工通过法律途径维护自身权益，并承担相应的经济负担。 IT之家附陶冶全文如下： 作为核心当事人的公司拓竹的 CEO（你们可以看我的历史回答，还能考古到我对老东家这个公司的深爱，我 2012 年加入大疆，2020 出来创业）我本来不想发声，毕竟公司创始人总是当祥林嫂不太符合中国传统社会习惯。 但是，当我看到老东家放出成千上万的水军，开始地毯式轰炸各个社区（小红书最猛烈，相关讨论下…",
+   "published": 1798645192,
+   "also": []
+  },
+  {
+   "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+   "url": "https://www.ithome.com/1/050/058.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：现汇率约合 13.36 亿元人民币） ，扫描超过 12 万平方公里海域，仍未找到飞机主体残骸。 这一消息很快在各大平台传播开来，仅 X 平台原文目前浏览量就已经超过 56 万次。但实际上，目前没有任何证据证明 AI 找到了飞机残骸。或者说，目前能找到的 GPT-6.3 Astra 关于 MH370 的唯一公开成果，是六天前发布的一次明确标注为“模拟”的声呐扫描。 此次传播的内容属于是混合了真实的 AI 模型、真实的深海搜寻行动和模拟声呐演示结果的一条假新闻，但模拟结果与实际发现飞机残骸之间仍存在本质区别。 @ayro0x 称，GPT-6.3 Astra 分析了 MH370 与国际海事卫星组织（Inmarsat）卫星之间的 7 次握手数据，利用留尼汪岛发现的飞机襟副翼残骸上附着的藤壶壳体温度信息，反向推演长达 3700 公里的残骸漂流路径，并结合水下声学信号和无线电传播异常数据进行交叉分析。 按照其说法，AI 最终将目标锁定在南印度洋的布罗肯海岭（Broken Ridge），距离此前搜寻船停止扫描的位置仅 22 公里，声纳定位的准确率达 97.4%。 A…",
+   "published": 1798645166,
+   "also": []
+  },
+  {
+   "title": "SpaceX跌幅扩大至3%",
+   "url": "https://www.jiemian.com/article/15507442.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798645104,
+   "also": []
+  },
+  {
+   "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+   "url": "https://www.ithome.com/1/050/057.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。 ▲ IT之家开箱：华为 Mate XT 非凡大师图赏 IT之家附华为 Mate XT 非凡大师本次更新内容如下： 亮点功能 桌面 1. 桌面新增 AI 快捷栏 ，按住 AI 圆环可直接说话，点击可探索更多 AI 服务 (设置> 桌面和个性化 > 桌面设置 > AI 快捷栏) 2. 新增待机屏保功能 ，可自定义切换数字时钟、萌宠时钟、沉浸卡片、氛围播控；数字时钟支持自定义字体颜色和样式，萌宠时钟支持点击或隔空手势互动；氛围播控支持舞台灯光效果，营造沉浸式光影氛围 3. 在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，右下方区域下滑进入控制中心 (设置> 桌面和个性化 > 桌面设置 > 桌面下滑 > 小艺搜索、通知中心、控制中心) 壁纸 1. 3D 空间壁纸新增 1 套空间时钟壁纸和多套 3D 影像壁纸 2. 支持通过部分三方应用将照片生成 3D 模型 ，保存至图库后，即可将该 3D 模型设置为壁纸 图库 1. 支持批量将 HEIF 格式图片转为 JPG…",
+   "published": 1798645015,
+   "also": []
+  },
+  {
+   "title": "美国EIA原油库存上周增加496万桶",
+   "url": "https://www.jiemian.com/article/15507433.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798644928,
+   "also": []
+  },
+  {
+   "title": "2026跨年档预售票房破亿",
+   "url": "https://www.jiemian.com/article/15507428.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "",
+   "published": 1798644810,
+   "also": []
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "category": "海外科技",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "published": 1798644739,
+   "also": [],
+   "title_zh": "Meta AI 老板为在泄露的音频中使用诽谤并称人类“愚蠢”而道歉",
+   "summary_zh": "亚历山大·王为自己的言论道歉，并表示他的言论被“断章取义”。"
+  },
+  {
+   "title": "伊朗称捣毁4个“与美以有关联的”恐怖组织行动小组",
+   "url": "https://www.jiemian.com/article/15507424.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "据伊朗方面12月30日消息，伊朗情报部门在伊朗东南部锡斯坦-俾路支斯坦省捣毁4个“与美国和以色列有关联的”恐怖主义和极端主义组织行动小组，打死2人、抓获10人。伊朗情报部锡斯坦-俾路支斯坦省情报总局当天发表声明说，情报部门根据民众提供的线索，与当地其他安全部门合作，在上述行动小组实施破坏和恐怖活动前将其捣毁，并从被捕人员处缴获大量武器弹药。这些行动小组所属的恐怖主义和极端主义组织与美国和以色列有关联。（央视新闻）",
+   "published": 1798644621,
+   "also": []
+  },
+  {
+   "title": "俄美商定明年1月举行新一轮乌克兰问题谈判",
+   "url": "https://www.jiemian.com/article/15507422.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "俄罗斯总统助理乌沙科夫12月30日通报了当天俄美元首通话情况。他称，俄罗斯总统普京与美国总统特朗普商定于明年1月在阿联酋举行新一轮乌克兰问题谈判，美方谈判代表将参加。普京还向特朗普通报了古巴国家主席对解决古巴局势的看法。美国总统特朗普同日称，他与俄罗斯总统普京进行了通话。双方讨论了有关俄乌战事的问题。特朗普称，他“强烈感到普京希望结束这场战争，实现和平”。特朗普还称，欧洲领导人也希望看到和平。（央视新闻）",
+   "published": 1798644590,
+   "also": []
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "published": 1798644420,
+   "also": [],
+   "title_zh": "如何让 Google 文档中的 AI 弹出窗口消失",
+   "summary_zh": "您需要执行以下操作才能消除那些讨厌的“与 Gemini 一起写作”弹出窗口。"
+  },
+  {
+   "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运",
+   "url": "https://www.ithome.com/1/050/056.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵：零日危机》在中国大陆地区的运营。 《矩阵：零日危机》是一款融合了虚拟多元世界题材的合作射击 PVE 端游，研发方为无端科技旗下的 PewPew Games 工作室，由腾讯负责发行，于 2025 年 7 月 30 日正式上线。 IT之家附停运具体事项安排如下： 2026 年 12 月 30 日 11 点，停止游戏充值和新用户注册； 2027 年 3 月 2 日 11 点，正式停止游戏运营，关闭游戏服务器，用户无法登陆游戏，同时关闭游戏官网； 2027 年 3 月 2 日 11 点，论坛、专属客服关闭。 官方称准备了补偿活动，该补偿活动所涉及的礼包 / 点券 / 抽奖同时也将作为对用户游戏账号内未消耗虚拟货币及未失效游戏服务（若有）的替换。 参与补偿活动的时间：2026 年 12 月 30 日 11 点 - 2027 年 3 月 2 日 11 点。一旦参与补偿活动，即视为对补偿 / 替换方案的认可。若用户未在前述期限内参与补偿活动，则视为自动放弃补偿 / 替换的权利。 2026 年 12 月 30 日 11 点前购买过《矩阵：零日危机》产品并且账户里有代币留存的用户，可在补偿活动进行期间进入补偿页面根据自己的账号余额，领取《穿越火线：枪战王…",
+   "published": 1798644286,
+   "also": []
+  },
+  {
+   "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+   "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
+   "published": 1798644279,
+   "also": [],
+   "title_zh": "泄密称三星 Galaxy S27 发布时间可能定于 2 月中旬",
+   "summary_zh": "假期季节可能即将结束，但这仅仅意味着小工具季节才刚刚开始。下周 CES 将在拉斯维加斯举办，而且应用程序……"
+  },
+  {
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "source": "The Verge",
+   "category": "海外科技",
+   "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
+   "published": 1798644226,
+   "also": [],
+   "title_zh": "作为儿童安全解决方案的一部分，Snapchat 将为青少年增加 90 分钟的时间限制",
+   "summary_zh": "Snapchat 已同意对青少年实施每日 90 分钟的时间限制、夜间限制以及对其算法源的新控制，作为……的一部分。"
+  },
+  {
+   "title": "Google Drive 桌面版 2.7.4 发布，优化 Word 文档同步",
+   "url": "https://www.ruancan.com/p/492793.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "Google Drive桌面版2.7.4发布，优化Word文档同步并改进了离线保存、文件上传及备份性能。",
+   "published": 1798644128,
+   "also": []
+  },
+  {
+   "title": "一座楚墓，三卷帛书，八十年归途",
+   "url": "https://juejin.cn/post/7724967312226877466",
+   "source": "掘金",
+   "category": "开发者",
+   "summary": "一只竹箱、一只铁筒和一只旧鞋盒盖，怎样串起三卷帛书的归途？沿着档案与实物线索，回看从长沙出土到三卷团圆的八十年。文中五幅时间图和神话插画为 AI 示意。",
+   "published": 1798643894,
+   "also": []
+  },
+  {
+   "title": "法国被曝正考虑在乌克兰领空拦截俄罗斯导弹",
+   "url": "https://www.jiemian.com/article/15507406.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "据法国方面12月30日消息，法国正在研究在乌克兰领空拦截俄罗斯导弹的可行方案，既要反制俄罗斯威胁，又要避免冲突升级。消息援引法国空天军参谋长热罗姆·贝朗热的话说，北约成员国应就如何在北约东翼及跨越乌克兰边境构建防空体系达成一致。“当一枚超音速导弹距离波兰边境只有几海里，指向该国且存在明确威胁时，我认为我们有理由实施拦截。”贝朗热说，相关方案正在研究中，其目的是提高北约东翼防空体系应对俄罗斯威胁的效率，同时避免冲突升级，这当中包含诸多“极其敏感”的问题。（央视新闻）",
+   "published": 1798643773,
+   "also": []
+  },
+  {
+   "title": "1.3K Star！真正的开源\"导演\"工作台，写脚本、分镜、剪辑一条龙！",
+   "url": "https://juejin.cn/post/7724975450510049343",
+   "source": "掘金",
+   "category": "开发者",
+   "summary": "最近 AI 视频生成彻底进入了\"大模型军备竞赛\"阶段。 Seedance、Kling、HappyWan、MiniMax H3、MAGI、Muse……各家模型轮着刷榜，谁都想定义下一代视频生成的标准。",
+   "published": 1798643675,
+   "also": []
+  },
+  {
+   "title": "Steam 公布 2026 年度最佳游戏榜单：仅一款今年新作跻身玩家人数前 12 名",
+   "url": "https://www.ithome.com/1/050/055.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，Valve 今日公布了 Steam 2026 年度最佳榜单 ，揭晓了今年平台上收入最高、玩家人数最多的游戏。 尽管今年有多款重磅新作发售，但老游戏依然占据着 Steam 玩家群体的主导地位。 在年度收入最高的 12 款游戏中，有 5 款是今年发售的新作，而在玩家人数最多的 12 款游戏中，今年的新作仅占一席。 与往年一样，Valve 并未公布各款游戏的具体收入及玩家人数，而是将上榜游戏分为四个等级，同一等级内随机排序。 铂金级：第 1 至 12 名 黄金级：第 13 至 24 名 白银级：第 25 至 50 名 青铜级：第 51 至 100 名 年度最畅销游戏 IT之家注意到，《极限竞速：地平线 6》《生化危机：安魂曲》《红色沙漠：增强版》等五款新作同时跻身年度新品榜和年度畅销榜铂金级。 其余七个席位则由长期运营的游戏占据，其中六款为免费游戏。 年度总收入铂金级完整名单如下（排名不分先后）： 《反恐精英 2》 《Apex 英雄》 《漫威争锋》 《星际战甲》 《生化危机：安魂曲》 《WARDOGS》 《Subnautica 2：异星水域》 《绝地求生》 《DOTA 2》 《使命召唤》 《极限竞速：地平线 6》 《红色沙漠：增强版》 国产游戏《影之刃零》则跻身年度新品榜铂金级、年度畅销榜黄金级，与《杀戮尖塔 2》《EA SPORTS FC 27》《赛博…",
+   "published": 1798643604,
+   "also": []
+  },
+  {
+   "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+   "url": "https://www.jiemian.com/article/15507383.html",
+   "source": "界面新闻",
+   "category": "商业科技",
+   "summary": "乌克兰最高拉达“人民公仆”党议会党团主席、乌方谈判代表阿拉哈米亚12月30日在社交媒体发布消息称，乌俄双方已就大规模被俘人员交换第三阶段达成最终协议，计划于2027年1月7日各自交换500名被俘人员。阿拉哈米亚说，在释放乌克兰平民的问题上也取得了实质性进展，乌方将适时向公众通报后续安排。（央视新闻）",
+   "published": 1798643204,
+   "also": []
+  },
+  {
+   "title": "如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还 - 魂断蓝桥666",
+   "url": "https://www.cnblogs.com/yeyunfei/p/23647048/threejs-webgl-3d-hospital-02",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "WebGL three.js 3D 医院设备管理第二课：借用预占、并发版本、定位回执和归还检查，配五张设备库房与借用界面设计图。",
+   "published": 1798643160,
+   "also": []
+  },
+  {
+   "title": "三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅",
+   "url": "https://www.ithome.com/1/050/054.htm",
+   "source": "IT之家",
+   "category": "国内科技",
+   "summary": "IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。 周三（12 月 30 日）是韩国股市 2026 年的最后一个交易日。三星电子股价当日下跌 2.8%， 使其第四季度累计跌幅达到 34%，创下 26 年来最差季度表现 。 竞争对手 SK 海力士当日下跌 2.9%，同样创下自 2008 年以来的最大单季跌幅。 这轮下跌凸显出， 今年早些时候 AI 热潮的最大受益者，如今在市场质疑其增长可持续性的抛售潮中受创最深 。 交易员目前的关注焦点已转向芯片价格走弱，以及可能放缓 AI 基础设施建设的安全性担忧。 eToro 亚太及中东首席分析师乔希・吉尔伯特（Josh Gilbert）表示：“投资者并不担心这两家巨头今天的盈利情况， 他们担心的是这种盈利能持续多久 。市场已经越过创纪录的利润，提前定价下一个下行周期。” 受存储芯片巨头拖累， 韩国综合股价指数（KOSPI）也录得 26 年来最大单季跌幅 。自 9 月底以来，KOSPI 累计下跌 24%，在全球主要股指中表现垫底，其次是中国台湾地区加权指数。 不过， 凭借上半年的强劲涨幅，KOSPI 全年仍收涨 23%。 IT之家注意到，今年上半年，全球最大科技公司的大规模资本支出推动韩国存储厂商利润…",
+   "published": 1798643147,
+   "also": []
+  },
+  {
+   "title": "Google is updating devices as far back as Android 12 to improve security",
+   "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
+   "source": "9to5Google",
+   "category": "海外科技",
+   "summary": "As the AI era surfaces new security threats, Google says it is updating Android devices as far back as Android 12 with improvements in this new “quantum era” of security. more…",
+   "published": 1798643100,
+   "also": [],
+   "title_zh": "Google 正在更新早至 Android 12 的设备以提高安全性",
+   "summary_zh": "随着人工智能时代面临新的安全威胁，谷歌表示，它正在更新 Android 设备，最早可追溯到 Android 12，并对这一新的“量化……”进行了改进。"
+  },
+  {
+   "title": "六款 Galaxy S27 的 AI 工具已在 S26 Ultra 上被激活，三款可用",
+   "url": "https://www.ruancan.com/p/492668.html",
+   "source": "软餐",
+   "category": "软件工具",
+   "summary": "测试人员通过修改版本号在三星Galaxy S26 Ultra上提前调出部分Galaxy S27的AI工具，其中多选、生成贴纸和翻译功能已可正常使用。",
+   "published": 1798643080,
+   "also": []
+  },
+  {
+   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "category": "海外科技",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": 1798642800,
+   "also": [],
+   "title_zh": "来自 Disrupt Startup Battlefield 的 21 家顶级金融科技、地产科技、智慧城市初创公司",
+   "summary_zh": "每年，TechCrunch 的创业战场推介竞赛都会吸引数千名申请者。以下是 21 个金融科技、房地产科技、智能城市的完整列表……"
+  },
+  {
+   "title": "生活没有那么多大事，但每一件小事都值得好好拍",
+   "url": "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "国内科技",
+   "summary": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": 1798642773,
+   "also": []
+  },
+  {
+   "title": "Debunking the cats vs. snakes response time myth",
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 41 # Comments: 28",
+   "published": 1798640932,
+   "also": [],
+   "title_zh": "揭穿猫与蛇反应时间的神话",
+   "summary_zh": "文章网址：https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/评论网址：https://news.ycombinator.com/item?id=51119…"
+  },
+  {
+   "title": "寒潮来袭能源价格却下不来中国取暖设备在海外热销部分型号热泵销量增长200% “用中国电泵取暖能省30%的费用”｜一探 - 第一财经",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NaTFBUEdPTEhuWFhiWC16Zk02cXowWFZTZkFrRVZjOGVOcEVjU2N6MUxLZ29UNDdLbFF4STJ1OWNFMDYxN0JINkZVdUlxdGJyZElURg?oc=5",
+   "source": "第一财经",
+   "category": "经济财经",
+   "summary": "寒潮来袭能源价格却下不来中国取暖设备在海外热销部分型号热泵销量增长200% “用中国电泵取暖能省30%的费用”｜一探 第一财经",
+   "published": 1798640685,
+   "also": []
+  },
+  {
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "source": "Hacker News",
+   "category": "海外科技",
+   "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 91 # Comments: 55",
+   "published": 1798640109,
+   "also": [],
+   "title_zh": "“我想和一个人说话。”在加利福尼亚州，这很快就会成为一项权利",
+   "summary_zh": "文章网址：https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak- human/ 评论网址：https://news.ycombinator..."
+  },
+  {
+   "title": "服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断 - 风云",
+   "url": "https://www.cnblogs.com/netcasewqs/p/24124695",
+   "source": "博客园",
+   "category": "开发者",
+   "summary": "过载时最危险的不是“慢”，而是“什么都接、什么都做不完”。Vane.Rpc 把服务端保护拆成三层：准入配额超限直接 429，宿主在途帧饱和就停止读、靠 TCP 反压，单连接在途到 128 时等最早完成的请求；再加数据速率、JSON 深度、排空与 flush 超时四道 DoS/收尾护栏。本文给出三类 ...",
+   "published": 1798639980,
+   "also": []
+  },
+  {
+   "title": "第九届中国投资峰会：驭势与变革 - 财新",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ycE14RzluMEVNdDAtcW1icmZud3ZuV0I1ZTlhWEgyQ3NUWUlndEl1YUVUSjZKWVBDSHdrRTdNYmNEM3cxcDE4dWZpcmpnVDBfajlhQ2ZWRQ?oc=5",
+   "source": "财新网",
+   "category": "经济财经",
+   "summary": "第九届中国投资峰会：驭势与变革 财新",
+   "published": 1798634015,
+   "also": []
+  },
+  {
+   "title": "第一财经2026年度十佳人文图书 - 第一财经",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVXzRjbXBpSTVSTGREb2ZrYS1IaGoxYml1NTZIWXVIanN2THFLSHNzU0xaVFZpWVhFRUN6Ynl6UEFBMzFiQU9WenAyNjRvMnc?oc=5",
+   "source": "第一财经",
+   "category": "经济财经",
+   "summary": "第一财经2026年度十佳人文图书 第一财经",
+   "published": 1798632499,
+   "also": []
+  },
+  {
+   "title": "班主任用戒尺打伤学生眉部致其缝针，教育局已责令涉事教师道歉，将该生调到其他班，如何评价这一处理结果？",
+   "url": "https://www.zhihu.com/question/2121657114259215167",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "12月30日，近日，甘肃定西通渭县一名初中学生家长反映，该生被班主任用戒尺打伤眉部，送急诊治疗。学生家长告诉记者，因儿子与其他同学互相吐口水，11月25日晚读期间，班主任将4名学生叫至办公室，用戒尺打手。儿子在闪躲中，被戒尺戳中眉尾，造成面部2cm撕裂伤口，送医缝合数针。家长认为教师可以适当管教，但以戒尺打伤，“我觉得管教出格了”。 对此，12月30日，定西市通渭县教育局工作人员回复记者，涉事教师用戒尺打伤学生情况属实，教育局已对其进行批评教育。目前，该教师仍在原班级负责班主任工作，具体情况可向校方了解。 随后，涉事初中马校长回应记者，涉事班主任是学校骨干教师，已有20年教龄，事件起因系学生纪律问题。事发后，校方已没收相关戒尺，责令涉事教师向学生家长道歉。应学生家长要求，已将该生调换到其他班级，并对其进行心理疏导。 马校长指出，该班主任教育惩戒行为不当，已在全校教师大会中对其通报批评，取消年度评优资格。并提醒全校教职工，注意教育方法， “坚决不能体罚学生”。 相关链接：https://mp.weixin.qq.com/s/D_HdmUP8q-kIpwRzHD1O5w?click_id=1903399322",
+   "published": 1798622474,
+   "also": []
+  },
+  {
+   "title": "如何评价周杰伦12月30日零点发布的新的单曲《摇滚圣徒》？",
+   "url": "https://www.zhihu.com/question/2121402981476198076",
+   "source": "知乎热榜",
+   "category": "知乎",
+   "summary": "",
+   "published": 1798561884,
+   "also": []
+  }
+ ],
+ "generated_at": "2026-12-31T00:45:13+08:00"
+}
