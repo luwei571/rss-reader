@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T15:02:48+08:00",
+ "generated_at": "2027-01-01T00:14:03+08:00",
  "archive": {
   "keep_days": 365,
-  "cutoff": "2025-12-31",
-  "archived_days": 5485,
+  "cutoff": "2026-01-01",
+  "archived_days": 5486,
   "daily_days": 364,
   "daily_page_dirs": 364,
   "year_pages": 28,
-  "total_files": 8273,
-  "total_bytes": 173697554,
-  "rules_version": "54b36b8201",
+  "total_files": 8316,
+  "total_bytes": 180285250,
+  "rules_version": "ea62986780",
   "rules_count": 3
  },
  "history": [
@@ -82,6 +82,16 @@
    "year_pages": 28,
    "total_days": 5849,
    "total_items": 15121
+  },
+  {
+   "date": "2027-01-01",
+   "files": 8316,
+   "bytes": 180285250,
+   "daily_pages": 364,
+   "archived_days": 5486,
+   "year_pages": 28,
+   "total_days": 5850,
+   "total_items": 15328
   }
  ]
 }
