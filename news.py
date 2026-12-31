@@ -2534,7 +2534,22 @@ def source_slug(name: str) -> str:
     return f"{base}-{digest}" if base else f"src-{digest}"
 
 
-def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
+ADSENSE_SCRIPT = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8053050328654704"
+     crossorigin="anonymous"></script>"""
+
+ADSENSE_AD_HTML = """          <aside class="item-ad" aria-label="广告">
+            <span class="item-ad-label">广告</span>
+            <ins class="adsbygoogle"
+                 style="display:inline-block;width:250px;height:250px"
+                 data-ad-client="ca-pub-8053050328654704"
+                 data-ad-slot="8699321781"></ins>
+            <script>
+              (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+          </aside>"""
+
+
+def render_item(it: dict, day_date: str, full_time: bool = False, with_ad: bool = False) -> str:
     dt = datetime.fromtimestamp(it["published"], CST)
     if full_time:
         time_str = dt.strftime("%Y-%m-%d %H:%M")
@@ -2561,8 +2576,12 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
     cat_html = f'<span class="chip chip-cat">{esc(cat)}</span>' if cat else ""
     reports_html = f'<span class="chip chip-reports">共 {len(also) + 1} 家报道</span>' if also else ""
     item_date = day_date or dt.strftime("%Y-%m-%d")
-    return f"""      <article class="item" data-url="{esc(it["url"])}" data-title="{esc(title)}" data-source="{esc(it["source"])}" data-category="{esc(cat)}" data-summary="{esc(summary)}" data-published="{int(it.get("published") or 0)}" data-date="{esc(item_date)}" data-also="{esc("、".join(also))}"{original_attrs}>
-        <div class="item-meta">
+    item_attrs = (
+        f'data-url="{esc(it["url"])}" data-title="{esc(title)}" data-source="{esc(it["source"])}" '
+        f'data-category="{esc(cat)}" data-summary="{esc(summary)}" data-published="{int(it.get("published") or 0)}" '
+        f'data-date="{esc(item_date)}" data-also="{esc("、".join(also))}"{original_attrs}'
+    )
+    content_html = f"""        <div class="item-meta">
           <span class="unread-dot" aria-label="未读"></span>
           <span class="chip">{esc(it["source"])}</span>{cat_html}{reports_html}
           <time class="item-time" datetime="{esc(dt.isoformat())}">{esc(time_str)}</time>
@@ -2574,7 +2593,16 @@ def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
           <button type="button" class="item-act" data-act="later" aria-pressed="false">稍后读</button>
           <button type="button" class="item-act" data-act="fav" aria-pressed="false">收藏</button>
           <button type="button" class="item-act" data-act="read" aria-pressed="false">标为已读</button>
+        </div>"""
+    if with_ad:
+        return f"""      <article class="item item-with-ad" {item_attrs}>
+        <div class="item-main">
+{content_html}
         </div>
+{ADSENSE_AD_HTML}
+      </article>"""
+    return f"""      <article class="item" {item_attrs}>
+{content_html}
       </article>"""
 
 
@@ -3258,7 +3286,7 @@ def render_site(config) -> None:
 
     def common_repl(root: str, title_text: str, heading: str, sub: str, items_html: str,
                     pager_html: str, current_date: str = "", active_source: str = "",
-                    sidebar_day_override: dict | None = None) -> dict:
+                    sidebar_day_override: dict | None = None, adsense_script: str = "") -> dict:
         day_for_side = sidebar_day_override or sidebar_day
         return {
             "TITLE": esc(title_text),
@@ -3268,6 +3296,7 @@ def render_site(config) -> None:
             "STYLE_VER": style_ver,
             "APP_VER": app_ver,
             "SEARCH_VER": search_ver,
+            "ADSENSE_SCRIPT": adsense_script,
             "CATEGORY_TABS": category_tabs,
             "TODAY_DATA_URL": esc(today_data_url(root)),
             "PAGE_HEADING": esc(heading),
@@ -3399,7 +3428,9 @@ def render_site(config) -> None:
             sub_parts.append(f"更新于 {updated}")
 
         if items:
-            items_html = "\n".join(render_item(it, d) for it in items)
+            items_html = "\n".join(
+                render_item(it, d, with_ad=(idx == 0)) for idx, it in enumerate(items)
+            )
         else:
             items_html = '      <p class="empty">今天还没有抓到新内容，稍后再来看看。</p>'
         pager_html = render_pager(d, page, total_pages, root, is_index)
@@ -3409,7 +3440,8 @@ def render_site(config) -> None:
             title_text = f"第 {page} 页 · {title_text}"
 
         repl = common_repl(root, title_text, heading, " · ".join(sub_parts), items_html,
-                           pager_html, current_date=d)
+                           pager_html, current_date=d,
+                           adsense_script=ADSENSE_SCRIPT if items else "")
         return fill_template(page_tpl, repl)
 
     # 近期逐日页面；早于 cutoff 的旧日期不再生成逐日 HTML（归档到 /archive/YYYY/）
