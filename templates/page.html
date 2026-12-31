@@ -114,6 +114,47 @@
   </section>
 </main>
 
+<aside class="reader-ad-rail" id="reader-ad-rail" aria-label="广告">
+  <div class="reader-ad-head">
+    <span class="reader-ad-label">广告</span>
+    <button type="button" class="reader-ad-close" id="reader-ad-close" aria-label="关闭广告" title="关闭广告">×</button>
+  </div>
+  <!-- 160*600@tessra -->
+  <ins class="adsbygoogle"
+       style="display:inline-block;width:160px;height:600px"
+       data-ad-client="ca-pub-8053050328654704"
+       data-ad-slot="8124606711"></ins>
+</aside>
+<script>
+(function () {
+  var rail = document.getElementById("reader-ad-rail");
+  if (!rail) return;
+  var closed = false;
+  try { closed = sessionStorage.getItem("rssReaderAdRailClosed") === "1"; } catch (e) {}
+  if (closed) { rail.hidden = true; return; }
+  var pushed = false;
+  function isWide() {
+    return !!(window.matchMedia && window.matchMedia("(min-width: 1560px)").matches);
+  }
+  function pushAd() {
+    if (pushed || rail.hidden || !isWide()) return;
+    pushed = true;
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  }
+  pushAd();
+  try {
+    var mq = window.matchMedia("(min-width: 1560px)");
+    if (mq.addEventListener) mq.addEventListener("change", pushAd);
+    else if (mq.addListener) mq.addListener(pushAd);
+  } catch (e) {}
+  var close = document.getElementById("reader-ad-close");
+  if (close) close.addEventListener("click", function () {
+    rail.hidden = true;
+    try { sessionStorage.setItem("rssReaderAdRailClosed", "1"); } catch (e) {}
+  });
+})();
+</script>
+
 <p class="reader-preset-hint" id="preset-hint" role="status" aria-live="polite" hidden></p>
 
 <footer class="footer">
