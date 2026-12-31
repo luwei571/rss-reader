@@ -664,6 +664,20 @@
       "category": "知乎",
       "limit": 10,
       "enabled": true
+    },
+    {
+      "name": "联合早报·中港台",
+      "url": "https://plink.anyfeeder.com/zaobao/realtime/china",
+      "category": "中国",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "name": "联合早报·国际",
+      "url": "https://plink.anyfeeder.com/zaobao/realtime/world",
+      "category": "国际",
+      "limit": 10,
+      "enabled": true
     }
   ]
 }
