@@ -30,7 +30,7 @@ ALLOWED_CATEGORIES = {"国内科技", "AI 前沿", "海外科技", "商业科技
 DEFAULT_CATEGORY = "资讯"
 DEFAULT_LIMIT = 5
 MAX_FEED_BYTES = 6 * 1024 * 1024
-USER_AGENT = "rss-reader-issue-bot/1.0 (+https://reader.sceau.de/)"
+USER_AGENT = "rss-reader-issue-bot/1.0 (+https://reader.tessra.de/)"
 
 
 def write_outputs(values: dict) -> None:
@@ -268,7 +268,7 @@ def handle_suggest(sections: dict, title: str) -> dict:
         write_comment(
             f"### 这个源已经在订阅列表中\n\n"
             f"来源 {md_code(existing_url.get('name', ''))} 已使用地址 {md_code(existing_url.get('url', ''))}，"
-            f"无需重复添加。\n\n可以到 [RSS 读报](https://reader.sceau.de/) 左侧「订阅源」查看它的历史文章。"
+            f"无需重复添加。\n\n可以到 [RSS 读报](https://reader.tessra.de/) 左侧「订阅源」查看它的历史文章。"
         )
         return {"action": "duplicate", "label": "自动化已处理", "close": "1", "trigger_daily": "0", "source_name": existing_url.get("name", ""), "source_url": existing_url.get("url", "")}
     if existing_name:

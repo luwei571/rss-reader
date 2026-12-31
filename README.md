@@ -8,8 +8,8 @@
 
 一个跑在 **GitHub 公开仓库 + GitHub Pages** 上的纯文字 RSS 阅读器：GitHub Actions 每 2 小时定时抓取科技类 RSS，做三层去重后生成静态页面，直接托管为个人日报站。
 
-- 在线地址：<https://reader.sceau.de/>（GitHub Pages 默认地址：<https://luwei571.github.io/rss-reader/>）
-- 管理后台：<https://reader.sceau.de/admin/>
+- 在线地址：<https://reader.tessra.de/>（GitHub Pages 默认地址：<https://luwei571.github.io/rss-reader/>）
+- 管理后台：<https://reader.tessra.de/admin/>
 - 仓库：<https://github.com/luwei571/rss-reader>
 
 - 风格：Google Reader 式，浅灰背景 + 白色面板 + 左侧订阅源/归档侧栏 + 右侧条目列表
@@ -94,7 +94,7 @@ python news.py --backfill-category "个人博客,经典博客" --max-articles 30
 
 3. 仓库页 **Settings → Pages → Build and deployment**：
    - **Source 选 `GitHub Actions`**（不要选 `Deploy from a branch`；旧版的 `main /docs` 分支部署已停用）
-   - 自定义域名（如 `reader.sceau.de`）仍在 Pages 设置中保留；`docs/CNAME` 由构建脚本生成进部署产物
+   - 自定义域名（如 `reader.tessra.de`）仍在 Pages 设置中保留；`docs/CNAME` 由构建脚本生成进部署产物
 4. 到 **Actions → Deploy Pages → Run workflow** 手动运行一次；或在推送代码/模板后由 `Deploy Pages` 自动触发。完成后访问 `https://<用户名>.github.io/rss-reader/` 或自定义域名。
 5. （可选）把 `sources.json` 里的 `site.base_url` 改成上面的地址并提交，脚本会额外生成 `docs/feed.xml`，页面顶栏出现「RSS 订阅」入口。
 6. **Actions** 页确认 `Daily RSS Digest`、`Deploy Pages` 等工作流已启用，手动点一次 `Daily RSS Digest` 的 `Run workflow` 验证。
@@ -116,7 +116,7 @@ python news.py --backfill-category "个人博客,经典博客" --max-articles 30
   "site": {
     "title": "RSS 读报",              // 站名（顶栏 Reader 右侧、页面标题）
     "subtitle": "每日科技新闻 · 自动抓取去重",
-    "base_url": "https://reader.sceau.de", // 站点根地址，用于生成订阅源链接
+    "base_url": "https://reader.tessra.de", // 站点根地址，用于生成订阅源链接
     "page_size": 20,                 // 右侧列表每页条数（默认 20），超出自动分页
     "summary_limit": 600,            // 摘要最大字数（60～600）
     "archive_keep_days": 365,        // 逐日页保留天数（7～3650），更早日期并入年度归档页
@@ -192,7 +192,7 @@ python news.py --backfill-category "个人博客,经典博客" --max-articles 30
 
 - 改站名/副标题/页面条数/摘要长度/源：编辑 `sources.json`（或直接打开站点的 `/admin/` 管理页，见下），提交后 `Deploy Pages`（或后台触发的抓取/维护工作流）会重新构建并部署；本地可运行 `python news.py --render-only` 预览。
 - **英文 RSS 中文翻译（彻底免费、无需 API Key）**：默认开启，由 GitHub Actions 在执行 `news.py` 时调用免 Key 的 Google 翻译公共端点（`translate.googleapis.com`，失败时用 MyMemory 兜底），只翻译新增英文条目的标题和摘要前 150 字；中文源自动跳过。译文保存在条目字段 `title_zh` / `summary_zh`，原文字段 `title` / `summary` 不覆盖；翻译结果缓存在 `docs/data/translation-cache.json`，失败自动回退英文，不影响抓取和页面发布。前端、站内搜索与 RSS/Atom/JSON Feed 优先输出中文；英文原标题保留在页面 `title` 提示、`data-title-original` 与搜索索引中，仍可搜索英文。关闭或调整摘要长度：编辑 `sources.json` 的 `site.translation`（`enabled` / `summary_limit`）。手动补翻最近几天：`python news.py --translate-only --translate-days 3`。
-- **简单后台**：`https://reader.sceau.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。不用时点「清除本机 Token」。
+- **简单后台**：`https://reader.tessra.de/admin/`（未在公开页面链接，带 `noindex`）。在页面里填 GitHub Fine-grained Token（仅授权本仓库：Contents 读写 + Actions 读写 + Metadata 只读，建议设 30～90 天有效期）。勾选「记住本机」时 Token 存当前浏览器 localStorage，下次自动连接；不勾选则只存 sessionStorage，关闭标签页即失效。不用时点「清除本机 Token」。
   - **订阅源管理**：在线增删改订阅源、来源启用 / 停用、上移 / 下移排序、改站名 / 每页条数 / 摘要长度 / 归档逐日保留天数；支持 **OPML 导出** 和 **OPML 导入**（按 RSS 地址去重合并，确认后点「保存并立即更新」生效）；点「保存并立即更新」提交 `sources.json` 并触发一次抓取。
   - **站内规则**：读写仓库 `rules.json`，可增删改规则名、包含词、屏蔽词、分类、启用状态，并展示 `docs/rules.json` 的命中统计；仅后台可见，保存后自动触发 `Site Maintenance` 的 `render` 任务。
   - **快捷操作**：立即抓取（`daily.yml`）、仅重渲染（`maintenance.yml` `task=render`）、重建搜索索引（`maintenance.yml` `task=search`）、补跑今天（`watchdog.yml`，今天日报已存在时自动跳过）。
