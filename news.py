@@ -2534,10 +2534,6 @@ def source_slug(name: str) -> str:
     return f"{base}-{digest}" if base else f"src-{digest}"
 
 
-ADSENSE_SCRIPT = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8053050328654704"
-     crossorigin="anonymous"></script>"""
-
-
 def render_item(it: dict, day_date: str, full_time: bool = False) -> str:
     dt = datetime.fromtimestamp(it["published"], CST)
     if full_time:
@@ -3278,7 +3274,6 @@ def render_site(config) -> None:
             "STYLE_VER": style_ver,
             "APP_VER": app_ver,
             "SEARCH_VER": search_ver,
-            "ADSENSE_SCRIPT": ADSENSE_SCRIPT,
             "CATEGORY_TABS": category_tabs,
             "TODAY_DATA_URL": esc(today_data_url(root)),
             "PAGE_HEADING": esc(heading),
